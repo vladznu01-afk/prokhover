@@ -27,22 +27,9 @@
 }
 
 .brand-mark {
-  display: grid;
-  flex: 0 0 26px;
+  flex: none;
+  width: 26px;
   height: 26px;
-  place-items: center;
-  border-radius: 6px;
-  background: #1b352b;
-  color: #f4e3ba;
-}
-
-.brand-mark::before {
-  display: block;
-  width: 16px;
-  height: 16px;
-  background: currentColor;
-  clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
-  content: "";
 }
 
 .brand-name {
@@ -322,6 +309,12 @@
 }
 
 @media (max-width: 380px) {
-  .brand-mark { display: none; }
-  .brand-name { font-size: 1.25rem; }
+  .site-header .shell.nav-wrap {
+    gap: 5px;
+    padding-inline: 12px;
+  }
+
+  .site-header .brand { gap: 5px; }
+  .brand-mark { width: 20px; height: 20px; }
+  .brand-name { font-size: 1.125rem; }
 }
