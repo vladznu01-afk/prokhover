@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 56" role="img" aria-labelledby="title desc">
-  <title id="title">Worldwide</title>
-  <desc id="desc">Голубой глобус с зелёными материками и подписью Worldwide</desc>
+  <title id="title">Prokhover</title>
+  <desc id="desc">Голубой глобус с зелёными материками и подписью Prokhover</desc>
   <defs>
     <clipPath id="globe-clip"><circle cx="28" cy="28" r="22"/></clipPath>
   </defs>
@@ -20,5 +20,5 @@
   </g>
 
   <circle cx="28" cy="28" r="22" fill="none" stroke="#17343c" stroke-width="1.8"/>
-  <text x="63" y="37" fill="#172b35" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="-1.8">worldwide</text>
+  <text x="63" y="37" fill="#172b35" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="-1.8">prokhover</text>
 </svg>

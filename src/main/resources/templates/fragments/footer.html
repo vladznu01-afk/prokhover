@@ -3,10 +3,10 @@
 <body>
 <footer th:fragment="footer" class="site-footer">
   <div class="shell footer-wrap">
-    <a th:href="@{${language.url('/')}}"><img th:src="@{/logo.svg}" alt="Worldwide"></a>
+    <a th:href="@{${language.url('/')}}"><img th:src="@{/logo.svg}" alt="Prokhover"></a>
     <a th:if="${localizedPath != '/' && localizedPath != '/categories'}" th:href="@{${language.url('/categories')}}"
        th:text="${site.labels.allCategories}">All Categories</a>
-    <span>© 2026 Worldwide</span>
+    <span>© 2026 Prokhover</span>
   </div>
 </footer>
 </body>

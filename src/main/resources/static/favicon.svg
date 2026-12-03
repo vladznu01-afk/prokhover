@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="3 3 50 50" role="img" aria-labelledby="title desc">
-  <title id="title">Worldwide</title>
+  <title id="title">Prokhover</title>
   <desc id="desc">Голубой глобус с зелёными материками</desc>
   <defs>
     <clipPath id="globe-clip"><circle cx="28" cy="28" r="22"/></clipPath>

@@ -1,6 +1,6 @@
 spring:
   application:
-    name: worldwide
+    name: prokhover
   main:
     banner-mode: false
   config:
@@ -27,7 +27,7 @@ spring:
       - classpath:content/en/geography-nature.yml
 server:
   port: 8080
-worldwide:
+prokhover:
   content:
     editor-picks:
       - elephants-are-true-friends

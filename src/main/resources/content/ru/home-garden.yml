@@ -1,4 +1,4 @@
-worldwide:
+prokhover:
   content:
     languages:
       ru:
@@ -1082,7 +1082,7 @@ worldwide:
                 read-time: 5 мин чтения
                 accent: green
                 # ImageGen cover prompt
-                # Editorial cover photograph for Worldwide, a practical article about time management and making space
+                # Editorial cover photograph for Prokhover, a practical article about time management and making space
                 # for the parts of life that matter. Warm natural daylight across a pale wood desk, an open cream
                 # paper weekly planner with a simple faint grid and completely blank cells, a dark pine green pencil
                 # and a small brushed steel analog wristwatch with a simple dial. Top-down composition with room

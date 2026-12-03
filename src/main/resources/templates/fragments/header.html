@@ -3,7 +3,10 @@
 <body>
 <header th:fragment="header(active)" class="site-header">
   <div class="shell nav-wrap">
-    <a class="brand" th:href="@{${language.url('/')}}"><img th:src="@{/logo.svg}" alt="Worldwide"></a>
+    <a class="brand" th:href="@{${language.url('/')}}">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Prokhover</span>
+    </a>
     <nav class="category-nav" th:aria-label="${site.labels.mainNavigation}">
       <div class="nav-item" th:each="item : ${site.categories}">
         <a class="nav-link" th:href="@{${language.url('/category/' + item.slug)}}"
