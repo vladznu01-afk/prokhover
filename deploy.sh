@@ -51,7 +51,7 @@ main() {
 
     if [[ ! -f "$release_dir/$release" ]]; then
         ./gradlew --no-daemon --max-workers=1 \
-            '-Dorg.gradle.jvmargs=-Xmx384m -XX:MaxMetaspaceSize=256m' \
+            '-Dorg.gradle.jvmargs=-Xmx384m -XX:MaxMetaspaceSize=384m' \
             -Pkotlin.compiler.execution.strategy=in-process bootJar
         staged_jar=$(mktemp "$release_dir/.build.XXXXXX")
         if ! install -m 0644 build/libs/prokhover.jar "$staged_jar"; then
