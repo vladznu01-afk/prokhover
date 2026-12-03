@@ -1,0 +1,16 @@
+[Unit]
+Description=Prokhover Spring Boot
+After=network.target
+
+[Service]
+Type=exec
+DynamicUser=yes
+WorkingDirectory=/opt/prokhover/releases
+ExecStart=/usr/bin/java -Xms96m -Xmx384m -jar /opt/prokhover/releases/app.jar --server.address=127.0.0.1 --server.forward-headers-strategy=framework
+Restart=on-failure
+RestartSec=3s
+TimeoutStopSec=30s
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
