@@ -1,0 +1,2 @@
+rootProject.name = 'worldwide'
+include('explore-mode', 'it')

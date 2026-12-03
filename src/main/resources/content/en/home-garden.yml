@@ -1,0 +1,1105 @@
+worldwide:
+  content:
+    languages:
+      en:
+        categories:
+          home-garden:
+            name: Everyday Life
+            description: Food, gardening, and habits for everyday life.
+            position: 5
+            subcategories:
+              - slug: garden
+                name: Gardening
+              - slug: food
+                name: Food
+              - slug: everyday-habits
+                name: Home & Habits
+            articles:
+              - slug: useful-garden-tips
+                subcategory: garden
+                title: 'Practical Tips for Your Garden'
+                excerpt: 'Practical approaches to soil, watering, weeds and pests from gardeners around the world.'
+                read-time: 10 min read
+                accent: green
+                image: useful-garden-tips-soil-care.avif
+                position: 4
+                body: |
+                  Gardening in different countries is often based on the same principle: not to force nature to work against itself. They try to injure the soil less, water - deliver it where it is really needed, pests - to contain without unnecessary damage to useful inhabitants of the garden.
+
+                  ## 1. Cultivation
+
+                  ![Organic tillage](/images/useful-garden-tips-soil-care.avif)
+
+                  One of the most popular British gardening methods is called no-dig gardening – literally “garden without digging”. His idea is simple: instead of turning the ground over with a shovel every year, the soil is practically not touched, and a layer of well-interrupted compost is added on top.
+
+                  If a lawn or weed grows on the site of the future garden, they do not even need to be dug out. The plot is covered with cardboard overlaid, and about 10-15 cm of compost are added on top. Then the plants are planted directly into this layer.
+
+                  Why does it work? Earthworms, bacteria, fungi and other organisms already live in the soil. They gradually process organic matter and move it to the lower layers. At the same time, the natural soil pores and fungal networks involved in the movement of water and nutrients are less disturbed.
+
+                  The French approach is moving in much the same direction: less to leave soil bare and less to disturb its structure.
+
+                  French soil conservationists are increasingly talking about three principles: adding organic matter, constantly covering the soil and reducing the intensity of cultivation. The coating protects the land from rain, drying up and erosion, and organic residues gradually return nutrients to it.
+
+                  But there is an interesting difference: in France, this principle is especially important for areas where the soil loses moisture rapidly. Therefore, instead of a thick layer of compost, the gardener can use straw, cut grass, leaves or wood chips as mulch.
+
+                  In Germany, you can find an even more unusual option - Hügelbeet, or a hilly bed.
+
+                  Instead of just improving the existing land, the gardener creates a new bed of several layers of organic matter. At the bottom are larger branches and wood residues, above - leaves and other plant materials, and on top - compost and soil.
+
+                  As the lower layers decompose, organic matter is formed, which gradually becomes part of the fertile environment for plants.
+
+                  And in all three cases, the gardener tries not to fight the soil but to work with the natural processes of decomposition.
+
+                  ## 2. Irrigation methods
+
+                  ![Garden watering techniques](/images/useful-garden-tips-watering-methods.avif)
+
+                  British gardeners advise not to turn watering into a daily ritual. It is important to know if the soil needs water.
+
+                  The RHS recommends checking the ground about 2cm below the surface: if it is dry, the plant probably needs watering. For potted plants, a good reference point is to water until the water begins to escape through drainage holes.
+
+                  It is especially important to direct water to the base of the plant, rather than to the leaves. So less moisture is wasted and water enters directly into the root zone.
+
+                  Lifehack: Don’t water the garden just because it’s “watering day.” First, check the soil with a finger or a small spatula. If below the surface is still humid, the plant can be left without water for now.
+
+                  In the hot Italian climate, gardeners go even further: they try not just to give the plant more water, but to deliver it directly to the roots and minimize evaporation.
+
+                  One of the unusual traditional ways is buried in the ground unglazed clay vessel olla. It is filled with water, and the porous walls gradually give moisture to the surrounding soil.
+
+                  It turns out a kind of underground reservoir: water does not splash over the surface and does not evaporate so quickly under the sun.
+
+                  This principle is especially interesting for vegetable beds and small gardens in hot regions.
+
+                  German gardeners also advise watering less often, but more thoroughly. Daily small portions of water moisten only the topsoil, so the roots stay close to the surface and suffer from drying up more quickly.
+
+                  But the German approach has another interesting technique - loosening the top layer of soil.
+
+                  After irrigation or rain, small capillaries gradually form on the surface of the earth, through which moisture can rise from deeper layers and evaporate. Light loosening of the top inches of soil breaks down these channels and helps keep water inside.
+
+                  This is where the old German garden proverb came from: “Einmal gehackt ist dreimal gegossen” – “Once loose, three times watered.”
+
+                  Of course, this does not mean that loosening literally replaces three waterings. The meaning is different: properly treated soil surface slowly loses moisture.
+
+                  Another German technique is mulching. A layer of straw, dry grass, leaves, or other organics shields the earth from the sun and wind and further reduces evaporation.
+
+                  ## 3. Pest control
+
+                  ![Companion plants against pests](/images/useful-garden-tips-pest-control.avif)
+
+                  In French horticulture, the idea of compagnonnage is quite popular - joint planting of plants.
+
+                  The point is not to grow each crop in isolation, but to pick neighbors who can be useful to each other. For example, aromatic plants and flowers are planted near vegetables that attract beneficial insects or are traditionally used as repellent plants.
+
+                  One interesting example is carrots and leeks. They are recommended to grow nearby, as the smells of these crops can make it difficult for specialized pests: carrot and onion flies.
+
+                  Another option is to plant lavender, nasturtium, velvets, sage or mint among vegetables. It is important not to think of plants as a “magic shield”: the effectiveness of such combinations depends on the particular pest and conditions. But the diverse planting does help make the site less attractive for mass spread of one pest species.
+
+                  The Dutch approach is particularly interesting in that it suggests not fighting each pest directly, but attracting its natural enemies.
+
+                  For example, with problems with slugs, hedgehogs, birds, frogs and toads can become useful assistants. For them, you can create suitable conditions: leave shelters from branches, shrubs and leaves, make a small reservoir or simply do not turn the entire site into a perfectly cleaned area.
+
+                  There is even a practical Dutch technique for hedgehogs to leave small passageways in the fence so that animals can move freely between gardens.
+
+                  But there is an important detail: not every slug is a pest. In the Netherlands, it is noted that many species feed mainly on dead plant residues and practically do not harm plants.
+
+                  Swedish gardeners use a fairly simple approach to aphids: do not wait for several insects to turn into a colony.
+
+                  With a small infection, aphids can be removed with your hands or washed away with a strong stream of water. It is especially convenient to do this on young shoots and leaves, where pests gather in groups.
+
+                  If infected leaves or shoots are severely damaged, they can be removed.
+
+                  But with soap solutions, Swedish gardeners advise to be careful: they can destroy not only aphids, but also useful insects. Therefore, with a small infection, mechanical removal sometimes turns out to be a more gentle option.
+
+                  Another interesting strategy is not to destroy all the aphids at once. If they are few, they become food for ladybugs, golden eyes and other predators. Over time, the number of natural enemies may increase so much that they themselves will begin to contain the aphid population.
+
+                  ## 4. How to get rid of weeds
+
+                  ![Garden weed removal](/images/useful-garden-tips-weed-control.avif)
+
+                  Weeds can be pulled out all the time, but it is much more interesting to learn how gardeners in different countries try not to let them grow from the very beginning.
+
+                  One of the easiest and most effective methods is to remove weeds while they are still small.
+
+                  It is especially important to do this before flowering and seed formation. Many weed plants produce huge amounts of seeds that can remain in the soil and germinate in the coming years.
+
+                  You don't have to wait for a big weed. It is better to quickly walk through the garden several times a season and remove young weeds.
+
+                  In Japanese gardens, the appearance of the surface of the earth is of great importance. Between plants, gravel, stones, bark and other coatings are often used, which simultaneously become part of the design.
+
+                  This also works against weeds: the closed surface receives less light, so it is harder for new plants to germinate.
+
+                  In Japanese gardens, soil cover plants are also widely used - they gradually occupy free space and create a living green carpet.
+
+                  In the Netherlands, where horticulture is closely linked to an ecological approach, mulching and mechanical removal of weeds are increasingly being used instead of the constant use of chemicals.
+
+                  The principle of “empty land = a place for weeds” is interesting. If there is a lot of open soil between the plants, nature quickly fills it.
+
+                  Therefore, in gardens use dense plantings, soil cover plants and organic mulch.
+
+                  In French gardens and in small areas, a fairly simple physical method is used - treating weeds with hot water.
+
+                  Boiling water damages plant cells and can destroy young weeds, especially those that grow between tiles, stones or in the cracks of garden paths.
+
+                  But the method requires caution: hot water destroys not only weeds. If you pour it next to an ornamental plant, its roots can also be damaged.
+
+                  Therefore, this method is best used exactly where vegetation should not be at all.
+
+                  After cooking vegetables or potatoes, do not rush to immediately pour hot water. It can be used to treat weeds between garden tiles.
+
+                  The sooner you intervene, the less effort will be required. And sometimes, instead of constant weeding, it is enough to change the very surface of the garden: close the ground, plant soil cover plants or prevent weeds from reaching the stage of seed formation.
+              - slug: top-5-garden-pests
+                subcategory: garden
+                title: 'Five Common Garden Pests'
+                excerpt: 'How to recognise the signs left by slugs, aphids, Colorado potato beetles, cabbage white butterflies and spider mites.'
+                read-time: 7 min read
+                accent: green
+                image: top-5-garden-pests-slugs.avif
+                position: 8
+                body: |
+                  The garden rarely warns of the problem in advance. Yesterday, the leaves looked dense and green, but today they appeared torn holes, the tops of the shoots curled up, seedlings became sluggish, and on the underside of the leaf someone left a colony.
+
+                  In such cases, the cause is not always illness or lack of nutrition. Often, the plant simply became a food base for pests. And here it is important not to panic, but to look closely at the tracks: someone chews a leaf from the edge, someone sucks juices, someone hides in the soil and only comes out at night.
+
+                  Here are five common pests of the garden and garden, which you should learn to recognize by the habitat and nature of damage.
+
+                  ## 1. Slugs.
+
+                  ![Slug on a damaged leaf](/images/top-5-garden-pests-slugs.avif)
+
+                  Slugs rarely catch your eye during the day. In the heat, they go under leaves, boards, stones, mulch and any other wet shelters. But in the evening and at night they choose to feed, so in the morning the damage sometimes looks as if it appeared at once.
+
+                  Most of all, they like shady areas with damp soil, dense plantings and places where moisture holds for a long time. If there are fallen leaves, an old board or a dense layer of mulch, slugs are especially comfortable there.
+
+                  They eat soft leaves, young shoots, ovaries and fruits. Often suffer from salad, cabbage, strawberries, squash and seedlings, which have not yet had time to grow stronger. Damage is usually large, uneven, with ragged edges.
+
+                  The most recognizable evidence is silvery mucous marks on the leaves, sidelines of beds or moist ground. If there are such traces, it will not take long to find the culprit.
+
+                  ## 2. Asses.
+
+                  ![Aphids on a young escape](/images/top-5-garden-pests-aphids.avif)
+
+                  The aphid looks almost harmless: small soft insects sit in a dense group and hardly move. But that’s why it is easy to underestimate. The colony is growing rapidly and in a short time can take up all the young growth.
+
+                  Most often, aphids are kept on the delicate tops of shoots, buds and the underside of young leaves. It can be found on roses, currants, apple trees, peppers, cucumbers and many decorative plants.
+
+                  The harm is not in bitten pieces of leaf, but in the constant sucking out of juice. The leaves begin to twist, the shoots bend, the buds are worse open, and the plant spends its strength not on growth but on restoration.
+
+                  There is another noticeable sign: ants often appear next to aphids. They collect sweet secretions of aphids and can literally protect the colony from natural enemies. Therefore, if ants are constantly running along the same shoot, it is worth looking under the leaves.
+
+                  ## 3. The Colorado Bug
+
+                  ![Colorado beetle, larvae and egg laying](/images/top-5-garden-pests-colorado-beetle.avif)
+
+                  The Colorado beetle is difficult to confuse with anyone else: the bright striped back immediately catches your eye. But the main danger is not only in adult beetles. The larvae eat especially actively and are able to quickly leave potatoes without a significant part of the top.
+
+                  First of all, the pest is associated with potatoes, but if there is a shortage of food, it can also pass to other nightshade crops. It is not only the top of the leaves that should be inspected: eggs are usually found at the bottom, in small yellow-orange groups.
+
+                  Beetles and larvae eat the leaf plate, leaving holes and bare veins. With strong settlement, the bush quickly loses its green mass.
+
+                  This is especially critical for potatoes. The less healthy the top remains, the worse the plant feeds the tubers. Therefore, it is important to notice the Colorado beetle early, before the damage has not yet become massive.
+
+                  ## 4. Cabbage bleach
+
+                  ![Cabbage white, eggs and caterpillars on cabbage](/images/top-5-garden-pests-cabbage-white.avif)
+
+                  A white butterfly over the bed by itself almost does not harm plants. Problems begin after laying eggs: green caterpillars come out of them, which are quickly mistaken for leaves.
+
+                  Belyanka is most often kept next to cabbage and other cruciferous: broccoli, cauliflower, Brussels sprouts, radish, turnip. Eggs and young caterpillars are best looked for on the underside of leaves, especially in plants that look healthy outside.
+
+                  Caterpillars gnaw large holes and can greatly weaken the plant. On cabbage, this is doubly unpleasant: the damage goes inside the kochan, and it becomes increasingly difficult to notice the pest.
+
+                  In addition, green caterpillars blend perfectly with the leaf. Often they are not found immediately, but only after the characteristic holes and dark grains of litter have already appeared on the cabbage.
+
+                  ## 5. Web mite
+
+                  ![Spider mite marks on leaves](/images/top-5-garden-pests-spider-mite.avif)
+
+                  The spider mite is so small that it’s easy to miss on normal inspection. At first, it seems that the leaf has simply lost color or received a burn, but on closer look you can see many bright spots.
+
+                  The tick is most often hidden on the underside of the leaves. Especially quickly it reproduces in warm and dry weather, so in greenhouses and on window sills the problem can develop very quickly. At risk are cucumbers, tomatoes, peppers, eggplant, indoor and decorative plants.
+
+                  Ticks pierce the cells of the leaf and feed on their contents. Because of this, the sheet is covered with a small light speck, then turns yellow, coarse and may dry.
+
+                  With severe infection, a thin web appears between the leaves and shoots. This is already a late signal: by this time the pest usually manages to settle well in the plant.
+
+                  ## In the garden, it's not just enemies that matter.
+
+                  Not every beetle in the bed is an excuse to grab a sprayer. In the garden live and useful predatory insects: they feed on aphids, larvae and other small pests, helping to keep their numbers under control.
+
+                  Good protection begins with surveillance. First, it is worthwhile to understand who exactly damages the plant, where it hides and how much it has managed to multiply. Sometimes it is enough to remove shelters for slugs, wash shoots from aphids, collect egg layings or support natural helpers.
+
+                  A healthy garden is not a place where there are no insects. This is a system in which pests do not have time to become masters of the crop.
+              - slug: potato-sweet-potato-or-jerusalem-artichoke
+                subcategory: food
+                title: 'Potatoes, Sweet Potatoes and Jerusalem Artichokes'
+                excerpt: 'How these three vegetables differ in flavour, nutrition and the ways you can cook them.'
+                read-time: 6 min read
+                accent: green
+                image: potato-sweet-potato-or-jerusalem-artichoke-potato.avif
+                position: 16
+                body: |
+                  Potatoes, sweet potatoes and Jerusalem artichoke are often used in a similar way - they are boiled, baked, added to soups and turned into puree. But in taste and composition, these are completely different products.
+
+                  ## 1. Potatoes
+
+                  ![Potatoes](/images/potato-sweet-potato-or-jerusalem-artichoke-potato.avif)
+
+                  Potatoes are one of the most versatile vegetables. It contains starch, potassium, vitamin C, vitamin B6 and other B vitamins. It also has fiber, especially if you eat it along with the skin.
+
+                  Taste: soft, neutral, slightly starchy. That is why potatoes are easily combined with almost any product.
+
+                  Potatoes are grown in many countries of the world, so it has long become a common product in almost every kitchen. It can be cooked, baked, stewed, fried or made of puree.
+
+                  What is useful: it saturates well, gives the body carbohydrates and is a good source of potassium. Baked or boiled potatoes without a large amount of oil is a full-fledged version of the side dish.
+
+                  ## 2. batat
+
+                  ![batat](/images/potato-sweet-potato-or-jerusalem-artichoke-sweet-potato.avif)
+
+                  Sweet potatoes, or sweet potatoes, botanically has nothing to do with potatoes. It's a plant of the bunny family. It is grown mainly in the warm regions of Asia, Africa, America and Oceania.
+
+                  The main feature of sweet potato is a large amount of beta-carotene in orange varieties. In the body, it is converted into vitamin A, which is necessary for normal vision, skin and immune system function. Sweet potatoes also contain fiber, potassium and vitamin C.
+
+                  Taste: noticeably sweeter than potatoes, especially after baking. It can resemble a mixture of pumpkin, carrots and ordinary potatoes.
+
+                  Sweet potatoes are especially well suited for baking: on the outside, they can be slightly caramelized, and inside it becomes very soft and sweet.
+
+                  ## 3. Topinambur
+
+                  ![Topinambur](/images/potato-sweet-potato-or-jerusalem-artichoke-jerusalem-artichoke.avif)
+
+                  Topinambur is an unusual tuber that looks more like the root of ginger. It is grown in many temperate regions, including Europe and North America.
+
+                  Its main difference from potatoes is a large amount of inulin, a dietary fiber that is not digested in the upper intestines and can serve as food for beneficial gut bacteria. Also, Jerusalem artichoke contains potassium, iron and other minerals.
+
+                  Taste: sweet, tender, with a slight nutty tint. After baking, it becomes especially soft and aromatic.
+
+                  Topinambur can be cooked, baked, fried and used to make puree. However, large amounts of inulin can cause bloating and gas formation in sensitive people, so it is best to start with a small portion.
+
+                  ## 4. Potatoes, sweet potatoes and Jerusalem artichoke - compare
+
+                  | | Potato | Sweet potato | Jerusalem artichoke |
+                  | --- | --- | --- | --- |
+                  | **Flavour** | Mild | Slightly sweet | Sweet and nutty |
+                  | **Calories** | About 75–80 kcal | About 80–90 kcal | About 70 kcal |
+                  | **Notable nutrients** | Starch and potassium | Beta-carotene | Inulin and fibre |
+                  | **Sweetness** | Low | High | Moderate |
+                  | **How filling it is** | High | High | Moderate |
+                  | **Good for** | Mash, soups and baking | Baking and mash | Baking, mash and soups |
+
+                  *Calorie content may vary slightly depending on the variety and method of preparation.*
+
+                  ## 5. What to choose for different dishes?
+
+                  **For the classic mashed potatoes.**
+                  It turns out to be tender, creamy and goes well with almost any dishes.
+
+                  **For baking, sweet potato.**
+                  Its sweetish flesh caramelizes perfectly in the oven. Especially tasty to combine it with garlic, paprika, rosemary or other spices.
+
+                  **For an unusual side dish - Jerusalem artichoke.**
+                  The baked tubers become soft inside and acquire a pleasant nutty taste.
+
+                  ## 6. Cassava, taro and yams – “potatoes” of other countries
+
+                  ![Cassava, tarot and yam.](/images/potato-sweet-potato-or-jerusalem-artichoke-other-root-crops.avif)
+
+                  There are other starchy tubers, which in different countries use about the same as we potatoes.
+
+                  ### manioc
+
+                  Cassava, or cassava, is a large starchy root vegetable with white flesh. It is especially grown in Africa, South America and Southeast Asia.
+
+                  To taste, cooked cassava resembles potatoes, but it is more dense and starchy. It makes flour, starch and tapioca.
+
+                  Important: raw cassava can not be eaten - it must be properly cleaned and cooked.
+
+                  ### tarot
+
+                  Tarot is a tuber with brown skin and light flesh, sometimes with purple streaks. It is grown in tropical and subtropical regions of Asia, Africa, Oceania and the Caribbean.
+
+                  After cooking, the tarot becomes soft and starchy. Its taste is usually described as tender, slightly nutty and resembling potatoes.
+
+                  Tarot is used for soups, mashed potatoes, side dishes and various desserts.
+
+                  ### yams
+
+                  Yams are a group of plants that are grown for the sake of large edible tubers. It is especially important for the countries of West Africa, and also common in Asia and the Caribbean region.
+
+                  The tubers can be very large, and the flesh - white, creamy or yellowish. The texture of the cooked yam resembles potatoes, but it is usually denser and starchy.
+
+                  It is boiled, fried, baked and turned into puree.
+
+                  Another interesting fact is that yam and sweet potato are often confused, especially in English-speaking countries, although they are completely different plants.
+
+                  ## 7. So which is better?
+
+                  Each of these products has its own characteristics, so it is worth choosing not only for the benefit, but also for the taste and method of cooking. Potatoes remain the most versatile, sweet potatoes will please with a sweetish pulp, and Jerusalem artichoke will be an interesting source of dietary fiber and inulin.
+
+                  All these underground tubers and root vegetables can be part of a varied and healthy diet. Therefore, you can safely try different options and choose the one that is more like for you - according to taste, benefit and favorite dishes.
+              - slug: sunflower-sun-among-plants
+                subcategory: garden
+                title: 'What Makes Sunflowers Special'
+                excerpt: 'Where sunflowers come from, how young plants follow the sun and why their seeds are so widely used.'
+                read-time: 6 min read
+                accent: amber
+                image: sunflower-sun-among-plants-origin.avif
+                position: 22
+                body: |
+                  Among the thousands of plants, sunflowers are difficult to confuse with any other. The tall stem, wide leaves and huge golden basket made it one of the most recognizable plants in the world. It seems as if this flower was specially created as a small image of the sun: yellow petals resemble rays, and the dark middle is a solar disk.
+
+                  ## 1. Sunflowers come from America.
+
+                  ![Sunflowers come from America.](/images/sunflower-sun-among-plants-origin.avif)
+
+                  The birthplace of sunflower is considered North America. Wild species of this plant grew in the territory of modern USA long before the appearance of Europeans there. Native Americans have been growing and using sunflowers for thousands of years.
+
+                  The plant came to Europe after the discovery of America, probably in the XVI century. At first, it was grown mainly as an unusual ornamental plant. Tall stems and huge yellow inflorescences were very different from the usual European flowers.
+
+                  ## 2. Acquaintance with the plant
+
+                  Annual sunflower (Helianthus annuus) is a herbaceous plant of the family Astronomic. Under favorable conditions, its height is usually 1.5-3 meters, and individual plants can grow even higher. The stem is straight, durable and covered with hard hairs. Large leaves reach 30-40 cm in length.
+
+                  The main feature of the plant is a large inflorescence-basket, whose diameter can range from 10 to 40 cm. In fact, it is made up of hundreds or even thousands of small flowers. The root system of sunflowers is able to penetrate into the soil to a depth of 2-3 meters, so that the plant can receive moisture from deep layers of the soil.
+
+                  ## 3. It's not really one flower.
+
+                  What is usually called a sunflower flower, from the point of view of botany is an entire inflorescence - a basket.
+
+                  On the edges there are large yellow tongue flowers. They create the impression of petals and make the plant look like a huge sun. However, in the center are hundreds and sometimes thousands of tiny tubular flowers.
+
+                  Each of them is able to participate in the formation of seeds.
+
+                  ## 4. Is it true that the sunflower always turns behind the sun?
+
+                  ![Sunflower turns towards the sun](/images/sunflower-sun-among-plants-heliotropism.avif)
+
+                  The name Helianthus is derived from the Greek words helios (sun) and anthos (flower), reflecting the ability of the plant to follow the sun throughout the day from east to west, and turn back at night.
+
+                  This phenomenon is called heliotropism. It is associated with uneven growth of different sides of the stem: one side grows a little faster than the other, causing the top to gradually change direction.
+
+                  When the plant matures and begins to actively bloom, its movement usually stops. Most mature sunflowers remain mostly east-facing.
+
+                  ## 5. What you need to grow
+
+                  ### Temperature.
+
+                  Sunflower is a heat-loving plant. Seeds begin to germinate at a temperature of about +5 ... + 8 ° C, but the most favorable for growth is the temperature of +20 ... + 25 ° C. Young plants are able to tolerate short-term spring frosts up to about -4 ... -6 ° C, but a strong and prolonged cold snap can slow down their development.
+
+                  ### Climate.
+
+                  Sunflowers grow best in regions with warm or moderately warm climates and a long sunny period. The plant requires a fairly long growing season without severe frosts. It is relatively resistant to drought due to its powerful root system, which can penetrate the soil to a depth of 2-3 meters.
+
+                  ### watering
+
+                  Sunflower especially needs moisture during periods of active growth, the formation of buds and flowering. At the same time, the plant does not tolerate stagnation of water and soil moisture. Due to its deep root system, an adult sunflower can use moisture from the lower layers of the soil and tolerate short-term drought.
+
+                  ### Lighting
+
+                  Sunflower belongs to light-loving plants and develops best in open, well-lit areas. Lack of sunlight can lead to slowing growth, stretching the stem and reducing the size of the inflorescence. For normal development, the plant needs to receive direct sunlight most of the day.
+
+                  ## 6. Usefulness of the seed
+
+                  ![Sunflower seeds](/images/sunflower-sun-among-plants-seeds.avif)
+
+                  Sunflower seeds under their shell hide elements such as potassium, calcium, magnesium, phosphorus, zinc, vitamins A, C, D, E, PP, group B. Interestingly, 100 g of seeds contains 311 mg of magnesium. To get the same rate, for example, you will need to eat 6 times more rye bread. Seeds are valuable as a food product, since they contain a complex of natural biologically active compounds: carotenoids, phospholipids that contribute to the normalization of fat metabolism, reducing cholesterol in the body.
+
+                  The uniqueness of seeds is that during the long winter, unlike fruits, they do not lose their usefulness, since under a strong shell the nucleus is reliably protected from the influence of the external environment.
+
+                  In addition, sunflower seeds contain polyunsaturated fatty acids important for human health. In the dried seeds, "living" components are preserved - phospholipids, sterols, fat-soluble vitamins that prevent aging. However, all of the above advantages relate to dried seeds, as frying destroys up to 90% of nutrients.
+
+                  ## 7. Sunflower in legends and myths
+
+                  ### The Legend of Clythia and the Sun God
+
+                  The most famous story is connected with the ancient Greek nymph Clythia, who irrevocably loved the sun god Helios. According to legend, she spent days watching him move across the sky and after his death turned into a flower constantly facing the sun. Later this myth was associated with the sunflower.
+
+                  ### Sunflower as a symbol of the sun among the ancient peoples of America
+
+                  For some peoples of the Americas, sunflowers were associated with the sun and its life force. The bright round inflorescence resembled a solar disk, so the plant was perceived as a symbol of light, warmth and fertility.
+
+                  ### The legend of the faithful flower
+
+                  In the European tradition, there was a beautiful legend about a flower that loved the sun so much that it could not turn away from him. So the sunflower became a symbol of loyalty and constancy. Watching young plants, people really noticed that they turn after the movement of the sun.
+
+                  ### The golden flower that brings happiness
+
+                  In some folk beliefs, sunflowers were considered a plant that can attract prosperity and joy to the house. Its golden petals were compared with the sun’s rays, and the flower itself was perceived as a symbol of prosperity, vitality and luck.
+              - slug: ten-nutrient-rich-foods
+                subcategory: food
+                title: 'Ten Nutrient-Rich Foods'
+                excerpt: 'Avocado, chia, salmon, kale, lentils and five more foods that bring different nutrients to your plate.'
+                read-time: 10 min read
+                accent: green
+                image: ten-nutrient-rich-foods-point-1.avif
+                position: 23
+                body: |
+                  Some products are particularly distinguished by their composition. One has more omega-3s, the other contains an impressive amount of vitamin K, and the third helps to easily increase the amount of fiber or protein in your diet.
+
+                  Of course, no single product is able to provide the body with everything necessary alone. But such “champions” can make nutrition more diverse and help to get important substances without complex diets.
+
+                  Here are ten products that can really claim the title of record holders.
+
+                  ## 1. Avocado - champion in healthy fats
+
+                  ![Avocado - champion in healthy fats](/images/ten-nutrient-rich-foods-point-1.avif)
+
+                  Avocado seems to be a rather high-calorie product, but most of its fats are mainly monounsaturated fatty acids.
+
+                  In 100 g of fresh avocado contains approximately:
+
+                  * **160 calories**;
+                  * **14.7g fat**;
+                  * about 6.7 g of fiber;
+                  * about 485 mg of potassium;
+                  * about 2 grams of protein.
+
+                  Potassium is necessary for the normal functioning of muscles and the nervous system, and fiber supports the work of the intestines and helps to maintain a feeling of satiety longer.
+
+                  Avocado also contains folate, vitamin K, vitamin E and various antioxidant compounds.
+
+                  The optimal portion: about 50-100 g, or half of the average fruit.
+
+                  What to replace: olive oil, walnuts or seeds.
+
+                  ---
+
+                  ## 2. Chia seeds are a small source of fiber
+
+                  ![Chia seeds are a small source of fiber](/images/ten-nutrient-rich-foods-point-2.avif)
+
+                  Despite its tiny size, chia seeds have a very high concentration of nutrients.
+
+                  100 g of chia seeds contains approximately:
+
+                  * **34g fiber**;
+                  * **16-17 g protein**;
+                  * about 30 g of fat;
+                  * approximately 17-18 g of omega-3 fatty acids;
+                  * about 630 mg of calcium;
+                  * about 335 mg of magnesium.
+
+                  Of course, no one usually eats 100 grams of chia at a time. But even a small portion can significantly increase the amount of fiber in the diet.
+
+                  Seeds absorb liquid well and form a thick gel. Therefore, they are added to yogurts, porridge, smoothies and desserts.
+
+                  The optimal portion: 15-25 g per day, that is, about 1-2 tablespoons.
+
+                  It is important to drink them with enough liquid.
+
+                  What to replace: flaxseeds, sesame or ground flax seeds.
+
+                  ---
+
+                  ## 3. Salmon is one of the best sources of omega-3
+
+                  ![Salmon is one of the best sources of omega-3](/images/ten-nutrient-rich-foods-point-3.avif)
+
+                  Fatty sea fish is considered one of the most convenient food sources of long-chain omega-3 fatty acids EPA and DHA.
+
+                  In 100 g of salmon contains on average:
+
+                  * **20–22 g of full protein**;
+                  * about 10–13 g of fat;
+                  * approximately 1.5-2.5 g of omega-3 fatty acids;
+                  * vitamin B12;
+                  * selenium;
+                  * Vitamin D, the amount of which can vary greatly depending on the type of fish.
+
+                  Salmon protein contains all the essential amino acids required by the body. In addition, in fish there is astaxanthin - a pigment that gives the meat its characteristic pink-orange hue.
+
+                  The optimal portion: about 120-150 g per meal.
+
+                  Fish is usually recommended to include in the diet several times a week, alternating different species.
+
+                  What to replace: mackerel, sardines, herring or trout.
+
+                  ---
+
+                  ## 4. Cale - record holder for vitamin K
+
+                  ![Cale - record holder for vitamin K](/images/ten-nutrient-rich-foods-point-4.avif)
+
+                  Cauli leaf looks modest, but the content of some vitamins can compete with many popular vegetables.
+
+                  In 100 g of raw keil contains approximately:
+
+                  * **35-50 calories**;
+                  * about 4 g of fiber;
+                  * approximately 90-120 mg of vitamin C;
+                  * more than 300-700 mcg of vitamin K, depending on the variety and data source;
+                  * about 150 mg of calcium.
+
+                  Vitamin K is involved in blood clotting processes and maintaining bone health.
+
+                  Cale also contains carotenoids — including lutein and zeaxanthin, which accumulate in the tissues of the eye.
+
+                  **Optimal serving: * * 50-100 g**.
+
+                  It can be used in salads, soups, stewed dishes or baked to the state of crispy chips.
+
+                  What to replace: spinach, broccoli or other leafy greens.
+
+                  ---
+
+                  ## 5. Lentils - plant champion in protein and iron
+
+                  ![Lentils - plant champion in protein and iron](/images/ten-nutrient-rich-foods-point-5.avif)
+
+                  Lentils are valued not only for a large amount of protein. It also contains complex carbohydrates and a significant amount of dietary fiber.
+
+                  In 100 g of boiled lentils contains approximately:
+
+                  * **8-9 g protein**;
+                  * about 8 g of fiber;
+                  * approximately 3 mg of iron;
+                  * about 35-40 g of carbohydrates;
+                  * approximately 115-120 kcal.
+
+                  One ordinary serving of boiled lentils weighing 150–200 g can contain about 13–18 g of protein.
+
+                  Vegetable iron is less absorbed than iron from meat. Therefore, dishes with lentils are useful to combine with sources of vitamin C - for example, sweet pepper, tomatoes or lemon juice.
+
+                  **Optimal portion: * 150-200 g of finished lentils**.
+
+                  What to replace: beans, chickpeas, peas or other legumes.
+
+                  ---
+
+                  ## 6. Pumpkin seeds - magnesium concentrate
+
+                  ![Pumpkin seeds - magnesium concentrate](/images/ten-nutrient-rich-foods-point-6.avif)
+
+                  Pumpkin seeds are a small but very concentrated product. Especially a lot of magnesium and healthy fats.
+
+                  In 100 g of seeds contains approximately:
+
+                  about 550-570 kcal;
+                  25-30 g of protein;
+                  approximately 45-50 g of fat;
+                  about 500-550 mg of magnesium;
+                  A significant amount of zinc and phosphorus.
+
+                  Due to the high calorie content, it is important to remember that the actual portion is significantly less than 100 g.
+
+                  Optimal portion: 20-30 g, a small handful.
+
+                  This amount can be added to salad, porridge, yogurt or eaten separately.
+
+                  What to replace: almonds, cashews, sesame or sunflower seeds.
+                  ---
+
+                  ## 7. Blueberries are the champion among berries in the content of anthocyanins
+
+                  ![Blueberries are the champion among berries in the content of anthocyanins](/images/ten-nutrient-rich-foods-point-7.avif)
+
+                  The bright blue-purple color of blueberries is associated with the presence of anthocyanins - plant pigments that have antioxidant activity.
+
+                  In 100 g of blueberries contains approximately:
+
+                  * **55-60 kcal**;
+                  * about 2.4 g of fiber;
+                  * approximately 10 mg of vitamin C;
+                  * about 75 to 85 grams of water.
+
+                  The amount of anthocyanins can vary greatly depending on the variety, degree of ripeness and growing conditions.
+
+                  Blueberries are also convenient because they can be consumed both fresh and frozen. Freezing allows you to save berries for a long time, and the content of many nutrients remains quite high.
+
+                  **Optimal serving: * * 100-150 g**.
+
+                  What to replace: blueberries, blackberries, black currants or cherries.
+
+                  ---
+
+                  ## 8. Dark chocolate (85+%) – source of magnesium and flavanols
+
+                  ![Dark chocolate (85+%) – source of magnesium and flavanols](/images/ten-nutrient-rich-foods-point-8.avif)
+
+                  Chocolate high in cocoa is not just a dessert. Cocoa beans contain polyphenolic compounds, including flavanols.
+
+                  100 g of dark chocolate with a cocoa content of 70-85% can contain:
+
+                  * about 600 kcal;
+                  * **10-12g fiber**;
+                  * approximately 200-250 mg of magnesium;
+                  * a significant amount of iron;
+                  * different polyphenols.
+
+                  The exact content of nutrients depends on the brand of chocolate and the percentage of cocoa.
+
+                  At the same time, chocolate remains a fairly high-calorie product and often contains sugar.
+
+                  **Optimal portion: * 15-30 g**.
+
+                  A few pieces are enough, not a whole tile.
+
+                  What to replace: natural cocoa powder or cocoa beans.
+
+                  ---
+
+                  ## 9. Eggs are a compact source of complete protein
+
+                  ![Eggs are a compact source of complete protein](/images/ten-nutrient-rich-foods-point-9.avif)
+
+                  One chicken egg weighing about 50-60 g contains approximately 6-7 g of protein.
+
+                  In terms of 100 g of eggs, this is approximately:
+
+                  * **12-13 g protein**;
+                  * about 10 g of fat;
+                  * approximately 140-150 kcal;
+                  * about 250-300 mg of choline;
+                  * vitamins B12, A and D;
+                  * Selenium and phosphorus.
+
+                  Egg protein contains all nine essential amino acids.
+
+                  Particular attention deserves choline - a nutrient involved in the work of the nervous system and metabolic processes.
+
+                  **Regular portion: * *1-2 eggs**.
+
+                  The number of eggs in the diet depends on general nutrition and individual health characteristics.
+
+                  What to replace: cottage cheese, fish, poultry or other sources of complete protein.
+
+                  ---
+
+                  ## 10. Oatflakes - champion beta-glucan
+
+                  ![Oatflakes - champion beta-glucan](/images/ten-nutrient-rich-foods-point-10.avif)
+
+                  Oats stand out among other grains due to the content of a special type of soluble fiber - beta-glucan.
+
+                  100 g of dry oatmeal contains approximately:
+
+                  * **360–390 kcal**;
+                  * about 13 g of protein;
+                  * **8-10g fiber**;
+                  * approximately 50-60 g of carbohydrates;
+                  * about 170-180 mg of magnesium.
+
+                  Part of the fiber of oats is represented by beta-glucan. When in contact with water, it forms a viscous mass, due to which oatmeal saturates well.
+
+                  Usually, a much smaller amount of product is sufficient for one serving.
+
+                  **Optimal portion: * 40-60 g of dry flakes**.
+
+                  After cooking, you will get a full plate of porridge, which can be supplemented with berries, fruits, nuts or yogurt.
+
+                  What to replace: barley, whole grain cereals or legumes.
+
+                  ## The main thing is not to look for one perfect superfood.
+
+                  Avocados contain healthy fats, chia seeds are rich in fiber, salmon is omega-3, cale is vitamin K, and lentils help increase the amount of plant protein.
+
+                  But the real power is not in one product, but in their combination.
+
+                  A diverse diet allows you to obtain proteins, fats, carbohydrates, vitamins, minerals and dietary fiber from different sources. Therefore, instead of searching for one “most useful product”, it is much more effective to gradually add various vegetables, berries, fish, legumes, nuts and whole grain products to the menu.
+
+                  And then each of these little food champions can really take their place on your plate.
+              - slug: home-cleaning-hacks
+                subcategory: everyday-habits
+                title: 'Six Simple Ways to Clean Your Home'
+                excerpt: 'Simple ways to lift pet hair from a sofa, remove limescale from a showerhead and freshen up the rest of the house.'
+                read-time: 5 min read
+                accent: teal
+                image: home-cleaning-hacks-point-1.avif
+                position: 24
+                body: |
+                  Some pollution and household problems seem small, but it is on them during cleaning often takes the most time. The wool sticks to the sofa, there is a raid on the shower waterer, the garbage can begins to smell unpleasant, and the keyboard is difficult to clean between the keys. A few simple tricks can make this work much easier.
+
+                  ## 1. How to quickly remove hair from the sofa
+
+                  ![How to quickly remove hair from the sofa](/images/home-cleaning-hacks-point-1.avif)
+
+                  A regular vacuum cleaner does not always cope with wool, especially if it is deeply stuck in the fabric. In this case, a rubber glove or a rubber window scraper can help.
+
+                  Put on a slightly wet glove and swipe your hand over the upholstery. Due to friction, the wool begins to collect in small lumps that are easy to remove with hands or a vacuum cleaner. The main thing is not to wet the fabric too much.
+
+                  For carpets and large surfaces, it is convenient to use a rubber scraper: they can literally “comb out” the wool before normal cleaning.
+
+                  ## 2. How to clean the shower watering from a raid
+
+                  ![How to clean the shower watering from a raid](/images/home-cleaning-hacks-point-2.avif)
+
+                  If the streams of water from the shower became thin or began to beat in different directions, the cause may be a lime plaque in the holes.
+
+                  One of the convenient ways is to pour a solution of lime plaque or vinegar into a small bag, put it on a shower watering and fix it so that the contaminated part is in the liquid. After some time, the plaque will soften, and the watering can be washed with water and additionally cleaned with a soft brush.
+
+                  It is important to consider the coating material: acids can damage some decorative or sensitive surfaces, so it’s best to test the product first on a small area.
+
+                  ## 3. How to get rid of the smell in the trash can
+
+                  ![How to get rid of the smell in the trash can](/images/home-cleaning-hacks-point-3.avif)
+
+                  Sometimes the bucket begins to smell even after the garbage has been removed from it. The cause usually stays on the bottom or walls - it is traces of liquid and organic contaminants.
+
+                  After washing and drying completely to the bottom, you can pour a small amount of baking soda or put some soda in a paper napkin. It helps to absorb some of the unpleasant odors and excess moisture.
+
+                  Another simple trick is to put a paper towel under the garbage bag. It will absorb the accidentally leaked liquid and help keep the bucket clean longer.
+
+                  ## 4. How to make the mirror less foggy
+
+                  ![How to make the mirror less foggy](/images/home-cleaning-hacks-point-4.avif)
+
+                  After a hot shower, the mirror quickly becomes covered with condensation and has to be wiped every time. Temporarily reduce fogging can help a thin protective layer on the surface.
+
+                  For example, a clean dry mirror is applied to a small amount of means that creates a thin film, then gently rubbed to transparency. As a household option, sometimes use a little foam for shaving: it is applied in a very thin layer and carefully polish the surface with a clean fabric.
+
+                  The effect does not last forever, so the procedure must be repeated periodically.
+
+                  ## 5. How to clean the keyboard and remote
+
+                  ![How to clean the keyboard and remote](/images/home-cleaning-hacks-point-5.avif)
+
+                  Between the keys of the keyboard and the buttons of the remote constantly accumulate dust, crumbs and small debris. Instead of trying to get them with a wet cloth, first it is better to turn the device over and gently shake out the debris.
+
+                  To clean the gaps, it is convenient to use a soft brush, dry brush or a special pear for blowing. After that, the surface can be wiped with a slightly moistened napkin, preventing liquid from entering the device.
+
+                  If a cleaning agent is used, it is better to apply it on a napkin, rather than directly on the keyboard or remote control.
+
+                  ## 6. How to get rid of bad smell in the refrigerator
+
+                  ![How to get rid of bad smell in the refrigerator](/images/home-cleaning-hacks-point-6.avif)
+
+                  The smell absorber will only help if the source is first eliminated. Therefore, the first thing to do is check products, containers and shelves, especially hard-to-reach places where liquid could spill.
+
+                  After cleaning, an open container with baking soda can be put in the refrigerator. It is able to absorb some of the smells from the air. Another option is to use special odor absorbers for refrigerators.
+
+                  Useful life hack – from time to time check the drain hole on the back wall of the refrigerator. If it is contaminated, water can accumulate there and an unpleasant smell appears.
+              - slug: kombucha-living-tea-drink
+                subcategory: food
+                title: 'Kombucha: How Tea Becomes a Living Drink'
+                excerpt: 'What kombucha is, how microbes ferment it and what to keep in mind when brewing it at home.'
+                read-time: 7 min read
+                accent: teal
+                image: kombucha-living-tea-drink-cover.avif
+                position: 29
+                body: |
+                  ## 1. What's kamboucha?
+
+                  Kambucha is a fermented drink that is usually made from tea, sugar and a special microbial culture. During fermentation, microorganisms use sugar as an energy source and convert it into a whole set of new substances.
+
+                  The main role in this process is played by the so-called SCOBY - a symbiotic culture of bacteria and yeast. It often looks like a dense light or beige film floating on the surface of a liquid.
+
+                  Sometimes SCOBY is called a “tea mushroom”, but from the point of view of biology, this name is not quite accurate. We are not one organism or a fungus in the usual sense, but a whole community of different microorganisms.
+
+                  ## 2. Where did kambucha come from?
+
+                  The exact origin of kambuchi is still unclear. The drink is often associated with East Asia, especially China, and later Korea and Japan.
+
+                  There are versions according to which similar fermented tea drinks were consumed in China many centuries ago.
+
+                  The name “Kombucha” also has a confusing history. In Japan, the word kombucha is traditionally called a completely different drink - an infusion of seaweed kombu.
+
+                   Kombucha in Japan is called “Kotya-Kinoko”.
+
+                  From Japan, the drink moved to Holland. But in Europe, it was appreciated only at the beginning of the 20th century: in the 1920s and 1930s, it became popular in Germany, and then in other countries of Europe. In the 1990s, kombucha became popular in the United States and Australia: first among enthusiasts, and then as a mass product under the auspices of healing. Today, the United States is a leader in kombucha production.
+
+                  ## 3. Who lives inside the "tea mushroom"
+
+                  SCOBY is a kind of microbial ecosystem. It has yeast and bacteria at the same time, with each participant doing their own work.
+
+                  The yeast is starting to process sugar. In the process, they produce various compounds, including ethanol and carbon dioxide.
+
+                  Then the work actively involves bacteria, primarily acetic acids. They are able to use some of the products created by yeast and convert them into organic acids.
+
+                  As a result, ordinary sweet tea gradually becomes more acidic, and its taste acquires characteristic fruity, vinegar and slightly fermented shades.
+
+                  ## 4. How Sweet Tea Turns into Kambucha
+
+                  ![How Sweet Tea Turns into Kambucha](/images/kombucha-living-tea-drink-point-4.avif)
+
+                  The process begins with adding sugar to the tea. For humans, it is necessary primarily for sweetness, but for microorganisms it is a source of nutrition.
+
+                  Once cultured, the yeast begins to break down available sugars. One result of this process is the formation of ethanol and carbon dioxide.
+
+                  However, the transformations do not end there. Acetic acid bacteria use some of the ethanol and other compounds to form organic acids. Among them, acetic, gluconic and other acids may be present.
+
+                  Gradually, the amount of sugar decreases, the acidity increases, and the taste of the drink changes.
+
+                  This is why fermentation time plays such an important role. If the process is stopped earlier, the drink will usually be sweeter. With longer fermentation, the taste becomes much more acidic.
+
+                  The speed of these changes is also affected by temperature. In warmer conditions, microorganisms tend to work harder, whereas cold slows down their metabolism.
+
+                  ## 5. Why does a thick “film” appear from above?
+
+                  One of the most unusual features of kambouchi is a dense layer that gradually forms on the surface of the drink.
+
+                  This structure consists mainly of bacterial cellulose. Some bacteria involved in fermentation are able to synthesize cellulose fibers and create a kind of network.
+
+                  This structure includes microorganisms, liquid and various products of their vital activity. Gradually, the film becomes thicker, and new layers can form during subsequent fermentation cycles.
+
+                  Therefore, the old SCOBY sometimes resembles a multi-layered dense mass.
+
+                  The presence of such a film is due to the conditions in which many bacteria work. The surface of the liquid provides access to oxygen needed for some stages of their metabolism.
+
+                  Thus, the strange-looking “tea mushroom” is actually the result of bacteria that literally create a cellulose structure around them.
+
+                  ## 6. What is contained in the finished kambouche
+
+                  The composition of the finished kambuchi can vary significantly. It depends on the type of tea, the amount of added sugar, the composition of microorganisms, temperature and duration of fermentation.
+
+                  The drink may contain residual sugars, organic acids, compounds obtained from tea, as well as various products of microbial metabolism.
+
+                  Tea initially contains polyphenols and other biologically active substances. During fermentation, some of these compounds can change under the influence of microorganisms.
+
+                  Also in gambouche usually present some amount of ethanol. With proper industrial production, its content is controlled, but at home the concentration can vary depending on fermentation conditions.
+
+                  Therefore, kambucha does not have one universal composition. In fact, each culture and each batch of the drink is a separate small biochemical system.
+
+                  ## 7. Is Kambucha Really Useful?
+
+                  ![Is Kambucha Really Useful?](/images/kombucha-living-tea-drink-point-7.avif)
+
+                  Kambucha is often referred to as an almost universal healthy drink. She is credited with the ability to improve digestion, strengthen immunity, cleanse the body and even protect against various diseases.
+
+                  However, many such claims do not yet have enough convincing human studies.
+
+                  Kambuchi does have interesting properties. It contains organic acids and substances originating from tea, and the fermentation process itself creates a complex mixture of waste products of microorganisms.
+
+                  Some laboratory studies show the antioxidant activity of individual components of kambucha. However, the results of in vitro or animal experiments cannot be automatically transferred to humans.
+
+                  A separate issue is related to probiotics. In the drink may indeed be present live microorganisms, but their number and composition vary greatly. Not every microorganism is automatically a proven probiotic.
+
+                  Therefore, Kambucha is more appropriate to consider as an interesting fermented drink, and not as a medicine.
+
+                  ## 8. When Kambucha may not be safe
+
+                  Despite its reputation as a natural drink, kamboucha requires caution.
+
+                  The main problem of home production is the possible contamination by unwanted microorganisms. It is especially important to distinguish the normal structure of SCOBY from the appearance of mold. Fluffy spots of unusual color can indicate contamination of the culture.
+
+                  Another important factor is acidity. During fermentation, organic acids are formed, and if the process is wrong or too long, the drink can become excessively acidic.
+
+                  The formation of ethanol must also be considered. In the process of fermentation, yeast naturally produces alcohol, and its amount can vary depending on the conditions of preparation and further storage.
+
+                  Kambucha is not just a tea left to stand. It is an active microbial system, the condition of which depends on temperature, time and cooking conditions.
+              - slug: cozy-autumn-dishes
+                subcategory: food
+                title: 'Comforting Dishes for Autumn'
+                excerpt: 'Pumpkin, hearty soups, mushrooms and cinnamon apples for the first cold days of autumn.'
+                read-time: 5 min read
+                accent: amber
+                image: cozy-autumn-dishes-cover.avif
+                position: 31
+                body: |
+                  Autumn changes not only the weather outside, but also what appears on our plates. After summer salads, berries and cold drinks, the time for hot soups, baked vegetables, fragrant pastries and dishes gradually comes, which are cooked and warmed for a long time on a cool day. In many countries, it is in the autumn that the season of products begins, without which it is difficult to imagine this time of year: pumpkins, apples, pears, mushrooms, chestnuts and root vegetables.
+
+                  ## 1. Why do you want to eat hot food in autumn?
+
+                  With the onset of cold weather, people often choose warm and more hearty dishes. Hot soup, stew or casserole not only saturate, but also help create a feeling of warmth and coziness. Autumn has traditionally been a harvest time. It was during this period that vegetables and fruits became especially available, which are well stored: potatoes, carrots, cabbage, pumpkin and apples.
+
+                  Therefore, many of the usual autumn dishes appeared long before modern supermarkets - they were prepared from what could be collected in late summer and autumn and stored for the winter.
+
+                  ## 2. Pumpkin is one of the main products of autumn
+
+                  ![Pumpkin is one of the main products of autumn](/images/cozy-autumn-dishes-point-2-side-left.avif)
+
+                  Perhaps no other vegetable is more strongly associated with autumn than pumpkin. It is baked, added to soups and cereals, used for making cakes and desserts.
+
+                  One of the most famous autumn dishes is pumpkin soup. The pumpkin is baked or boiled and then ground to a creamy consistency. In different countries, cream, garlic, ginger, carrots or various spices are added to it.
+
+                  In the United States, a special place is occupied by pumpkin pie - pumpkin pie. It is traditionally prepared in the autumn, especially for Thanksgiving. Sweet filling from pumpkin puree is combined with cinnamon, nutmeg, cloves and other spices.
+
+                  ## 3. Time for thick soups and stews
+
+                  In autumn, light dishes gradually give way to denser food. In different cuisines of the world, there are dozens of types of thick soups that are especially well suited for cool weather.
+
+                  It can be vegetable cream soups, mushroom soups, lentil soups or thick meat stew. Such dishes are usually cooked more slowly, and the ingredients stew together for a long time, gradually mixing their flavors.
+
+                  In Hungary, one of the famous hot dishes is goulash. In the Czech Republic and other countries of Central Europe in autumn, dishes from potatoes, cabbage, mushrooms and meat are especially popular. And in Italy, in the cool season, risotto with mushrooms or pumpkin is often prepared.
+
+                  ## 4. Autumn smells like apples and cinnamon.
+
+                  ![Autumn smells like apples and cinnamon.](/images/cozy-autumn-dishes-point-4.avif)
+
+                  Autumn desserts cannot be imagined without apples. They are baked, added to pies, jams are boiled from them and used for making various drinks.
+
+                  One of the most famous European desserts is apple strudel. Thin dough is filled with apples, often adding raisins, cinnamon and nuts. This dessert is especially strongly associated with Austrian cuisine, although similar dishes can be found in other countries of Central Europe.
+
+                  Another simple autumn option is baked apples. They can be filled with nuts, honey or dried fruits. During cooking, apples become soft and their aroma is mixed with the smell of spices.
+
+                  ## 5. Mushrooms - the taste of autumn forest
+
+                  ![Mushrooms - the taste of autumn forest](/images/cozy-autumn-dishes-point-5-side-right.avif)
+
+                  For many Europeans, autumn is also associated with mushroom picking. After the rains in the forests begins the season, when white mushrooms, foxes, subberezovych and other species appear.
+
+                  Mushrooms are used to prepare soups, sauces, risotto and stewed dishes. One of the simplest and most famous combinations is fried potatoes with mushrooms. However, mushroom cuisine can be more complex: for example, mushrooms are added to pasta, pies or used as a basis for thick sauces.
+
+                  ## 6. Autumn dishes in different countries
+
+                  Each country has its own food and dishes, which are especially popular at this time of year.
+
+                  In the United States, autumn is associated with pumpkin pie and sweet potato dishes. In France and Italy on the streets of cities in the cool season you can find fried chestnuts. In Austria, apple and other fruit strudels are popular.
+
+                  In Central and Eastern Europe, the autumn table is often associated with mushrooms, potatoes, cabbage and apples. Many of the dishes here were made up of seasonal produce that could be grown or harvested near home.
+
+                  ## 7. Why autumn dishes are so fragrant
+
+                  Autumn kitchen has its own recognizable set of smells. Cinnamon, cloves, nutmeg, vanilla, ginger and baked apples often cause associations with cool months.
+
+                  Interestingly, these spices are not only used in sweet dishes. Ginger and nutmeg are added to soups and vegetable dishes, and cinnamon in some kitchens can be used even when cooking meat.
+
+                  It turns out that the atmosphere of autumn food creates not only the product itself, but also a combination of flavors.
+
+                  ## 8. Food as part of the autumn atmosphere
+
+                  Autumn dishes differ not only in taste. Often the process of preparing them is also important. While the pumpkin is baked, stewed or apple pie rises in the oven, the house gradually fills with food smells.
+
+                  Perhaps this is why many people want to cook dishes that require a little more time. This season is not only the harvest, but also slow cooking - hot, fragrant and associated with home comfort.
+
+                  Pumpkin soup, mushroom risotto, apple pie or just baked vegetables can be completely different dishes. But they all have one thing in common: They are particularly well suited to times when days get shorter, the air gets colder, and the first yellow leaves gradually appear outside.
+              - slug: saffron-red-gold-most-expensive-spice
+                subcategory: food
+                title: 'Why Saffron Is the World’s Most Expensive Spice'
+                excerpt: 'How saffron is harvested, how many flowers go into a gram and why the spice is so often imitated.'
+                read-time: 6 min read
+                accent: amber
+                image: saffron-red-gold-most-expensive-spice-cover.avif
+                position: 46
+                body: |
+                  Imagine a spice that requires thousands and thousands of flowers to produce, and the most valuable part of the plant has to be separated by hand. That’s why a few thin red threads can be incredibly expensive.
+
+                  Saffron is considered to be the most expensive spice in the world. It is obtained from the plant Crocus sativus - seeded crocus. But unlike many other spices, they do not use seeds, fruits or leaves, but tiny stigmas of the flower.
+
+                  ## 1. Where does saffron come from?
+
+                  Saffron is obtained from the plant Crocus sativus, or crocus sown. In autumn, he spreads beautiful purple flowers, inside which are three long red stigmas.
+
+                  These three thin parts are the real saffron.
+
+                  This is important: saffron is not the petals of a crocus, nor is it the powder of an entire flower. After harvesting, the red stigmas are separated, dried - and only then they turn into that very expensive spice.
+
+                  ## 2. Why is it so expensive?
+
+                  The main reason lies in the flower itself.
+
+                  Each plant has only one flower, and each flower has only three stigmas. The harvest is tiny compared to the amount of work needed.
+
+                  Different studies give different estimates of the number of flowers: approximately 60,000-150 000 flowers per kilogram of dry saffron, depending on the yield and method of processing.
+
+                  Therefore, the high price is not just a payment for a rare plant. It contains the cost of a huge amount of manual labor.
+
+                  ## 3. How do you collect "red gold"?
+
+                  The collection takes place in autumn and does not last long. Flowers are harvested early in the morning when they open.
+
+                  Three red stigmas are then manually removed from each flower. After that, they need to be dried.
+
+                  It is this process that requires special care: too much processing can degrade the color, aroma and content of valuable compounds. In traditional growing regions, many operations are still performed manually.
+
+                  It turns out to be an almost incredible picture: a huge field of purple flowers, and people one by one collect them and pull out of each just three small red threads.
+
+                  ## 4. How many flowers do you need for one gram?
+
+                  ![How many flowers do you need for one gram?](/images/saffron-red-gold-most-expensive-spice-point-4-side-right.avif)
+
+                  If you take a common estimate of 60,000 flowers per kilogram, you get about 60 flowers per gram of dry saffron.
+
+                  But this is only an approximate figure. Depending on the variety, growing conditions, flower size and processing technology, the amount can be significantly higher.
+
+                  That is why a small jar of saffron can contain the result of working with hundreds or even thousands of flowers.
+
+                  ## 5. Is saffron more expensive than gold?
+
+                  The phrase “saffron is more expensive than gold” sounds spectacular and has historical foundations.
+
+                  However, comparing these products directly is not entirely correct. The price of saffron is highly dependent on the quality, origin and market, and the value of gold is constantly changing.
+
+                  Therefore, it is more correct to say otherwise: saffron is the most expensive spice in the world, and its high cost is explained primarily by very low productivity and a huge amount of manual labor.
+
+                  ## 6. Saffron is thousands of years old.
+
+                  The history of this spice goes back to ancient times.
+
+                  Archaeological and historical evidence links the use of saffron to cultures in the Mediterranean and Middle East. An image of saffron crocus is found, for example, in an ancient fresco at Knossos on Crete dating from about 1700–1600 BCE.
+
+                  For centuries, saffron was used not only in cooking. It was used as a dye, aromatic substance, in perfumery and various traditional healing practices.
+
+                  So small red stigmas gradually turned into a product that was valued far beyond the places of their cultivation.
+
+                  ## 7. Why do you only add a few strings to the dish?
+
+                  ![Why do you only add a few strings to the dish?](/images/saffron-red-gold-most-expensive-spice-point-7-side-left.avif)
+
+                  Saffron has a very concentrated color, taste and flavor.
+
+                  Its main compounds are well known to scientists. Crocins give saffron a bright yellow-golden color, picrocrocin is associated with its taste, and safranal is responsible for a significant part of the characteristic flavor.
+
+                  Therefore, a very small amount is enough to change the color and flavor of the dish.
+
+                  Saffron is used in rice, soups, sauces, pastries and various traditional dishes. Sometimes it is pre-soaked to better extract the color and aroma.
+
+                  ## 8. Why is saffron forged?
+
+                  The answer is obvious, because of the price.
+
+                  Saffron is considered one of the spices most susceptible to falsification. Other plants, colored fibers, parts of the crocus itself that do not have such value can be added to it, and sometimes even artificial dyes.
+
+                  It is especially easy to fake ground saffron: the buyer no longer sees individual stigmas and can not assess their shape.
+
+                  Therefore, quality saffron is often sold in the form of whole threads. But the appearance is not an absolute guarantee of authenticity - for professional verification, chemical analysis is used.
+
+                  ## 9. Where is it grown?
+
+                  Iran is considered the world’s leading producer of saffron. It accounts for the vast majority of world production.
+
+                  Saffron is also grown in India, Afghanistan, Greece, Morocco, Spain and Italy. There are also small businesses in other countries.
+
+                  Especially famous are Kashmir saffron from India and Spanish saffron, which is widely used in European cuisine.
+
+                  ## 10. Is it possible to grow saffron on your own?
+
+                  Yeah. And this is probably the most interesting moment.
+
+                  Crocus can be grown not only on huge plantations, but also in a small garden. It needs well-drained soil, a sunny place and a suitable climate.
+
+                  The plant reproduces not by ordinary seeds, but by underground tubers. In autumn, flowers appear from them, and after flowering, the plant continues to develop leaves and store nutrients underground.
+
+                  But getting a large amount of spice at home is almost impossible. Even if the plants bloom well, each flower will produce only three stigmas.
+
+                  Therefore, a homemade saffron bed can be an interesting experiment, but a jar of spice from it will be much more difficult to get than it seems.
+              - slug: time-management-wheel-of-life
+                subcategory: everyday-habits
+                title: Time management without the overload
+                excerpt: Rate eight areas of life, pick one useful change, and make room for it in your week.
+                read-time: 5 min read
+                accent: green
+                image: time-management-weekly-plan.avif
+                position: 61
+                life-wheel: true
+                body: |
+                  # Time management without the overload
+
+                  If your week is full and the things you care about keep getting pushed aside, look at what takes up your time. The Wheel of Life is a simple way to notice what your schedule leaves out. Start by identifying what is missing, then make room for one change you can try this week.
+
+                  ## Start with eight areas
+
+                  Divide the Wheel of Life into eight sectors: health and exercise, friends and social circle, relationships, career and business, income, spirituality and creativity, personal growth, and enjoyment of life. Career and income get separate scores. You can enjoy your work and still be unhappy with what you earn. Creativity and enjoyment ask different questions, too. One is about making room for your own ideas, while the other is about whether your spare time brings you pleasure and new experiences.
+
+                  Score each area by how satisfied you are with it now. To make the numbers concrete, think about a typical two weeks. How often did you get enough sleep? Did you see any friends? When did you last spend time on a hobby? A five in relationships and a five at work may mean very different things. The exercise helps you spot differences between what matters to you and what actually gets your time.
+
+                  ## Pick one change for the week
+
+                  Use a low score to ask what you can change in seven days. If work has taken over your evenings, try ending at a set time one evening. If you have not caught up with anyone in a while, arrange one call or walk. Write down an action you can clearly mark as done.
+
+                  One area is enough to start. On a busy week, trying to improve everything creates another long list. Choose a change that would matter in everyday life and fits the time and energy you already have.
+
+                  ## Keep a calendar and a separate task list
+
+                  Put meetings and commitments with fixed times on the calendar first. Add the action you picked and a block for rest. Keep the remaining tasks on a separate list. This helps you see how much time is actually available before you commit to anything else. Leave room between appointments for travel, preparation, and small delays.
+
+                  Reduce large tasks to their first step. Instead of writing “prepare the presentation,” try “draft three main points and choose one example.” Small tasks such as replies and confirmations can share a single block of time. That makes them less likely to interrupt work you have already set aside time for.
+
+                  ## Take the first step within 72 hours
+
+                  When you find an idea worth trying, take the first step within three days. A small start counts. Message someone you would like to see, book time for a walk, or open a draft and jot down an outline. Getting the full result can take longer.
+
+                  At the end of the week, compare the plan with what actually happened. Which time block worked? What kept getting moved? If an important task slipped three times, try making it smaller or moving it to a quieter time. Fill out the wheel again in a few weeks. Compare your scores with your own previous answers and note what changed in your everyday routine.
+
+                  ## Try it with your own week
+
+                  Enter eight scores below. When the diagram appears, choose one area and write down a step you can take in the next three days. For example, “On Wednesday at 7 p.m., I’ll call a friend and set aside twenty minutes to catch up.”

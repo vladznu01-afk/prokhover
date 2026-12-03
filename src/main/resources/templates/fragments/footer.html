@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<footer th:fragment="footer" class="site-footer">
+  <div class="shell footer-wrap">
+    <a th:href="@{${language.url('/')}}"><img th:src="@{/logo.svg}" alt="Worldwide"></a>
+    <a th:if="${localizedPath != '/' && localizedPath != '/categories'}" th:href="@{${language.url('/categories')}}"
+       th:text="${site.labels.allCategories}">All Categories</a>
+    <span>© 2026 Worldwide</span>
+  </div>
+</footer>
+</body>
+</html>

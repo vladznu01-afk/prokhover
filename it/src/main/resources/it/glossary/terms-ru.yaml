@@ -1,0 +1,351 @@
+---
+topics:
+  git:
+    terms:
+      version control: Система отслеживания изменений проекта во времени, чтобы разработчики могли сравнивать, проверять и восстанавливать прошлые состояния.
+      контроль версий: Система отслеживания изменений проекта во времени, чтобы разработчики могли сравнивать, проверять и восстанавливать прошлые состояния.
+      repository: Хранилище проекта, его файлов, истории и связанных служебных данных.
+      репозиторий: Хранилище проекта, его файлов, истории и связанных служебных данных.
+      commit: Сохраненная точка истории Git, которая фиксирует связанный набор изменений, автора и причину изменения.
+      коммит: Сохраненная точка истории Git, которая фиксирует связанный набор изменений, автора и причину изменения.
+      branch: Отдельная линия работы, где можно развивать изменения, не затрагивая сразу другую линию.
+      ветка: Отдельная линия работы, где можно развивать изменения, не затрагивая сразу другую линию.
+      merge: Операция объединения изменений из одной ветки или источника с другим.
+      слияние: Операция объединения изменений из одной ветки или источника с другим.
+      conflict: Ситуация, когда инструмент не может автоматически объединить изменения, потому что разные правки затронули одно место.
+      конфликт: Ситуация, когда инструмент не может автоматически объединить изменения, потому что разные правки затронули одно место.
+      staging area: Область Git, куда выбранные изменения помещаются перед созданием следующего коммита.
+      индекс: Область Git, куда выбранные изменения помещаются перед созданием следующего коммита.
+      working tree: Текущие файлы и папки проекта на диске, включая незакоммиченные изменения.
+      рабочее дерево: Текущие файлы и папки проекта на диске, включая незакоммиченные изменения.
+      diff: Сравнение, показывающее, какие строки или значения были добавлены, удалены или изменены.
+      дифф: Сравнение, показывающее, какие строки или значения были добавлены, удалены или изменены.
+      remote: Именованная связь с репозиторием, который находится в другом месте, обычно на сервере вроде GitHub.
+      удаленный репозиторий: Репозиторий, который находится не на текущей машине, а на сервере или в общем хранилище.
+      clone: Операция копирования существующего репозитория из удаленного места на локальную машину.
+      клонирование: Операция копирования существующего репозитория из удаленного места на локальную машину.
+      push: Операция отправки локальных коммитов или изменений в удаленный репозиторий.
+      отправка изменений: Операция отправки локальных коммитов или изменений в удаленный репозиторий.
+      pull: Операция получения изменений из удаленного репозитория и их интеграции локально.
+      получение изменений: Операция получения изменений из удаленного репозитория и их интеграции локально.
+      pull request: Запрос на ревью и последующее слияние одной ветки с другой, обычно с обсуждением изменений.
+      PR: Запрос на ревью и последующее слияние одной ветки с другой, обычно с обсуждением изменений.
+      fork: Личная копия чужого репозитория, обычно нужна для предложений изменений без прямого доступа на запись.
+      review: Инженерная проверка изменений на корректность, понятность, риски и поддерживаемость.
+      ревью: Инженерная проверка изменений на корректность, понятность, риски и поддерживаемость.
+      rollback: Осознанный возврат к более раннему безопасному состоянию после ошибки, регрессии или нежелательного изменения.
+      откат: Осознанный возврат к более раннему безопасному состоянию после ошибки, регрессии или нежелательного изменения.
+      rebase: Операция Git, которая переносит коммиты на новую базу и часто используется для более линейной истории.
+      tag: Именованная метка на конкретную версию, коммит, image или release artifact.
+      тег: Именованная метка на конкретную версию, коммит, image или release artifact.
+  java:
+    terms:
+      bytecode: Платформенно-независимый скомпилированный код, который выполняет JVM.
+      байткод: Платформенно-независимый скомпилированный код, который выполняет JVM.
+      class: Шаблон, который определяет поля и методы для объектов в объектно-ориентированном программировании.
+      класс: Шаблон, который определяет поля и методы для объектов в объектно-ориентированном программировании.
+      object: Экземпляр класса во время выполнения программы со своим состоянием и поведением.
+      объект: Экземпляр класса во время выполнения программы со своим состоянием и поведением.
+      method: Именованный блок поведения, который принадлежит классу или объекту и может быть вызван кодом.
+      метод: Именованный блок поведения, который принадлежит классу или объекту и может быть вызван кодом.
+      field: Переменная внутри класса или объекта, которая хранит часть его состояния.
+      поле: Переменная внутри класса или объекта, которая хранит часть его состояния.
+      constructor: Специальный блок, похожий на метод, который создает и инициализирует новый объект.
+      конструктор: Специальный блок, похожий на метод, который создает и инициализирует новый объект.
+      package: Пространство имен, которое группирует связанные Java-классы и помогает организовать код.
+      пакет: Пространство имен, которое группирует связанные Java-классы и помогает организовать код.
+      interface: Контракт, который определяет методы для реализации классом без полного описания внутренней логики.
+      интерфейс: Контракт, который определяет методы для реализации классом без полного описания внутренней логики.
+      generics: Возможность языка работать с типами как с параметрами, сохраняя типобезопасность.
+      дженерики: Возможность языка работать с типами как с параметрами, сохраняя типобезопасность.
+      type erasure: Процесс компилятора Java, при котором большая часть информации о generic-типах удаляется из runtime bytecode.
+      стирание типов: Процесс компилятора Java, при котором большая часть информации о generic-типах удаляется из runtime bytecode.
+      collection: Структура данных, которая хранит группу элементов и предоставляет операции над ними.
+      коллекция: Структура данных, которая хранит группу элементов и предоставляет операции над ними.
+      list: Упорядоченная коллекция, где элементы имеют позиции и могут повторяться.
+      список: Упорядоченная коллекция, где элементы имеют позиции и могут повторяться.
+      set: Коллекция, которая хранит только уникальные элементы и часто используется для проверки наличия.
+      множество: Коллекция, которая хранит только уникальные элементы и часто используется для проверки наличия.
+      map: Структура данных key-value, где каждый ключ указывает на значение.
+      словарь: Структура данных key-value, где каждый ключ указывает на значение.
+      queue: Коллекция для обработки элементов в заданном порядке, часто first-in-first-out.
+      очередь: Коллекция для обработки элементов в заданном порядке, часто first-in-first-out.
+      lambda: Короткое function-like выражение, которое позволяет передавать поведение как данные.
+      лямбда: Короткое function-like выражение, которое позволяет передавать поведение как данные.
+      functional interface: Интерфейс с одним abstract method, подходящий для lambdas и method references.
+      функциональный интерфейс: Интерфейс с одним abstract method, подходящий для lambdas и method references.
+      stream: Java API для обработки последовательностей данных через операции вроде map, filter и reduce.
+      optional: Контейнерный объект, который представляет значение, которое может присутствовать или отсутствовать.
+      thread: Независимый путь выполнения внутри запущенной программы.
+      поток: Независимый путь выполнения внутри запущенной программы.
+      synchronization: Координация доступа, которая защищает общие данные при работе нескольких threads.
+      синхронизация: Координация доступа, которая защищает общие данные при работе нескольких threads.
+      heap: Область runtime memory, где создаются Java objects.
+      куча: Область runtime memory, где создаются Java objects.
+      stack: Область runtime memory, где хранятся вызовы методов, локальные переменные и call frames.
+      стек: Область runtime memory, где хранятся вызовы методов, локальные переменные и call frames.
+      garbage collector: Компонент JVM, который автоматически освобождает память объектов, до которых больше нельзя добраться.
+      сборщик мусора: Компонент JVM, который автоматически освобождает память объектов, до которых больше нельзя добраться.
+      memory leak: Ситуация, когда память остается занятой, потому что объекты все еще имеют ссылки, но уже не нужны.
+      утечка памяти: Ситуация, когда память остается занятой, потому что объекты все еще имеют ссылки, но уже не нужны.
+  sql:
+    terms:
+      table: Структура базы данных, которая хранит данные в строках и колонках.
+      таблица: Структура базы данных, которая хранит данные в строках и колонках.
+      row: Одна запись внутри database table.
+      строка: Одна запись внутри database table.
+      column: Именованное поле в database table, которое хранит один тип значения.
+      колонка: Именованное поле в database table, которое хранит один тип значения.
+      schema: Структура, описывающая database objects, например tables, columns, relationships и constraints.
+      схема: Структура, описывающая database objects, например tables, columns, relationships и constraints.
+      primary key: Колонка или группа колонок, которая уникально идентифицирует каждую строку таблицы.
+      первичный ключ: Колонка или группа колонок, которая уникально идентифицирует каждую строку таблицы.
+      foreign key: Колонка или группа колонок, которая ссылается на primary key в другой таблице.
+      внешний ключ: Колонка или группа колонок, которая ссылается на primary key в другой таблице.
+      relationship: Связь между data entities, обычно выраженная через keys или object references.
+      связь: Связь между data entities, обычно выраженная через keys или object references.
+      entity: Domain object или persistent class, который представляет объект с identity.
+      сущность: Domain object или persistent class, который представляет объект с identity.
+      attribute: Свойство entity, обычно соответствующее column или field.
+      атрибут: Свойство entity, обычно соответствующее column или field.
+      aggregate function: SQL function, которая вычисляет одно значение по многим строкам, например count, sum или average.
+      агрегатная функция: SQL function, которая вычисляет одно значение по многим строкам, например count, sum или average.
+      index: Структура данных, которая помогает базе быстрее находить строки без полного просмотра таблицы.
+      selectivity: Мера того, насколько хорошо column или condition сужает данные до меньшего результата.
+      селективность: Мера того, насколько хорошо column или condition сужает данные до меньшего результата.
+      normalization: Организация relational data для уменьшения дублирования и защиты consistency.
+      нормализация: Организация relational data для уменьшения дублирования и защиты consistency.
+      transaction: Группа операций, которая должна выполниться полностью или не примениться вообще.
+      транзакция: Группа операций, которая должна выполниться полностью или не примениться вообще.
+      ACID: 'Гарантии database transaction: atomicity, consistency, isolation и durability.'
+      isolation level: Настройка базы данных, которая управляет тем, как concurrent transactions видят изменения друг друга.
+      уровень изоляции: Настройка базы данных, которая управляет тем, как concurrent transactions видят изменения друг друга.
+      lock: Механизм базы данных или concurrency, который ограничивает доступ к shared data во время работы.
+      блокировка: Механизм базы данных или concurrency, который ограничивает доступ к shared data во время работы.
+      deadlock: Ситуация, когда операции ждут друг друга по кругу и не могут продолжиться без вмешательства.
+      взаимная блокировка: Ситуация, когда операции ждут друг друга по кругу и не могут продолжиться без вмешательства.
+      query plan: Стратегия, которую database engine выбрал для выполнения query.
+      план запроса: Стратегия, которую database engine выбрал для выполнения query.
+      EXPLAIN: SQL-команда, которая показывает query plan, выбранный базой данных.
+      sequential scan: Операция query, при которой база читает строки таблицы одну за другой вместо точечного поиска по индексу.
+      Seq Scan: Операция query, при которой база читает строки таблицы одну за другой вместо точечного поиска по индексу.
+  jpa:
+    terms:
+      ORM: Object-Relational Mapping, техника связи объектов в коде с relational database tables.
+      JDBC: Стандартный Java API для подключения к databases и выполнения SQL.
+      entity: Java-класс, связанный с database table и управляемый JPA как persistent data.
+      сущность: Java-класс, связанный с database table и управляемый JPA как persistent data.
+      persistence context: Runtime-область JPA, которая отслеживает managed entities и синхронизирует их с database.
+      контекст персистентности: Runtime-область JPA, которая отслеживает managed entities и синхронизирует их с database.
+      repository: Data access abstraction, которая скрывает database operations за методами вроде save, find и delete.
+      репозиторий: Data access abstraction, которая скрывает database operations за методами вроде save, find и delete.
+      JpaRepository: Spring Data JPA interface, который предоставляет common repository operations для entity.
+      CRUD: 'Базовые операции с данными: create, read, update и delete.'
+      DTO: Data Transfer Object, объект для передачи данных между layers или через API boundary.
+      projection: Уменьшенное или специальное представление данных из larger entity или query result.
+      проекция: Уменьшенное или специальное представление данных из larger entity или query result.
+      JPQL: JPA query language, который обращается к entities и fields, а не к raw tables и columns.
+      derived query: Spring Data query, который генерируется из имени repository method.
+      lazy loading: Загрузка related data только в момент первого обращения к ним.
+      LAZY loading: Загрузка related data только в момент первого обращения к ним.
+      eager loading: Немедленная загрузка related data вместе с основным объектом.
+      EAGER loading: Немедленная загрузка related data вместе с основным объектом.
+      cascade: Persistence rule, которое распространяет операцию с одной entity на связанные entities.
+      каскад: Persistence rule, которое распространяет операцию с одной entity на связанные entities.
+      orphan removal: JPA rule, которое удаляет child entity при удалении ее из parent relationship.
+      transactional: Означает код, который выполняется внутри transaction boundary.
+      транзакционный: Означает код, который выполняется внутри transaction boundary.
+      rollback: Отмена transaction, при которой database changes не коммитятся.
+      откат: Отмена transaction, при которой database changes не коммитятся.
+      propagation: Transaction setting, которое определяет, как method присоединяется, создает или отклоняет transaction.
+  spring:
+    terms:
+      bean: Объект, которым управляет Spring container.
+      бин: Объект, которым управляет Spring container.
+      IoC: Inversion of Control, принцип, при котором framework управляет созданием и связыванием objects.
+      dependency injection: Техника, при которой нужные dependencies передаются объекту извне.
+      внедрение зависимостей: Техника, при которой нужные dependencies передаются объекту извне.
+      application context: Spring container, который хранит beans, configuration и runtime wiring.
+      auto-configuration: Поведение Spring Boot, которое настраивает application components на основе dependencies и settings.
+      starter: Spring Boot dependency bundle, который объединяет связанные libraries и default configuration.
+      dependency management: Практика контроля dependency versions и связей между dependencies в project.
+      controller: Компонент, который обрабатывает incoming requests и возвращает responses или view models.
+      service layer: Application layer, где обычно находится business logic и orchestration use cases.
+      repository layer: Application layer, отвечающий за data access и persistence operations.
+      REST controller: Controller, который открывает HTTP endpoints и обычно возвращает JSON или другой response body.
+      endpoint: Конкретный API address и operation, которые может вызвать client.
+      request mapping: Configuration, которая связывает HTTP request path и method с controller code.
+      Spring Security: Spring project для authentication, authorization и security filters.
+      authentication: Процесс подтверждения, кто такой user или client.
+      аутентификация: Процесс подтверждения, кто такой user или client.
+      authorization: Процесс определения, что authenticated user или client имеет право делать.
+      авторизация: Процесс определения, что authenticated user или client имеет право делать.
+      filter chain: Упорядоченный набор web filters, которые обрабатывают request до application handler.
+      observability: 'Способность понимать поведение системы по signals: logs, metrics, traces и health checks.'
+      наблюдаемость: 'Способность понимать поведение системы по signals: logs, metrics, traces и health checks.'
+  spring-http:
+    terms:
+      request: Сообщение от client к server с просьбой выполнить действие или вернуть resource.
+      запрос: Сообщение от client к server с просьбой выполнить действие или вернуть resource.
+      response: Сообщение от server к client после обработки request.
+      ответ: Сообщение от server к client после обработки request.
+      header: Metadata, attached to HTTP request или response.
+      заголовок: Metadata, attached to HTTP request или response.
+      body: Основная payload часть HTTP request или response.
+      тело запроса: Основная payload часть HTTP request или response.
+      status code: Числовой HTTP result, который показывает, успешен запрос, ошибочен или требует другого действия.
+      код ответа: Числовой HTTP result, который показывает, успешен запрос, ошибочен или требует другого действия.
+      resource: Именованный объект, который API предоставляет клиенту, например user, order, file или session.
+      ресурс: Именованный объект, который API предоставляет клиенту, например user, order, file или session.
+      serialization: Преобразование object или data structure в передаваемый format, например JSON.
+      сериализация: Преобразование object или data structure в передаваемый format, например JSON.
+      deserialization: Преобразование transferred data, например JSON, обратно в object или data structure.
+      десериализация: Преобразование transferred data, например JSON, обратно в object или data structure.
+      cookie: Небольшой фрагмент данных, который browser хранит и отправляет с подходящими HTTP requests.
+      session: Server-side или logical state, представляющий продолжительное взаимодействие с client.
+      сессия: Server-side или logical state, представляющий продолжительное взаимодействие с client.
+      same-origin policy: Browser security rule, ограничивающее доступ страниц одного origin к другому origin.
+      stateless: Описание системы, где каждый request содержит достаточно информации для independent processing.
+      stateful: Описание системы, которая хранит remembered state между requests.
+      idempotent: Описание операции, которая имеет тот же эффект при повторном выполнении.
+      идемпотентный: Описание операции, которая имеет тот же эффект при повторном выполнении.
+      token: Компактное значение в API, которое представляет identity, permission, session state или authorization data.
+      токен: Компактное значение в API, которое представляет identity, permission, session state или authorization data.
+  docker:
+    terms:
+      container: Изолированная runtime environment, которая упаковывает application process с dependencies и filesystem.
+      контейнер: Изолированная runtime environment, которая упаковывает application process с dependencies и filesystem.
+      image: Read-only template, из которого создаются containers.
+      образ: Read-only template, из которого создаются containers.
+      Dockerfile: Файл с инструкциями для сборки Docker image.
+      layer: Filesystem change внутри Docker image, который можно cache и reuse.
+      слой: Filesystem change внутри Docker image, который можно cache и reuse.
+      registry: Server или service для хранения и распространения container images.
+      реестр образов: Server или service для хранения и распространения container images.
+      tag: Человекочитаемая image label вроде postgres:16, которая указывает на image version.
+      тег: Человекочитаемая image label вроде postgres:16, которая указывает на image version.
+      digest: Content-based identifier, который указывает на exact image или artifact version.
+      volume: Docker-managed persistent storage, который может пережить replacement container.
+      том: Docker-managed persistent storage, который может пережить replacement container.
+      bind mount: Mount, который подключает конкретный host path внутрь container.
+      network: Communication layer, через который containers, hosts и services достигают друг друга.
+      сеть: Communication layer, через который containers, hosts и services достигают друг друга.
+      port mapping: Docker configuration, которая открывает container port через host port.
+      проброс порта: Docker configuration, которая открывает container port через host port.
+      environment variable: Именованное runtime configuration value, переданное process.
+      переменная окружения: Именованное runtime configuration value, переданное process.
+      Docker Compose: Docker tool для описания и запуска multi-container applications из YAML file.
+      service: Логический application component, часто один process или deployable unit, например API или database.
+      entrypoint: Основная executable command, настроенная для container image.
+      ENTRYPOINT: Основная executable command, настроенная для container image.
+      CMD: Dockerfile instruction, которая задает default command arguments или default command.
+      build context: Набор файлов, который отправляется в Docker при сборке image.
+  build-tools:
+    terms:
+      build tool: Инструмент, который автоматизирует компиляцию, тесты, упаковку, подключение библиотек и другие шаги сборки проекта.
+      инструмент сборки: Инструмент, который автоматизирует компиляцию, тесты, упаковку, подключение библиотек и другие шаги сборки проекта.
+      build: Процесс, который превращает исходный код, ресурсы, тесты и настройки в готовый артефакт.
+      сборка: Процесс, который превращает исходный код, ресурсы, тесты и настройки в готовый артефакт.
+      Maven: Инструмент сборки Java-проектов, основанный на соглашениях, жизненном цикле, плагинах и файле `pom.xml`.
+      Gradle: Гибкий инструмент сборки, который работает через задачи, плагины, build-скрипты и повторное использование уже выполненной работы.
+      pom.xml: Maven-файл проекта, где описаны координаты, зависимости, плагины, свойства и настройки сборки.
+      build.gradle: Gradle-файл сборки, где объявляют плагины, репозитории, зависимости, задачи и настройки.
+      dependency: Внешняя библиотека или модуль, которые нужны проекту для компиляции, тестов или запуска.
+      зависимость: Внешняя библиотека или модуль, которые нужны проекту для компиляции, тестов или запуска.
+      dependency coordinates: Значения group, artifact и version, по которым зависимость можно найти точно.
+      координаты зависимости: Значения group, artifact и version, по которым зависимость можно найти точно.
+      scope: "Maven-настройка, которая определяет, где доступна зависимость: в основном коде, при запуске или только в тестах."
+      область зависимости: "Maven-настройка, которая определяет, где доступна зависимость: в основном коде, при запуске или только в тестах."
+      configuration: Gradle-группа зависимостей, например implementation или testImplementation.
+      конфигурация Gradle: Gradle-группа зависимостей, например implementation или testImplementation.
+      transitive dependency: Зависимость, которая попадает в проект не напрямую, а потому что нужна другой подключенной библиотеке.
+      транзитивная зависимость: Зависимость, которая попадает в проект не напрямую, а потому что нужна другой подключенной библиотеке.
+      dependency tree: Список прямых и транзитивных зависимостей, который помогает находить конфликты версий.
+      дерево зависимостей: Список прямых и транзитивных зависимостей, который помогает находить конфликты версий.
+      multi-module project: Проект, разделенный на несколько модулей с общей настройкой и зависимостями между модулями.
+      многомодульный проект: Проект, разделенный на несколько модулей с общей настройкой и зависимостями между модулями.
+      parent project: Maven-проект, который хранит общие настройки для дочерних модулей.
+      родительский проект: Maven-проект, который хранит общие настройки для дочерних модулей.
+      aggregator: Maven-проект, который перечисляет модули и позволяет собирать их вместе.
+      агрегатор: Maven-проект, который перечисляет модули и позволяет собирать их вместе.
+      plugin: "Расширение инструмента сборки, которое добавляет действие: компиляцию, тесты, упаковку или публикацию."
+      плагин: "Расширение инструмента сборки, которое добавляет действие: компиляцию, тесты, упаковку или публикацию."
+      profile: Именованный вариант настроек сборки для разных условий или окружений.
+      профиль: Именованный вариант настроек сборки для разных условий или окружений.
+      BOM: Bill of Materials, список версий зависимостей, который держит связанные библиотеки совместимыми.
+      packaging: Настройка и шаг сборки, которые определяют тип результата, например JAR или WAR.
+      упаковка: Настройка и шаг сборки, которые определяют тип результата, например JAR или WAR.
+      artifact: Результат сборки, например JAR, WAR или опубликованная версия библиотеки.
+      артефакт: Результат сборки, например JAR, WAR или опубликованная версия библиотеки.
+      repository: Хранилище, откуда инструменты сборки скачивают зависимости или куда публикуют артефакты.
+      репозиторий артефактов: Хранилище, откуда инструменты сборки скачивают зависимости или куда публикуют артефакты.
+      Maven Central: Главный публичный репозиторий Java и JVM-библиотек.
+      snapshot: Изменяемая версия артефакта для разработки, которую не считают стабильным релизом.
+  prompt:
+    terms:
+      LLM: Large language model, обученная обрабатывать и генерировать text или другие token sequences.
+      prompt: Input instructions и context, переданные language model.
+      промпт: Input instructions и context, переданные language model.
+      context window: Максимальный объем input и output tokens, который model может учитывать за раз.
+      system prompt: High-priority instructions, задающие поведение model для conversation или task.
+      instruction: Directive, которая говорит model или program, что нужно сделать.
+      инструкция: Directive, которая говорит model или program, что нужно сделать.
+      role: Prompt element, который задает perspective, responsibility или behavior model.
+      роль: Prompt element, который задает perspective, responsibility или behavior model.
+      constraint: Rule или limitation, которое сужает допустимый answer или system behavior.
+      ограничение: Rule или limitation, которое сужает допустимый answer или system behavior.
+      few-shot: Prompting style, где model получает несколько examples перед выполнением task.
+      zero-shot: Prompting style, где model не получает examples для specific task.
+      chain of thought: Step-by-step reasoning для прохождения problem.
+      hallucination: Model output, который звучит правдоподобно, но является false, unsupported или fabricated.
+      галлюцинация: Model output, который звучит правдоподобно, но является false, unsupported или fabricated.
+      grounding: Привязка model output к provided context, data, documents или verified sources.
+      RAG: Retrieval-Augmented Generation, pattern, где relevant external information сначала извлекается, а затем используется при generation.
+      retrieval: Поиск relevant information в documents, databases или tools перед answer.
+      citation: Ссылка на source, который подтверждает statement или answer.
+      ссылка на источник: Ссылка на source, который подтверждает statement или answer.
+      evaluation: Измерение output quality по criteria, examples, tests или expected behavior.
+      оценка: Измерение output quality по criteria, examples, tests или expected behavior.
+      iteration: Повторение process с улучшениями на основе feedback или results.
+      итерация: Повторение process с улучшениями на основе feedback или results.
+      tool calling: Model capability, когда model запрашивает external tool или function для выполнения action.
+      function calling: Structured form of tool calling, где model выбирает function и передает arguments.
+      prompt injection: Attack или failure mode, где untrusted text пытается override intended instructions.
+      token: Единица text или data, которую language model обрабатывает внутри context window.
+      токен: Единица text или data, которую language model обрабатывает внутри context window.
+
+  api-design:
+    terms:
+      REST: Архитектурный подход к API вокруг ресурсов, представлений, HTTP-методов и stateless requests.
+      ресурс: "Объект предметной области, который API открывает клиенту: order, user, invoice или payment."
+      endpoint: Конкретная операция API, определенная HTTP-методом и path.
+      контракт: Стабильное обещание API о requests, responses, status codes и schemas.
+      пагинация: Разделение большого списка на страницы или cursor windows.
+      сортировка: Возврат элементов коллекции в заданном и стабильном порядке.
+      фильтрация: Сужение списка через явные query parameters.
+      версионирование API: Управление изменениями контракта так, чтобы не ломать существующих клиентов без предупреждения.
+      OpenAPI: Машинно-читаемая спецификация, которая описывает HTTP API paths, operations, schemas и responses.
+      Swagger UI: Интерфейс в браузере, который показывает OpenAPI-контракт и позволяет пробовать requests.
+      валидация: Проверка данных запроса до запуска бизнес-логики.
+      обработка ошибок: Возврат предсказуемых error responses для неправильных requests или failed operations.
+      HATEOAS: "REST constraint, при котором response содержит links на доступные следующие действия."
+      Richardson Maturity Model: Модель, которая описывает зрелость REST от RPC-style endpoints до hypermedia links.
+
+  architecture:
+    terms:
+      architecture: Набор boundaries, dependency directions и design choices, которые управляют изменением системы.
+      архитектура: Набор boundaries, dependency directions и design choices, которые управляют изменением системы.
+      layer: Группа кода с одной широкой ответственностью, например web, application, domain или persistence.
+      слой: Группа кода с одной широкой ответственностью, например web, application, domain или persistence.
+      use case: Application operation, которая координирует business action от input до result.
+      port: Interface, которым владеет application core для описания нужного или предоставляемого behavior.
+      adapter: Technology-specific implementation, которая соединяет core с внешним миром.
+      SOLID: Пять object-oriented design principles для maintainable и replaceable code.
+      DRY: Principle, который не дает дублировать одно и то же знание или business rule в нескольких местах.
+      KISS: Principle, который выбирает самый простой design, ясно решающий текущую проблему.
+      YAGNI: Principle, который не дает строить features или extension points до реальной необходимости.
+      design pattern: Именованное переиспользуемое решение повторяющейся design problem.
+      DTO: Data Transfer Object для передачи данных через boundary без раскрытия internal models.
+      mapper: Code, который преобразует данные между models, например entity, DTO, command и response.
+      dependency injection: Technique, при которой objects получают required dependencies извне.
+      transaction boundary: Начало и конец database transaction вокруг одной consistent unit of work.

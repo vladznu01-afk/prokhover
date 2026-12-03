@@ -1,0 +1,26 @@
+<section xmlns:th="http://www.thymeleaf.org" th:fragment="section(chapter)" class="explore-chapter"
+         th:id="|chapter-${chapter.slug}|" th:data-chapter="${chapter.slug}"
+         th:aria-label="${chapter.title[language.code]}">
+  <div class="explore-chapter-heading" th:unless="${chapter.slug == 'introduction'}">
+    <h2 th:text="${chapter.title[language.code]}">Chapter</h2>
+  </div>
+  <ul class="explore-topic-grid" role="list">
+    <li th:each="topic : ${chapter.topics}" th:data-topic="|${chapter.slug}/${topic.slug}|">
+      <a class="explore-topic-card is-ready" th:if="${topic.availableLesson != null}"
+         th:href="@{${language.url(topic.path)}}">
+        <span class="explore-topic-title" th:text="${topic.title[language.code]}">Topic</span>
+        <span class="explore-topic-state" th:text="${site.labels.exploreRead}">Read</span>
+      </a>
+      <div class="explore-topic-card is-locked" th:unless="${topic.availableLesson != null}">
+        <span class="explore-topic-title" th:text="${topic.title[language.code]}">Topic</span>
+        <span class="explore-topic-state">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <use th:href="@{/icons/categories.svg#lock}"></use>
+          </svg>
+          <span th:text="${site.labels.exploreSoon}">Coming soon</span>
+        </span>
+      </div>
+    </li>
+  </ul>
+</section>

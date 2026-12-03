@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
+<title id="title">Exception propagation through a Java call stack</title>
+<desc id="desc">A diagram showing service calling parser, parser throwing an exception, and the exception moving back to a handler.</desc>
+<rect width="900" height="280" rx="24" fill="#f0fdf4"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="60" y="82" width="180" height="82" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="150" y="116" font-size="20" fill="#14532d">controller()</text><text x="150" y="142" font-size="14" fill="#166534">calls service</text>
+<rect x="360" y="82" width="180" height="82" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="450" y="116" font-size="20" fill="#14532d">service()</text><text x="450" y="142" font-size="14" fill="#166534">calls parser</text>
+<rect x="660" y="82" width="180" height="82" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/><text x="750" y="116" font-size="20" fill="#7f1d1d">parser()</text><text x="750" y="142" font-size="14" fill="#991b1b">throws exception</text>
+<path d="M240 123H350M540 123H650" stroke="#15803d" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M750 180V228H150V180" fill="none" stroke="#dc2626" stroke-width="4" stroke-dasharray="10 8" marker-end="url(#redArrow)"/>
+<text x="450" y="258" font-size="16" fill="#991b1b">propagation through the call stack</text>
+</g>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="redArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker></defs>
+</svg>

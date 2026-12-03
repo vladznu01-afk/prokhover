@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head(${itArticle.title} + ' — Worldwide')}"></head>
+<body>
+<header th:replace="~{fragments/header :: header('it-tech')}"></header>
+<main>
+  <article class="article-page shell it-article-page">
+    <nav class="it-breadcrumb" aria-label="IT Tech">
+      <a th:href="@{${language.url('/category/it-tech')}}">IT Tech</a>
+      <a th:href="@{${language.url('/category/it-tech/courses/' + course.slug)}}"
+         th:text="${course.title.text(language.code)}">Course</a>
+    </nav>
+    <h1 th:text="${itArticle.title}">Article</h1>
+    <div class="markdown-content it-prose" th:utext="${itArticle.html}"></div>
+    <details class="it-glossary markdown-content" th:if="${!glossary.empty}">
+      <summary th:text="${itLabels.glossary}">Glossary</summary>
+      <dl>
+        <th:block th:each="term : ${glossary}">
+          <dt th:text="${term.key}">Term</dt>
+          <dd th:text="${term.value}">Definition</dd>
+        </th:block>
+      </dl>
+    </details>
+  </article>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

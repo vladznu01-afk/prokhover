@@ -1,0 +1,28 @@
+worldwide:
+  content:
+    languages:
+      ru:
+        labels:
+          home-title: Как устроен мир
+          home-intro: Журнал о природе, науке, культуре и повседневной жизни.
+          featured-story: Главная статья
+          more-editor-picks: Выбор редакции
+          main-navigation: Категории
+          learning-mode: Познавательный режим
+          explore-contents: Оглавление
+          explore-chapters: Разделы
+          explore-read: Читать
+          explore-soon: Скоро
+          explore-coming-soon: Урок пока готовится.
+          explore-page: Страница
+          explore-page-of: из
+          explore-previous: Назад
+          explore-next: Далее
+          language-navigation: Язык сайта
+          latest-articles: Свежие статьи
+          all-categories: Все категории
+          all-articles: Все статьи
+          empty-category: В этой категории пока нет статей.
+          pagination: Навигация по страницам
+          previous: ← Назад
+          next: Вперёд →

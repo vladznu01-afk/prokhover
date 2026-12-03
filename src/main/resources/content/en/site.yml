@@ -1,0 +1,28 @@
+worldwide:
+  content:
+    languages:
+      en:
+        labels:
+          home-title: How the world works
+          home-intro: A magazine about nature, science, culture, and everyday life.
+          featured-story: Featured story
+          more-editor-picks: Editor’s picks
+          main-navigation: Categories
+          learning-mode: Learning mode
+          explore-contents: Table of contents
+          explore-chapters: Chapters
+          explore-read: Read
+          explore-soon: Coming soon
+          explore-coming-soon: This lesson is coming soon.
+          explore-page: Page
+          explore-page-of: of
+          explore-previous: Previous
+          explore-next: Next
+          language-navigation: Site language
+          latest-articles: Latest Articles
+          all-categories: All Categories
+          all-articles: All Articles
+          empty-category: There are no articles in this category yet.
+          pagination: Page navigation
+          previous: ← Previous
+          next: Next →

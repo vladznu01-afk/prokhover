@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head(${lessonTitle} + ' — Worldwide')}"></head>
+<body class="page-layout learning-layout">
+<header th:replace="~{fragments/header :: header('')}"></header>
+<main class="lesson-page lesson-reader"
+      th:classappend="${chapter.slug == 'introduction' ? 'lesson-reader-introduction' : null}">
+  <article class="lesson-book" aria-labelledby="lesson-title">
+    <section class="lesson-spread" th:each="spread, status : ${lessonSpreads}"
+             th:with="lesson=${spread.value},
+                      numbered=${lesson.layout.name() == 'ANNOTATED'},
+                      titleId=${status.first ? 'lesson-title' : 'lesson-title-' + spread.key},
+                      notePrefix=${status.first ? 'lesson-note-' : 'lesson-note-' + spread.key + '-'}"
+             th:id="|lesson-${spread.key}|" th:aria-labelledby="${titleId}"
+             th:classappend="${lesson.layout.cssClass}">
+      <th:block th:if="${status.first}">
+        <nav th:replace="~{explore/fragments/breadcrumb :: breadcrumb}"></nav>
+      </th:block>
+
+      <div class="lesson-intro">
+        <h1 class="lesson-heading" th:if="${status.first}" th:id="${titleId}" th:text="${lesson.title}">Lesson title</h1>
+        <h2 class="lesson-heading" th:unless="${status.first}" th:id="${titleId}" th:text="${lesson.title}">Spread title</h2>
+        <div class="lesson-lead" th:utext="${lesson.introHtml}"></div>
+      </div>
+
+      <div class="lesson-body">
+        <figure class="lesson-figure">
+          <img th:src="@{${lesson.illustration.src}}" th:width="${lesson.illustration.width}"
+               th:height="${lesson.illustration.height}" th:alt="${lesson.illustration.alt[language.code] ?: ''}"
+               th:loading="${status.first ? 'eager' : 'lazy'}" th:fetchpriority="${status.first ? 'high' : null}">
+          <span class="lesson-embers" th:if="${lesson.illustration.embers}" aria-hidden="true"></span>
+          <th:block th:if="${lesson.layout.pins}">
+            <a class="lesson-pin" th:each="note, iter : ${lesson.notes}"
+               th:href="|#${notePrefix}${note.id}|" th:aria-label="${note.section.title}"
+               th:style="|--point-x: ${note.point.x}%; --point-y: ${note.point.y}%;|">
+              <span class="lesson-pin-number" th:if="${numbered}" aria-hidden="true" th:text="${iter.count}">1</span>
+              <span class="lesson-pin-dot" th:unless="${numbered}" aria-hidden="true"></span>
+              <span class="lesson-pin-label" aria-hidden="true" th:text="${note.section.title}">Detail</span>
+            </a>
+          </th:block>
+        </figure>
+
+        <ul class="lesson-notes" role="list">
+          <li class="lesson-note" th:each="note, iter : ${lesson.notes}" th:id="|${notePrefix}${note.id}|" tabindex="-1">
+            <span class="lesson-note-number" th:if="${numbered}" aria-hidden="true" th:text="${iter.count}">1</span>
+            <div>
+              <h2 class="lesson-subheading" th:if="${status.first}" th:text="${note.section.title}">Detail</h2>
+              <h3 class="lesson-subheading" th:unless="${status.first}" th:text="${note.section.title}">Detail</h3>
+              <div th:utext="${note.section.html}"></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <section class="lesson-summary" th:each="section : ${lesson.sections}">
+        <h2 class="lesson-subheading" th:if="${status.first}" th:text="${section.title}">More about the topic</h2>
+        <h3 class="lesson-subheading" th:unless="${status.first}" th:text="${section.title}">More about the topic</h3>
+        <div th:utext="${section.html}"></div>
+      </section>
+    </section>
+  </article>
+</main>
+<script th:src="@{/js/lesson-terms.js}" type="module"></script>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

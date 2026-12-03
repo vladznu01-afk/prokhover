@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head('Worldwide')}"></head>
+<body class="landing-layout">
+<header th:replace="~{fragments/header :: header('')}"></header>
+<main class="landing-page shell">
+  <div class="landing-intro">
+    <h1 th:text="${site.labels.homeTitle}">How the world works</h1>
+    <p th:text="${site.labels.homeIntro}">A magazine about nature, science, culture, and everyday life.</p>
+  </div>
+
+  <section aria-labelledby="featured-story" th:with="article=${site.featured}"
+           th:if="${site.featured != null}">
+    <a class="feature-link" th:href="@{${language.url('/article/' + article.entry.slug)}}">
+      <div class="feature-image" th:if="${!article.entry.image.empty}">
+        <img th:src="@{'/images/' + ${article.entry.image}}" alt="" fetchpriority="high">
+      </div>
+      <div class="feature-copy">
+        <p class="feature-label" th:text="${site.labels.featuredStory}">Featured story</p>
+        <div class="story-meta">
+          <span th:text="${article.categoryName}">Category</span>
+          <span th:text="${article.entry.readTime}">6 min read</span>
+        </div>
+        <h2 id="featured-story" th:text="${article.entry.title}">Article title</h2>
+        <p class="feature-excerpt" th:if="${!article.entry.excerpt.empty}" th:text="${article.entry.excerpt}">Article summary</p>
+      </div>
+    </a>
+  </section>
+
+  <section class="landing-section" aria-labelledby="latest-stories" th:if="${!site.latest.empty}">
+    <h2 id="latest-stories" th:text="${site.labels.latestArticles}">Latest articles</h2>
+    <ul class="landing-stories">
+      <li th:each="article : ${site.latest}">
+        <a class="story-link" th:href="@{${language.url('/article/' + article.entry.slug)}}">
+          <div class="story-image" th:classappend="${article.entry.accent}">
+            <img th:if="${!article.entry.image.empty}" th:src="@{'/images/' + ${article.entry.image}}"
+                 alt="" decoding="async" loading="lazy">
+          </div>
+          <div class="story-meta">
+            <span th:text="${article.categoryName}">Category</span>
+            <span th:text="${article.entry.readTime}">6 min read</span>
+          </div>
+          <h3 th:text="${article.entry.title}">Article title</h3>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="landing-section" aria-labelledby="editor-picks" th:if="${!site.editorPicks.empty}">
+    <h2 id="editor-picks" th:text="${site.labels.moreEditorPicks}">Editor’s picks</h2>
+    <ul class="landing-picks">
+      <li th:each="article : ${site.editorPicks}">
+        <a class="pick-link" th:href="@{${language.url('/article/' + article.entry.slug)}}">
+          <img th:if="${!article.entry.image.empty}" th:src="@{'/images/' + ${article.entry.image}}"
+               alt="" width="112" height="92" decoding="async" loading="lazy">
+          <div>
+            <div class="story-meta"><span th:text="${article.categoryName}">Category</span></div>
+            <h3 th:text="${article.entry.title}">Article title</h3>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="landing-section landing-topics" aria-labelledby="landing-topics" th:if="${!site.categories.empty}">
+    <div class="landing-section-head">
+      <h2 id="landing-topics" th:text="${site.labels.mainNavigation}">Categories</h2>
+      <a class="landing-directory-link" th:href="@{${language.url('/categories')}}"
+         th:text="${site.labels.allCategories}">All categories</a>
+    </div>
+    <ul>
+      <li th:each="category : ${site.categories}">
+        <a th:href="@{${language.url('/category/' + category.slug)}}" th:text="${category.name}">Category</a>
+      </li>
+    </ul>
+  </section>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

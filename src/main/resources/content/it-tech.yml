@@ -1,0 +1,15 @@
+worldwide:
+  content:
+    languages:
+      ru:
+        categories:
+          it-tech:
+            name: IT Tech
+            description: Теория разработки и инструменты.
+            position: 6
+      en:
+        categories:
+          it-tech:
+            name: IT Tech
+            description: Software development theory and tools.
+            position: 6

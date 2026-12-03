@@ -1,0 +1,6 @@
+<nav xmlns:th="http://www.thymeleaf.org" th:fragment="breadcrumb" class="explore-breadcrumb"
+     th:aria-label="${site.labels.exploreContents}">
+  <a th:href="@{${language.url('/learning-mode')}}" th:text="${site.labels.exploreContents}">Table of contents</a>
+  <a th:unless="${chapter.slug == 'introduction'}" th:href="@{${language.url(topicCatalogPath)}}"
+     th:text="${chapter.title[language.code]}">Chapter</a>
+</nav>

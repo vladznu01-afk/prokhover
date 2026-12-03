@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head(${site.labels.exploreContents} + ' — Worldwide')}"></head>
+<body class="page-layout learning-layout">
+<header th:replace="~{fragments/header :: header('')}"></header>
+<main class="lesson-page">
+  <article class="lesson-spread explore-catalog" aria-labelledby="explore-title">
+    <div class="explore-masthead">
+      <h1 id="explore-title" th:text="${site.labels.exploreContents}">Table of contents</h1>
+    </div>
+
+    <div class="explore-catalog-layout">
+      <aside class="explore-catalog-sidebar">
+        <p class="explore-page-position" role="status"
+           th:data-page-label="${site.labels.explorePage}" th:data-page-of="${site.labels.explorePageOf}"
+           th:text="|${site.labels.explorePage} ${catalogPage.number} ${site.labels.explorePageOf} ${catalogPage.total}|">Page 1 of 8</p>
+        <details class="explore-chapter-nav" open>
+          <summary th:text="${site.labels.exploreChapters}">Chapters</summary>
+          <nav th:aria-label="${site.labels.exploreChapters}">
+            <ul role="list">
+              <li th:each="chapter : ${chapters}">
+                <a th:classappend="${catalogPage.chapters.contains(chapter) ? 'is-visible' : null}"
+                   th:data-chapter-link="${chapter.slug}" th:href="@{${language.url(chapterPaths[chapter.slug])}}" th:text="${chapter.title[language.code]}">Chapter</a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </aside>
+
+      <div>
+        <div class="explore-catalog-stage">
+          <div class="explore-chapters" id="explore-catalog-page">
+            <th:block th:each="chapter : ${catalogPage.chapters}">
+              <section th:replace="~{explore/fragments/catalog-chapter :: section(${chapter})}"></section>
+            </th:block>
+          </div>
+          <template id="explore-all-chapters">
+            <th:block th:each="chapter : ${chapters}">
+              <section th:replace="~{explore/fragments/catalog-chapter :: section(${chapter})}"></section>
+            </th:block>
+          </template>
+        </div>
+        <nav class="explore-pager" th:aria-label="${site.labels.pagination}">
+          <a class="explore-pager-previous" rel="prev" aria-controls="explore-catalog-page"
+             th:hidden="${previousCatalogPath == null}"
+             th:href="${previousCatalogPath != null} ? @{${language.url(previousCatalogPath)}} : '#'"
+             th:text="${site.labels.explorePrevious}">Previous</a>
+          <a class="explore-pager-next" rel="next" aria-controls="explore-catalog-page"
+             th:hidden="${nextCatalogPath == null}"
+             th:href="${nextCatalogPath != null} ? @{${language.url(nextCatalogPath)}} : '#'"
+             th:text="${site.labels.exploreNext}">Next</a>
+        </nav>
+      </div>
+    </div>
+  </article>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head(${course.title.text(language.code)} + ' — Worldwide')}"></head>
+<body>
+<header th:replace="~{fragments/header :: header('it-tech')}"></header>
+<main class="shell it-page">
+  <nav class="it-breadcrumb" aria-label="IT Tech">
+    <a th:href="@{${language.url('/category/it-tech')}}">IT Tech</a>
+  </nav>
+
+  <div class="it-course-intro">
+    <div class="it-intro">
+      <p class="it-meta"><span th:text="${course.focus.text(language.code)}">Java</span>
+        <span th:text="${course.level.text(language.code)}">Beginner to Intermediate</span></p>
+      <h1 th:text="${course.title.text(language.code)}">Course</h1>
+      <p th:text="${course.description.text(language.code)}">Course description</p>
+    </div>
+    <img th:src="@{${course.image}}" alt="" width="400" height="225" decoding="async">
+  </div>
+
+  <section class="it-section" aria-labelledby="it-theory">
+    <h2 id="it-theory" th:text="${itLabels.theory}">Theory</h2>
+    <ol class="it-article-list">
+      <li th:each="article : ${articles}">
+        <a th:href="@{${language.url('/category/it-tech/articles/' + article.key)}}"
+           th:text="${article.title}">Article</a>
+      </li>
+    </ol>
+  </section>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<a th:fragment="card(article, categoryName, number, eager)" class="article-card"
+   th:href="@{${language.url('/article/' + article.entry.slug)}}"
+   th:classappend="${article.entry.accent}">
+  <div class="card-visual">
+    <img th:if="${article.entry.image != ''}" th:src="@{'/images/' + ${article.entry.image}}"
+         alt="" decoding="async" th:loading="${eager ? 'eager' : 'lazy'}">
+    <span class="card-number" th:text="${#numbers.formatInteger(number, 2)}">01</span>
+    <span class="visual-shape" th:if="${article.entry.image == ''}"></span>
+  </div>
+  <div class="card-body">
+    <div class="meta"><span th:text="${categoryName}">Category</span><span th:text="${article.entry.readTime}">6 min read</span></div>
+    <h3 th:text="${article.entry.title}">Article title</h3>
+    <p th:text="${article.entry.excerpt}">Article summary</p>
+  </div>
+</a>
+</body>
+</html>

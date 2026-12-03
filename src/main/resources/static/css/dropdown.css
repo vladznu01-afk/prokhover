@@ -1,0 +1,292 @@
+.site-header {
+  position: relative;
+  z-index: 2;
+  border-bottom: 1px solid rgba(23, 43, 53, .1);
+  background: #fff;
+}
+
+.site-header .nav-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto auto;
+  align-items: center;
+  gap: 8px;
+  min-height: 68px;
+  max-width: 1540px;
+  padding-inline: clamp(16px, 2.4vw, 36px);
+}
+
+.site-header .brand { min-width: 0; }
+
+.site-header .brand img {
+  display: block;
+  width: min(100%, 160px);
+}
+
+.category-nav {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.nav-item { position: relative; }
+
+.site-header .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding-inline: 6px;
+  border-radius: 6px;
+  color: #283f46;
+  font: 600 .875rem/1.2 system-ui, sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link[aria-current="true"] {
+  background: #eff7f7;
+  color: #145e60;
+}
+
+.nav-category-icon {
+  display: block;
+  flex: none;
+  color: #47716a;
+}
+
+.site-header a:is(:hover, [aria-current]) .nav-category-icon { color: inherit; }
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  min-width: max(180px, 100%);
+  padding: 6px;
+  transform: translate(-50%, -5px);
+  background: #fff;
+  border: 1px solid #dce8e9;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(23, 43, 53, .12);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .16s ease, transform .16s ease, visibility .16s;
+  z-index: 1;
+}
+
+.site-header .dropdown a {
+  display: block;
+  padding: 9px 10px;
+  border-radius: 4px;
+  color: #283f46;
+  font: 500 15px/1.3 system-ui, sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.site-header .dropdown a:hover { background: #eff7f7; }
+
+.nav-item:hover .dropdown,
+.nav-item:focus-within .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.category-menu > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  min-width: 44px;
+  padding-inline: 12px;
+  border: 1px solid #d7e7e8;
+  border-radius: 6px;
+  color: #283f46;
+  cursor: pointer;
+  list-style: none;
+  font: 600 14px/1.2 system-ui, sans-serif;
+}
+
+.category-menu > summary::-webkit-details-marker { display: none; }
+
+.category-menu > summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) translateY(-2px);
+}
+
+.category-menu[open] > summary {
+  background: #eff7f7;
+  border-color: #b7d5d6;
+}
+
+.category-menu[open] > summary::after { transform: rotate(225deg) translate(-2px, -2px); }
+
+.site-header .category-menu-links {
+  position: absolute;
+  top: 100%;
+  inset-inline: max(10px, calc((100% - 580px) / 2));
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  align-items: stretch;
+  max-height: min(60vh, 500px);
+  max-height: min(60dvh, 500px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid #dce8e9;
+  border-radius: 0 0 8px 8px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(23, 43, 53, .12);
+}
+
+.site-header .category-menu-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 4px;
+  font: 600 .9375rem/1.25 system-ui, sans-serif;
+  letter-spacing: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: #283f46;
+}
+
+.site-header .category-menu-item {
+  gap: 9px;
+}
+
+.site-header .category-menu-links a:hover,
+.site-header .category-menu-links a[aria-current] {
+  background: #eff7f7;
+  color: #145e60;
+}
+
+.site-header .category-menu-directory {
+  grid-column: 1 / -1;
+  border-top: 1px solid #dce8e9;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.learning-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 5px;
+  border-radius: 5px;
+  color: #285446;
+  font: 650 14px/1.2 system-ui, sans-serif;
+  white-space: nowrap;
+}
+
+.learning-link:hover,
+.learning-link[aria-current] { background: #e9f1ec; }
+
+.learning-icon {
+  display: grid;
+  flex: 0 0 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid #bad2c4;
+  border-radius: 8px;
+  background: #e9f1ec;
+}
+
+.language-switch {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border: 1px solid #d7e7e8;
+  border-radius: 6px;
+  font: 600 12px/1 system-ui, sans-serif;
+}
+
+.language-switch a {
+  display: grid;
+  min-width: 44px;
+  min-height: 44px;
+  place-items: center;
+  border-radius: 3px;
+  color: #536b72;
+}
+
+.language-switch a:hover,
+.language-switch a[aria-current="true"] {
+  background: #172b35;
+  color: #fff;
+}
+
+.site-header :is(a, summary):focus-visible {
+  outline: 2px solid #187174;
+  outline-offset: -2px;
+}
+
+.subcategory-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.subcategory-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid #d7e7e8;
+  border-radius: 4px;
+  font: 500 14px/1.2 system-ui, sans-serif;
+}
+
+.subcategory-links a:hover,
+.subcategory-links a[aria-current="page"] {
+  background: #172b35;
+  color: #fff;
+}
+
+@media (min-width: 1340px) and (hover: hover) {
+  .site-header .nav-wrap {
+    grid-template-columns: 148px minmax(0, 1fr) auto auto;
+    gap: clamp(14px, 1.25vw, 20px);
+    min-height: 68px;
+  }
+
+  .category-nav { display: flex; }
+  .category-menu { display: none; }
+}
+
+@media (max-width: 560px) {
+  .learning-label { display: none; }
+  .learning-link { justify-content: center; }
+}
+
+@media (max-width: 420px) {
+  .site-header .category-menu-links { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 359px) {
+  .category-menu > summary > span { display: none; }
+
+  .category-menu > summary::after,
+  .category-menu[open] > summary::after {
+    width: 16px;
+    height: 2px;
+    border: 0;
+    transform: none;
+    background: currentColor;
+    box-shadow: 0 -5px currentColor, 0 5px currentColor;
+  }
+}

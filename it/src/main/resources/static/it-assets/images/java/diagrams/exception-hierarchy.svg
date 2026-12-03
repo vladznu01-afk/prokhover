@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+<title id="title">Java exception hierarchy</title>
+<desc id="desc">Throwable branches into Error and Exception; Exception branches into RuntimeException and checked exceptions.</desc>
+<rect width="900" height="300" rx="24" fill="#f0fdf4"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#14532d">
+<rect x="365" y="24" width="170" height="52" rx="12" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/><text x="450" y="57" font-size="21">Throwable</text>
+<rect x="155" y="120" width="170" height="52" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/><text x="240" y="153" font-size="20" fill="#7f1d1d">Error</text>
+<rect x="575" y="120" width="170" height="52" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="660" y="153" font-size="20">Exception</text>
+<rect x="430" y="220" width="180" height="52" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="520" y="253" font-size="19" fill="#1e3a8a">RuntimeException</text>
+<rect x="650" y="220" width="180" height="52" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="740" y="253" font-size="19" fill="#78350f">checked types</text>
+<path d="M400 76L270 116M500 76L630 116M660 172L520 216M700 172L740 216" stroke="#64748b" stroke-width="3" fill="none"/>
+<text x="240" y="195" font-size="14" fill="#7f1d1d">usually not recoverable</text><text x="740" y="195" font-size="14" fill="#78350f">IOException, SQLException</text>
+</g></svg>

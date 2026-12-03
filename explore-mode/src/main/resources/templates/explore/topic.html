@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head(${topic.title[language.code]} + ' — Worldwide')}"></head>
+<body class="page-layout learning-layout">
+<header th:replace="~{fragments/header :: header('')}"></header>
+<main class="lesson-page">
+  <article class="lesson-spread explore-topic" aria-labelledby="topic-title">
+    <nav th:replace="~{explore/fragments/breadcrumb :: breadcrumb}"></nav>
+    <div class="lesson-intro">
+      <h1 id="topic-title" th:text="${topic.title[language.code]}">Topic</h1>
+      <p class="lesson-lead" th:text="${site.labels.exploreComingSoon}">This lesson is coming soon.</p>
+    </div>
+  </article>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

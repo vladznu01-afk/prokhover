@@ -1,0 +1,15 @@
+worldwide:
+  explore:
+    lessons:
+      introduction:
+        markdown:
+          ru: explore/introduction/ru.md
+          en: explore/introduction/en.md
+        illustration:
+          src: /images/learning/introduction.webp
+          width: 1296
+          height: 864
+        points:
+          weather: { x: 54, y: 30 }
+          living-world: { x: 19, y: 54 }
+          machines: { x: 73, y: 73 }

@@ -1,0 +1,51 @@
+worldwide:
+  content:
+    life-wheel-areas:
+      - name:
+          ru: Здоровье и спорт
+          en: Health and exercise
+        advice:
+          ru: Подготовь с вечера кроссовки или коврик. Привяжи пять минут движения к тому, что и так делаешь каждый день. Например, разомнись после утреннего кофе.
+          en: Set out your shoes or mat the night before. Attach five minutes of movement to something you already do, such as stretching after your morning coffee.
+      - name:
+          ru: Окружение
+          en: Friends and social circle
+        advice:
+          ru: Вспомни человека, с которым тебе обычно хорошо общаться. Отправь ему одну вещь, которая напомнила о нём, например песню, статью или фото.
+          en: Think of someone you enjoy talking to. Send them one thing that reminded you of them, such as a song, an article, or a photo.
+      - name:
+          ru: Отношения
+          en: Relationships
+        advice:
+          ru: Выбери одно повторяющееся неудобство. Скажи близкому, что именно тебе мешает, и предложи одно небольшое изменение, которое можно попробовать вместе на этой неделе.
+          en: Pick one recurring point of friction. Tell someone close to you what is bothering you and suggest one small change you could try together this week.
+      - name:
+          ru: Карьера и бизнес
+          en: Career and business
+        advice:
+          ru: Попроси коллегу назвать одну вещь, которая у тебя получается, и одну, которую стоит отработать. Выбери один совет и проверь его на ближайшей задаче.
+          en: Ask a coworker for one thing you do well and one thing you could improve. Pick one piece of feedback and apply it to your next task.
+      - name:
+          ru: Доходы
+          en: Income
+        advice:
+          ru: Запиши ожидаемые поступления и обязательные платежи до следующего дохода. Посмотри, хватает ли денег до нужных дат или основной вопрос в размере дохода.
+          en: List what you expect to receive and the bills due before your next payday. Check whether the difficulty is the amount coming in or when it arrives.
+      - name:
+          ru: Духовность и творчество
+          en: Spirituality and creativity
+        advice:
+          ru: Выдели пятнадцать минут на маленький черновик для себя. Сделай набросок, запиши мелодию или напиши полстраницы. На этом можно остановиться и решить позже, хочется ли продолжать.
+          en: Spend fifteen minutes making a rough draft for yourself. Sketch something, record a tune, or write half a page. Stop there and decide later whether you want to continue.
+      - name:
+          ru: Личностный рост
+          en: Personal growth
+        advice:
+          ru: Возьми одно короткое задание по навыку, который хочешь развить, и попробуй выполнить его без подсказок. Место, где застрянешь, подскажет, что именно учить дальше.
+          en: Pick a short task in a skill you want to build and try it without hints. The point where you get stuck will tell you what to study next.
+      - name:
+          ru: Яркость жизни
+          en: Enjoyment of life
+        advice:
+          ru: Выбери одно новое впечатление на ближайшие выходные. Приготовь незнакомое блюдо, послушай альбом целиком или сходи на небольшое событие рядом с домом.
+          en: Pick one new experience for the coming weekend. Cook something unfamiliar, listen to an album all the way through, or try a small event near home.

@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: worldwide
+  main:
+    banner-mode: false
+  config:
+    import:
+      - classpath:it/catalog.yml
+      - classpath:content/it-tech.yml
+      - classpath:content/life-wheel.yml
+      - classpath:explore/catalog.yml
+      - classpath:explore/terms.yml
+      - classpath:explore/introduction/lesson.yml
+      - classpath:explore/making-fire/lesson.yml
+      - classpath:explore/lever/lesson.yml
+      - classpath:content/ru/site.yml
+      - classpath:content/ru/science.yml
+      - classpath:content/ru/home-garden.yml
+      - classpath:content/ru/culture.yml
+      - classpath:content/ru/medicine.yml
+      - classpath:content/ru/geography-nature.yml
+      - classpath:content/en/site.yml
+      - classpath:content/en/science.yml
+      - classpath:content/en/home-garden.yml
+      - classpath:content/en/culture.yml
+      - classpath:content/en/medicine.yml
+      - classpath:content/en/geography-nature.yml
+server:
+  port: 8080
+worldwide:
+  content:
+    editor-picks:
+      - elephants-are-true-friends
+      - voynich-manuscript-unreadable-book
+      - how-mirages-form

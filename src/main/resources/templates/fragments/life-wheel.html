@@ -1,0 +1,77 @@
+<section xmlns:th="http://www.thymeleaf.org" th:fragment="wheel" class="life-wheel" aria-labelledby="life-wheel-title"
+         th:with="ru=${language.code == 'ru'}"
+         th:data-chart-label="${ru ? 'Диаграмма «Колесо жизни»' : 'Wheel of Life diagram'}">
+  <div class="life-wheel-heading">
+    <h2 id="life-wheel-title" th:text="${ru ? 'Твоё колесо жизни' : 'Your Wheel of Life'}">Your Wheel of Life</h2>
+    <p id="life-wheel-help"
+       th:text="${ru ? 'Оцени каждую сферу от 1 до 10. Единица означает, что ты совсем ею не доволен, а десятка — что тебя всё устраивает.'
+                     : 'Score each area from 1 to 10. A 1 means you are very dissatisfied, and a 10 means you are fully satisfied.'}">
+      Score each area from 1 to 10.
+    </p>
+  </div>
+  <div class="life-wheel-layout">
+    <form class="life-wheel-form" aria-describedby="life-wheel-help">
+      <div class="life-wheel-fields">
+        <label class="life-wheel-field" th:each="area, index : ${lifeWheelAreas}">
+          <span class="life-wheel-number" aria-hidden="true" th:text="${index.count}">1</span>
+          <span class="life-wheel-name" th:text="${area.name[language.code]}">Health</span>
+          <input type="number" inputmode="numeric" min="1" max="10" step="1" required
+                 th:data-advice="${area.advice[language.code]}">
+        </label>
+      </div>
+      <div class="life-wheel-actions">
+        <button type="submit" th:text="${ru ? 'Построить колесо' : 'Build my wheel'}">Build my wheel</button>
+        <button type="reset" th:text="${ru ? 'Сбросить' : 'Reset'}">Reset</button>
+      </div>
+    </form>
+    <figure class="life-wheel-figure">
+      <canvas width="720" height="720" role="img" aria-describedby="life-wheel-scale"
+              th:aria-label="${ru ? 'Диаграмма «Колесо жизни»' : 'Wheel of Life diagram'}"></canvas>
+      <figcaption id="life-wheel-scale" th:text="${ru ? 'Внешняя граница круга — 10 баллов.' : 'The outer circle is 10 points.'}">
+        The outer circle is 10 points.
+      </figcaption>
+      <div class="life-wheel-feedback" role="status">
+        <p class="life-wheel-empty" th:text="${ru ? 'После заполнения здесь появится результат.' : 'Enter all eight scores to see your result.'}">
+          Enter all eight scores to see your result.
+        </p>
+        <div class="life-wheel-result" hidden>
+          <p class="life-wheel-total">
+            <span th:text="${ru ? 'Общий результат' : 'Overall score'}">Overall score</span>
+            <strong></strong>
+          </p>
+          <div class="life-wheel-assessment"></div>
+          <p class="life-wheel-focus" hidden></p>
+        </div>
+      </div>
+      <label class="life-wheel-choice" hidden>
+        <span th:text="${ru ? 'Выбери одну из сфер с минимальной оценкой' : 'Choose one of the lowest-scoring areas'}">
+          Choose one of the lowest-scoring areas
+        </span>
+        <select th:data-placeholder="${ru ? 'Выбери сферу' : 'Choose an area'}"></select>
+      </label>
+      <div class="life-wheel-advice" aria-live="polite">
+        <p hidden></p>
+      </div>
+    </figure>
+  </div>
+  <template data-assessment="low">
+    <h3 th:text="${ru ? 'Начни с одного маленького шага' : 'Start with one small step'}"></h3>
+    <p th:text="${ru ? 'Сразу несколько сфер получили низкие оценки. Выбери один посильный шаг на ближайшие сутки и освободи для него 10 минут. Через неделю оцени, стало ли легче.'
+                     : 'Several areas scored low. Choose one manageable step for the next 24 hours and make ten minutes for it. In a week, check whether things feel any easier.'}"></p>
+  </template>
+  <template data-assessment="middle">
+    <h3 th:text="${ru ? 'Выбери одну сферу на неделю' : 'Focus on one area this week'}"></h3>
+    <p th:text="${ru ? 'Выбери действие, которое могло бы поднять оценку на один балл. Найди для него время на этой неделе и проверь, что изменилось.'
+                     : 'Choose one action that could raise a score by one point. Make time for it this week, then see what changed.'}"></p>
+  </template>
+  <template data-assessment="targeted">
+    <h3 th:text="${ru ? 'В целом хорошо, одной сфере нужно внимание' : 'Overall, things look good. Give one area some attention.'}"></h3>
+    <p th:text="${ru ? 'Сохрани привычки, которые уже помогают. Направь свободное время на один конкретный шаг в сфере с самой низкой оценкой.'
+                     : 'Keep the habits that already serve you well. Use some of your spare time for one concrete step in a lowest-scoring area.'}"></p>
+  </template>
+  <template data-assessment="steady">
+    <h3 th:text="${ru ? 'Сохрани то, что работает' : 'Keep what is working'}"></h3>
+    <p th:text="${ru ? 'Оценки высокие и близкие друг к другу. Отметь одну привычку, которая помогает сразу в нескольких сферах, и оставь для неё время на следующей неделе.'
+                     : 'Your scores are high and close together. Identify one habit that helps in several areas and make time to keep it up next week.'}"></p>
+  </template>
+</section>

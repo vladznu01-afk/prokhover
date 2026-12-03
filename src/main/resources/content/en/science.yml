@@ -1,0 +1,1558 @@
+worldwide:
+  content:
+    languages:
+      en:
+        categories:
+          science:
+            name: Science & Technology
+            description: Living systems, space, inventions, and energy.
+            short-name: Science
+            position: 2
+            subcategories:
+              - slug: biology
+                name: Biology
+              - slug: space
+                name: Space
+              - slug: innovation
+                name: Inventions
+              - slug: energy
+                name: Energy & Transport
+            articles:
+              - slug: wind-turbines-energy-created-by-wind
+                subcategory: energy
+                title: 'How Wind Turbines Generate Electricity'
+                excerpt: How wind turns into electricity, what turbines are made of and why they are built on land and at
+                  sea.
+                read-time: 8 min read
+                accent: teal
+                image: wind-turbines-energy-created-by-wind-cover.avif
+                position: 13
+                body: |
+                  Wind seems to be a natural phenomenon, but today its movement can provide electricity to entire cities. For this purpose, wind turbines are used – huge installations that turn the energy of the air flow into electricity.
+
+                  Modern turbines can be seen in fields, coasts, mountains and far out to sea. Some of them reach a height of several hundred meters, and the length of one blade can exceed 100 meters. But the idea of harnessing the power of wind has been around for a long time before modern technology.
+
+                  ## 1. How did the idea of using wind power come about?
+
+                  Humans learned to use wind thousands of years ago. One of the first devices were sails that allowed ships to move without oars. Later, windmills appeared, which were used for grinding grain, raising water and working various mechanisms.
+
+                  The first known windmills appeared in Persia around the VII-IX centuries AD. Their design was very different from modern turbines: the blades rotated around a vertical axis and were closed with special walls.
+
+                  In Europe, windmills became widespread around the XII century. Over time, they became more and more complex. However, the real revolution occurred at the end of the XIX century, when engineers began to use the rotation of blades not only for mechanical work, but also for the production of electricity.
+
+                  One of the first large wind turbines is a plant built in the United States in 1887-1888. It consisted of dozens of small blades and was used to generate electricity. It was with such experiments that the history of modern wind turbines began.
+
+                  ## 2. How a wind turbine is designed and operated
+
+                  ![Wind turbine device](/images/wind-turbines-energy-created-by-wind-how-it-works-side-right.avif)
+
+                  A modern wind turbine consists of several main parts. At the bottom is a foundation that holds the entire structure. It has a high tower, and on its top there is a gondola - a large building, inside which the main equipment is located.
+
+                  A rotor with blades is attached to the front of the gondola. Usually, a modern industrial turbine has three blades. As the wind passes through them, the rotor begins to spin.
+
+                  The rotation is transmitted to the main shaft. Depending on the design, energy can pass through a gearbox that increases the speed of rotation and then flow to the generator. In a generator, mechanical energy is converted into electrical energy.
+
+                  The turbine is also equipped with sensors that measure wind speed and direction. A special mechanism can rotate the gondola after the air flow. The blades are also able to change the angle of inclination so that the installation works more efficiently or, conversely, slow down when the wind is too strong.
+
+                  ## 3. How big are modern turbines?
+
+                  The size of modern wind turbines can be truly impressive. The height of ground installations often exceeds 150-200 meters along with the blade raised up. Marine turbines are even bigger.
+
+                  In the most powerful modern models, the length of one blade exceeds 100 meters. If you imagine such a blade separately, it can be longer than a football field. The rotor diameter of the largest turbines already exceeds 200 meters.
+
+                  The increase in size allows you to capture a large area of air flow. The larger the rotor, the more energy can be obtained under suitable weather conditions. However, the creation of such giants requires complex materials, special ships and huge cranes to transport and install parts.
+
+                  ## 4. How much energy can a turbine produce?
+
+                  Wind energy is one of the fastest growing sources of renewable energy. Installed capacity worldwide has grown from 7.5 GW in 1977 to 574 GW in 2018.
+
+                  Wind power generation doubled between 2009 and 2013, accounting for 16% of all renewable energy in 2016.
+
+                  Modern turbines reach power from 2 MW (on land) to 5-8 MW (at sea).
+
+                  Marine installations are becoming particularly powerful. Modern large offshore turbines can have a capacity of more than 10-15 megawatts each. A single plant can generate enough electricity for thousands of homes in a year, although the exact number depends on wind consumption and strength in a given region.
+
+                  The turbine does not produce the same amount of energy all day long. The wind is constantly changing: sometimes it is too weak, sometimes so strong that the equipment has to be temporarily stopped to protect the structure.
+
+                  ## 5. The most unusual and impressive wind farms in the world
+
+                  ![Wind farm](/images/wind-turbines-energy-created-by-wind-wind-farm.avif)
+
+                  Wind farms have long ceased to be small groups of turbines in the open field. Today, there are huge complexes consisting of hundreds of installations.
+
+                  Some of the largest projects are located in China, the United States and European countries. Offshore wind power is particularly active in the North Sea, where strong and fairly stable winds allow huge turbines to be installed far from shore.
+
+                  There are also unusual projects in extreme conditions. Turbines are built in the cold northern regions, deserts and mountainous areas. For each such place, engineers have to take into account the temperature, icing, wind strength and features of local nature.
+
+                  Some modern projects use floating platforms. Such turbines are not fixed directly to the seabed, but are held by a system of anchors and can operate where the depth of the sea is too great for building a conventional base.
+
+                  ## 6. Why turbines are built not only on land, but also in the sea
+
+                  On land, building and maintaining turbines is usually easier and cheaper. They can be installed on open plains, hills and other areas where the wind is strong enough. Between turbines, the land is sometimes used for agriculture.
+
+                  However, the wind over the sea is often more stable and strong. In addition, it is easier to place particularly large structures in the sea, since there are no residential areas nearby and restrictions associated with dense urban development.
+
+                  These benefits come at a high cost of construction and maintenance. The offshore turbine must withstand salt water, strong waves, storms and difficult weather conditions. Special vessels and equipment are needed for its installation and repair.
+
+                  Therefore, the place for construction is chosen very carefully. Sometimes it is more profitable to install a few powerful turbines far out at sea, and sometimes it is better to build a large land fleet closer to the existing power grid.
+
+                  ## 7. Problems and disadvantages of wind energy
+
+                  Despite the advantages, wind turbines are not an ideal source of energy. The main problem is depending on the wind. If it is too weak, electricity production decreases.
+
+                  Turbine construction can also affect the environment. Rotating blades pose a danger to some birds and bats, especially if the power plant is located in their migration path. Therefore, before the construction of large facilities, studies are carried out on the local ecosystem. But wind power is one of the most promising ways to reduce CO2 emissions.
+
+                  Another disadvantage may be the noise created by equipment, and changing the usual appearance of the landscape. For this reason, turbines are usually placed at a certain distance from residential buildings.
+
+                  ## 8. The Future of Wind Energy
+
+                  Modern wind turbines continue to become taller, more powerful and more technologically advanced. Engineers are building longer blades, improving generators and developing floating platforms for the deep sea.
+
+                  One of the important areas is the creation of energy storage systems. They can store electricity produced during particularly windy periods and use it later when the wind weakens.
+
+                  The history of wind turbines shows how an old idea known to mankind for many centuries, gradually turned into one of the technologies of modern energy.
+              - slug: who-invented-the-washing-machine
+                subcategory: innovation
+                title: 'Who Invented the Washing Machine?'
+                excerpt: 'From washing by hand and the first patents to the electric and automatic machines we use today.'
+                read-time: 7 min read
+                accent: blue
+                image: who-invented-the-washing-machine-cover.avif
+                position: 17
+                body: |
+                  Today, the washing machine seems so commonplace that it is difficult to imagine life without it.
+
+                  People washed clothes in rivers, rubbed cloth against stones, used wooden boards, brushes and various devices for pressing. So the idea of making a device that could make this work easier was long before electricity came along.
+
+                  But who actually invented the washing machine? This question does not have one simple answer. The modern washing machine is the result of several generations of inventors.
+
+                  ## 1. First attempts to ease laundry
+
+                  The history of mechanical washing began long before the appearance of familiar machines. One of the earliest known patents related to washing devices was registered in England in 1691.
+
+                  Very little is known about what this mechanism looked like today. However, the very fact that such a patent appeared shows that people were already trying to come up with a way to replace heavy manual labor with machinery.
+
+                  Later, in 1752, the British magazine The Gentleman's Magazine appeared drawing of one of the earliest devices for washing. It was still a very simple design, but it had already used mechanical motion to facilitate the work of laundresses.
+
+                  ## 2. Jacob Christian Schaeffer and one of the first washing machines
+
+                  ![Schaeffer's washing machine](/images/who-invented-the-washing-machine-schaeffer.avif)
+
+                  One of the first known creators of a mechanical washing device is considered to be a German scientist and inventor Jacob Christian Schaeffer.
+
+                  In 1767 he published a description and drawings of his washing machine. The device was wooden and worked using a manual mechanism. It didn’t look like a modern washing machine, but it did mechanize some of the hard work.
+
+                  Schaeffer was not only known as an inventor. He was engaged in botany, natural sciences and the study of nature. But it was his design in 1767 that became one of the most important milestones in the history of washing devices.
+
+                  Interestingly, Schaeffer's car has not become a common household appliance. In the eighteenth century, such mechanisms remained rare, and most people were still washed by hand.
+
+                  ## 3. James King and the appearance of the drum
+
+                  ![The appearance of the washing machine drum](/images/who-invented-the-washing-machine-drum.avif)
+
+                  The next important step took place almost a century later.
+
+                  In 1851, American inventor James King created and patented a washing machine with a rotating drum. This idea is especially important because the drum has become one of the main parts of modern washing machines.
+
+                  Of course, King's car wasn't powered by electricity yet. The drum had to be rotated manually. Nevertheless, the design itself was already significantly different from simple containers and wooden devices of the past.
+
+                  In many ways, it was James King’s machine that became a kind of “great grandmother” of the modern washing machine. It is already possible to see a principle that decades later will be used in household appliances around the world.
+
+                  ## 4. Hamilton Smith and the spinning washing machine
+
+                  In 1858, American Hamilton Smith received a patent for another design - the so-called rotational washing machine.
+
+                  Its principle was based on the rotation of the mechanism inside the device. This movement helped to mix the laundry in the water and facilitated the process of cleaning the fabric.
+
+                  In the second half of the XIX century, such inventions became more and more. Each new machine tried to solve the same problem: how to make washing faster and save a person from having to rub and rinse clothes by hand for hours.
+
+                  ## 5. William Blackstone and a car made for the home
+
+                  In 1874, American entrepreneur William Blackstone created another famous washing machine.
+
+                  There is a story that Blackstone made the device as a gift to his wife. He later began to manufacture these machines and sell them to other people.
+
+                  The design was quite simple: the linen was placed inside, and the mechanism was driven manually. But the main thing was that the washing machine gradually ceased to be a rare experimental device and began to turn into an object for an ordinary home.
+
+                  By the end of the XIX century, various mechanical washing machines could already be found on sale. They differed in size, shape and working principle, but almost all had one goal - to reduce the time and effort required for washing.
+
+                  ## 6. The first washing and pressing machines
+
+                  One of the hardest parts of washing has always been squeezing.
+
+                  After the clothes were washed and rinsed, the wet fabric had to be twisted by hand. This required a lot of strength, especially when it came to bed linen or heavy clothing.
+
+                  In the second half of the XIX century in the designs of washing machines began to appear special rollers and rollers for pressing. The linen was passed between two rotating cylinders, which squeezed out excess water from the fabric.
+
+                  ## 7. The emergence of an electric washing machine
+
+                  ![Electric washing machine](/images/who-invented-the-washing-machine-electric.avif)
+
+                  The real revolution began in the early XX century, when electricity came to household appliances.
+
+                  One of the most famous early electric washing machines was the Thor model, which appeared in 1908. It was produced by the Chicago-based Hurley Machine Company.
+
+                  With the creation of this machine is often associated with the name of American engineer Alva John Fisher. His name has long been called the main answer to the question of who invented the electric washing machine.
+
+                  But the story here is a little more complicated. Various inventors and companies have been working simultaneously on the use of electric motors in washing devices. Therefore, to call one person the sole creator of an electric washing machine is not quite accurate.
+
+                  However, it was the Thor that became one of the first known models to show what the future of home appliances could be.
+
+                  ## 8. Why the first electric car wasn’t completely safe
+
+                  Early electric washing machines were very different from modern ones.
+
+                  Many mechanisms were outside and were not protected by the usual housing. Belts, gears and moving parts could pose a danger to humans. In addition, the combination of water and electricity in itself required special care.
+
+                  The first models were also quite loud and difficult to use. But despite the flaws, the electric motor changed everything.
+
+                  Now the person no longer had to constantly rotate the handle or move a heavy drum. The machine could do the job on its own.
+
+                  ## 9. The first automatic washing machines
+
+                  ![Automatic washing machine](/images/who-invented-the-washing-machine-automatic.avif)
+
+                  The next big step was the creation of automatic models.
+
+                  Bendix Home Appliances released the first fully automatic washing machine in 1937. This front-facing machine could independently perform a cycle of washing, rinsing and spinning without requiring human intervention.
+
+                  Of course, the first machines were expensive and had not yet become available to all families. But it was during this period that the familiar idea began to form: a washing machine should independently wash, rinse and squeeze out laundry.
+
+                  ## 10. How washing machines changed people’s lives
+
+                  The washing machine didn’t just make washing easier – it changed lifestyles, especially for women who traditionally did the job.
+
+                  * Time savings: Automatic machines have reduced washing time from a whole day to several hours, freeing up time for work, education or relaxation.
+                  * Hygiene: Regular washing has become more affordable, improving health and sanitation in homes.
+                  * Emancipation: The washing machine has become a symbol of women's freedom, reducing the burden of living by allowing women to participate actively in public life.
+                  * Economic impact: The emergence of washing machines has spurred the development of the appliances industry and the growth of companies like Maytag, Whirlpool and Electrolux.
+
+                  ## 11. Summing up.
+
+                  The washing machine didn’t come from a single accidental invention. It was created gradually – from simple wooden mechanisms of the XVIII century to electric and automatic devices of the XX century.
+
+                  If you’re interested in the history of home appliances, visit a museum of science or technology – there are often early models of washing machines such as Thor.
+
+                  More detailed information can be found on the website https://vkurse.ua/ru/hto-vynajshov-pralnu-mashynu/
+              - slug: how-the-brain-tricks-vision
+                subcategory: biology
+                title: 'How the Brain Tricks Our Eyes'
+                excerpt: 'How the brain’s interpretation of size, colour, motion and perspective creates optical illusions.'
+                read-time: 7 min read
+                accent: violet
+                image: how-the-brain-tricks-vision-cover.avif
+                position: 28
+                body: |
+                  Sometimes it is enough to look at a normal picture to see movement in it, feel the distortion of form or find an object that is not really there. These images are called optical illusions.
+
+                  But the eyes don’t necessarily “deceive” us. What's actually more interesting is that the brain works to create this illusion by trying to quickly explain information it receives from its eyes.
+
+                  ## 1. How an optical illusion arises
+
+                  Vision begins when light hits the retina of the eye. It contains light-sensitive cells - photoreceptors. They convert light into nerve signals that are then transmitted to the brain.
+
+                  However, the brain does not receive a ready-made picture of the world around it. He has to independently collect it, analyzing the brightness, color, contours, movement and position of objects.
+
+                  In this case, the brain constantly uses previous experience and assumes what is in front of the eyes. In most cases, it helps you quickly navigate the world around you.
+
+                  But sometimes this assumption is wrong - and there is an illusion.
+
+                  ## 2. Why the Same Things May Look Different
+
+                  ![Why the Same Things May Look Different](/images/how-the-brain-tricks-vision-point-2-side-right.avif)
+
+                  One of the most famous illusions is related to size perception. Two identical circles may appear different if one is surrounded by large circles and the other by small circles.
+
+                  Although the physical size of central objects is the same, the brain compares them to surrounding objects.
+
+                  This principle is also found in real life. An object may look larger or smaller depending on what is next to it.
+
+                  Therefore, our perception of size depends not only on the object itself but also on the context.
+
+                  ## 3. Illusions of perspective
+
+                  The brain is accustomed to perceive the world as a three-dimensional space. Therefore, it uses perspective to determine the distance of objects.
+
+                  In the figure, two identical lines may appear to be of different lengths if converging lines are located nearby, resembling the perspective of a road or corridor.
+
+                  The brain interprets such a picture as an image of space extending into the distance, and automatically adjusts the estimated size of objects.
+
+                  This is why some geometric illusions are so convincing.
+
+                  ## 4. Why a still picture can move
+
+                  ![Why a still picture can move](/images/how-the-brain-tricks-vision-point-4-side-left.avif)
+
+                  The illusions of movement seem particularly impressive. In a still image, rotating circles, waves or slowly moving patterns may appear.
+
+                  In fact, the picture remains completely motionless.
+
+                  One of the reasons for this effect is the peculiarities of processing contrasts, boundaries and changes in brightness. The brain analyzes small differences between neighboring areas of the image and can interpret them as movement.
+
+                  The perception of such illusions is also influenced by eye movements. We constantly make very rapid involuntary eye movements, even when we try to look at a fixed point.
+
+                  As a result, a still drawing can create a sense of movement.
+
+                  ## 5. Illusions of color
+
+                  ![Illusions of color](/images/how-the-brain-tricks-vision-point-5.avif)
+
+                  Color is also not an absolutely unchanging characteristic of the subject.
+
+                  How we perceive it depends on the lighting and surrounding shades. The same gray color may look lighter on a dark background and darker next to light.
+
+                  A good example is images in which the same shade is placed under different conditions. Sometimes it seems to him that in front of him two completely different colors.
+
+                  The brain tries to determine not only the amount of light entering the eyes, but also the conditions of lighting. Thanks to this, we can perceive the color of objects in the morning, afternoon and evening relatively stable.
+
+                  However, this ability sometimes causes illusions.
+
+                  ## 6. When Two Images Are Hidden in One Picture
+
+                  There are also so-called ambiguous images. In them, the same group of lines can be interpreted in several ways.
+
+                  The most famous example is a drawing that can be perceived as a vase or two human profiles.
+
+                  It is interesting that a person does not usually see both options at the same time. The brain switches between different interpretations of the image.
+
+                  This shows an important feature of vision: we don’t just look at the image, we interpret it all the time.
+
+                  ## 7. Why the brain makes mistakes
+
+                  At first glance, it may seem strange that a complex system of vision can be wrong.
+
+                  But most visual mechanisms did not evolve to allow a person to perfectly analyze geometric patterns. Their task is to quickly help navigate the real world.
+
+                  Imagine a person walking through the forest and noticing a dark movement among the branches. Quickly guessing that it might be an animal is much more useful than a few seconds to analyze each pixel in detail.
+
+                  Therefore, the brain uses a kind of “rules of rapid analysis”. In unusual circumstances, these rules can lead to errors.
+
+                  ## 8. Illusion and reality
+
+                  An optical illusion does not mean that a person sees something completely made up.
+
+                  More often than not, the brain receives real visual information but interprets it in an unusual way.
+
+                  This is why optical illusions are so interesting to scientists. They allow us to study what stages of information processing occur between the light hitting the retina and our conscious perception.
+
+                  Researchers use a variety of illusions to better understand how the visual system works, attention, perception of space, color and movement.
+
+                  ## 9. Illusions are not only found in pictures.
+
+                  ![Illusions are not only found in pictures.](/images/how-the-brain-tricks-vision-point-9.avif)
+
+                  Similar effects can be seen in everyday life.
+
+                  For example, the moon near the horizon sometimes appears much larger than high in the sky. At the same time, its apparent angular size practically does not change.
+
+                  The brain perceives the moon against the background of trees, houses and the horizon and compares it with surrounding objects. This is the reason for the famous lunar illusion.
+
+                  Another example is the ordinary road. Parallel edges of the road visually converge in the distance, although in reality they remain parallel.
+
+                  Our brains know the characteristics of perspective and use them to estimate distance.
+
+                  ## 10. Can we stop seeing the illusion?
+
+                  Interestingly, knowing that there is an illusion does not always help to eliminate it.
+
+                  You can know for sure that two lines are of the same length, measure them with a ruler and make sure that. But visually, one of them may still seem longer.
+
+                  This is because conscious knowledge and automatic processing of visual information are not the same thing.
+
+                  The brain continues to perform routine calculations even when we already know the correct answer.
+
+                  ## 11. Why study optical illusions?
+
+                  Optical illusions are not just a way to surprise a person with an unusual picture.
+
+                  They help to explore one of the most complex processes of the human body – perception of the world around us.
+
+                  Thanks to such experiments, scientists study the work of the visual cortex of the brain, attention, object recognition, perception of movement and depth.
+
+                  And perhaps the main conclusion is that a person does not see the world directly, but its interpretation created by the brain on the basis of incoming information.
+
+                  That’s why sometimes a few lines, spots or shades are enough for the brain to create movement where there is none, change the size of an object or offer several options for what is in front of the eyes.
+
+                  Optical illusion in this sense is not merely a mistake of vision. It's a little demonstration of how complex our perception of reality is.
+              - slug: from-electric-carriages-to-modern-electric-cars
+                subcategory: energy
+                title: 'From Electric Carriages to Modern Electric Cars'
+                excerpt: 'How early electric cars lost out to petrol cars, and how better batteries helped bring them back.'
+                read-time: 9 min read
+                accent: teal
+                image: from-electric-carriages-to-modern-electric-cars-point-1.avif
+                position: 32
+                body: |
+                  Today, the electric car is associated with high technology, fast charging stations and silent movement. It seems that such cars have appeared recently. However, the history of electric transport began in the XIX century - long before the advent of modern batteries and electronic control systems.
+
+                  ## 1. The first electric cars
+
+                  ![The first electric cars](/images/from-electric-carriages-to-modern-electric-cars-point-1.avif)
+
+                  The first experiments with electric transport began in the first half of the XIX century. In different countries, engineers tried to get small crews to move using electricity.
+
+                  One of the first known developers was the Hungarian engineer Agnos István Jedlik. In 1828, he created a small model vehicle with an electric motor. It was more of an experimental vehicle than a full-fledged car, but the principle had already been laid.
+
+                  In the 1830s, other prototypes appeared. In Scotland, Robert Anderson created an electric crew, and American inventor Thomas Davenport developed his own electric motor and used it to propel a small model.
+
+                  The main problem was the batteries. Early batteries were heavy, expensive and often prevented them from being recharged. The first electric machines were experiments.
+
+                  ## 2. When the real electric car came along
+
+                  The situation changed in the second half of the XIX century. After the appearance of more advanced batteries, engineers were able to create not just models, but vehicles suitable for movement.
+
+                  In the 1880s, French inventor Gustave Truvais demonstrated an electric three-wheeled machine in Paris. In 1888, German engineer Andreas Flocken created the four-wheeled electric car, often referred to as one of the first true electric cars.
+
+                  Gradually, electric transport began to develop in several countries at once. Small electric crews, taxis and experimental cars appeared.
+
+                  By the end of the XIX century, the electric car has ceased to be exclusively a laboratory curiosity.
+
+                  ## 3. The Golden Age of Electric Vehicles
+
+                  At the turn of the XIX and XX centuries, electric cars unexpectedly proved to be serious competitors to gasoline cars.
+
+                  In 1900, electric cars made up a significant share of the automotive market in the United States. They had several important advantages.
+
+                  The electric car started almost immediately. The driver did not need to start the engine with a special handle, as happened with early gasoline cars. The electric motor worked much quieter than the internal combustion engine, and during movement did not form exhaust gases.
+
+                  It was especially convenient for traveling around the city.
+
+                  Electric cars also did not require complex gearshifts. Managing them was relatively easy, so they were popular among urban residents.
+
+                  ## 4. Why Gasoline Cars Won the World
+
+                  ![Why Gasoline Cars Won the World](/images/from-electric-carriages-to-modern-electric-cars-point-4.avif)
+
+                  Despite early success, electric cars gradually began to lose out to cars with internal combustion engines.
+
+                  One of the most important developments was the invention of a practical electric starter. In 1912, gasoline-powered cars were given a much more convenient way to start. One of the main drawbacks of a gasoline car disappeared - the need to manually turn a heavy starting handle.
+
+                  Another factor was mass production.
+
+                  Ford Motor Company began to produce cars much cheaper thanks to the conveyor assembly. Gasoline cars have become more affordable for a wide range of buyers.
+
+                  At the same time, a network of roads was developed. People wanted to drive farther and the possibilities of early electric cars remained limited.
+
+                  The main problem was batteries. They were heavy, expensive and provided a small power reserve. It was impossible to charge the car in a few minutes.
+
+                  The petrol car could simply be refueled and the trip continued.
+
+                  By the 1930s, electric cars had virtually disappeared from the mass car market.
+
+                  ## 5. Electric cars are coming back
+
+                  For decades, the electric car was more of a technical experiment than a serious form of transportation.
+
+                  Interest in it began to return in the second half of the XX century.
+
+                  One of the reasons was the environmental problems of large cities. Cars became more and more, and with them increased air pollution.
+
+                  Additional interest arose during the oil crises of the 1970s. It has become clear that the dependence of transport on oil can create serious economic and political problems.
+
+                  However, the technology is still not perfect enough. Electric cars existed, but their range and characteristics were much inferior to gasoline cars.
+
+                  The real change came later, with the development of electronics and batteries.
+
+                  ## 6. Lithium-ion batteries
+
+                  One of the main technologies that have changed the future of electric vehicles is lithium-ion batteries.
+
+                  Their commercial development began in the 1990s. Compared to older types of batteries, they could store more energy at a relatively low mass.
+
+                  That was exactly what electric cars were missing.
+
+                  The more energy it was possible to place in the battery without a sharp increase in its mass, the farther the car could travel on one charge.
+
+                  In parallel, electric motors, power electronics and computer control systems were improved.
+
+                  The electric car gradually ceased to be a slow urban transport with a small reserve of power.
+
+                  ## 7. Modern electric car
+
+                  ![Modern electric car](/images/from-electric-carriages-to-modern-electric-cars-point-7.avif)
+
+                  The modern electric car is designed fundamentally differently than a car with an internal combustion engine.
+
+                  The main source of energy is the battery. It transfers electricity through power electronics to an electric motor.
+
+                  An electric motor converts electrical energy into the rotation of wheels. At the same time, it does not require a complex system of many mechanical parts characteristic of an internal combustion engine.
+
+                  One of the most interesting technologies is energy recovery.
+
+                  When the driver releases the accelerator pedal or presses the brake, the electric motor can operate in reverse mode - like a generator. Part of the energy in motion is converted back into electrical energy and returned to the battery.
+
+                  Thus, the car can use some of the energy that would be converted into heat in a conventional braking system.
+
+                  ## 8. What's happening with batteries?
+
+                  When electric vehicle batteries “fail” (i.e., stop holding enough charge for efficient use in the vehicle), they tend to go one of several ways rather than just being thrown away. 
+
+                  Even when the battery is no longer usable in an electric vehicle, it often retains 60-80% of its original capacity. These batteries can be reused to:
+
+                  * • Energy storage systems* (e.g. solar or wind power) 
+
+                  - Backup food (for residential homes, businesses or telecommunications infrastructure) 
+
+                  * Network Stabilization (Services for Energy Companies) 
+
+                   Eventually, when batteries can no longer be reused, they are recycled. The recycling process usually includes:
+
+                  * Battery's disassembled. 
+
+                  - Recovery of materials (high-value materials such as lithium, cobalt, nickel and copper are mined)
+
+                  * Recycling (these materials can be reused in new batteries)
+
+                  **Processing methods include:** 
+
+                  * Hydrometallurgical processing (use of liquids to dissolve substances) 
+
+                  - Pyrometallurgical processing (high-temperature melting) 
+
+                  * Direct recycling (attempting to preserve the chemical structure of a battery for reuse).
+
+                  ## 9. The first cars in Europe, Russia and Ukraine
+
+                  The car quickly spread across Europe. Germany was the birthplace of the first practical car: in 1885-1886, Karl Benz created the Benz Patent-Motorwagen.
+
+                  In France, the automotive industry began to develop actively in the 1890s, in particular thanks to René Panard and Émile Levassor.
+
+                  In the Czech Republic (then Austria-Hungary) in 1897, Nesselsdorfer Wagenbau built a Präsident car; its design was led by Leopold Svitak, and young Hans Ledvinka participated in the work.
+
+                  In Russia, the first domestic car was created in 1896 by Yevgeny Yakovlev and Peter Frese. The car was presented at the exhibition in Nizhny Novgorod.
+
+                  On the territory of modern Ukraine, one of the first cars appeared in Odessa in 1891 - it was brought by the publisher Vasily Navrotsky. In Lviv, the first car appeared in 1897 - it was Benz Victoria, owned by entrepreneur Kazimierz Ojivolsky.
+
+                  So in just a few years, the car has evolved from a rare technical experiment into a new phenomenon that has begun to reshape European cities.
+              - slug: chemistry-of-leaves-fall-colors
+                subcategory: biology
+                title: 'The Chemistry Behind Autumn Leaf Colours'
+                excerpt: 'How chlorophyll, carotenoids, anthocyanins and the weather influence autumn leaf colours.'
+                read-time: 5 min read
+                accent: amber
+                image: chemistry-of-leaves-fall-colors-cover.avif
+                position: 35
+                body: |
+                  Every autumn, the green crowns of trees gradually turn into yellow, orange and red. It seems as if nature specially paints the forests before winter. But behind this beautiful phenomenon there is a quite understandable process associated with light, temperature and substances that are inside the leaves.
+
+                  ## 1. Why the leaves are green in summer
+
+                  ![Why the leaves are green in summer](/images/chemistry-of-leaves-fall-colors-point-1.avif)
+
+                  The main color of the leaves gives chlorophyll - a green pigment necessary for plants for photosynthesis. With its help, the leaves use the energy of sunlight to create substances necessary for the plant.
+
+                  In spring and summer, there is plenty of light, so the plant constantly produces chlorophyll. Its amount is so large that other pigments present in the leaves remain almost invisible. This is why most trees look green in the summer.
+
+                  ## 2. What Happens When Autumn Comes
+
+                  In autumn, the days become shorter and the sunlight becomes less. Temperatures are gradually decreasing. For the tree, this is a signal of the approach of winter.
+
+                  The plant begins to prepare for the cold period. Chlorophyll production slows down and then virtually stops. The old chlorophyll gradually breaks down, and the green color begins to fade.
+
+                  It is at this point that other pigments become noticeable, which were inside the leaf all this time.
+
+                  ## 3. Where do yellow and orange leaves come from?
+
+                  ![Where do yellow and orange leaves come from?](/images/chemistry-of-leaves-fall-colors-point-3.avif)
+
+                  According to Christina Besanson of the University of Massachusetts at Amherst, the leaves turn red due to pigments such as anthocyanins and orange and yellow due to pigments called carotenoids and xanthophylls. But different trees have their own set of secondary pigments, which determines the color of their autumn leaves.
+
+                  When the chlorophyll is destroyed, the carotenoids become prominent. Thanks to them, the leaves of birch, maple, aspen and many other trees can acquire bright yellow and golden shades.
+
+                  Carotenoids are not only found in leaves. They also color carrots, pumpkins, corn and many other plants.
+
+                  ## 4. Why some leaves turn red
+
+                  Red, purple and sometimes violet color is associated with another group of substances - anthocyanins. Unlike carotenoids, these pigments in some plants are actively formed in the fall.
+
+                  Especially bright red leaves can be seen in some species of maple, ash, oak and other trees. The intensity of coloring is influenced by the weather, the amount of sunlight, temperature and features of the plant itself.
+
+                  Interestingly, the same type of tree can look completely different in different years. In one autumn, its leaves will be almost yellow, and in the other - bright orange or red.
+
+                  ## 5. Why autumn weather affects the color of the forest
+
+                  ![Why autumn weather affects the color of the forest](/images/chemistry-of-leaves-fall-colors-point-5.avif)
+
+                  For a bright autumn color, weather conditions are important. Sunny days and cool nights can contribute to the appearance of saturated red shades. However, too strong frosts can damage the leaves before they have time to acquire a particularly bright color.
+
+                  The amount of moisture also affects the color. Therefore, autumn in different regions and even in different years can look completely different.
+
+                  Sometimes the forest begins to change color gradually: first, individual yellow branches appear, then the crown becomes golden, and after a few days the leaves begin to fall.
+
+                  ## 6. Why should a tree shed its leaves?
+
+                  Leaves are very important in summer, but they can be a problem for the tree in winter. Water is constantly evaporated through their surface. When the soil freezes, getting moisture becomes much more difficult.
+
+                  In addition, the broad foliage collects snow and increases the load on the branches. Therefore, many deciduous trees gradually get rid of the leaves before winter.
+
+                  Before that, the plant tries to return some of the nutrients from the leaf and transfer them to branches, trunk and roots. Then a special separation layer is formed at the base of the stem, and the sheet gradually disappears.
+
+                  ## 7. Why Not All Trees Turn Bright
+
+                  Not every tree turns into a colorful cloud in autumn. Different species of plants have different pigments, and hence the color of the leaves.
+
+                  For example, the leaves of some trees turn bright yellow, others orange or red, and some quickly darken and turn brown.
+
+                  Evergreen trees, such as spruce and pine trees, behave differently. Their needles persist for several years, and their surface is covered with a protective layer that helps reduce water loss. Therefore, such trees do not shed all the needles at the same time as the onset of autumn.
+
+                  ## 8. Fallen leaves as an organic fertilizer
+
+                  And also fallen colored leaves (healthy!) - a beautiful organic fertilizer, which, disintegrating, "returns" to the soil many nutrients accumulated during the "life" of the leaves on the tree. And this is vegetable protein, magnesium, potassium, iron, calcium, nitrogen, phosphorus, sulfur ... You will be surprised, but even vitamins in the reddened leaves of fruit and berry crops are often more than in the same berries and fruits! And the slowly decaying dense parts of the leaf plate (rockets and veins) in the process will also further structure the soil, improving its quality.
+
+                  So when the golden autumn is still in full swing, it's time to go out with friends on nature, admire the colorful colors on trees and shrubs, arrange [fall-off](https://www.ogorod.ru/ru/main/inspiration/11019/8-idej-osennej-fotosessii.htm)Or, to pick up the fallen bright leaves for the benefit of the garden and garden!
+              - slug: space-debris-scientists-warn
+                subcategory: space
+                title: 'Space Debris: Why Scientists Want Us to Learn from Past Mistakes'
+                excerpt: 'Why debris is building up in Earth’s orbit and what rules might help keep the problem under control.'
+                read-time: 4 min read
+                accent: blue
+                image: space-debris-scientists-warn-cover.avif
+                position: 40
+                body: |
+                  We used to think of space as an infinite and pure space. But around the Earth already accumulated a huge amount of man-made debris: broken satellites, parts of rockets, fragments of spacecraft and even tiny pieces of materials left after collisions and destruction.
+
+                  NASA calls low Earth orbit a kind of “dump”. The problem is that these debris don't just stay motionless in space. They move at tremendous speeds and can collide with working satellites or other spacecraft.
+
+                  ## 1. Garbage gets bigger and bigger.
+
+                  It is estimated that the number of satellites around the Earth could increase dramatically in the coming years, from about 9,000 to more than 60,000 by 2030. At the same time, more than 100 trillion small and untraceable fragments of old satellites and other objects are already around the planet.
+
+                  Satellites are really necessary in the modern world. They help with navigation, communication, Earth observation, climate study and provide a variety of familiar technologies. So it's not about stopping using space.
+
+                  The problem is that the space industry is growing faster than the international rules that should govern it.
+
+                  ## 2. Don't repeat the fate of the oceans
+
+                  ![Don't repeat the fate of the oceans](/images/space-debris-scientists-warn-point-2.avif)
+
+                  An international team of scientists believes that the situation resembles the history of ocean pollution. Humanity has long used the seas as an almost endless resource, and the consequences – plastic pollution, ecosystem destruction and overfishing – have become noticeable even when the problem has proved difficult to fix.
+
+                  Scientists warn that the same scenario cannot be allowed with space. If general rules are not established now, some orbital regions may become too dangerous or even unusable in the future.
+
+                  ## Who should be responsible for space debris?
+
+                  The researchers propose creating a legally binding international agreement that would define the responsibility of states and companies for satellites from their launch.
+
+                  That is, the manufacturer and operator must think not only about how to send the device into orbit, but also about what will happen to it after its completion.
+
+                  The authors of the study believe that humanity still has the opportunity to avoid a serious crisis. To do this, you need to act in advance, rather than waiting for the orbit around the Earth to turn into another huge landfill.
+
+                  The study, “Protect Earth’s orbit: Avoid high seas mistakes,” was published in the journal Science.
+              - slug: sun-now-what-happens-to-our-star
+                subcategory: space
+                title: 'What Is Happening on the Sun Right Now?'
+                excerpt: The solar cycle, flares, plasma ejections, auroras and how scientists track the activity of our star.
+                read-time: 10 min read
+                accent: amber
+                image: sun-now-what-happens-to-our-star-cover.avif
+                position: 44
+                body: |
+                  Every day we see the Sun, but in reality it is far from a calm and stationary ball of light. On its surface, hot plasma constantly moves, magnetic fields change, giant spots appear and explosions occur that can throw a huge amount of energy into space.
+
+                  The current period is particularly interesting. In 2026, the sun is still in the active phase of solar cycle 25. The peak of activity occurred around 2024, but even after the maximum, our star continues to regularly produce powerful flares and plasma ejections. NASA notes that the active phase is still ongoing, and strong solar events are possible at the stage of gradual decrease in activity.
+
+                  ## 1. The sun is a giant thermonuclear reactor.
+
+                  The Sun formed about 4.6 billion years ago from a huge cloud of gas and dust. Today, it contains about 99.8% of the total mass of the solar system.
+
+                  In its center, the temperature reaches about 15 million degrees Celsius. Here, under enormous pressure, thermonuclear fusion occurs: hydrogen nuclei combine and gradually turn into helium.
+
+                  A small portion of the mass is converted into energy. It is this energy that eventually reaches the surface of the Sun and is emitted into space in the form of light and other types of electromagnetic radiation.
+
+                  Every second, hundreds of millions of tons of hydrogen are converted into helium in the Sun’s core. Through this process, the star has been emitting huge amounts of energy for billions of years.
+
+                  ## 2. Why the sun doesn’t shine the same every day
+
+                  At first glance, it may seem that the sun is always the same. However, its surface is constantly changing.
+
+                  One of the main signs of activity are sunspots. These are relatively colder areas of the photosphere, occurring where a particularly strong magnetic field disrupts the movement of hot plasma.
+
+                  The spots only look dark compared to the surrounding surface. Their temperature can be several thousand degrees, while the temperature of the photosphere of the Sun is about 5500 ° C.
+
+                  The size of individual sunspots can be huge. Some of them are much larger than the Earth in diameter.
+
+                  But more important than the spots themselves is what happens around them. Complex magnetic fields can store energy, which is then suddenly released.
+
+                  That's how solar flares come about.
+
+                  ## 3. The Sun has a cycle lasting about 11 years.
+
+                  ![The Sun has a cycle lasting about 11 years.](/images/sun-now-what-happens-to-our-star-point-3.avif)
+
+                  Solar activity is not constant. About every 11 years, the number of spots, flares and other manifestations of activity varies from minimum to maximum, and then decreases again.
+
+                  This process is called the solar cycle.
+
+                  At the beginning of the cycle, the sun is relatively calm. There are few spots on its surface, and powerful flashes occur less often.
+
+                  Then the activity gradually increases. There are more sunspots, the number of flares and plasma emissions is increasing.
+
+                  The period of greatest activity is called the solar maximum.
+
+                  At this point, the Sun’s magnetic field is also undergoing major changes: the star’s magnetic poles swap places. Then the activity gradually decreases, and the cycle is minimized.
+
+                  ## 4. What's happening to the sun now?
+
+                  The present period refers to the 25th solar cycle. It started in December 2019.
+
+                  NASA and NOAA announced in October 2024 that the Sun had entered a period of solar maximum. The scientists emphasized an important feature: the maximum is not one particular day. Activity can remain high for several years, and the exact maximum date can be determined only after some time, when it becomes clear that activity has indeed steadily declined.
+
+                  In 2026, the sun is not completely calm. It's in the post-max phase, but it's still capable of producing very powerful flares.
+
+                  This is clearly seen from the observations of recent months. In February 2026, for example, the Sun produced six X-class flares in just the first four days of the month — the most powerful class of solar flares.
+
+                  Strong outbreaks were observed later. NASA has reported powerful events in March, April, June and other months of 2026.
+
+                  That is, now the Sun is not "dying" and there is nothing unusual for a star of this age. It is experiencing a natural period of increased magnetic activity.
+
+                  ## 5. What is a solar flare?
+
+                  ![What is a solar flare?](/images/sun-now-what-happens-to-our-star-point-5-side-right.avif)
+
+                  A solar flare is a sudden and very powerful release of energy in the Sun’s atmosphere.
+
+                  It occurs in areas with complex magnetic fields. When the magnetic structure becomes unstable, stored energy can be released in a very short time.
+
+                  At the same time, a huge amount of electromagnetic radiation is emitted into space.
+
+                  Solar flares are classified by power. Classes A, B, C, M and X are used.
+
+                  The most powerful are Class X flashes.
+
+                  The higher the number after the letter X, the more powerful the event. For example, the X8 flash is much more powerful than the X1 flash.
+
+                  In February 2026, NASA recorded an X8.1 flare along with several other X-class flares.
+
+                  ## 6. But the outbreak isn't everything.
+
+                  A solar flare is basically a powerful burst of radiation. However, the Sun is able to simultaneously or separately eject a huge cloud of plasma into space.
+
+                  This event is called a coronal mass ejection, or CME.
+
+                  It is a giant cloud of charged particles and a magnetic field that moves from the Sun into outer space.
+
+                  If such an ejection is directed towards the Earth, it can reach our planet after a while.
+
+                  It is then that one of the most interesting phenomena of space weather begins - a geomagnetic storm.
+
+                  ## 7. What Happens When Solar Ejection Reaches Earth
+
+                  The Earth is located inside a huge magnetic envelope – the magnetosphere.
+
+                  It is created by the magnetic field of our planet and partially protects the Earth from a stream of charged particles constantly emanating from the Sun.
+
+                  This stream is called the solar wind.
+
+                  When a powerful solar ejection reaches Earth, it interacts with the magnetosphere. The magnetic field of the planet is starting to get very upset.
+
+                  This is how a geomagnetic storm happens.
+
+                  It can last from a few hours to several days depending on the nature of the solar event.
+
+                  ## 8. The most beautiful consequence is the aurora.
+
+                  ![The most beautiful consequence is the aurora.](/images/sun-now-what-happens-to-our-star-point-8.avif)
+
+                  During strong magnetic storms, charged particles are directed along the lines of Earth’s magnetic field to the upper atmosphere.
+
+                  There they collide with atoms and molecules of atmospheric gases.
+
+                  As a result, there is a glow - the aurora.
+
+                  It can usually be seen near the polar regions. But during particularly strong geomagnetic storms, the aurora zone expands.
+
+                  Therefore, with powerful solar activity, the Northern Lights sometimes become visible much south of normal.
+
+                  Strong solar storms make it possible to observe the aurora in regions where it is extremely rare.
+
+                  ## 9. Can the Sun Shut Down the Internet?
+
+                  The phrase “a solar storm will shut down the internet” sounds frightening, but the real situation is much more complicated.
+
+                  Solar activity can actually disrupt some technologies.
+
+                  Severe geomagnetic storms can pose problems for power grids, satellites, radio communications and navigation systems.
+
+                  NASA explicitly states that solar flares and other solar eruptions can affect radio communications, GPS, satellites and power systems.
+
+                  However, this does not mean that a solar flare will suddenly destroy the entire Internet.
+
+                  Modern infrastructure consists of many independent elements, and experts constantly monitor solar activity and warn about potentially dangerous events.
+
+                  ## 10. Satellites are also vulnerable.
+
+                  ![Satellites are also vulnerable.](/images/sun-now-what-happens-to-our-star-point-10-side-right.avif)
+
+                  Solar activity is especially important for space technology.
+
+                  Powerful particle streams can damage electronic components of satellites, disrupt their operation and create problems for communication systems.
+
+                  There is another less obvious effect.
+
+                  During intense solar activity, Earth's upper atmosphere warms and expands. As a result, the resistance of the thin atmosphere increases in low orbits.
+
+                  The satellite is losing altitude faster than usual.
+
+                  Therefore, the solar cycle is of practical importance for calculating the service life of spacecraft. NOAA notes that higher solar activity could shorten the lifespan of satellites in low Earth orbits.
+
+                  ## 11. Is the Sun Dangerous to Man on Earth?
+
+                  For most people on the surface of the Earth, solar storms do not pose an immediate serious danger.
+
+                  We are protected by the planet’s atmosphere and magnetic field.
+
+                  Even during a severe geomagnetic storm, people on the Earth’s surface are not exposed to dangerous amounts of radiation.
+
+                  The situation is very different in space.
+
+                  Astronauts are much more exposed to cosmic radiation, and powerful solar particles can pose a real threat to them.
+
+                  There is an additional risk for aircraft crews, especially during flights at high altitude and high latitudes where exposure to cosmic radiation is slightly higher.
+
+                  ## 12. Is it true that magnetic storms are dangerous to health?
+
+                  This topic often becomes a source of sensational reports.
+
+                  On the Internet, you can find claims that during magnetic storms, all people necessarily increase blood pressure, headaches appear or feel worse.
+
+                  However, scientifically proving such a direct connection is much more difficult.
+
+                  Geomagnetic storms are indeed a real physical phenomenon, but the claim that an ordinary magnetic storm directly causes a wide range of symptoms in healthy people does not have as reliable scientific evidence as its effects on satellites, radio communications and power grids.
+
+                  Therefore, a magnetic storm should not be taken as a medical explanation for any ill health.
+
+                  ## 13. The most powerful solar event in modern history
+
+                  One of the most famous examples of extreme solar activity is the Carrington event of 1859.
+
+                  Then there was an exceptionally strong geomagnetic storm.
+
+                  Auroras were observed at unusually low latitudes, and telegraph systems around the world experienced severe disruption. In some places, the equipment was bent and out of order.
+
+                  Today, humanity is much more dependent on electricity, satellite navigation, communications and space technology.
+
+                  Therefore, an event of this magnitude in the modern world could have much more serious economic consequences.
+
+                  But that doesn’t mean a storm like this will happen anytime soon.
+
+                  ## 14. Scientists have learned to notice the danger in advance
+
+                  ![Scientists have learned to notice the danger in advance](/images/sun-now-what-happens-to-our-star-point-14.avif)
+
+                  One of the main tasks of modern heliophysics is space weather forecasting.
+
+                  Scientists are constantly observing the Sun with ground-based telescopes and spacecraft.
+
+                  One of NASA’s most important instruments is the Solar Dynamics Observatory. The device almost continuously monitors the Sun and allows you to track flares, sunspots and changes in the atmosphere of the star.
+
+                  The European Solar Orbiter also plays an important role.
+
+                  It studies the Sun from a much smaller distance than Earth and helps researchers understand how solar wind, flares and other manifestations of activity occur.
+
+                  In 2025, the Solar Orbiter obtained the first ever images of the Sun’s polar regions from such an unusual angle. These observations help scientists to better understand the magnetic field of a star and the mechanism of the solar cycle.
+
+                  ## 15. The sun doesn't get any more dangerous forever.
+
+                  Sometimes news of violent flares gives the impression that the sun is gradually warming up and becoming more dangerous.
+
+                  That's not true.
+
+                  Increased activity is a natural part of the solar cycle.
+
+                  Now the Sun is gradually moving from maximum activity to the next minimum. However, the transition takes years, and some powerful outbreaks can occur even after the maximum.
+
+                  So in the near future, strong solar events are still possible.
+
+                  According to NOAA, the next solar cycle is not expected until 2029 and could begin between 2029 and 2032.
+
+                  ## 16. The Sun and the Future of Earth
+
+                  Despite the impressive power of solar flares, modern solar activity poses no threat to Earth’s existence.
+
+                  Our planet is well protected by its atmosphere and magnetic field.
+
+                  The main danger of extreme solar activity lies not in the destruction of life on Earth, but in the possible disruption of man-made technological infrastructure.
+
+                  The more we depend on satellites, GPS, radio communications, power grids and space technology, the more important it becomes to understand the behavior of our star.
+
+                  This is why the sun is not only studied for the sake of basic science. The safety of space missions, satellites and the many technologies we use every day depends on understanding its behavior.
+              - slug: how-mycelium-works
+                subcategory: biology
+                title: 'Mycelium: How a Fungus Grows into a Network'
+                excerpt: 'What mycelium is, how its network grows and why a mushroom is only a small part of a fungus.'
+                read-time: 6 min read
+                accent: teal
+                image: how-mycelium-works-cover.avif
+                position: 49
+                body: |
+                  This is the mycelium, or mycelium, which is an extensive system of microscopic filaments called hyphae. It can occupy a huge area, interact with the roots of trees, receive nutrients from them and at the same time help plants to extract water and mineral elements.
+
+                  ## 1. Mushroom is not roots, but a whole network of microscopic threads.
+
+                  The mushroom consists of many finest hyphs. They grow, branch and gradually form a complex network.
+
+                  If you compare a plant with a tree, then its roots are separate large structures, and the mushroom can rather be represented as a huge number of thin wires that penetrate the soil.
+
+                  This is especially noticeable in mycorrhizal mushrooms. Their hyphae approach the roots of plants and come into close contact with them. In some cases, the mushroom of one organism can connect the roots of several plants.
+
+                  These connections are called mycorrhizal networks.
+
+                  Interestingly, in 2026, researchers again obtained experimental evidence that fungal symbionts can form common networks between plants and participate in the transport of carbon and nitrogen.
+
+                  That is, under the forest litter there can be a complex system that a person practically does not see.
+
+                  ## 2. How the mushroom spreads through the forest
+
+                  ![How the mushroom spreads through the forest](/images/how-mycelium-works-point-2-side-right.avif)
+
+                  The growth of the mushroom occurs primarily due to the lengthening and branching of its hypha.
+
+                  The mushroom does not “crawl” entirely on the ground. First, the microscopic tips of the hyphs grow, then they branch out and form an ever-larger network.
+
+                  Some fungi have special structures - rhizomorphs. These are a kind of dense weights from many hyphae that can spread through soil and wood.
+
+                  Rhisomorphs are multifunctional formations designed to provide:
+
+                  * vegetative spread of the fungus;
+                  * search growth;
+                  * Fixing in favorable habitats;
+                  * movement of nutrients;
+                  * preservation under adverse conditions;
+                  * initiation of carpogenesis (formation) [fruit-bodies](https://www.pesticidy.ru/dictionary/Fruit_body)).
+
+                  In the genus Armillaria, for example, rhisomorphs are able to grow much faster than ordinary individual hyphae. In a laboratory experiment, the growth rate of rhizomorphs reached about 9.8 mm per day, while the usual mycelium of the same fungus grew by about 0.75 mm per day under optimal conditions.
+
+                  But these numbers cannot be carried over to all mushrooms: speed depends on the species, temperature, humidity, availability of food and other conditions.
+
+                  ## 3. Can the mushrooms occupy large areas?
+
+                  The size of the mushroom can be completely unexpected.
+
+                  One of the most famous examples is associated with the fungus Armillaria ostoyae, found in the forests of Oregon, USA.
+
+                  The scientists examined genetically unified areas of this fungus and found an organism with an area of about 965 hectares - that is approximately 9.65 km2.
+
+                  The maximum distance between the detected areas of one genetically identical mushroom was about 3.8 km.
+
+                  According to the researchers, the age of this organism could be about 1900-8650 years.
+
+                  ## 4. What does the mushroom eat?
+
+                  Mushrooms do not have a single way of eating. It all depends on their lifestyle.
+
+                  ### Saprotrophic mushrooms
+
+                  They feed on dead organic material:
+
+                  * fallen leaves;
+                  * dead wood;
+                  * branches;
+                  * plant residues;
+                  * other organic substances.
+
+                  These fungi play a huge role in the decomposition of forest litter and the return of nutrients to the soil.
+
+                  ### Mycorrhizal mushrooms
+
+                  They live in collaboration with plants.
+
+                  The fungus receives carbon from the tree formed during photosynthesis, and in return helps the tree to obtain water and minerals from the soil, including nitrogen and phosphorus.
+
+                  ## 5. Mushroom can be associated with several plants at once
+
+                  ![Mushroom can be associated with several plants at once](/images/how-mycelium-works-point-5-side-left.avif)
+
+                  Mycorrhizal fungus sometimes connects its hyphae with the roots of several plants.
+
+                  Gets the most dense connection between the roots of trees and the hyphus of the mushroom.
+
+                  Various substances can move through such systems. Scientific papers describe the transfer of water, nitrogen, phosphorus and carbon through mycorrhizal networks.
+
+                  However, the popular expression that mushrooms create an “internet of trees” in the forest somewhat simplifies the real picture. Such networks do exist, but their functions are much more complex than a simple tree-to-tree messaging system.
+
+                  ## 6. Why a mushroom can appear after raining almost out of nowhere
+
+                  The mycelium itself does not occur a few hours after rain.
+
+                  It could have been in the soil for a long time.
+
+                  When the temperature, humidity and other conditions become appropriate, the mycelium begins to form fruiting bodies – these are what we call mushrooms.
+
+                  So it seems that after a few rainy days, the mushrooms suddenly "came out of the ground." In fact, there was already a mushroom under the ground, and rain and changing conditions could be one of the signals for the start of fruiting.
+
+                  Water is not the only factor.
+
+                  The appearance of fruit bodies is influenced by:
+
+                  * temperature of the soil and air;
+                  * humidity
+                  * the amount of available nutrients;
+                  * condition of the partner trees;
+                  * season;
+                  * illumination;
+                  * Features of a particular type of mushroom.
+
+                  Studies show that even the amount of nitrogen and phosphorus in soil can affect the fruiting of mycorrhizal fungi.
+
+                  ## 7. A large mushroom does not mean that there will always be a lot of mushrooms.
+
+                  You can find a place where the mushroom has existed for many years, but fruit bodies in a particular season will be few or no.
+
+                  In mycorrhizal fungi, fruiting is closely related to the state of the host tree. For example, if a tree is under severe stress or the intake of photosynthesis products to the roots is disrupted, the formation of fruit bodies of some mycorrhizal fungi is sharply reduced.
+
+                  Therefore, for the existence of a certain mushroom, suitable conditions are necessary for reproduction and communication with the surrounding ecosystem.
+
+                  ## 8. Is it possible to destroy the mushroom if you pick a mushroom?
+
+                  ![Is it possible to destroy the mushroom if you pick a mushroom?](/images/how-mycelium-works-point-8-side-right.avif)
+
+                  The scientists decided to check whether there is a reason for this forest war. And devoted a decade to the issue.
+
+                  In 1975, a research project was launched in Switzerland, covering 29 years of observations. Experts compared areas with different conditions: somewhere the mushrooms were collected whole, somewhere cut, and somewhere left to grow. The work was published in the journal Biological Conservation in 2006.
+
+                  It turned out that regular collection did not reduce the subsequent number of fruiting bodies and the number of fruit-bearing species in the studied areas. Cutting did not show an advantage over collecting the whole. The experiment did not give convincing grounds to declare one of these methods harmful for the future harvest.
+
+                  To understand the result helps the device of the mushroom. The hat with the leg that we send to the basket is a fruit body. It is necessary for the formation and dissemination of disputes. A mushroom is a network of the finest threads in soil, forest litter or wood. When you pick up the thigh, most of that net stays in place.
+
+                  But you still need to be careful. In the same Swiss study, trampling forest litter reduced the number of fruiting bodies that appeared. At the same time, scientists did not find damage to the most underground mushroom for the studied period. Therefore, to say that each step “kills the mushroom” would also be an exaggeration.
+
+                  [Source](https://168.ru/news/obshchestvo/srezat-ili-vykruchivat-griby)
+
+                  ## 9. What Can Really Damage Mystery
+
+                  Particularly dangerous can be:
+
+                  * cutting down trees with which mycorrhizal fungi are associated;
+                  * Soil sealing with heavy machinery;
+                  * Destruction of forest flooring;
+                  * constant intensive trampling;
+                  * change in soil moisture;
+                  * construction;
+                  * soil pollution;
+                  * A dramatic change in vegetation composition.
+
+                  Especially important is the relationship of mushrooms with trees.
+
+                  If the mycorrhizal fungus depends on a particular type of tree, the disappearance of its host can seriously affect the mushroom.
+
+                  Therefore, sometimes a person may not see any damage to the fungi, but changing the forest is already gradually destroying the underground fungal system.
+
+                  Available sources of detailed information
+
+                  <https://research.fs.usda.gov/treesearch/20135>
+
+                  <https://doi.org/10.1016/j.tree.2006.07.003>
+              - slug: history-of-hourglasses
+                subcategory: innovation
+                title: 'How a Handful of Sand Changed Timekeeping'
+                excerpt: 'How sailors used sandglasses to measure a ship’s speed and divide their day into watches.'
+                read-time: 5 min read
+                accent: amber
+                image: history-of-hourglasses-cover.avif
+                position: 52
+                body: |
+                  Today, we just need to look at the phone screen to find out the exact time to a second. But once a person had to orient themselves to the sun, shadows, stars and the change of day and night.
+
+                  And then there was a surprisingly simple device: two glass flasks connected by a narrow hole, and a little small filler inside.
+
+                  The sand began to pour down from top to bottom, and for the first time a person was able not just to look at time, but to measure a certain interval.
+
+                  So the hourglass came into being.
+
+                  ## 1. When the first hourglass appeared
+
+                  The exact origin of the hourglass remains a mystery. We do not know the name of their inventor, nor the exact place where the first such device appeared.
+
+                  The hourglass is believed to have originated around the same time as the first mechanical clock. One of the earliest written evidence dates back to around 1310: Italian writer Francesco da Barberino mentions the use of an hourglass on a ship.
+
+                  And the earliest known image of an hourglass came decades later. In a fresco by Ambrogio Lorenzetti in Siena, created between 1338 and 1339, the allegorical figure of Temperance holds an hourglass in his hands.
+
+                  This is particularly interesting: the device did not appear as a complex machine with gears, but as an entirely simple way to make time visible.
+
+                  ## 2. Why the sand is so comfortable
+
+                  The working principle of the hourglass is very simple.
+
+                  At the top is a filler that gradually passes through a small hole into the lower flask. When all the content is at the bottom, a certain period of time ends.
+
+                  After that, the clock can be turned - and the countdown begins again.
+
+                  But actually making a good hourglass wasn't that easy.
+
+                  Important were the size and shape of the hole, the amount of filler, its uniformity and even the material from which it consisted.
+
+                  And inside really was not always ordinary sand. The ships used mixtures of crushed materials, including shells, stone, eggshell and marble. Such particles were less adhesive and better suited for uniform overspraying.
+
+                  It turned out a kind of mechanical device, in which there was no spring, no gears, no battery.
+
+                  Just gravity.
+
+                  ## 3. The most important work of the hourglass began at sea
+
+                  ![The most important work of the hourglass began at sea](/images/history-of-hourglasses-point-3.avif)
+
+                  Perhaps it was on ships that the hourglass turned out to be particularly useful.
+
+                  The sea is always moving. The sun can hide behind clouds, and mechanical devices of the time were complex and not always convenient for use in swimming.
+
+                  But the hourglass continued to work.
+
+                  Sailors used them to count watches, periods during which a certain part of the crew was in service.
+
+                  The 30-minute hourglass was especially common.
+
+                  Every half hour the sand ran out and the clock turned over again. At the same time, a ship's bell was struck.
+
+                  One stroke meant the first half hour.
+
+                  Two to an hour.
+
+                  Three to an hour and a half.
+
+                  And so on.
+
+                  When eight beats were played, four hours of watch were over and one team replaced another. Then the count started over.
+
+                  ## 4. A small watch helped measure the speed of a ship.
+
+                  But the hourglass on the ship was used not only for watches.
+
+                  They helped determine how fast the ship was moving.
+
+                  For this, a special device was used - lag.
+
+                  A small wooden float was thrown into the water, connected with a rope. At certain intervals, knots were tied on the rope.
+
+                  While the float remained in the water, the sailor unwound the rope and another watched the hourglass.
+
+                  When the sand ran out, they looked at how many knots passed through their hands.
+
+                  That's how we got the approximate speed of the ship.
+
+                  There were even special short hourglasses. For example, the collection of the National Museum of American History Smithsonian stores a 14-second marine sand instrument designed specifically for such measurements.
+
+                  There were also options for about half a minute. With their help, the sailors compared the time with the length of the lag line etched overboard and obtained the speed of the vessel in nautical miles per hour - that is, in knots.
+
+                  Thus, the same idea – to measure time by falling sand – helped solve several important problems of navigation.
+
+                  ## 5. Time has become orderly.
+
+                  Before the advent of convenient appliances, man mainly perceived time through natural phenomena.
+
+                  Sunrise. Noon. Sunset. Nightfall.
+
+                  But the hourglass allowed us to look at it differently.
+
+                  Time has become not only a part of nature, but also a unit of organization of human activity.
+
+                  The hourglass was used on ships, in schools, during religious services and preaching. They helped to measure the duration of classes and other activities.
+
+                  Man gradually got used not just to live “from dawn to dusk”, but to distribute the day on certain intervals.
+
+                  ## 6. Why the hourglass has not become eternal
+
+                  ![Why the hourglass has not become eternal](/images/history-of-hourglasses-point-6.avif)
+
+                  The hourglass had a serious flaw.
+
+                  They were good at showing how much time had passed, but they couldn't keep telling them what time it was.
+
+                  Moreover, their accuracy depended on many factors.
+
+                  Therefore, the development of mechanical clocks gradually replaced the hourglasses.
+
+                  Mechanical clocks appeared in Europe around the end of the XIII century and over time became more accurate. Later, pendulum clocks appeared, and then special marine chronometers, which allowed to significantly improve navigation.
+
+                  But the hourglass didn't disappear immediately.
+
+                  They remained useful where it was necessary to measure a specific time period, rather than constantly showing the current time.
+
+                  ## 7. Exclusive hourglass
+
+                  There are only a few examples of an hourglass, with a cycle of up to one year. One of them is located in Budapest, Hungary. This clock, called the “Wheel of Time”, is eight meters sixty centimeters high with a cycle of one year. A similar model can be found in the Japanese city of Nima in the sand museum.
+
+                  In July 2008, an hourglass was installed on the Red Square of Moscow, which can rightly be called the largest. Their height is eleven meters ninety centimeters, and weight – 40 tons!
+
+                  The smallest hourglass was created in 1992 in Hamburg. Their size is only two centimeters four millimeters, and the cycle is less than five seconds!
+
+                  ## 8. Time was no longer invisible.
+
+                  The hourglass did not make man immortal, nor did it stop time.
+
+                  They did something else: they turned the passage of time into an observable process.
+
+                  As long as the sand is on top, time goes on.
+
+                  When he fell down, a certain period of life was already behind him.
+
+                  Therefore, the hourglass became not only a tool but also a symbol of time itself.
+
+                  They were depicted next to skulls, books and fading flowers, reminding a person of the transience of life.
+
+                  But once this symbol was quite a practical device.
+
+                  He helped the sailor to keep watch.
+
+                  Helped the captain estimate the speed of the ship.
+
+                  He helped organize work and study.
+
+                  He gradually taught people that time can be counted, divided and measured.
+
+                  Perhaps this is the real meaning of the hourglass.
+
+                  They haven't changed time itself.
+
+                  **They have changed people and their relationship to time.**
+              - slug: history-of-ballpoint-pens
+                subcategory: innovation
+                title: 'How the Ballpoint Pen Was Invented'
+                excerpt: Why the first ballpoint pens didn't write well and how the Biro brothers solved the ink problem.
+                read-time: 4 min read
+                accent: amber
+                image: history-of-ballpoint-pens-cover.avif
+                position: 54
+                body: |
+                  ## 1. How People Wrote Before a Ballpoint Pen
+
+                  Before the advent of modern pens, people mostly wrote with feathers. First, real bird feathers were used, and later metal feathers appeared. Their tip was immersed in an inkwell, after which he collected a small amount of ink and left them on paper.
+
+                  This method required constant contact with ink. If you type too much, a blot appeared on the paper, and if too little - you had to dip the pen again. In addition, the ink did not dry immediately and was easily smeared.
+
+                  ## 2. The first pens
+
+                  In the XIX century, inventors began to create pens, inside which was a stock of ink. It was much more convenient than a pen: man no longer needed to use the inkwell all the time.
+
+                  However, the first pens also had problems. The ink could leak out, dry up inside the mechanism or be fed unevenly. So inventors kept looking for a way to control the flow of ink.
+
+                  ## 3. The first ball appeared in 1888.
+
+                  ![The first ball appeared in 1888.](/images/history-of-ballpoint-pens-point-3.avif)
+
+                  One of the first known designs with a rotating ball was patented by American John J. Laud in 1888. At the tip of his device was a small ball that carried paint to the surface.
+
+                  But it wasn't our usual pen yet. Laud's invention was intended mainly for marking rough surfaces, such as leather, wood or cardboard. For a regular paper letter, it was inconvenient.
+
+                  ## 4. Why the ballpoint pen didn't work out for a long time
+
+                  The main problem was the ink. Relatively liquid ink was suitable for the pen, but with a ball mechanism they worked poorly: they could leak or leave too much paint.
+
+                  The new handle required a special substance – thick enough not to flow out on its own, but at the same time able to move along with the rotation of the ball. That is why several decades passed between the first Lauda design and a really comfortable ballpoint pen.
+
+                  ## 5. Laszlo Biro found an important clue in the printing house
+
+                  ![Laszlo Biro found an important clue in the printing house](/images/history-of-ballpoint-pens-point-5.avif)
+
+                  In the 1930s, Hungarian journalist László Bíró drew attention to typographical paint. Newspaper pages after printing quickly dried up, and the paint was practically not smeared. For a journalist who had to write all the time, it was particularly interesting.
+
+                  The problem was that the typographical paint was too thick for an ordinary pen. Biro then decided to use a rotating ball: he had to take the thick paint from the tank and transfer it to paper.
+
+                  ## 6. Chemist brother helped create the right ink
+
+                  Biro’s invention was helped by his brother George, a chemist. Together, they improved the ink composition and feeding mechanism.
+
+                  Instead of liquid ink, a more viscous paste was used for the new pen. It consisted of coloring components and a base that gave it the desired density. Such a paste did not flow freely, but when rotating the ball was gradually transferred to paper.
+
+                  It was the combination of thick ink and a rotating ball that became the main secret of the future ballpoint pen.
+
+                  ## 7. Biro's patent and start of production
+
+                  In 1938, the Biro brothers patented their design. László Bíro later moved to Argentina, where he continued his work on the invention. In 1943, he received an Argentine patent for the improved design.
+
+                  The new pen turned out to be much more practical than a regular pen. It didn't have to be dipped in ink, it smeared less of what was written and could work in different positions.
+
+                  ## 8. How the pen became popular
+
+                  ![How the pen became popular](/images/history-of-ballpoint-pens-point-8.avif)
+
+                  The ballpoint pen quickly became interested in the military and especially aviation. It was more convenient than pens in conditions where ordinary writing supplies could leak or work unstablely.
+
+                  After World War II, the mass production of ballpoint pens began. In 1950, French entrepreneur Marcel Beek began to produce his own version of the pen. Later, the famous BIC Cristal appeared, a simple and inexpensive design that helped turn a ballpoint pen into a mass object.
+
+                  ## 9. How does a modern ballpoint pen work?
+
+                  Inside the modern pen is a rod with thick ink. At its end there is a metal tip, inside of which there is a tiny ball.
+
+                  When we run a pen on the paper, the ball rotates. One part of it comes into contact with the ink inside the tip, and the other - with paper. Thus, the ball constantly takes a small amount of paste and carries it to the surface.
+
+                  The ball simultaneously performs another important function: it closes the tip hole and does not allow the ink to simply flow out.
+
+                  ## 10. Why a ballpoint pen writes differently
+
+                  The size of the ball affects the thickness of the line. The smaller the ball, the thinner the trace can be written; the larger ball leaves a wider line. Therefore, modern pens are produced with different sizes of the writing node.
+
+                  Despite the huge number of varieties, the basic principle remained almost the same as that used by the inventors of the XX century: thick ink comes to a small rotating ball, and the ball carries them on paper.
+
+                  It turns out that the path of an ordinary ballpoint pen took more than half a century: from the first experiments with a ball in 1888 to a massive cheap pen, which is now used almost everywhere.
+              - slug: how-barcodes-work
+                subcategory: innovation
+                title: 'How Barcodes Work'
+                excerpt: 'What the stripes and numbers on a package mean and how a scanner uses them to identify a product.'
+                read-time: 5 min read
+                accent: teal
+                image: how-barcodes-work-cover.avif
+                position: 55
+                body: |
+                  A barcode seems to be a simple combination of black stripes and numbers. However, behind this image there is a whole system that allows stores to recognize the product in a split second, find it in the database and add the purchase to the check. To understand the principle of operation, you need to understand what exactly is encrypted in strips and how the scanner light turns them into numbers.
+
+                  ## 1. What is a barcode?
+
+                  ![What is a barcode?](/images/how-barcodes-work-point-1.avif)
+
+                  A barcode is a graphical representation of information intended for automatic reading by a special device. The most common variant on products in European stores is EAN-13, consisting of 13 digits.
+
+                  **A - Prefix GS1**
+                  The first digits refer to the GS1 prefix, which is associated with the GS1 organization that issued the number. It can often be used to determine which country/organization GS1 issued the number, but it is not necessarily the country of manufacture.
+
+                  **B – Company Code (GS1 Company Prefix)**
+                  The next part of the number identifies the company or organization that owns this range of numbers. The number of numbers in this part can be different.
+
+                  **C - Product Code (Item Reference)**
+                  This part is assigned by the company itself for a specific product. For example, different sizes, volumes, tastes or patterns may have different numbers. The numbers themselves do not have to contain encrypted information about the product – it is just a unique identifier.
+
+                  **D – Check Digit (check number)**
+                  The last 13th digit is calculated mathematically based on the previous 12 digits. The scanner uses it to check if the barcode is correctly read and drawn up.
+
+                  Black stripes and white gaps have different widths. Their location corresponds to a specific sequence that the scanner can recognize.
+
+                  The barcode itself does not usually contain the price of the goods. It is the identifier by which the computer finds information about the product in the database of the store.
+
+                  ## 2. What the numbers under the stripes mean
+
+                  A number of digits are usually printed under the barcode. EAN-13 has thirteen.
+
+                  They are used to identify goods and are associated with the GS1 system, an international organization that deals with product identification standards.
+
+                  Depending on the specific code, digits can denote a part associated with an organization or company, a number of a particular product, and a check digit.
+
+                  ## 3. Why are the stripes of different thicknesses?
+
+                  Black bands and white spaces are elements of a specific coding system.
+
+                  The scanner measures the sequence of transitions between dark and light areas. Differences in their width make it possible to define encoded characters.
+
+                  Therefore, the barcode cannot simply be replaced with arbitrary black stripes. For each set of digits, there is a certain structure.
+
+                  In addition, at the edges of the barcode leave a free light space. It is called a “quiet zone” and helps the scanner determine the boundaries of the code.
+
+                  ## 4. What happens when we bring a product to the scanner
+
+                  ![What happens when we bring a product to the scanner](/images/how-barcodes-work-point-4.avif)
+
+                  At the time of scanning, the device directs light to the barcode.
+
+                  Older and some specialized systems use a laser for this purpose. Modern scanners often use LEDs and cameras.
+
+                  The white barcodes reflect much of the light back, and the black ones absorb more light.
+
+                  The result is a rapidly changing sequence: light - dark - light - darkness.
+
+                  It is these changes that the reader fixes.
+
+                  ## 5. How light turns into numbers
+
+                  ![How light turns into numbers](/images/how-barcodes-work-point-5.avif)
+
+                  Inside the scanner is a light-sensitive element. It records the amount of reflected light and converts it into an electrical signal.
+
+                  When the beam passes through a white area, there is more reflected light. When it hits the black stripe, less light returns.
+
+                  Electronics analyze these changes and define the boundaries between bands and gaps.
+
+                  Then, a special algorithm compares the resulting sequence with the rules of the EAN-13 standard and restores the original numbers.
+
+                  ## 6. Why a scanner can read code from different angles
+
+                  Modern scanners do not usually require the barcode to be set strictly vertically or horizontally.
+
+                  Laser devices create scan lines, and camera scanners actually take a barcode image and analyze it programmatically.
+
+                  Therefore, it is enough for the code to get into the reading area.
+
+                  At the cash registers, the device itself may have several scanning directions. Thanks to this, the goods can be carried through it at almost any convenient angle.
+
+                  ## 7. What happens after reading
+
+                  After recognizing the barcode, the scanner transfers the received number to the cash register.
+
+                  For example, the system receives a certain sequence of numbers. The computer uses it as a database request.
+
+                  The database contains information about the relevant product: its name, price, category, taxes, discounts and other parameters.
+
+                  Therefore, the cashier sees on the screen no longer a set of numbers, but a specific product and its value.
+
+                  ## 8. Why price changes don’t require a new barcode
+
+                  Let’s say that the store sold an item for 50 kroner and then set a price of 45 kroner.
+
+                  The barcode itself does not need to be changed.
+
+                  It continues to refer to the same product. The store simply changes the price information in its computer system.
+
+                  On the next scan, the cashier again receives the same number, accesses the database and already sees a new price.
+
+                  That is why the same barcode can remain on the package throughout the period of release.
+
+                  ## 9. What happens if the barcode is damaged?
+
+                  If several bands are damaged or part of the image is closed, the scanner may not recognize the code.
+
+                  However, a small damage does not always mean that the goods cannot be broken. Systems use the structure of the code itself and a check digit to detect errors.
+
+                  If the reading still fails, the cashier can enter the numbers manually.
+
+                  In addition, in modern stores, two-dimensional codes are increasingly used, for example QR codes. Unlike conventional linear barcodes, they are capable of storing significantly more information.
+
+                  ## 10. Why barcodes have become important for trading
+
+                  Before the advent of automatic scanning, store staff had to enter significantly more information manually. The barcode allowed to automate the identification of goods and significantly speed up purchase processing.
+
+                  Today, barcodes are not only used at cash registers. They help to account for goods in warehouses, track the movement of products, manage inventories and automate logistics.
+
+                  The idea remains simple: the barcode turns product information into a sequence that the machine can quickly read, and the computer already associates this sequence with the desired data.
+              - slug: uses-of-seaweed
+                subcategory: biology
+                title: 'The Many Uses of Seaweed'
+                excerpt: What do agar, medical dressings, cosmetics and some fertilizers have in common?
+                read-time: 5 min read
+                accent: teal
+                image: uses-of-seaweed-cover.avif
+                position: 57
+                body: |
+                  Seaweeds seem to be quite simple organisms. They grow in the sea, sway under water, and thrown ashore sometimes just lie heaps on the sand.
+
+                  But man learned to get from them an amazing amount of useful substances.
+
+                  From algae make food, cosmetics, medicines, packaging, materials for medicine and even fertilizer. Some substances derived from them can be found in the most common products, although we are not even aware of their marine origin.
+
+                  ## 1. The oldest and most obvious use is food.
+
+                  ![The oldest and most obvious use is food.](/images/uses-of-seaweed-point-1.avif)
+
+                  Algae are included in the traditional cuisine of Japan, Korea, China and many coastal regions. Nori is used for sushi, kombu is added to broths, wakame - in soups and salads.
+
+                  In Europe, algae also have a long history. For example, in Ireland and Wales, some red algae are traditionally consumed.
+
+                  Interestingly, algae can be not only an independent product.
+
+                  They produce substances that help to change the properties of other products.
+
+                  ## 2. From algae make jelly and thickeners
+
+                  Some algae literally turn into a kind of natural “thickener”.
+
+                  From red algae, agar and carrageenan are obtained, and from brown alginates.
+
+                  These substances are able to retain water, form gels and make the liquid thicker.
+
+                  Therefore, algae derivatives are used in ice cream, desserts, sauces, drinks and other products.
+
+                  For example, agar-agar is capable of forming a dense gel and is therefore widely used in the food industry.
+
+                  And it turns out to be a pretty amazing thing: an algae that grew in the sea, after processing, can end up inside a regular dessert.
+
+                  ## 3. Seaweed is used in cosmetics
+
+                  ![Seaweed is used in cosmetics](/images/uses-of-seaweed-point-3.avif)
+
+                  Extracts of seaweed have long appeared in creams, masks, serums, shampoos and body products.
+
+                  The reason is in the polysaccharides, minerals, pigments and other biologically active compounds contained in them.
+
+                  Some components are able to retain moisture, so they are used in moisturizing formulas.
+
+                  Others are being studied for their antioxidant and anti-inflammatory properties.
+
+                  Moreover, the cosmetic industry uses a huge number of different types of algae. Brown, red and green algae differ in chemical composition, so they receive completely different extracts.
+
+                  ## 4. They make medical bandages out of algae
+
+                  It's a lot more interesting.
+
+                  From brown algae, alginate is obtained - a natural polysaccharide that is able to form a gel and absorb large amounts of liquid.
+
+                  That is why alginate has been very useful in medicine.
+
+                  It produces special dressings for wounds. They are able to absorb discharge from the wound and maintain a moist environment that is favorable for healing. Alginate materials also have properties useful in stopping bleeding.
+
+                  Modern research continues to develop this technology: scientists create from alginate hydrogels, fibers, films and other materials for wound treatment and tissue repair.
+
+                  ## 5. Seaweed is used to deliver medicines
+
+                  Alginate is interesting to doctors and researchers not only as a material for dressings.
+
+                  It is able to form special gels and microcapsules, inside which you can place medicinal substances.
+
+                  Thus, the direction of controlled drug delivery is gradually developing.
+
+                  The idea is that the drug substance is not released immediately, but is delivered gradually or in a specific location.
+
+                  Alginate materials are already being researched to create such delivery systems, as well as for tissue engineering.
+
+                  ## 6. Seaweed helps to grow new tissues
+
+                  Another unusual area is tissue engineering.
+
+                  Scientists create special hydrogels and three-dimensional structures from alginate, which can serve as a kind of scaffold for cells.
+
+                  Such a material must be compatible with the body, retain water and allow cells to exist inside it.
+
+                  While this is primarily a field of active research, scientists are considering alginate materials for repairing damaged tissues and creating biomedical structures.
+
+                  ## 7. Seaweed is used in agriculture
+
+                  ![Seaweed is used in agriculture](/images/uses-of-seaweed-point-7.avif)
+
+                  Seaweed has another very old role: fertilizer.
+
+                  People living by the sea have been collecting algae for centuries and using them to improve soil.
+
+                  Today, this principle is being studied at the scientific level.
+
+                  From algae extracts are obtained, which are used as plant biostimulants.
+
+                  They can help plants tolerate adverse conditions, such as drought or salinity, and influence growth and development.
+
+                  So seaweed is becoming part of the modern idea of more sustainable agriculture.
+
+                  ## 8. From algae trying to make environmentally friendly packaging
+
+                  One of the most interesting modern ideas is to replace some conventional plastic with materials based on seaweed.
+
+                  Researchers are experimenting with algae polysaccharides, creating films, coatings and various biodegradable materials.
+
+                  Alginates and other natural polymers are especially interesting, as they can form films and gels.
+
+                  Such materials could potentially be used for packaging products and disposable items.
+
+                  But here it is important not to get ahead: not all packaging made of algae has already become a full-fledged replacement for conventional plastic. Many technologies are still in the research and development stage.
+
+                  ## 9. Algae explored as a source of fuel
+
+                  And now, an even more unexpected direction.
+
+                  Seaweed is considered as a potential raw material for the production of biogas, bioethanol, biodiesel and other biofuels.
+
+                  The idea seems logical: algae grow rapidly and do not require fertile soil in the way many land-based crops do.
+
+                  But in practice, it's more complicated.
+
+                  Collecting, transporting, processing and extracting the right substances costs money and requires energy.
+
+                  So scientists continue to look for ways to make fuel from algae economically viable.
+
+                  ## 10. From the seashore to the laboratory
+
+                  When we see seaweed stranded, it's hard to imagine how many different technologies might be hiding behind this simple marine organism.
+
+                  You can make an ingredient for ice cream.
+
+                  From another type - get a cosmetic extract.
+
+                  From brown algae - alginate for medical dressing.
+
+                  The reds are agars for a lab petri dish.
+
+                  And in the future, new types of packaging, biomaterials and fuel may emerge from seaweed.
+
+                  And perhaps the most interesting thing about this is that it's not science fiction: a significant number of such applications already exist, while others are actively developing in scientific laboratories.

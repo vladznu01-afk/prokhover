@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head(${pageTitle} + ' — Worldwide')}"></head>
+<body>
+<header th:replace="~{fragments/header :: header(${activeCategory})}"></header>
+<main>
+  <section class="category-intro shell">
+    <h1 th:text="${pageTitle}">Category name</h1>
+    <p th:if="${subcategory == null}" th:text="${category.description}">Category description</p>
+    <div class="subcategory-links" th:if="${!category.subcategories.empty}">
+      <a th:href="@{${language.url('/category/' + category.slug)}}"
+         th:aria-current="${subcategory == null ? 'page' : null}"
+         th:text="${site.labels.allArticles}">All Articles</a>
+      <a th:each="item : ${category.subcategories}"
+         th:href="@{${language.url('/category/' + category.slug + '/' + item.slug)}}"
+         th:aria-current="${subcategory != null && item.slug == subcategory.slug ? 'page' : null}"
+         th:text="${item.name}">Subcategory</a>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="article-grid">
+      <th:block th:each="article, iter : ${articles}">
+        <a th:replace="~{fragments/card :: card(${article}, ${pageTitle}, ${articleOffset + iter.count}, ${iter.index < 3})}"></a>
+      </th:block>
+    </div>
+    <p class="empty" th:if="${articles.empty}" th:text="${site.labels.emptyCategory}">No articles in this category yet.</p>
+    <nav class="pagination" th:if="${totalPages > 1}" th:aria-label="${site.labels.pagination}">
+      <a th:if="${currentPage > 1}" th:href="@{${language.url(categoryPath)}(page=${currentPage - 1})}"
+         th:text="${site.labels.previous}">← Previous</a>
+      <span th:each="pageNumber : ${#numbers.sequence(1, totalPages)}">
+        <a th:href="@{${language.url(categoryPath)}(page=${pageNumber})}" th:text="${pageNumber}"
+           th:aria-current="${pageNumber == currentPage ? 'page' : null}"
+           th:classappend="${pageNumber == currentPage ? 'active' : ''}">1</a>
+      </span>
+      <a th:if="${currentPage < totalPages}" th:href="@{${language.url(categoryPath)}(page=${currentPage + 1})}"
+         th:text="${site.labels.next}">Next →</a>
+    </nav>
+  </section>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

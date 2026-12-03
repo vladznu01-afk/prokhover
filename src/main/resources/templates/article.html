@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head(${article.entry.title} + ' — Worldwide')}"></head>
+<body>
+<header th:replace="~{fragments/header :: header(${activeCategory})}"></header>
+<main>
+  <article class="article-page shell">
+    <a class="back-link" th:href="@{${language.url('/category/' + article.category)}}" th:text="${'← ' + article.categoryName}">← Category</a>
+    <div class="article-label" th:text="${article.categoryName}">Category</div>
+    <h1 th:text="${article.entry.title}">Article title</h1>
+    <p class="article-lead" th:text="${article.entry.excerpt}">Article summary</p>
+    <div class="article-meta" th:text="${article.entry.readTime}">6 min read</div>
+    <img class="article-cover" th:if="${article.entry.image != ''}"
+         th:src="@{'/images/' + ${article.entry.image}}" th:alt="${article.entry.title}">
+    <div class="markdown-content" th:utext="${article.html}"></div>
+    <th:block th:if="${article.entry.lifeWheel}">
+      <section th:replace="~{fragments/life-wheel :: wheel}"></section>
+    </th:block>
+  </article>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

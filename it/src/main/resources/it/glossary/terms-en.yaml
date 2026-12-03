@@ -1,0 +1,231 @@
+---
+topics:
+  git:
+    terms:
+      version control: A system for tracking project changes over time so developers can inspect, compare, and restore previous states.
+      repository: A storage area for a project, its files, history, and related metadata.
+      commit: A saved Git history point that records a related set of changes, the author, and the reason for the change.
+      branch: An independent line of work where changes can be developed without immediately affecting another line.
+      merge: The operation that combines changes from one branch or source into another.
+      conflict: A situation where a tool cannot automatically combine changes because different edits affect the same part.
+      staging area: The Git area where selected changes are prepared before they become part of the next commit.
+      working tree: The current files and folders checked out in your project directory, including uncommitted edits.
+      diff: A comparison that shows exactly which lines or values were added, removed, or changed.
+      remote: A named connection to a repository stored somewhere else, usually on a server such as GitHub.
+      clone: The operation that copies an existing repository from a remote location to your local machine.
+      push: The operation that sends local commits or changes to a remote repository.
+      pull: The operation that downloads changes from a remote repository and integrates them locally.
+      pull request: A review request that proposes merging one branch into another and gives teammates a place to discuss changes.
+      fork: A personal copy of another repository, usually used to propose changes without direct write access.
+      review: The engineering practice of checking changes for correctness, clarity, risks, and maintainability.
+      rollback: A deliberate return to an earlier safe state after a mistake, regression, or unwanted change.
+      rebase: A Git operation that moves commits to a new base commit, often used to make history more linear.
+      tag: A named marker pointing to a specific version, commit, image, or release artifact.
+  java:
+    terms:
+      bytecode: Platform-independent compiled code that the JVM can execute.
+      class: A blueprint that defines fields and methods for objects in object-oriented programming.
+      object: A runtime instance of a class with its own state and behavior.
+      method: A named block of behavior that belongs to a class or object and can be called by code.
+      field: A variable stored inside a class or object that represents part of its state.
+      constructor: A special method-like block used to create and initialize a new object.
+      package: A namespace that groups related Java classes and helps organize code.
+      interface: A contract that defines methods a class can implement without prescribing all internal details.
+      generics: A language feature that lets code work with types as parameters while preserving type safety.
+      type erasure: The Java compiler process that removes most generic type details from runtime bytecode.
+      collection: A data structure that stores a group of elements and provides operations over them.
+      list: An ordered collection where elements have positions and duplicates are allowed.
+      set: A collection that stores unique elements and is commonly used for membership checks.
+      map: A key-value data structure where each key points to a value.
+      queue: A collection designed for processing elements in a defined order, often first-in-first-out.
+      lambda: A compact function-like expression used to pass behavior as data.
+      functional interface: An interface with one abstract method, suitable for lambdas and method references.
+      stream: A Java API for processing data sequences with operations such as map, filter, and reduce.
+      optional: A container object that represents a value that may or may not be present.
+      thread: An independent path of execution inside a running program.
+      synchronization: Coordination that protects shared data when multiple threads access it.
+      heap: The runtime memory area where Java objects are allocated.
+      stack: The runtime memory area that stores method calls, local variables, and call frames.
+      garbage collector: A JVM component that automatically frees memory occupied by objects no longer reachable.
+      memory leak: A situation where memory remains occupied because objects are still referenced but no longer useful.
+  sql:
+    terms:
+      table: A database structure that stores data in rows and columns.
+      row: One record inside a database table.
+      column: A named field in a database table that stores one kind of value.
+      schema: The structure that defines database objects such as tables, columns, relationships, and constraints.
+      primary key: A column or group of columns that uniquely identifies each row in a table.
+      foreign key: A column or group of columns that points to a primary key in another table.
+      relationship: A connection between data entities, usually represented through keys or object references.
+      entity: A domain object or persistent class that represents something with identity.
+      attribute: A property of an entity, usually mapped to a column or field.
+      aggregate function: A SQL function that calculates one value from many rows, such as count, sum, or average.
+      index: A data structure that helps a database find rows faster without scanning the whole table.
+      selectivity: A measure of how well a column or condition narrows data to a smaller result set.
+      normalization: The process of organizing relational data to reduce duplication and protect consistency.
+      transaction: A group of operations treated as one unit that should complete fully or not apply at all.
+      ACID: The database transaction guarantees of atomicity, consistency, isolation, and durability.
+      isolation level: A database setting that controls how concurrent transactions see each other's changes.
+      lock: A database or concurrency mechanism that restricts access to shared data while work is in progress.
+      deadlock: A situation where operations wait on each other in a cycle and cannot continue without intervention.
+      query plan: The database engine's chosen strategy for executing a query.
+      EXPLAIN: A SQL command that shows the query plan selected by the database.
+      sequential scan: A query operation that reads table rows one by one instead of using a targeted index lookup.
+  jpa:
+    terms:
+      ORM: Object-Relational Mapping, a technique that maps objects in code to relational database tables.
+      JDBC: The standard Java API for connecting to databases and executing SQL.
+      entity: A Java class mapped to a database table and managed by JPA as persistent data.
+      persistence context: The JPA runtime area that tracks managed entities and synchronizes them with the database.
+      repository: A data access abstraction that hides database operations behind methods such as save, find, and delete.
+      JpaRepository: A Spring Data JPA interface that provides common repository operations for an entity.
+      CRUD: The basic data operations create, read, update, and delete.
+      DTO: A Data Transfer Object used to carry data between layers or across an API boundary.
+      projection: A reduced or custom view of data selected from a larger entity or query result.
+      JPQL: A JPA query language that queries entities and fields instead of raw tables and columns.
+      derived query: A Spring Data query generated from a repository method name.
+      lazy loading: Loading related data only when it is first accessed.
+      eager loading: Loading related data immediately together with the main object.
+      cascade: A persistence rule that propagates an operation from one entity to related entities.
+      orphan removal: A JPA rule that deletes a child entity when it is removed from its parent relationship.
+      transactional: Describes code that runs inside a transaction boundary.
+      rollback: Cancelling a transaction so its database changes are not committed.
+      propagation: A transaction setting that defines how a method joins, creates, or rejects a transaction.
+  spring:
+    terms:
+      bean: An object managed by the Spring container.
+      IoC: Inversion of Control, a design principle where a framework manages object creation and wiring.
+      dependency injection: A technique where required dependencies are provided to an object from the outside.
+      application context: The Spring container that stores beans, configuration, and runtime wiring.
+      auto-configuration: Spring Boot behavior that configures application components based on dependencies and settings.
+      starter: A Spring Boot dependency bundle that brings related libraries and default configuration together.
+      dependency management: The practice of controlling dependency versions and relationships in a project.
+      controller: A component that handles incoming requests and returns responses or view models.
+      service layer: The application layer where business logic and use-case orchestration usually live.
+      repository layer: The application layer responsible for data access and persistence operations.
+      REST controller: A controller that exposes HTTP endpoints and usually returns JSON or another response body.
+      endpoint: A specific API address and operation that clients can call.
+      request mapping: The configuration that connects an HTTP request path and method to controller code.
+      Spring Security: The Spring project used to implement authentication, authorization, and security filters.
+      authentication: The process of proving who a user or client is.
+      authorization: The process of deciding what an authenticated user or client is allowed to do.
+      filter chain: An ordered set of web filters that process a request before it reaches the application handler.
+      observability: The ability to understand system behavior from signals such as logs, metrics, traces, and health checks.
+  spring-http:
+    terms:
+      request: A message sent by a client to a server asking for an action or resource.
+      response: A message sent by a server back to a client after processing a request.
+      header: Metadata attached to an HTTP request or response.
+      body: The main payload of an HTTP request or response.
+      status code: A numeric HTTP result that tells whether a request succeeded, failed, or needs another action.
+      resource: A named thing exposed by an API, such as a user, order, file, or session.
+      serialization: Converting an object or data structure into a transferable format such as JSON.
+      deserialization: Converting transferred data such as JSON back into an object or data structure.
+      cookie: A small piece of data stored by the browser and sent with matching HTTP requests.
+      session: Server-side or logical state that represents a continuing interaction with a client.
+      same-origin policy: A browser security rule that restricts how pages from one origin can access another origin.
+      stateless: Describes a system where each request contains enough information to be processed independently.
+      stateful: Describes a system that keeps remembered state between requests.
+      idempotent: Describes an operation that has the same effect when repeated multiple times.
+      token: A compact value used in APIs to represent identity, permission, session state, or authorization data.
+  docker:
+    terms:
+      container: An isolated runtime environment that packages an application process with its dependencies and filesystem.
+      image: A read-only template used to create containers.
+      Dockerfile: A file with instructions for building a Docker image.
+      layer: A filesystem change in a Docker image that can be cached and reused.
+      registry: A server or service that stores and distributes container images.
+      tag: A human-readable image label such as postgres:16 that points to an image version.
+      digest: A content-based identifier that points to an exact image or artifact version.
+      volume: Docker-managed persistent storage that can survive container replacement.
+      bind mount: A mount that connects a specific host path into a container.
+      network: The communication layer that lets containers, hosts, and services reach each other.
+      port mapping: A Docker configuration that exposes a container port through a host port.
+      environment variable: A named runtime configuration value provided to a process.
+      Docker Compose: A Docker tool for defining and running multi-container applications from a YAML file.
+      service: A logical application component, often one process or deployable unit, such as an API or database.
+      entrypoint: The main executable command configured for a container image.
+      CMD: Dockerfile instruction that provides default command arguments or a default command.
+      build context: The set of files sent to Docker when building an image.
+  build-tools:
+    terms:
+      build tool: A program that automates compiling, testing, packaging, dependency resolution, and other project build steps.
+      build: The process that turns source code, resources, tests, and configuration into a usable artifact.
+      Maven: A Java build tool based on conventions, lifecycles, plugins, and the `pom.xml` project model.
+      Gradle: A flexible build tool that uses tasks, plugins, build scripts, and incremental execution.
+      pom.xml: The Maven project file that describes coordinates, dependencies, plugins, properties, and build settings.
+      build.gradle: The Gradle build script that declares plugins, repositories, dependencies, tasks, and build configuration.
+      dependency: An external library or module that a project needs to compile, test, or run.
+      dependency coordinates: The group, artifact, and version values used to identify a dependency exactly.
+      scope: A Maven setting that defines where a dependency is available, such as compile, runtime, or test.
+      configuration: A Gradle dependency bucket, such as implementation or testImplementation.
+      transitive dependency: A dependency that is brought in indirectly because another dependency needs it.
+      dependency tree: A view that shows direct and transitive dependencies and helps diagnose version conflicts.
+      multi-module project: A project split into several modules that can share configuration and depend on each other.
+      parent project: A Maven project that centralizes shared configuration for child modules.
+      aggregator: A Maven project that lists modules and lets Maven build them together.
+      plugin: An extension that adds behavior to a build tool, such as compiling, testing, packaging, or publishing.
+      profile: A named build configuration variant used for different environments or build needs.
+      BOM: Bill of Materials, a dependency version catalog that keeps related libraries on compatible versions.
+      packaging: The build step and project setting that defines the output artifact type, such as JAR or WAR.
+      artifact: A built output such as a JAR, WAR, or published library version.
+      repository: A storage location where build tools download dependencies from or publish artifacts to.
+      Maven Central: The main public repository for Java and JVM libraries.
+      snapshot: A changing development artifact version that is not treated as a stable release.
+  prompt:
+    terms:
+      LLM: A large language model trained to process and generate text or other token sequences.
+      prompt: The input instructions and context given to a language model.
+      context window: The maximum amount of input and output tokens a model can consider at once.
+      system prompt: High-priority instructions that define model behavior for a conversation or task.
+      instruction: A directive that tells a model or program what to do.
+      role: A prompt element that frames the model's perspective, responsibility, or behavior.
+      constraint: A rule or limitation that narrows what an answer or system is allowed to do.
+      few-shot: A prompting style that gives the model a few examples before asking it to solve a task.
+      zero-shot: A prompting style where the model receives no examples for the specific task.
+      chain of thought: Step-by-step reasoning used to work through a problem.
+      hallucination: Model output that sounds plausible but is false, unsupported, or fabricated.
+      grounding: Connecting model output to provided context, data, documents, or verified sources.
+      RAG: Retrieval-Augmented Generation, a pattern where relevant external information is retrieved before generation.
+      retrieval: Finding relevant information from documents, databases, or tools before answering.
+      citation: A reference to the source that supports a statement or answer.
+      evaluation: Measuring output quality against criteria, examples, tests, or expected behavior.
+      iteration: Repeating a process with improvements based on feedback or results.
+      tool calling: A model capability where the model requests an external tool or function to perform an action.
+      function calling: A structured form of tool calling where the model selects a function and provides arguments.
+      prompt injection: An attack or failure mode where untrusted text tries to override intended instructions.
+      token: A unit of text or data that a language model processes inside its context window.
+
+  api-design:
+    terms:
+      REST: Architectural style for designing APIs around resources, representations, HTTP methods, and stateless requests.
+      resource: A domain object exposed by an API, such as order, user, invoice, or payment.
+      endpoint: A concrete API operation identified by an HTTP method and path.
+      contract: The stable promise an API gives about requests, responses, status codes, and schemas.
+      pagination: Splitting a large result set into smaller pages or cursor windows.
+      sorting: Returning collection items in a defined and stable order.
+      filtering: Narrowing a collection response by explicit query parameters.
+      API versioning: Managing contract changes so existing clients are not broken without warning.
+      OpenAPI: Machine-readable specification that describes HTTP API paths, operations, schemas, and responses.
+      Swagger UI: Browser interface that renders an OpenAPI contract and lets developers try requests.
+      validation: Checking request data before business logic runs.
+      error handling: Returning predictable error responses for invalid requests or failed operations.
+      HATEOAS: REST constraint where responses include links that guide available next actions.
+      Richardson Maturity Model: Model that describes REST maturity from RPC-style endpoints to hypermedia links.
+
+  architecture:
+    terms:
+      architecture: The set of boundaries, dependency directions, and design choices that control how a system changes.
+      layer: A group of code with one broad responsibility, such as web, application, domain, or persistence.
+      use case: Application operation that coordinates a business action from input to result.
+      port: Interface owned by the application core to describe needed or offered behavior.
+      adapter: Technology-specific implementation that connects the core to the outside world.
+      SOLID: Five object-oriented design principles for maintainable and replaceable code.
+      DRY: Principle that avoids duplicating the same knowledge or business rule in multiple places.
+      KISS: Principle that favors the simplest design that clearly solves the current problem.
+      YAGNI: Principle that avoids building features or extension points before they are needed.
+      design pattern: Named reusable solution to a recurring design problem.
+      DTO: Data Transfer Object used to carry data across a boundary without exposing internal models.
+      mapper: Code that converts data between models such as entity, DTO, command, and response.
+      dependency injection: Technique where objects receive required dependencies from the outside.
+      transaction boundary: The start and end of a database transaction around one consistent unit of work.

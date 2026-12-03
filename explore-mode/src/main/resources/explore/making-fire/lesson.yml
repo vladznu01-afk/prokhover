@@ -1,0 +1,38 @@
+worldwide:
+  explore:
+    lessons:
+      making-fire:
+        markdown: { ru: explore/making-fire/fire-ru.md, en: explore/making-fire/fire-en.md }
+        layout: feature
+        illustration:
+          src: /images/learning/fire-anatomy.avif
+          width: 1296
+          height: 864
+          embers: true
+          alt:
+            ru: Языки пламени над поленьями и тлеющие красные угли под ними.
+            en: Flames above split logs with red embers glowing underneath.
+      friction:
+        markdown: { ru: explore/making-fire/friction-ru.md, en: explore/making-fire/friction-en.md }
+        layout: diagram
+        illustration:
+          src: /images/learning/fire-friction.avif
+          width: 1296
+          height: 864
+          alt:
+            ru: Шнур лучка обёрнут вокруг вертикального стержня, который упирается в дощечку. Слева лежит трут.
+            en: The bow cord loops around a vertical spindle resting on a board. Tinder sits to the left.
+        points:
+          drill: { x: 43, y: 38 }
+          notch: { x: 43, y: 85 }
+          tinder: { x: 18, y: 82 }
+      campfire:
+        markdown: { ru: explore/making-fire/campfire-ru.md, en: explore/making-fire/campfire-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/fire-smoke.avif
+          width: 1296
+          height: 864
+          alt:
+            ru: Слева дымит сырое полено, в центре тлеют плотно уложенные ветки, справа крупное полено рядом со слабым пламенем.
+            en: A damp log smoking on the left, tightly packed sticks smoldering in the center, and a large log beside a weak flame on the right.
