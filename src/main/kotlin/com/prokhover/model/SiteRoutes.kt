@@ -2,6 +2,8 @@ package com.prokhover.model
 
 object SiteRoutes {
     const val categories = "/categories"
+    const val about = "/about"
+    const val contact = "/contact"
     const val learningCatalog = "/learning-mode"
     const val it = "/category/it-tech"
     const val articlesPerPage = 12

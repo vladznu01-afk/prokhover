@@ -12,8 +12,20 @@ data class ContentProperties(
 
     data class Catalog(
         val labels: Labels,
+        val pages: InfoPages,
         val categories: Map<String, Category>
     )
+
+    data class InfoPages(val about: InfoPage, val contact: InfoPage)
+
+    data class InfoPage(
+        val title: String,
+        val intro: String,
+        val sections: List<InfoSection>,
+        val actionLabel: String
+    )
+
+    data class InfoSection(val title: String, val text: String)
 
     data class Labels(
         val homeTitle: String,

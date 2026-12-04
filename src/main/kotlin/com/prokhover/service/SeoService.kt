@@ -34,6 +34,8 @@ class SeoService(
     private val indexablePaths = buildSet {
         add("/")
         add(SiteRoutes.categories)
+        add(SiteRoutes.about)
+        add(SiteRoutes.contact)
         for (page in 1..learning.catalogPage(1).total) add(SiteRoutes.page(SiteRoutes.learningCatalog, page))
         for (chapter in learning.chapters) {
             for (topic in chapter.topics) if (topic.availableLesson != null) add(topic.path)
