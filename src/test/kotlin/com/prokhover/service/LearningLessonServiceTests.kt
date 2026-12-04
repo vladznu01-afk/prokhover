@@ -14,12 +14,15 @@ import org.springframework.boot.test.context.SpringBootTest
 class LearningLessonServiceTests @Autowired constructor(private val learning: LearningLessonService) {
     @Test
     fun `only unlocked topics with a lesson are available`() {
-        val rope = learning.chapter("first-things")!!.topics.single { it.slug == "rope" }
+        val topics = learning.chapter("first-things")!!.topics
+        val rope = topics.single { it.slug == "rope" }
+        val water = topics.single { it.slug == "finding-water" }
         val lever = learning.chapter("mechanics")!!.topics.single { it.slug == "lever" }
 
-        assertTrue(rope.locked)
-        assertNull(rope.availableLesson)
-        assertNull(rope.copy(locked = false).availableLesson)
+        assertTrue(water.locked)
+        assertNull(water.availableLesson)
+        assertNull(water.copy(locked = false).availableLesson)
+        assertEquals("rope", rope.availableLesson)
         assertEquals("lever", lever.availableLesson)
         assertNull(lever.copy(locked = true).availableLesson)
     }

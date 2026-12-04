@@ -1,0 +1,33 @@
+prokhover:
+  explore:
+    lessons:
+      rope:
+        markdown: { ru: explore/rope/structure-ru.md, en: explore/rope/structure-en.md }
+        layout: feature
+        illustration:
+          src: /images/learning/rope-structure.avif
+          width: 1080
+          height: 720
+          alt:
+            ru: Распущенный конец витой верёвки. Слева расходятся волокна, в центре видны три пряди, справа пряди свиты вместе.
+            en: The open end of a laid rope. Fibers fan out on the left, three strands are visible in the middle, and the strands are laid together on the right.
+      rope-twisting:
+        markdown: { ru: explore/rope/twisting-ru.md, en: explore/rope/twisting-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/rope-hand-twist.avif
+          width: 1140
+          height: 380
+          alt:
+            ru: Две пряди разных цветов расходятся слева. Справа те же пряди обвиты друг вокруг друга и образуют шнур.
+            en: Two strands of different colors separate at the left. On the right, the same strands wrap around each other to form a cord.
+      rope-ancient-uses:
+        markdown: { ru: explore/rope/ancient-uses-ru.md, en: explore/rope/ancient-uses-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/rope-ancient-uses.avif
+          width: 1140
+          height: 380
+          alt:
+            ru: Слева фрагмент рыболовной сети, в центре сандалия со шнуром, справа две доски лодки, стянутые связками.
+            en: A fishing net on the left, a sandal with a cord strap in the center, and two boat planks held together by lashings on the right.

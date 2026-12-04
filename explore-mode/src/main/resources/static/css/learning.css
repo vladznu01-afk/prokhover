@@ -3,6 +3,7 @@
   --lesson-muted: #625545;
   --lesson-line: #d7c7a9;
   --lesson-accent: #65412a;
+  --lesson-link: #245c4e;
   background: #eee8db;
   color: var(--lesson-ink);
 }
@@ -192,6 +193,8 @@
 #lesson-campfire .lesson-figure { width: 100%; }
 #lesson-campfire .lesson-figure img { aspect-ratio: 3.2; }
 
+:is(#lesson-rope-twisting, #lesson-rope-ancient-uses) .lesson-figure img { aspect-ratio: auto; }
+
 #lesson-edible-plants { --plant-wash: #e6edda; --plant-accent: #607347; }
 #lesson-plant-safety { --plant-wash: #f5e4d7; --plant-accent: #a46142; }
 #lesson-plant-preparation { --plant-wash: #f3ead0; --plant-accent: #94712e; }
@@ -242,7 +245,6 @@
 }
 
 .plant-photo-credits summary { cursor: pointer; }
-.plant-photo-credits a { text-decoration: underline; }
 
 .lesson-spread--sequence .lesson-notes {
   display: grid;
@@ -299,7 +301,20 @@
 
 .lesson-summary li + li { margin-top: .5em; }
 
-.lesson-summary a { text-decoration: underline; }
+:is(.lesson-lead, .lesson-note, .lesson-summary) a {
+  color: var(--lesson-link);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+:is(.lesson-lead, .lesson-note, .lesson-summary) a:hover {
+  text-decoration-thickness: .14em;
+}
+
+:is(.lesson-lead, .lesson-note, .lesson-summary) a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
 
 .lesson-inline-figure {
   margin: 14px 0 0;
