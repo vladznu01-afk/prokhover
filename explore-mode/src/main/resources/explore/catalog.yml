@@ -23,8 +23,9 @@ prokhover:
             lesson: edible-plants
             follow-up-lessons: [plant-safety, plant-preparation]
           - slug: rope
-            title: { ru: "Веревки", en: "Rope" }
-            locked: true
+            title: { ru: "Верёвки", en: "Rope" }
+            lesson: rope
+            follow-up-lessons: [rope-twisting, rope-ancient-uses]
           - slug: simple-tools
             title: { ru: "Простейшие орудия", en: "Simple Tools" }
             locked: true

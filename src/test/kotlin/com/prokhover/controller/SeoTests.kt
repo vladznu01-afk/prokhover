@@ -32,8 +32,10 @@ class SeoTests {
         assertTrue(urls.all { it.startsWith("$origin/") })
         assertTrue("$origin/learning-mode/making-fire" in urls)
         assertTrue("$origin/en/learning-mode/making-fire" in urls)
-        assertTrue("$origin/learning-mode/rope" !in urls)
-        assertTrue("$origin/en/learning-mode/rope" !in urls)
+        assertTrue("$origin/learning-mode/rope" in urls)
+        assertTrue("$origin/en/learning-mode/rope" in urls)
+        assertTrue("$origin/learning-mode/finding-water" !in urls)
+        assertTrue("$origin/en/learning-mode/finding-water" !in urls)
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
         assertEquals(urls.size * 3, xml.getElementsByTagNameNS("http://www.w3.org/1999/xhtml", "link").length)
 
@@ -49,7 +51,7 @@ class SeoTests {
         assertTrue("""href="$origin/learning-mode/making-fire" hreflang="ru"""" in lesson ||
             """hreflang="ru" href="$origin/learning-mode/making-fire"""" in lesson)
         assertTrue("application/ld+json" in lesson && """"@type":"Article"""" in lesson)
-        assertTrue("""name="robots" content="noindex,follow"""" in get("/learning-mode/rope").body())
+        assertTrue("""name="robots" content="noindex,follow"""" in get("/learning-mode/finding-water").body())
         val secondPage = "/category/geography-nature?page=2"
         assertTrue("""rel="canonical" href="$origin$secondPage"""" in get(secondPage).body())
         assertEquals(404, get("/article/no-such-article").statusCode())
