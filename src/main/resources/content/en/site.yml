@@ -26,3 +26,20 @@ prokhover:
           pagination: Page navigation
           previous: ← Previous
           next: Next →
+        pages:
+          about:
+            title: About us
+            intro: Prokhover is an educational magazine about how the world works. We cover nature, science, culture, technology, and the things we encounter every day.
+            sections:
+              - title: Articles and illustrated lessons
+                text: Each article starts with a question and explores the ideas behind it. In Learning mode, illustrations and diagrams let you look more closely at how things work.
+              - title: Software development
+                text: IT Tech covers programming, web development, and databases. Explanations and examples connect the theory to what happens in real code.
+            action-label: Open Learning mode
+          contact:
+            title: Contact us
+            intro: Found an error, have a topic to suggest, or want to ask about something on Prokhover? You can reach us through GitHub.
+            sections:
+              - title: What to include
+                text: Share a link to the page and briefly describe your question or suggestion. If you are reporting a factual error, a link to a source helps. GitHub issues are public.
+            action-label: Contact us on GitHub

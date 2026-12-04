@@ -4,6 +4,7 @@ import com.prokhover.config.ContentProperties
 
 class Site(
     val labels: ContentProperties.Labels,
+    val pages: ContentProperties.InfoPages,
     val categories: List<Category>,
     articles: List<Article>,
     editorPicks: List<String>

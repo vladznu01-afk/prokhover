@@ -4,9 +4,15 @@
 <footer th:fragment="footer" class="site-footer">
   <div class="shell footer-wrap">
     <a th:href="@{${language.url('/')}}"><img th:src="@{/logo.svg}" alt="Prokhover"></a>
-    <a th:if="${localizedPath != '/' && localizedPath != '/categories'}" th:href="@{${language.url('/categories')}}"
-       th:text="${site.labels.allCategories}">All Categories</a>
-    <span>© 2026 Prokhover</span>
+    <nav class="footer-links">
+      <a th:if="${localizedPath != '/' && localizedPath != '/categories'}" th:href="@{${language.url('/categories')}}"
+         th:text="${site.labels.allCategories}">All Categories</a>
+      <a th:href="@{${language.url('/about')}}" th:aria-current="${localizedPath == '/about' ? 'page' : null}"
+         th:text="${site.pages.about.title}">About us</a>
+      <a th:href="@{${language.url('/contact')}}" th:aria-current="${localizedPath == '/contact' ? 'page' : null}"
+         th:text="${site.pages.contact.title}">Contact us</a>
+    </nav>
+    <span class="footer-copyright">© 2026 Prokhover</span>
   </div>
 </footer>
 </body>

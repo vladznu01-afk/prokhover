@@ -51,7 +51,7 @@ class ContentService(
             "Duplicate article slug in ${language.code}"
         }
         logger.info("Loaded {} categories and {} articles in {}", categories.size, articles.size, language.code)
-        Site(source.labels, categories, articles, properties.editorPicks)
+        Site(source.labels, source.pages, categories, articles, properties.editorPicks)
     }
 
     init {

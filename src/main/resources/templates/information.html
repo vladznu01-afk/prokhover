@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head}"></head>
+<body class="page-layout">
+<header th:replace="~{fragments/header :: header('')}"></header>
+<main class="article-page info-page shell">
+  <h1 th:text="${infoPage.title}">About us</h1>
+  <p class="article-lead" th:text="${infoPage.intro}"></p>
+  <div class="markdown-content info-sections">
+    <section th:each="section : ${infoPage.sections}">
+      <h2 th:text="${section.title}"></h2>
+      <p th:text="${section.text}"></p>
+    </section>
+  </div>
+  <a class="info-action" th:href="@{${infoActionHref}}" th:text="${infoPage.actionLabel}"></a>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

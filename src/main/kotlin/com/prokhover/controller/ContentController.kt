@@ -1,5 +1,6 @@
 package com.prokhover.controller
 
+import com.prokhover.config.ContentProperties.InfoPage
 import com.prokhover.explore.service.LearningLessonService
 import com.prokhover.model.SiteLanguage
 import com.prokhover.model.SiteRoutes
@@ -39,6 +40,24 @@ class ContentController(
         model.addAttribute("localizedPath", "/")
         model.addAttribute("seo", seo.page(language, "/", labels.homeTitle, labels.homeIntro))
         return "index"
+    }
+
+    @GetMapping(SiteRoutes.about)
+    fun about(@ModelAttribute("language") language: SiteLanguage, model: Model): String =
+        informationPage(language, model, SiteRoutes.about, content.site(language).pages.about,
+            language.url(SiteRoutes.learningCatalog))
+
+    @GetMapping(SiteRoutes.contact)
+    fun contact(@ModelAttribute("language") language: SiteLanguage, model: Model): String =
+        informationPage(language, model, SiteRoutes.contact, content.site(language).pages.contact,
+            "https://github.com/vladznu01-afk/prokhover/issues/new")
+
+    private fun informationPage(language: SiteLanguage, model: Model, path: String, page: InfoPage, actionHref: String): String {
+        model.addAttribute("localizedPath", path)
+        model.addAttribute("infoPage", page)
+        model.addAttribute("infoActionHref", actionHref)
+        model.addAttribute("seo", seo.page(language, path, page.title, page.intro))
+        return "information"
     }
 
     @GetMapping("/learning-mode")
