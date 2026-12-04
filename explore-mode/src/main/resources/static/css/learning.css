@@ -59,6 +59,20 @@
   line-height: 1.5;
 }
 
+.lesson-section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.1rem;
+  color: var(--lesson-accent);
+  font: 600 .875rem/1.5 system-ui, sans-serif;
+}
+
+.lesson-section-links a {
+  padding-block: .25rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
 .lesson-spread p { margin-block: 0 1em; }
 .lesson-spread p:last-child { margin-block-end: 0; }
 
@@ -80,35 +94,6 @@
   display: block;
   width: 100%;
   height: auto;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .lesson-embers::before,
-  .lesson-embers::after {
-    content: "";
-    position: absolute;
-    inset: 44% auto auto 50%;
-    width: 4px;
-    height: 4px;
-    border-radius: 50%;
-    background: #ec8429;
-    box-shadow: 0 0 6px #f0a74c;
-    pointer-events: none;
-    animation: lesson-ember 2s .15s ease-out 2 both;
-  }
-
-  .lesson-embers::after {
-    inset-inline-start: 55%;
-    width: 3px;
-    height: 3px;
-    animation-delay: .6s;
-  }
-
-  @keyframes lesson-ember {
-    0% { opacity: 0; transform: translate(0, 0); }
-    22% { opacity: .8; }
-    100% { opacity: 0; transform: translate(12px, -58px); }
-  }
 }
 
 .lesson-pin {
@@ -188,6 +173,13 @@
 
 .lesson-spread--feature .lesson-figure { width: min(100%, 620px); }
 
+#lesson-making-fire .lesson-figure { max-width: 430px; }
+
+#lesson-making-fire .lesson-figure img {
+  aspect-ratio: 1.08;
+  object-fit: cover;
+}
+
 .lesson-spread--sequence .lesson-body { grid-template-columns: minmax(0, 1fr); }
 
 .lesson-spread--sequence .lesson-figure { width: min(100%, 880px); }
@@ -196,6 +188,61 @@
   aspect-ratio: 2 / 1;
   object-fit: cover;
 }
+
+#lesson-campfire .lesson-figure { width: 100%; }
+#lesson-campfire .lesson-figure img { aspect-ratio: 3.2; }
+
+#lesson-edible-plants { --plant-wash: #e6edda; --plant-accent: #607347; }
+#lesson-plant-safety { --plant-wash: #f5e4d7; --plant-accent: #a46142; }
+#lesson-plant-preparation { --plant-wash: #f3ead0; --plant-accent: #94712e; }
+
+:is(#lesson-edible-plants, #lesson-plant-safety, #lesson-plant-preparation) {
+  border-block-start: 4px solid var(--plant-accent);
+  background: linear-gradient(145deg, var(--plant-wash), #fffaf0 42%, #faf4e5);
+}
+
+:is(#lesson-edible-plants, #lesson-plant-preparation) .lesson-figure { width: min(100%, 680px); }
+:is(#lesson-edible-plants, #lesson-plant-preparation) .lesson-figure img { aspect-ratio: auto; }
+
+.plant-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(8px, 1.5vw, 16px);
+  margin-block-start: 14px;
+}
+
+.plant-comparison figure {
+  margin: 0;
+  border: 1px solid #c9d4b8;
+  border-radius: .4rem;
+  overflow: hidden;
+  background: #e7eddc;
+}
+
+.plant-comparison .plant-comparison-toxic {
+  border-color: #dfb4a1;
+  background: #f5e4d7;
+}
+
+.plant-comparison img { display: block; width: 100%; height: auto; }
+
+.plant-comparison figcaption {
+  display: grid;
+  gap: 3px;
+  padding: .55rem;
+  font: .875rem/1.35 system-ui, sans-serif;
+}
+
+.plant-comparison figcaption span { display: block; color: #873a25; }
+.plant-photo-credits {
+  margin-block-start: 8px;
+  color: var(--lesson-muted);
+  font: .8125rem/1.5 system-ui, sans-serif;
+}
+
+.plant-photo-credits summary { cursor: pointer; }
+.plant-photo-credits a { text-decoration: underline; }
 
 .lesson-spread--sequence .lesson-notes {
   display: grid;
@@ -261,13 +308,11 @@
 @media (min-width: 880px) {
   .lesson-summary:has(> div > .lesson-inline-figure) {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-template-rows: 1fr auto auto 1fr;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    grid-template-rows: auto 1fr;
     grid-template-areas:
-      ". figure"
       "heading figure"
-      "copy figure"
-      ". figure";
+      "copy figure";
     column-gap: clamp(20px, 4vw, 48px);
   }
 
@@ -276,7 +321,7 @@
   .lesson-summary > div:has(> .lesson-inline-figure) > p { grid-area: copy; }
   .lesson-summary > div > .lesson-inline-figure {
     grid-area: figure;
-    align-self: center;
+    align-self: start;
     margin: 0;
   }
 }
@@ -293,20 +338,40 @@
   font: 400 .875rem/1.5 system-ui, sans-serif;
 }
 
-.lesson-reaction-visual {
-  position: relative;
-  padding-block-start: 18px;
+.lesson-reaction-stage {
+  text-align: center;
+  font: 600 clamp(.875rem, 1.4vw, 1rem)/1.35 system-ui, sans-serif;
 }
 
-.lesson-reaction-label {
-  position: absolute;
-  inset-inline-start: 6%;
-  color: var(--lesson-accent);
-  font: 700 .75rem/1.2 system-ui, sans-serif;
+.lesson-reaction-stage strong {
+  display: block;
+  color: var(--lesson-muted);
+  font-size: .75rem;
 }
 
-.lesson-reaction-label--before { inset-block-start: 0; }
-.lesson-reaction-label--after { inset-block-start: calc(51% + 10px); }
+/* Each stage shows one row of the same illustrated reaction. */
+.lesson-reaction-image img {
+  aspect-ratio: 960 / 184;
+  object-fit: cover;
+}
+
+.lesson-reaction-image--before img { object-position: center 10%; }
+.lesson-reaction-image--after img { object-position: center 90%; }
+
+.lesson-reaction-arrow {
+  display: block;
+  width: fit-content;
+  margin: 2px auto 6px;
+  font: 1.4rem/1 system-ui, sans-serif;
+}
+
+.lesson-reaction-equation {
+  margin-top: 8px;
+  font: .875rem/1.5 system-ui, sans-serif;
+}
+
+.lesson-reaction-equation summary { cursor: pointer; }
+.lesson-reaction-equation p { margin-block-start: 4px; }
 
 .lesson-term { white-space: nowrap; }
 

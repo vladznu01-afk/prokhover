@@ -1,12 +1,16 @@
 # What is fire?
 
-**Fire occurs when a fuel undergoes rapid oxidation, a chemical reaction that releases heat and usually light.** In a campfire, combustible substances react with oxygen from the air. Their atoms rearrange to form new substances. The glowing region where gases burn is called a flame.
+**Flames rise above a log because that’s where gases released by the hot wood burn.** Those gases mix with oxygen in the air and react with it. This chemical reaction is called combustion. It gives off heat and often produces light. After the flames die down, the embers can keep glowing.
 
-The complete combustion of methane is a simple example. One methane molecule reacts with two oxygen molecules, producing carbon dioxide and water vapor and releasing heat. **CH₄ + 2O₂ → CO₂ + 2H₂O.**
+<nav class="lesson-section-links" aria-label="Lesson sections">
+  <a href="#lesson-making-fire">What burns</a>
+  <a href="#lesson-friction">Fire by friction</a>
+  <a href="#lesson-campfire">Why fires smoke</a>
+</nav>
 
 ## Flame {#flame}
 
-As wood heats up, it begins to break down in a process called pyrolysis. Some of its products are combustible gases and vapors. They mix with oxygen and burn above the log. Hot gases rise while surrounding air moves toward the base of the fire. That is why flames stretch upward and keep changing shape.
+When heat breaks down wood, the process is called [pyrolysis](term:pyrolysis). It releases combustible gases and vapors. Hot gases rise while fresh air flows in from below and around the sides. That is why flames stretch upward and keep changing shape.
 
 ## Fuel {#wood}
 
@@ -18,15 +22,29 @@ Part of the heated wood becomes porous charcoal. It can keep smoldering and givi
 
 ## What happens to the atoms
 
-Think of atoms as building blocks. When methane burns, the same pieces snap together in a new way. The top row shows methane and oxygen. The bottom row shows carbon dioxide and water.
+Wood releases a mixture of combustible substances. Take one of them, methane, as an example. When it burns, its atoms bond with oxygen atoms in new ways. This produces carbon dioxide and water vapor and releases heat.
 
-<figure class="lesson-inline-figure">
-  <div class="lesson-reaction-visual">
-    <img src="/images/learning/fire-methane-molecules.avif" width="960" height="480" loading="lazy" decoding="async" alt="Before burning: one methane molecule and two oxygen molecules. After burning: one carbon dioxide molecule and two water molecules.">
-    <span class="lesson-reaction-label lesson-reaction-label--before" aria-hidden="true">Before burning</span>
-    <span class="lesson-reaction-label lesson-reaction-label--after" aria-hidden="true">After burning</span>
+<figure class="lesson-inline-figure lesson-reaction">
+  <div class="lesson-reaction-stage">
+    <strong>Before burning</strong>
+    <span>Methane + oxygen</span>
+    <div class="lesson-reaction-image lesson-reaction-image--before">
+      <img src="/images/learning/fire-methane-molecules.avif" width="960" height="480" loading="lazy" decoding="async" alt="One methane molecule and two oxygen molecules.">
+    </div>
   </div>
-  <figcaption>Each row has nine spheres. Dark is carbon, red is oxygen, and pale is hydrogen. <a href="https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations">Equation in OpenStax</a></figcaption>
+  <span class="lesson-reaction-arrow" aria-hidden="true">↓</span>
+  <div class="lesson-reaction-stage">
+    <strong>After burning</strong>
+    <span>Carbon dioxide + water</span>
+    <div class="lesson-reaction-image lesson-reaction-image--after">
+      <img src="/images/learning/fire-methane-molecules.avif" width="960" height="480" loading="lazy" decoding="async" alt="One carbon dioxide molecule and two water molecules.">
+    </div>
+  </div>
+  <figcaption>The atoms are the same. What changes is how they are connected.</figcaption>
+  <details class="lesson-reaction-equation">
+    <summary>Chemical equation</summary>
+    <p>CH₄ + 2O₂ → CO₂ + 2H₂O<br><a href="https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations">Equation in OpenStax</a></p>
+  </details>
 </figure>
 
 ## Three conditions for fire

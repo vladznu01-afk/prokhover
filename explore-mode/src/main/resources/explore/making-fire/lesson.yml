@@ -8,7 +8,6 @@ prokhover:
           src: /images/learning/fire-anatomy.avif
           width: 1296
           height: 864
-          embers: true
           alt:
             ru: Языки пламени над поленьями и тлеющие красные угли под ними.
             en: Flames above split logs with red embers glowing underneath.
