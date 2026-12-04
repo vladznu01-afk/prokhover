@@ -38,6 +38,6 @@ Push changes to `main`, then deploy from your local terminal.
 ssh prokhover-vps ./deploy.sh
 ```
 
-The VPS keeps a Git checkout in `/opt/prokhover/source`. The script fast-forwards `main`, builds the JAR, and restarts the systemd service. If the new version fails its HTTP check, the script restores the previous running version. On the VPS, `journalctl -u prokhover -n 30 --no-pager` shows the latest application logs.
+The VPS keeps a Git checkout in `/opt/prokhover/source`. The script fast-forwards `main`, builds the JAR with a lower CPU scheduling weight than the live site, and restarts the systemd service. If the new version fails its HTTP check, the script restores the previous running version. On the VPS, `journalctl -u prokhover -n 30 --no-pager` shows the latest application logs.
 
 The systemd and Caddy configurations are in `deploy/`. Caddy serves the public HTTPS domain and forwards requests to Spring Boot on `127.0.0.1:8080`.

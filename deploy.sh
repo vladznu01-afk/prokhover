@@ -15,7 +15,7 @@ app_is_healthy() {
 restart_and_check() {
     systemctl restart prokhover.service || return 1
     local attempt
-    for ((attempt = 0; attempt < 30; attempt++)); do
+    for ((attempt = 0; attempt < 75; attempt++)); do
         if app_is_healthy; then
             return 0
         fi
@@ -50,7 +50,8 @@ main() {
     fi
 
     if [[ ! -f "$release_dir/$release" ]]; then
-        ./gradlew --no-daemon --max-workers=1 \
+        systemd-run --quiet --scope --slice=system.slice --property=CPUWeight=25 \
+            ./gradlew --no-daemon --max-workers=1 \
             '-Dorg.gradle.jvmargs=-Xmx384m -XX:MaxMetaspaceSize=384m' \
             -Pkotlin.compiler.execution.strategy=in-process bootJar
         staged_jar=$(mktemp "$release_dir/.build.XXXXXX")
