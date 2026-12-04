@@ -4,6 +4,7 @@ import com.prokhover.explore.config.LearningProperties
 
 data class LearningLesson(
     val title: String,
+    val description: String,
     val introHtml: String,
     val illustration: LearningProperties.Illustration,
     val layout: LearningProperties.Layout,

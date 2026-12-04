@@ -1,8 +1,11 @@
 package com.prokhover.controller
 
-import com.prokhover.model.SiteLanguage
-import com.prokhover.service.ContentService
 import com.prokhover.explore.service.LearningLessonService
+import com.prokhover.model.SiteLanguage
+import com.prokhover.model.SiteRoutes
+import com.prokhover.service.ContentService
+import com.prokhover.service.SeoService
+import com.prokhover.service.SeoService.Breadcrumb
 import org.springframework.http.HttpStatus
 import org.springframework.stereotype.Controller
 import org.springframework.ui.Model
@@ -18,9 +21,9 @@ import org.springframework.web.servlet.view.RedirectView
 @RequestMapping("", "/en")
 class ContentController(
     private val content: ContentService,
-    private val learning: LearningLessonService
+    private val learning: LearningLessonService,
+    private val seo: SeoService
 ) {
-    private val articlesPerPage = 12
     private val formerCategories = mapOf(
         "animals" to ("geography-nature" to null),
         "technology" to ("science" to null),
@@ -31,13 +34,16 @@ class ContentController(
     )
 
     @GetMapping("", "/")
-    fun home(model: Model): String {
+    fun home(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
+        val labels = content.site(language).labels
         model.addAttribute("localizedPath", "/")
+        model.addAttribute("seo", seo.page(language, "/", labels.homeTitle, labels.homeIntro))
         return "index"
     }
 
     @GetMapping("/learning-mode")
     fun learningMode(
+        @ModelAttribute("language") language: SiteLanguage,
         @RequestParam(defaultValue = "1") page: Int,
         @RequestParam(required = false) topic: String?,
         model: Model
@@ -47,6 +53,12 @@ class ContentController(
             chapter.topics.any { "${chapter.slug}/${it.slug}" == topic }
         }?.let { learning.chapterPages.getValue(it.slug) }
         val catalogPage = learning.catalogPage(topicPage ?: page)
+        val labels = content.site(language).labels
+        val description = if (language == SiteLanguage.RU)
+            "Иллюстрированные уроки о явлениях природы, устройстве вещей и принципах работы механизмов."
+        else
+            "Explore illustrated lessons on natural phenomena, everyday objects, and how mechanisms work."
+        model.addAttribute("seo", seo.page(language, catalogPath(catalogPage.number), labels.learningMode, description))
         model.addAttribute("localizedPath", topicPage?.let { "/learning-mode?topic=$topic" } ?: catalogPath(catalogPage.number))
         model.addAttribute("catalogPage", catalogPage)
         model.addAttribute("chapters", learning.chapters)
@@ -70,10 +82,21 @@ class ContentController(
         model.addAttribute("chapter", chapter)
         model.addAttribute("topicCatalogPath", "${catalogPath(learning.chapterPages.getValue(chapter.slug))}#chapter-${chapter.slug}")
         model.addAttribute("topic", topic)
-        val firstLesson = topic.availableLesson ?: return "explore/topic"
+        val labels = content.site(language).labels
+        val firstLesson = topic.availableLesson
+        if (firstLesson == null) {
+            model.addAttribute("seo", seo.page(
+                language, topic.path, topic.title.getValue(language.code), labels.exploreComingSoon, noIndex = true
+            ))
+            return "explore/topic"
+        }
         val spreads = (listOf(firstLesson) + topic.followUpLessons).associateWith { learning.lesson(it, language.code) }
-        model.addAttribute("lessonTitle", spreads.getValue(firstLesson).title)
+        val lesson = spreads.getValue(firstLesson)
         model.addAttribute("lessonSpreads", spreads)
+        model.addAttribute("seo", seo.page(
+            language, topic.path, lesson.title, lesson.description, lesson.illustration.src, article = true,
+            breadcrumbs = listOf(Breadcrumb(labels.learningMode, SiteRoutes.learningCatalog), Breadcrumb(lesson.title, topic.path))
+        ))
         return "explore/lesson"
     }
 
@@ -98,11 +121,17 @@ class ContentController(
         }
     }
 
-    private fun catalogPath(page: Int): String = if (page == 1) "/learning-mode" else "/learning-mode?page=$page"
+    private fun catalogPath(page: Int): String = SiteRoutes.page(SiteRoutes.learningCatalog, page)
 
     @GetMapping("/categories")
-    fun categories(model: Model): String {
-        model.addAttribute("localizedPath", "/categories")
+    fun categories(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
+        val labels = content.site(language).labels
+        val description = if (language == SiteLanguage.RU)
+            "Все рубрики журнала Prokhover о природе, науке, культуре, здоровье, повседневной жизни и IT."
+        else
+            "Browse all Prokhover topics, including nature, science, culture, health, everyday life, and IT."
+        model.addAttribute("localizedPath", SiteRoutes.categories)
+        model.addAttribute("seo", seo.page(language, SiteRoutes.categories, labels.mainNavigation, description))
         return "categories"
     }
 
@@ -115,21 +144,30 @@ class ContentController(
         model: Model
     ): String {
         val former = formerCategories[slug]
-        val category = content.site(language).category(former?.first ?: slug)
-            ?: return "redirect:${language.url("/")}"
-        val categoryPath = "/category/${category.slug}"
+        val site = content.site(language)
+        val category = site.category(former?.first ?: slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
+        val categoryPath = SiteRoutes.category(category.slug)
         val topic = subcategory ?: former?.second
         val selected = category.subcategories.find { it.slug == topic }
         val path = if (selected == null) categoryPath else "$categoryPath/${selected.slug}"
         if (former != null || (topic != null && selected == null)) {
+            if (former == null) throw ResponseStatusException(HttpStatus.NOT_FOUND)
             return "redirect:${language.url(path)}"
         }
         val articles = selected?.articles ?: category.articles
-        val pageCount = maxOf(1, (articles.size + articlesPerPage - 1) / articlesPerPage)
+        val pageCount = SiteRoutes.categoryPageCount(articles.size)
         val currentPage = page.coerceIn(1, pageCount)
+        val articlesPerPage = SiteRoutes.articlesPerPage
         val offset = (currentPage - 1) * articlesPerPage
+        val pagePath = SiteRoutes.page(path, currentPage)
+        val pageTitle = selected?.name ?: category.name
+        val breadcrumbs = buildList {
+            add(Breadcrumb(site.labels.mainNavigation, SiteRoutes.categories))
+            add(Breadcrumb(category.name, if (selected == null) pagePath else categoryPath))
+            if (selected != null) add(Breadcrumb(selected.name, pagePath))
+        }
 
-        model.addAttribute("pageTitle", selected?.name ?: category.name)
+        model.addAttribute("pageTitle", pageTitle)
         model.addAttribute("activeCategory", category.slug)
         model.addAttribute("category", category)
         model.addAttribute("subcategory", selected)
@@ -138,7 +176,11 @@ class ContentController(
         model.addAttribute("currentPage", currentPage)
         model.addAttribute("totalPages", pageCount)
         model.addAttribute("categoryPath", path)
-        model.addAttribute("localizedPath", if (currentPage > 1) "$path?page=$currentPage" else path)
+        model.addAttribute("localizedPath", pagePath)
+        model.addAttribute("seo", seo.page(
+            language, pagePath, pageTitle, selected?.let { "${it.name}. ${category.description}" } ?: category.description,
+            breadcrumbs = breadcrumbs
+        ))
         return "category"
     }
 
@@ -148,10 +190,16 @@ class ContentController(
         @PathVariable slug: String,
         model: Model
     ): String {
-        val article = content.site(language).article(slug) ?: return "redirect:${language.url("/")}"
+        val article = content.site(language).article(slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
+        val path = SiteRoutes.article(slug)
         model.addAttribute("article", article)
         model.addAttribute("activeCategory", article.category)
-        model.addAttribute("localizedPath", "/article/$slug")
+        model.addAttribute("localizedPath", path)
+        model.addAttribute("seo", seo.page(
+            language, path, article.entry.title, article.entry.excerpt,
+            article.entry.image.takeIf { it.isNotBlank() }?.let { "/images/$it" }, article = true,
+            breadcrumbs = listOf(Breadcrumb(article.categoryName, SiteRoutes.category(article.category)), Breadcrumb(article.entry.title, path))
+        ))
         if (article.entry.lifeWheel) model.addAttribute("lifeWheelAreas", content.lifeWheelAreas)
         return "article"
     }

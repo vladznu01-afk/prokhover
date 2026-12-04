@@ -118,8 +118,9 @@ class LearningLessonService(
         require(noteIds.size == notes.size && lesson.points.keys == expectedPoints) {
             "Invalid note anchors or illustration points in ${resource.path}"
         }
+        val description = plainText.render(intro).trim()
         renderTerms(intro, language, path)
-        return LearningLesson(title, renderer.render(intro), lesson.illustration, lesson.layout, notes, sections)
+        return LearningLesson(title, description, renderer.render(intro), lesson.illustration, lesson.layout, notes, sections)
     }
 
     private fun renderTerms(document: Document, language: String, path: String) {

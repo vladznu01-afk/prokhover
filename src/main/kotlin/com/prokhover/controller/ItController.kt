@@ -2,6 +2,9 @@ package com.prokhover.controller
 
 import com.prokhover.it.service.ItCatalogService
 import com.prokhover.model.SiteLanguage
+import com.prokhover.model.SiteRoutes
+import com.prokhover.service.SeoService
+import com.prokhover.service.SeoService.Breadcrumb
 import org.springframework.http.HttpStatus
 import org.springframework.stereotype.Controller
 import org.springframework.ui.Model
@@ -12,14 +15,19 @@ import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.server.ResponseStatusException
 
 @Controller
-@RequestMapping("/category/it-tech", "/en/category/it-tech")
-class ItController(private val catalog: ItCatalogService) {
+@RequestMapping(SiteRoutes.it, "/en" + SiteRoutes.it)
+class ItController(private val catalog: ItCatalogService, private val seo: SeoService) {
     @ModelAttribute("itLabels")
     fun labels(@ModelAttribute("language") language: SiteLanguage) = catalog.labels(language.code)
 
     @GetMapping
-    fun home(model: Model): String {
-        model.addAttribute("localizedPath", "/category/it-tech")
+    fun home(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
+        val description = if (language == SiteLanguage.RU)
+            "Теория разработки ПО с примерами и схемами. Java, Spring Boot, веб-API, базы данных и инструменты разработки."
+        else
+            "Learn software development with illustrated explanations of Java, Spring Boot, web APIs, databases, and tooling."
+        model.addAttribute("localizedPath", SiteRoutes.it)
+        model.addAttribute("seo", seo.page(language, SiteRoutes.it, "IT Tech", description))
         model.addAttribute("courses", catalog.courses)
         return "it/index"
     }
@@ -31,7 +39,13 @@ class ItController(private val catalog: ItCatalogService) {
         model: Model
     ): String {
         val course = catalog.course(slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
-        model.addAttribute("localizedPath", "/category/it-tech/courses/$slug")
+        val path = SiteRoutes.course(slug)
+        val title = course.title.text(language.code)
+        model.addAttribute("localizedPath", path)
+        model.addAttribute("seo", seo.page(
+            language, path, title, course.description.text(language.code), course.image,
+            breadcrumbs = listOf(Breadcrumb("IT Tech", SiteRoutes.it), Breadcrumb(title, path))
+        ))
         model.addAttribute("course", course)
         model.addAttribute("articles", catalog.courseArticles(language.code, course))
         return "it/course"
@@ -46,10 +60,20 @@ class ItController(private val catalog: ItCatalogService) {
     ): String {
         val key = "$folder/$slug"
         val article = catalog.article(language.code, key) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
-        model.addAttribute("localizedPath", "/category/it-tech/articles/$key")
-        model.addAttribute("course", checkNotNull(catalog.courseForArticle(key)))
+        val course = checkNotNull(catalog.courseForArticle(key))
+        val path = SiteRoutes.itArticle(key)
+        model.addAttribute("localizedPath", path)
+        model.addAttribute("course", course)
         model.addAttribute("itArticle", article)
         model.addAttribute("glossary", catalog.glossary(language.code, key))
+        model.addAttribute("seo", seo.page(
+            language, path, article.title, article.description, article = true,
+            breadcrumbs = listOf(
+                Breadcrumb("IT Tech", SiteRoutes.it),
+                Breadcrumb(course.title.text(language.code), SiteRoutes.course(course.slug)),
+                Breadcrumb(article.title, path)
+            )
+        ))
         return "it/article"
     }
 }

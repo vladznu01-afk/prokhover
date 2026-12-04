@@ -3,6 +3,7 @@ package com.prokhover.it.service
 import com.prokhover.it.config.ItProperties
 import com.prokhover.it.model.ItArticle
 import org.commonmark.node.Heading
+import org.commonmark.node.Paragraph
 import org.commonmark.parser.Parser
 import org.commonmark.renderer.html.HtmlRenderer
 import org.commonmark.renderer.text.TextContentRenderer
@@ -30,7 +31,9 @@ class ItCatalogService(
             require(heading is Heading && heading.level == 1) { "Missing article title in ${resource.path}" }
             val title = plainText.render(heading).trim()
             heading.unlink()
-            ItArticle(key, title, renderer.render(document))
+            val description = generateSequence(document.firstChild) { it.next }
+                .filterIsInstance<Paragraph>().firstOrNull()?.let { plainText.render(it).trim() }.orEmpty()
+            ItArticle(key, title, description.ifBlank { title }, renderer.render(document))
         }
     }
 
