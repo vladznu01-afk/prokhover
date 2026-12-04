@@ -38,8 +38,6 @@ prokhover:
             action-label: Open Learning mode
           contact:
             title: Contact us
-            intro: Found an error, have a topic to suggest, or want to ask about something on Prokhover? You can reach us through GitHub.
-            sections:
-              - title: What to include
-                text: Share a link to the page and briefly describe your question or suggestion. If you are reporting a factual error, a link to a source helps. GitHub issues are public.
-            action-label: Contact us on GitHub
+            intro: ""
+            sections: []
+            action-label: prokhovich2@gmail.com

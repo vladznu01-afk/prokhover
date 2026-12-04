@@ -48,15 +48,16 @@ class ContentController(
             language.url(SiteRoutes.learningCatalog))
 
     @GetMapping(SiteRoutes.contact)
-    fun contact(@ModelAttribute("language") language: SiteLanguage, model: Model): String =
-        informationPage(language, model, SiteRoutes.contact, content.site(language).pages.contact,
-            "https://github.com/vladznu01-afk/prokhover/issues/new")
+    fun contact(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
+        val page = content.site(language).pages.contact
+        return informationPage(language, model, SiteRoutes.contact, page, "mailto:${page.actionLabel}")
+    }
 
     private fun informationPage(language: SiteLanguage, model: Model, path: String, page: InfoPage, actionHref: String): String {
         model.addAttribute("localizedPath", path)
         model.addAttribute("infoPage", page)
         model.addAttribute("infoActionHref", actionHref)
-        model.addAttribute("seo", seo.page(language, path, page.title, page.intro))
+        model.addAttribute("seo", seo.page(language, path, page.title, page.intro.ifBlank { page.actionLabel }))
         return "information"
     }
 

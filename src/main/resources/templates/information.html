@@ -5,8 +5,8 @@
 <header th:replace="~{fragments/header :: header('')}"></header>
 <main class="article-page info-page shell">
   <h1 th:text="${infoPage.title}">About us</h1>
-  <p class="article-lead" th:text="${infoPage.intro}"></p>
-  <div class="markdown-content info-sections">
+  <p class="article-lead" th:if="${!infoPage.intro.isBlank()}" th:text="${infoPage.intro}"></p>
+  <div class="markdown-content info-sections" th:if="${!infoPage.sections.empty}">
     <section th:each="section : ${infoPage.sections}">
       <h2 th:text="${section.title}"></h2>
       <p th:text="${section.text}"></p>
