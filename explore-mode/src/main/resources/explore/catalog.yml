@@ -20,7 +20,8 @@ prokhover:
             locked: true
           - slug: edible-plants
             title: { ru: "Съедобные и несъедобные растения", en: "Edible and Inedible Plants" }
-            locked: true
+            lesson: edible-plants
+            follow-up-lessons: [plant-safety, plant-preparation]
           - slug: rope
             title: { ru: "Веревки", en: "Rope" }
             locked: true

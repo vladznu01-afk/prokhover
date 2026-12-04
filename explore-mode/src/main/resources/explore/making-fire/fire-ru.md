@@ -1,12 +1,16 @@
 # Что такое огонь
 
-**Огонь — это проявление горения, быстрой реакции окисления с выделением тепла и обычно света.** В костре горючие вещества реагируют с кислородом воздуха. Атомы перегруппировываются, образуя новые вещества. Светящаяся область, где горят газы, называется пламенем.
+**Пламя поднимается над поленом, потому что там горят газы, которые выделяет нагретая древесина.** Они смешиваются с кислородом воздуха и вступают с ним в химическую реакцию. Это и есть горение. Оно выделяет тепло и часто сопровождается свечением. Когда пламя исчезает, оставшиеся угли могут ещё долго тлеть.
 
-Простой пример — полное сгорание метана. Одна молекула метана реагирует с двумя молекулами кислорода. Образуются углекислый газ и водяной пар, выделяется тепло. **CH₄ + 2O₂ → CO₂ + 2H₂O.**
+<nav class="lesson-section-links" aria-label="Разделы урока">
+  <a href="#lesson-making-fire">Что горит</a>
+  <a href="#lesson-friction">Огонь трением</a>
+  <a href="#lesson-campfire">Почему костёр дымит</a>
+</nav>
 
 ## Пламя {#flame}
 
-При нагреве древесина начинает разлагаться. Этот процесс называют пиролизом. Часть продуктов разложения — горючие газы и пары. Они смешиваются с кислородом и горят над поленом. Горячие газы поднимаются, а окружающий воздух движется к основанию огня. Поэтому пламя вытягивается вверх и меняет форму.
+Разложение древесины от нагрева называют [пиролизом](term:pyrolysis). Так появляются горючие газы и пары. Горячие газы поднимаются, а снизу и с боков к огню поступает свежий воздух. Поэтому языки пламени тянутся вверх и меняют форму.
 
 ## Топливо {#wood}
 
@@ -18,15 +22,29 @@
 
 ## Что происходит с атомами
 
-Атомы похожи на детали конструктора. Когда метан горит, те же детали соединяются по-новому. Сверху — метан и кислород, снизу — углекислый газ и вода.
+Древесина выделяет смесь горючих веществ. Возьмём для примера одно из них — метан. При горении его атомы соединяются с атомами кислорода по-новому. Получаются углекислый газ и вода в виде пара, выделяется тепло.
 
-<figure class="lesson-inline-figure">
-  <div class="lesson-reaction-visual">
-    <img src="/images/learning/fire-methane-molecules.avif" width="960" height="480" loading="lazy" decoding="async" alt="До горения — молекула метана и две молекулы кислорода. После горения — молекула углекислого газа и две молекулы воды.">
-    <span class="lesson-reaction-label lesson-reaction-label--before" aria-hidden="true">До горения</span>
-    <span class="lesson-reaction-label lesson-reaction-label--after" aria-hidden="true">После горения</span>
+<figure class="lesson-inline-figure lesson-reaction">
+  <div class="lesson-reaction-stage">
+    <strong>До горения</strong>
+    <span>Метан + кислород</span>
+    <div class="lesson-reaction-image lesson-reaction-image--before">
+      <img src="/images/learning/fire-methane-molecules.avif" width="960" height="480" loading="lazy" decoding="async" alt="Одна молекула метана и две молекулы кислорода.">
+    </div>
   </div>
-  <figcaption>В обоих рядах по девять шариков. Тёмный — углерод, красные — кислород, светлые — водород. <a href="https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations">Уравнение в OpenStax</a></figcaption>
+  <span class="lesson-reaction-arrow" aria-hidden="true">↓</span>
+  <div class="lesson-reaction-stage">
+    <strong>После горения</strong>
+    <span>Углекислый газ + вода</span>
+    <div class="lesson-reaction-image lesson-reaction-image--after">
+      <img src="/images/learning/fire-methane-molecules.avif" width="960" height="480" loading="lazy" decoding="async" alt="Одна молекула углекислого газа и две молекулы воды.">
+    </div>
+  </div>
+  <figcaption>Атомы остались те же. Изменилось то, как они соединены.</figcaption>
+  <details class="lesson-reaction-equation">
+    <summary>Уравнение реакции</summary>
+    <p>CH₄ + 2O₂ → CO₂ + 2H₂O<br><a href="https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations">Уравнение в OpenStax</a></p>
+  </details>
 </figure>
 
 ## Три условия горения

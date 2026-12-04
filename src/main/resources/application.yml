@@ -12,6 +12,7 @@ spring:
       - classpath:explore/terms.yml
       - classpath:explore/introduction/lesson.yml
       - classpath:explore/making-fire/lesson.yml
+      - classpath:explore/edible-plants/lesson.yml
       - classpath:explore/lever/lesson.yml
       - classpath:content/ru/site.yml
       - classpath:content/ru/science.yml

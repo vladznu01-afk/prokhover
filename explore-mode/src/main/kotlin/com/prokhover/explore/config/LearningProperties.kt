@@ -39,7 +39,6 @@ data class LearningProperties(
         val src: String,
         val width: Int,
         val height: Int,
-        val embers: Boolean = false,
         val alt: Map<String, String> = emptyMap()
     ) {
         init {

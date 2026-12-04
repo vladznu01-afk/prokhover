@@ -28,7 +28,6 @@
           <img th:src="@{${lesson.illustration.src}}" th:width="${lesson.illustration.width}"
                th:height="${lesson.illustration.height}" th:alt="${lesson.illustration.alt[language.code] ?: ''}"
                th:loading="${status.first ? 'eager' : 'lazy'}" th:fetchpriority="${status.first ? 'high' : null}">
-          <span class="lesson-embers" th:if="${lesson.illustration.embers}" aria-hidden="true"></span>
           <th:block th:if="${lesson.layout.pins}">
             <a class="lesson-pin" th:each="note, iter : ${lesson.notes}"
                th:href="|#${notePrefix}${note.id}|" th:aria-label="${note.section.title}"

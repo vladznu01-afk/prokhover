@@ -1,0 +1,33 @@
+prokhover:
+  explore:
+    lessons:
+      edible-plants:
+        markdown: { ru: explore/edible-plants/parts-ru.md, en: explore/edible-plants/parts-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/edible-plant-parts.avif
+          width: 1152
+          height: 768
+          alt:
+            ru: Слева корень моркови с листьями, в центре головка брокколи с зелёными бутонами, справа раскрытый стручок с горошинами.
+            en: A carrot root with leaves on the left, a head of broccoli with green buds in the middle, and an open pea pod on the right.
+      plant-safety:
+        markdown: { ru: explore/edible-plants/safety-ru.md, en: explore/edible-plants/safety-en.md }
+        layout: feature
+        illustration:
+          src: /images/learning/rhubarb-leaf-and-stalk.avif
+          width: 1056
+          height: 704
+          alt:
+            ru: Широкая зелёная листовая пластинка ревеня и длинный красный черешок. Рядом показан срез черешка.
+            en: A broad green rhubarb leaf blade with its long red stalk and a close look at the cut stalk.
+      plant-preparation:
+        markdown: { ru: explore/edible-plants/preparation-ru.md, en: explore/edible-plants/preparation-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/red-kidney-beans.avif
+          width: 960
+          height: 410
+          alt:
+            ru: Слева сухие зёрна красной фасоли, справа приготовленная фасоль в миске.
+            en: Dried red kidney beans on the left and a bowl of cooked kidney beans on the right.

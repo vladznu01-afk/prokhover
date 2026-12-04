@@ -4,3 +4,6 @@ prokhover:
       oxidizer:
         ru: Представьте зажжённую свечу под перевёрнутым стаканом. Пламя расходует кислород, и когда его под стаканом становится слишком мало, свеча гаснет. Кислород помогает воску гореть. В этой реакции его называют окислителем. В костре он играет ту же роль.
         en: Picture a lit candle under an upside-down glass. The flame uses up oxygen, and the candle goes out when there is too little oxygen left under the glass. Oxygen lets the wax burn. In this reaction we call it the oxidizer. It plays the same role in a campfire.
+      pyrolysis:
+        ru: От сильного нагрева вещества в древесине распадаются на более простые. Часть из них уходит в виде газа и пара, а на полене остаётся тёмный уголь. Такое разложение от нагрева называют пиролизом.
+        en: Strong heat breaks substances in the wood into simpler ones. Some escape as gas and vapor, and dark charcoal remains on the log. This breakdown caused by heat is called pyrolysis.
