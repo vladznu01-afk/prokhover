@@ -12,7 +12,9 @@
       <p th:text="${section.text}"></p>
     </section>
   </div>
+  <!--email_off-->
   <a class="info-action" th:href="@{${infoActionHref}}" th:text="${infoPage.actionLabel}"></a>
+  <!--/email_off-->
 </main>
 <footer th:replace="~{fragments/footer :: footer}"></footer>
 </body>
