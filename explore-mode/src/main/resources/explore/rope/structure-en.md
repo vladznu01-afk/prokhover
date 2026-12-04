@@ -1,17 +1,23 @@
 # How rope came about
 
-How can you tie two objects together when all you have are short fibers? Overlap the fibers and twist them into a long, flexible cord. We don’t know who first worked this out. Fibers decay, so the first ropes left far fewer traces than stone tools did.
+To tie a bundle of sticks, you need a cord long enough to wrap around the bundle and knot the ends. Short fibers can make that cord if their ends overlap. Some fibers end while others carry on, so twisting them together makes a strand longer than any individual fiber.
 
-## What archaeologists found {#first-evidence}
+## Where the fibers came from {#fiber-source}
 
-A fragment of three-ply cord survived on a stone flake from Abri du Maras in southern France. Its makers used fibers from the inner bark of a tree. The fragment dates to roughly 41,000–52,000 years ago. At Hohle Fels in southern Germany, archaeologists found a four-holed mammoth-ivory object more than 35,000 years old. Researchers made rope with a replica to show how the tool might have worked.
+One early material was bast, the fibrous layer beneath a tree’s outer bark. It can be separated into thin, flexible strips. The loose fibers are at the left of the illustration. Further to the right, they come together into three strands.
 
-[Read about the discovery and see microscope images of the cord — CNRS](https://www.cnrs.fr/en/press/neanderthal-cord-weaver) · [Hohle Fels experiment](https://orbi.uliege.be/handle/2268/313748)
+## How short fibers hold together {#basic-structure}
 
-## The basic design {#basic-structure}
+Lay two small bundles so the last inch or two of the first lies alongside the start of the second. Pull the loose ends and the bundles slide apart. Twist the overlap and the fibers press against each other. Friction holds them in place. You can make the strand longer by adding another bundle in the same way. [Adding fibers, figure 4.7](https://www.bkeithropemaker.com/Rope_Chapt_4.html)
 
-The illustration shows fibers on the left, twisted strands in the middle, and the finished rope on the right. First, the fibers overlap so that each end is held by its neighbors. Twisting helps friction keep them from sliding apart. Then the strands are wrapped together in the opposite direction. This makes the finished cord less inclined to unwind. Two strands are enough for a simple demonstration. [NOAA’s two-ply cord activity](https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/tying-science-to-history)
+## Why the strands are laid in the opposite direction {#reverse-lay}
 
-## What early cord was used for {#early-uses}
+A twisted strand springs back toward its original shape. Twist two strands in the same direction, then wrap them around each other in the opposite direction. As each strand tries to unwind one way, it pulls the shared turns tighter the other way. This helps the cord keep its shape. The right of the illustration shows the same idea with three strands. [The next spread](#lesson-rope-twisting) shows how to try it with two strips of cloth. [NOAA’s two-ply cord activity](https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/tying-science-to-history)
 
-The fragment at Abri du Maras was found on a stone flake. Researchers suggest that the cord might have attached the flake to a handle or formed part of a bag used to carry it. Too little of the cord survives to tell which purpose it served. [Study of the Abri du Maras fragment](https://pmc.ncbi.nlm.nih.gov/articles/PMC7145842/)
+## What survives of ancient cord
+
+<span id="lesson-note-first-evidence"></span>
+
+A stone flake from Abri du Maras in France still carried a piece of cord about 6 mm long. Under the microscope, researchers identified three strands made from inner-bark fibers. The find dates to about 41,000–52,000 years ago. That shows people could already make this kind of cord. Too little survives to tell how they used this particular piece. [Microscope images from CNRS](https://www.cnrs.fr/en/press/neanderthal-cord-weaver) · [Research paper on the find](https://pmc.ncbi.nlm.nih.gov/articles/PMC7145842/)
+
+At Hohle Fels cave in Germany, archaeologists found a mammoth-ivory object with four holes that is more than 35,000 years old. Researchers fed bundles of plant fiber through the holes of a replica and made a rope. The experiment tested whether the object could have been a ropemaking tool. [Hohle Fels experiment](https://orbi.uliege.be/handle/2268/313748)
