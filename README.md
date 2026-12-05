@@ -22,6 +22,8 @@ Open [the home page](http://localhost:8080/) or [the English edition](http://loc
 
 The application loads its content from Markdown and YAML bundled with the project.
 
+For a new magazine article, use the next global `position` in both language catalogs. The homepage features the article with the highest `position`.
+
 ## Test and build
 
 ```sh

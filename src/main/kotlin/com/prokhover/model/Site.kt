@@ -12,9 +12,9 @@ class Site(
     private val categoriesBySlug = categories.associateBy { it.slug }
     private val articlesBySlug = articles.associateBy { it.entry.slug }
     private val selectedArticles = editorPicks.map(articlesBySlug::getValue).distinct()
-    val featured = selectedArticles.firstOrNull() ?: articles.lastOrNull()
-    val latest = articles.asReversed().asSequence().filterNot { it == featured }.take(8).toList()
-    val editorPicks = selectedArticles.drop(1).filterNot { it in latest }
+    val featured = articles.lastOrNull()
+    val latest = articles.asReversed().drop(1).take(8)
+    val editorPicks = selectedArticles.filterNot { it == featured || it in latest }
 
     fun category(slug: String): Category? = categoriesBySlug[slug]
     fun article(slug: String): Article? = articlesBySlug[slug]

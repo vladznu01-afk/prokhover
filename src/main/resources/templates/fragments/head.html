@@ -2,6 +2,11 @@
 <html xmlns:th="http://www.thymeleaf.org">
 <head th:fragment="head">
   <meta charset="UTF-8">
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5J5WKWSD"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title th:text="${seo.title}">Prokhover</title>
   <meta name="description" th:content="${seo.description}">

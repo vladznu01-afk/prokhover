@@ -11,6 +11,19 @@ import org.springframework.boot.test.context.SpringBootTest
 class ContentServiceTests @Autowired constructor(private val content: ContentService) {
 
     @Test
+    fun `home features the newest article and lists the next eight once`() {
+        for (language in SiteLanguage.entries) {
+            val site = content.site(language)
+            val newest = site.categories.flatMap { it.articles }
+                .sortedByDescending { it.entry.position }
+                .take(9)
+            assertEquals(newest.first(), site.featured, language.code)
+            assertEquals(newest.drop(1), site.latest, language.code)
+            assertTrue(site.editorPicks.none { it in newest }, language.code)
+        }
+    }
+
+    @Test
     fun `subcategories cover each article exactly once in both languages`() {
         for (language in SiteLanguage.entries) {
             val site = content.site(language)
