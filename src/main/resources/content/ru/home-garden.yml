@@ -1099,6 +1099,7 @@ prokhover:
                 # muted sage and warm cream, landscape 3:2 crop with the principal objects safe near the center. No
                 # readable text, numbers, logos, hands, decorative wheel, or generated typography.
                 image: time-management-weekly-plan.avif
+                image-alt: 'Открытый ежедневник, карандаш и наручные часы на столе.'
                 position: 61
                 published-on: "2026-12-04"
                 life-wheel: true

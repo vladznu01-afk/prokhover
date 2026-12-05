@@ -1443,6 +1443,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: teal
                 image: uses-of-seaweed-cover.avif
+                image-alt: 'Тарелка с разноцветными водорослями и миска с заправкой.'
                 position: 57
                 published-on: "2026-12-04"
                 body: |
@@ -1591,6 +1592,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: teal
                 image: static-electricity-cover.avif
+                image-alt: 'Женщина гладит кошку и тянется к дверной ручке. Искры показывают статический разряд.'
                 position: 64
                 published-on: "2026-12-04"
                 body: |

@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<img th:fragment="cover(article, sizes, loading, priority)" th:if="${!article.entry.image.empty}"
+     th:src="@{'/images/' + ${article.entry.image}}" th:alt="${article.coverAlt}"
+     th:attr="srcset=${article.cover?.srcset},sizes=${article.cover != null ? sizes : null},
+              width=${article.cover?.width},height=${article.cover?.height},fetchpriority=${priority}"
+     th:loading="${loading}" decoding="async">
+</body>
+</html>

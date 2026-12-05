@@ -44,6 +44,26 @@ tasks.named('test') {
     useJUnitPlatform()
 }
 
+def stylesheetSources = files(['site.css', 'dropdown.css', 'landing.css'].collect {
+    layout.projectDirectory.file("src/main/resources/static/css/${it}")
+})
+def stylesheetBundle = layout.buildDirectory.file('generated/site-css/prokhover.css')
+
+tasks.register('bundleSiteStyles') {
+    inputs.files(stylesheetSources).withPropertyName('stylesheets')
+    outputs.file(stylesheetBundle)
+    doLast {
+        def target = stylesheetBundle.get().asFile
+        target.parentFile.mkdirs()
+        target.setText(stylesheetSources.collect { it.getText('UTF-8') }.join('\n'), 'UTF-8')
+    }
+}
+
+tasks.named('processResources') {
+    dependsOn tasks.named('bundleSiteStyles')
+    from(stylesheetBundle) { into 'static/css' }
+}
+
 tasks.named('bootJar') {
     archiveFileName = 'prokhover.jar'
 }

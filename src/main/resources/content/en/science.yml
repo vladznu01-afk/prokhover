@@ -1428,6 +1428,7 @@ prokhover:
                 read-time: 5 min read
                 accent: teal
                 image: uses-of-seaweed-cover.avif
+                image-alt: 'A plate of colourful seaweed beside a bowl of dressing.'
                 position: 57
                 published-on: "2026-12-04"
                 body: |
@@ -1576,6 +1577,7 @@ prokhover:
                 read-time: 5 min read
                 accent: teal
                 image: static-electricity-cover.avif
+                image-alt: 'A woman pets a cat and reaches for a doorknob, with sparks illustrating static discharge.'
                 position: 64
                 published-on: "2026-12-04"
                 body: |

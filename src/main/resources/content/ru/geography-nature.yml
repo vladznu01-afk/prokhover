@@ -592,6 +592,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: green
                 image: elephants-are-true-friends-cover.avif
+                image-alt: 'Стадо слонов с детёнышами идёт по саванне на закате.'
                 position: 21
                 published-on: "2026-12-04"
                 body: |
@@ -911,6 +912,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: blue
                 image: how-mirages-form-cover.avif
+                image-alt: 'На иллюстрации мираж города словно висит над караваном в пустыне.'
                 position: 34
                 published-on: "2026-12-04"
                 body: |
@@ -1640,6 +1642,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: amber
                 image: first-ten-domesticated-animals-point-1.avif
+                image-alt: 'Две волкоподобные собаки рядом с золотистым ретривером.'
                 position: 58
                 published-on: "2026-12-04"
                 body: |
@@ -1853,6 +1856,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: teal
                 image: northern-white-rhino-cover.avif
+                image-alt: 'Два белых носорога идут по травянистой равнине.'
                 position: 59
                 published-on: "2026-12-04"
                 body: |
@@ -2151,6 +2155,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: teal
                 image: how-clouds-and-rain-form-cover.avif
+                image-alt: 'Тёмная туча с полосами дождя над горизонтом на фоне голубого неба.'
                 position: 60
                 published-on: "2026-12-04"
                 body: |
@@ -2374,6 +2379,7 @@ prokhover:
                 read-time: 2 мин чтения
                 accent: teal
                 image: rhino-species-indian.avif
+                image-alt: 'Индийский носорог с одним рогом стоит в высокой траве.'
                 position: 62
                 published-on: "2026-12-04"
                 body: |

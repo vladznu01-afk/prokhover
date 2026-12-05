@@ -38,7 +38,7 @@ class ContentController(
     fun home(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
         val labels = content.site(language).labels
         model.addAttribute("localizedPath", "/")
-        model.addAttribute("seo", seo.page(language, "/", labels.homeTitle, labels.homeIntro))
+        model.addAttribute("seo", seo.page(language, "/", labels.homeSeoTitle, labels.homeSeoDescription))
         return "index"
     }
 

@@ -11,7 +11,9 @@
     <p class="article-lead" th:text="${article.entry.excerpt}">Article summary</p>
     <div class="article-meta" th:replace="~{fragments/article-meta :: meta(${article.entry.publishedOn}, ${article.entry.readTime})}"></div>
     <img class="article-cover" th:if="${article.entry.image != ''}"
-         th:src="@{'/images/' + ${article.entry.image}}" th:alt="${article.entry.title}">
+         th:src="@{'/images/' + ${article.entry.image}}" th:alt="${article.coverAlt}"
+         th:attr="srcset=${article.cover?.srcset},sizes=${article.cover != null ? '(max-width: 1180px) 94vw, 1116px' : null},
+                  width=${article.cover?.width},height=${article.cover?.height}">
     <div class="markdown-content" th:utext="${article.html}"></div>
     <th:block th:if="${article.entry.lifeWheel}">
       <section th:replace="~{fragments/life-wheel :: wheel}"></section>

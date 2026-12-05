@@ -10,6 +10,8 @@ import org.commonmark.node.Heading
 import org.commonmark.parser.Parser
 import org.commonmark.renderer.html.HtmlRenderer
 import org.slf4j.LoggerFactory
+import org.springframework.core.io.ClassPathResource
+import org.springframework.core.io.support.PropertiesLoaderUtils
 import org.springframework.stereotype.Service
 
 @Service
@@ -20,6 +22,15 @@ class ContentService(
 ) {
     val lifeWheelAreas = properties.lifeWheelAreas
     private val logger = LoggerFactory.getLogger(javaClass)
+    private val coverDimensions = PropertiesLoaderUtils.loadAllProperties("cover-previews.properties")
+    private val covers = coverDimensions.stringPropertyNames().associateWith { file ->
+        val (width, height) = coverDimensions.getProperty(file).split(',').map(String::toInt)
+        val previews = listOf(320, 640, 960).mapNotNull { size ->
+            val path = "/images/previews/${file.substringBeforeLast('.')}-${size}.avif"
+            if (size < width && ClassPathResource("static$path").exists()) "$path ${size}w" else null
+        }
+        Article.Cover(width, height, (previews + "/images/$file ${width}w").joinToString(", "))
+    }
     private val sites = SiteLanguage.entries.associateWith { language ->
         val source = properties.languages.getValue(language.code)
         val categories = source.categories.entries.sortedBy { it.value.position }.map { (slug, category) ->
@@ -33,7 +44,7 @@ class ContentService(
                 val document = parser.parse(article.body)
                 // The article template provides the page title.
                 (document.firstChild as? Heading)?.takeIf { it.level == 1 }?.unlink()
-                Article(article, slug, category.name, renderer.render(document))
+                Article(article, slug, category.name, renderer.render(document), covers[article.image])
             }.sortedBy { it.entry.position }
             val articlesByTopic = articles.groupBy { it.entry.subcategory }
             val subcategories = category.subcategories.map { topic ->
