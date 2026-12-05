@@ -24,7 +24,7 @@
   <meta name="twitter:image" th:content="${seo.standardImage}">
   <script type="application/ld+json" th:if="${seo.structuredData != null}" th:utext="${seo.structuredData}"></script>
   <link rel="icon" type="image/svg+xml" th:href="@{/favicon.svg}">
-  <link rel="stylesheet" th:href="@{/css/site.css(v='2')}">
+  <link rel="stylesheet" th:href="@{/css/site.css(v='3')}">
   <link rel="stylesheet" th:href="@{/css/dropdown.css}">
   <link rel="stylesheet" th:href="@{/css/landing.css}">
   <link rel="stylesheet" th:href="@{/css/learning.css}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
