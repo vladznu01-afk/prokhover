@@ -81,8 +81,21 @@ class SeoTests {
         assertEquals(404, get("/article/no-such-article").statusCode())
     }
 
-    private fun get(path: String): HttpResponse<String> = http.send(
-        HttpRequest.newBuilder(URI.create("http://127.0.0.1:$port$path")).GET().build(),
+    @Test
+    fun `both missing page templates preserve 404 and link to local navigation`() {
+        for (prefix in listOf("", "/en")) {
+            val response = get("$prefix/article/no-such-article", "text/html")
+            assertEquals(404, response.statusCode())
+            val page = response.body()
+            val heading = if (prefix.isEmpty()) "Страница не найдена" else "Page not found"
+            assertTrue("<h1>$heading</h1>" in page)
+            assertTrue("""href="$prefix/categories"""" in page)
+            assertTrue("""name="robots" content="noindex,follow"""" in page)
+        }
+    }
+
+    private fun get(path: String, accept: String = "*/*"): HttpResponse<String> = http.send(
+        HttpRequest.newBuilder(URI.create("http://127.0.0.1:$port$path")).header("Accept", accept).GET().build(),
         HttpResponse.BodyHandlers.ofString()
     )
 }

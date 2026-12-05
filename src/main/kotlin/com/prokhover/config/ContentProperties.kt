@@ -31,6 +31,9 @@ data class ContentProperties(
     data class Labels(
         val homeTitle: String,
         val homeIntro: String,
+        val homeSeoTitle: String,
+        val homeSeoDescription: String,
+        val homeTopics: String,
         val featuredStory: String,
         val moreEditorPicks: String,
         val mainNavigation: String,
@@ -76,6 +79,7 @@ data class ContentProperties(
         val image: String = "",
         val body: String,
         val lifeWheel: Boolean = false,
-        val publishedOn: LocalDate? = null
+        val publishedOn: LocalDate? = null,
+        val imageAlt: String = ""
     )
 }

@@ -3,7 +3,7 @@
 <body>
 <footer th:fragment="footer" class="site-footer">
   <div class="shell footer-wrap">
-    <a th:href="@{${language.url('/')}}"><img th:src="@{/logo.svg}" alt="Prokhover"></a>
+    <a th:href="@{${language.url('/')}}"><img th:src="@{/logo.svg}" width="252" height="56" alt="Prokhover"></a>
     <nav class="footer-links">
       <a th:if="${localizedPath != '/' && localizedPath != '/categories'}" th:href="@{${language.url('/categories')}}"
          th:text="${site.labels.allCategories}">All Categories</a>

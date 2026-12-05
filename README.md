@@ -24,6 +24,8 @@ The application loads its content from Markdown and YAML bundled with the projec
 
 For a new magazine article, set the same `published-on` date (YYYY-MM-DD) and next global `position` in both language catalogs. The homepage features the article with the latest publication date and uses `position` to break ties. IT articles use the default publication date in `it/catalog.yml` or an entry such as `"[svg/svg-introduction]": "2026-12-04"` under `article-published-on`.
 
+Describe the cover in each language's `image-alt` field. After adding or replacing a magazine cover, run `python3 scripts/build-cover-previews.py` with ImageMagick installed and commit the resulting previews and manifest. Pages can fall back to the original cover.
+
 ## Test and build
 
 ```sh

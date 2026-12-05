@@ -1051,6 +1051,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: violet
                 image: voynich-manuscript-unreadable-book-cover.avif
+                image-alt: 'Открытая рукопись с рисунками растений и рукописными строками.'
                 position: 39
                 published-on: "2026-12-04"
                 body: |
@@ -1579,6 +1580,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: amber
                 image: chained-books-and-old-libraries-cover.avif
+                image-alt: 'Ряды старых книг на деревянных полках, к переплётам прикреплены цепи.'
                 position: 56
                 published-on: "2026-12-04"
                 body: |
@@ -1695,6 +1697,7 @@ prokhover:
                 read-time: 4 мин чтения
                 accent: amber
                 image: us-highways-route-66.avif
+                image-alt: 'Двухполосная Route 66 рядом со старой заправкой среди красных скал.'
                 position: 63
                 published-on: "2026-12-04"
                 body: |

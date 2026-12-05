@@ -1078,6 +1078,7 @@ prokhover:
                 read-time: 5 min read
                 accent: green
                 image: time-management-weekly-plan.avif
+                image-alt: 'An open planner, pencil and wristwatch on a desk.'
                 position: 61
                 published-on: "2026-12-04"
                 life-wheel: true

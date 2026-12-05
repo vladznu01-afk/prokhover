@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org"
+      th:with="english=${path != null and (path == '/en' or #strings.startsWith(path, '/en/'))}, prefix=${english ? '/en' : ''}"
+      th:lang="${english ? 'en' : 'ru'}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,follow">
+  <title th:text="${english ? 'Page not found — Prokhover' : 'Страница не найдена — Prokhover'}">Страница не найдена — Prokhover</title>
+  <link rel="icon" type="image/png" sizes="96x96" th:href="@{/favicon-96.png}">
+  <link rel="stylesheet" th:href="@{/css/prokhover.css(v='1')}">
+</head>
+<body class="landing-layout page-layout">
+<main class="shell directory-page">
+  <p>404</p>
+  <h1 th:text="${english ? 'Page not found' : 'Страница не найдена'}">Страница не найдена</h1>
+  <nav class="directory-grid" th:aria-label="${english ? 'Explore Prokhover' : 'Разделы Prokhover'}">
+    <a class="landing-directory-link" th:href="@{${prefix + '/'}}"
+       th:text="${english ? 'Home' : 'Главная'}">Главная</a>
+    <a class="landing-directory-link" th:href="@{${prefix + '/categories'}}"
+       th:text="${english ? 'All categories' : 'Все категории'}">Все категории</a>
+    <a class="landing-directory-link" th:href="@{${prefix + '/learning-mode'}}"
+       th:text="${english ? 'Learning mode' : 'Познавательный режим'}">Познавательный режим</a>
+    <a class="landing-directory-link" th:href="@{${prefix + '/category/it-tech'}}">IT Tech</a>
+  </nav>
+</main>
+</body>
+</html>

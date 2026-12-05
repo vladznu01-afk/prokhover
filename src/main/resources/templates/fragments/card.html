@@ -5,8 +5,7 @@
    th:href="@{${language.url('/article/' + article.entry.slug)}}"
    th:classappend="${article.entry.accent}">
   <div class="card-visual">
-    <img th:if="${article.entry.image != ''}" th:src="@{'/images/' + ${article.entry.image}}"
-         alt="" decoding="async" th:loading="${eager ? 'eager' : 'lazy'}">
+    <img th:replace="~{fragments/cover :: cover(${article}, '(max-width: 620px) 92vw, (max-width: 980px) 46vw, (max-width: 1180px) 31vw, 356px', ${eager ? 'eager' : 'lazy'}, ${null})}">
     <span class="card-number" th:text="${#numbers.formatInteger(number, 2)}">01</span>
     <span class="visual-shape" th:if="${article.entry.image == ''}"></span>
   </div>

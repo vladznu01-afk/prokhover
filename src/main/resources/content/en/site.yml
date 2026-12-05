@@ -5,6 +5,9 @@ prokhover:
         labels:
           home-title: How the world works
           home-intro: A magazine about nature, science, culture, and everyday life.
+          home-seo-title: 'How the world works: nature, science and culture'
+          home-seo-description: Explore how the world works with illustrated articles on nature, science, culture and everyday life. Discover new stories and hands-on lessons.
+          home-topics: Explore nature, science and culture
           featured-story: Featured story
           more-editor-picks: Editor’s picks
           main-navigation: Categories

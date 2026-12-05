@@ -1045,6 +1045,7 @@ prokhover:
                 read-time: 7 min read
                 accent: violet
                 image: voynich-manuscript-unreadable-book-cover.avif
+                image-alt: 'An open manuscript with botanical drawings and handwritten lines.'
                 position: 39
                 published-on: "2026-12-04"
                 body: |
@@ -1570,6 +1571,7 @@ prokhover:
                 read-time: 7 min read
                 accent: amber
                 image: chained-books-and-old-libraries-cover.avif
+                image-alt: 'Old books with chains attached to their bindings on wooden shelves.'
                 position: 56
                 published-on: "2026-12-04"
                 body: |
@@ -1686,6 +1688,7 @@ prokhover:
                 read-time: 4 min read
                 accent: amber
                 image: us-highways-route-66.avif
+                image-alt: 'Two-lane Route 66 passes an old filling station and red sandstone cliffs.'
                 position: 63
                 published-on: "2026-12-04"
                 body: |

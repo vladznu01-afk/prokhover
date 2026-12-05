@@ -590,6 +590,7 @@ prokhover:
                 read-time: 6 min read
                 accent: green
                 image: elephants-are-true-friends-cover.avif
+                image-alt: 'A herd of elephants and their calves cross the savannah at sunset.'
                 position: 21
                 published-on: "2026-12-04"
                 body: |
@@ -905,6 +906,7 @@ prokhover:
                 read-time: 7 min read
                 accent: blue
                 image: how-mirages-form-cover.avif
+                image-alt: 'An illustration of a city mirage floating above a desert caravan.'
                 position: 34
                 published-on: "2026-12-04"
                 body: |
@@ -1622,6 +1624,7 @@ prokhover:
                 read-time: 6 min read
                 accent: amber
                 image: first-ten-domesticated-animals-point-1.avif
+                image-alt: 'Two wolf-like canids stand beside a golden retriever.'
                 position: 58
                 published-on: "2026-12-04"
                 body: |
@@ -1835,6 +1838,7 @@ prokhover:
                 read-time: 8 min read
                 accent: teal
                 image: northern-white-rhino-cover.avif
+                image-alt: 'Two white rhinos walk across grassland.'
                 position: 59
                 published-on: "2026-12-04"
                 body: |
@@ -2133,6 +2137,7 @@ prokhover:
                 read-time: 8 min read
                 accent: teal
                 image: how-clouds-and-rain-form-cover.avif
+                image-alt: 'A dark cloud with rain shafts on the horizon against a blue sky.'
                 position: 60
                 published-on: "2026-12-04"
                 body: |
@@ -2356,6 +2361,7 @@ prokhover:
                 read-time: 2 min read
                 accent: teal
                 image: rhino-species-indian.avif
+                image-alt: 'A greater one-horned rhino stands in tall grass.'
                 position: 62
                 published-on: "2026-12-04"
                 body: |
