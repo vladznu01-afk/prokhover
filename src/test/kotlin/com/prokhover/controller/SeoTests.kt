@@ -34,6 +34,8 @@ class SeoTests {
         assertTrue("$origin/en/learning-mode/making-fire" in urls)
         assertTrue("$origin/learning-mode/rope" in urls)
         assertTrue("$origin/en/learning-mode/rope" in urls)
+        assertTrue("$origin/article/rhino-species" in urls)
+        assertTrue("$origin/en/article/rhino-species" in urls)
         assertTrue("$origin/learning-mode/finding-water" !in urls)
         assertTrue("$origin/en/learning-mode/finding-water" !in urls)
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
