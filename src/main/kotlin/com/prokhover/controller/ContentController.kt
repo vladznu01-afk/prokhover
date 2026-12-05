@@ -218,6 +218,7 @@ class ContentController(
         model.addAttribute("seo", seo.page(
             language, path, article.entry.title, article.entry.excerpt,
             article.entry.image.takeIf { it.isNotBlank() }?.let { "/images/$it" }, article = true,
+            publishedOn = article.entry.publishedOn,
             breadcrumbs = listOf(Breadcrumb(article.categoryName, SiteRoutes.category(article.category)), Breadcrumb(article.entry.title, path))
         ))
         if (article.entry.lifeWheel) model.addAttribute("lifeWheelAreas", content.lifeWheelAreas)

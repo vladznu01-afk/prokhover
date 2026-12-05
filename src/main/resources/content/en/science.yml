@@ -27,6 +27,7 @@ prokhover:
                 accent: teal
                 image: wind-turbines-energy-created-by-wind-cover.avif
                 position: 13
+                published-on: "2026-12-04"
                 body: |
                   Wind seems to be a natural phenomenon, but today its movement can provide electricity to entire cities. For this purpose, wind turbines are used – huge installations that turn the energy of the air flow into electricity.
 
@@ -119,6 +120,7 @@ prokhover:
                 accent: blue
                 image: who-invented-the-washing-machine-cover.avif
                 position: 17
+                published-on: "2026-12-04"
                 body: |
                   Today, the washing machine seems so commonplace that it is difficult to imagine life without it.
 
@@ -242,6 +244,7 @@ prokhover:
                 accent: violet
                 image: how-the-brain-tricks-vision-cover.avif
                 position: 28
+                published-on: "2026-12-04"
                 body: |
                   Sometimes it is enough to look at a normal picture to see movement in it, feel the distortion of form or find an object that is not really there. These images are called optical illusions.
 
@@ -382,6 +385,7 @@ prokhover:
                 accent: teal
                 image: from-electric-carriages-to-modern-electric-cars-point-1.avif
                 position: 32
+                published-on: "2026-12-04"
                 body: |
                   Today, the electric car is associated with high technology, fast charging stations and silent movement. It seems that such cars have appeared recently. However, the history of electric transport began in the XIX century - long before the advent of modern batteries and electronic control systems.
 
@@ -532,6 +536,7 @@ prokhover:
                 accent: amber
                 image: chemistry-of-leaves-fall-colors-cover.avif
                 position: 35
+                published-on: "2026-12-04"
                 body: |
                   Every autumn, the green crowns of trees gradually turn into yellow, orange and red. It seems as if nature specially paints the forests before winter. But behind this beautiful phenomenon there is a quite understandable process associated with light, temperature and substances that are inside the leaves.
 
@@ -608,6 +613,7 @@ prokhover:
                 accent: blue
                 image: space-debris-scientists-warn-cover.avif
                 position: 40
+                published-on: "2026-12-04"
                 body: |
                   We used to think of space as an infinite and pure space. But around the Earth already accumulated a huge amount of man-made debris: broken satellites, parts of rockets, fragments of spacecraft and even tiny pieces of materials left after collisions and destruction.
 
@@ -646,6 +652,7 @@ prokhover:
                 accent: amber
                 image: sun-now-what-happens-to-our-star-cover.avif
                 position: 44
+                published-on: "2026-12-04"
                 body: |
                   Every day we see the Sun, but in reality it is far from a calm and stationary ball of light. On its surface, hot plasma constantly moves, magnetic fields change, giant spots appear and explosions occur that can throw a huge amount of energy into space.
 
@@ -884,6 +891,7 @@ prokhover:
                 accent: teal
                 image: how-mycelium-works-cover.avif
                 position: 49
+                published-on: "2026-12-04"
                 body: |
                   This is the mycelium, or mycelium, which is an extensive system of microscopic filaments called hyphae. It can occupy a huge area, interact with the roots of trees, receive nutrients from them and at the same time help plants to extract water and mineral elements.
 
@@ -1050,6 +1058,7 @@ prokhover:
                 accent: amber
                 image: history-of-hourglasses-cover.avif
                 position: 52
+                published-on: "2026-12-04"
                 body: |
                   Today, we just need to look at the phone screen to find out the exact time to a second. But once a person had to orient themselves to the sun, shadows, stars and the change of day and night.
 
@@ -1212,6 +1221,7 @@ prokhover:
                 accent: amber
                 image: history-of-ballpoint-pens-cover.avif
                 position: 54
+                published-on: "2026-12-04"
                 body: |
                   ## 1. How People Wrote Before a Ballpoint Pen
 
@@ -1292,6 +1302,7 @@ prokhover:
                 accent: teal
                 image: how-barcodes-work-cover.avif
                 position: 55
+                published-on: "2026-12-04"
                 body: |
                   A barcode seems to be a simple combination of black stripes and numbers. However, behind this image there is a whole system that allows stores to recognize the product in a split second, find it in the database and add the purchase to the check. To understand the principle of operation, you need to understand what exactly is encrypted in strips and how the scanner light turns them into numbers.
 
@@ -1418,6 +1429,7 @@ prokhover:
                 accent: teal
                 image: uses-of-seaweed-cover.avif
                 position: 57
+                published-on: "2026-12-04"
                 body: |
                   Seaweeds seem to be quite simple organisms. They grow in the sea, sway under water, and thrown ashore sometimes just lie heaps on the sand.
 
@@ -1556,3 +1568,76 @@ prokhover:
                   And in the future, new types of packaging, biomaterials and fuel may emerge from seaweed.
 
                   And perhaps the most interesting thing about this is that it's not science fiction: a significant number of such applications already exist, while others are actively developing in scientific laboratories.
+
+              - slug: static-electricity
+                subcategory: energy
+                title: Static Electricity. From Amber to Lightning
+                excerpt: Why a balloon sticks to a wall, what makes a doorknob spark, and what the spark has in common with lightning.
+                read-time: 5 min read
+                accent: teal
+                image: static-electricity-cover.avif
+                position: 64
+                published-on: "2026-12-04"
+                body: |
+                  Ancient Greek writers described how a rubbed piece of amber could attract light objects such as bits of straw. The Greek word for amber, *ēlektron*, is where the word *electricity* ultimately comes from.
+
+                  You can see the same effect when you comb your hair, pull apart clothes from a dryer or touch a doorknob after walking across a carpet. The cover illustration exaggerates the sparks to make the effect visible.
+
+                  ![A piece of amber attracting tiny fragments of dry straw.](/images/static-electricity-amber.avif)
+
+                  ## 1. What is static electricity?
+
+                  Matter is made of atoms that contain positively charged protons and negatively charged electrons. In an electrically neutral object, the charges balance. If electrons move from one object to another, the one that gains electrons becomes negatively charged. The one that loses electrons becomes positively charged.
+
+                  The total charge stays the same. It is redistributed between the objects. The term *static electricity* describes charge that builds up and stays in place for a while. When it moves suddenly, you can get a discharge.
+
+                  ## 2. How do objects pick up a charge?
+
+                  Two different materials can exchange charge when they touch and separate. Rubbing lets many parts of their surfaces come into contact. This can happen when you rub a balloon against hair or walk across a carpet.
+
+                  A charged balloon can attract an uncharged wall. Its electric field shifts charges in the wall slightly, bringing opposite charges a little closer. The wall remains neutral overall. The attraction from the closer side is strong enough for a light balloon to stick.
+
+                  ![A charged green balloon sticks to a wall as a hand pulls away.](/images/static-electricity-balloon.avif)
+
+                  ## 3. Where does static electricity show up?
+
+                  - **Clothes from a dryer.** Fabrics can exchange charge as they rub together. Clothes may cling or crackle when you separate them.
+                  - **Hair and combs.** Hairs that pick up the same type of charge repel one another and can stand up.
+                  - **Balloons and walls.** A balloon rubbed against hair or wool can stick to a wall or lift tiny bits of paper.
+                  - **Laser printers and photocopiers.** Electric charge helps draw toner particles to the parts of an image where they are needed.
+                  - **Industrial air cleaning.** Electrostatic precipitators charge dust particles and collect them on plates.
+                  - **Lightning.** Charge separates inside a storm cloud. If the electric field becomes strong enough, a powerful discharge can occur inside a cloud, between clouds or between a cloud and the ground. [How lightning forms — NOAA](https://www.noaa.gov/jetstream/lightning/how-lightning-is-created)
+
+                  ![A lightning channel reaching the ground from a distant thundercloud.](/images/static-electricity-lightning.avif)
+
+                  ## 4. Why is it more noticeable in dry weather?
+
+                  In dry conditions, charge generally stays on insulating surfaces longer. Moisture on a surface can help charge leak away. This is one reason static shocks are more common in dry indoor air during the heating season.
+
+                  After walking across a synthetic carpet, you can build up enough charge that bringing a finger close to a metal handle produces a brief spark or click. This is an electrostatic discharge.
+
+                  ## 5. Can static electricity harm people?
+
+                  A typical doorknob spark is brief and usually causes only a sting or a startle. A sudden movement can still matter if you’re on a ladder, near moving machinery or holding something hot.
+
+                  A 2017 systematic review of static electric fields found that the available evidence did not indicate adverse biological effects in humans or other vertebrates. Strong enough fields can be felt through their effect on hair and skin. Lightning and sparks near flammable vapour or dust present separate risks. [Systematic review — Environmental Health](https://doi.org/10.1186/s12940-017-0248-y)
+
+                  ## 6. Why does it matter for electronics and industry?
+
+                  A discharge can damage a sensitive component even when you don’t feel it. Electronic workstations use measures such as antistatic mats and wrist straps to limit charge buildup.
+
+                  At industrial sites, a spark can ignite a flammable mixture. Measures such as bonding and grounding are part of site-specific safety procedures. In other settings, static charge can attract dust or make rolls of paper, plastic film and fabric stick during processing. [Electrostatic discharge in electronics — EOS/ESD Association](https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/) · [Industrial guidance — OSHA](https://www.osha.gov/otm/section-4-safety-hazards/chapter-5)
+
+                  ## 7. What reduces static buildup?
+
+                  At home, moderate indoor humidity, different fabrics or footwear, and an antistatic product suitable for the surface can help. Moisturiser may make dry skin more comfortable when clothing clings.
+
+                  Workplaces that handle sensitive electronics or flammable materials may use grounding, antistatic flooring and clothing, or ionisers to neutralise charge on insulating surfaces. Follow the site’s procedures for equipment and flammable materials.
+
+                  ## Sources and further reading
+
+                  - [Static electricity and conservation of charge — OpenStax](https://openstax.org/books/college-physics/pages/18-1-static-electricity-and-charge-conservation-of-charge)
+                  - [Fundamentals of Physics, 12th edition — Wiley](https://www.wiley.com/en-us/fundamentals-of-physics-12th-edition-p-9781119801146)
+                  - [Electricity and Magnetism, 3rd edition — Cambridge University Press](https://www.cambridge.org/gb/titles/electricity-and-magnetism-3rd-edition)
+                  - [Static electric fields — ICNIRP](https://www.icnirp.org/en/frequencies/static-fields/index.html)
+                  - [Video supplied by the author](https://www.youtube.com/watch?v=hry02Hajfrw&t=434s)

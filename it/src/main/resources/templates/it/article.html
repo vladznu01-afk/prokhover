@@ -11,6 +11,7 @@
          th:text="${course.title.text(language.code)}">Course</a>
     </nav>
     <h1 th:text="${itArticle.title}">Article</h1>
+    <div class="article-meta" th:replace="~{fragments/article-meta :: meta(${itArticle.publishedOn}, ${null})}"></div>
     <div class="markdown-content it-prose" th:utext="${itArticle.html}"></div>
     <details class="it-glossary markdown-content" th:if="${!glossary.empty}">
       <summary th:text="${itLabels.glossary}">Glossary</summary>

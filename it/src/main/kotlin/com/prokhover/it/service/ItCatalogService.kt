@@ -33,7 +33,8 @@ class ItCatalogService(
             heading.unlink()
             val description = generateSequence(document.firstChild) { it.next }
                 .filterIsInstance<Paragraph>().firstOrNull()?.let { plainText.render(it).trim() }.orEmpty()
-            ItArticle(key, title, description.ifBlank { title }, renderer.render(document))
+            val publishedOn = properties.articlePublishedOn[key] ?: properties.defaultArticlePublishedOn
+            ItArticle(key, title, description.ifBlank { title }, renderer.render(document), publishedOn)
         }
     }
 

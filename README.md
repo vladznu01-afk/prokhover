@@ -22,7 +22,7 @@ Open [the home page](http://localhost:8080/) or [the English edition](http://loc
 
 The application loads its content from Markdown and YAML bundled with the project.
 
-For a new magazine article, use the next global `position` in both language catalogs. The homepage features the article with the highest `position`.
+For a new magazine article, set the same `published-on` date (YYYY-MM-DD) and next global `position` in both language catalogs. The homepage features the article with the latest publication date and uses `position` to break ties. IT articles use the default publication date in `it/catalog.yml` or an entry such as `"[svg/svg-introduction]": "2026-12-04"` under `article-published-on`.
 
 ## Test and build
 

@@ -1,3 +1,11 @@
 package com.prokhover.it.model
 
-data class ItArticle(val key: String, val title: String, val description: String, val html: String)
+import java.time.LocalDate
+
+data class ItArticle(
+    val key: String,
+    val title: String,
+    val description: String,
+    val html: String,
+    val publishedOn: LocalDate? = null
+)

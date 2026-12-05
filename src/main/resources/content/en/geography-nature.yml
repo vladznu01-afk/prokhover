@@ -25,6 +25,7 @@ prokhover:
                 accent: amber
                 image: five-extreme-nature-records-death-valley.avif
                 position: 1
+                published-on: "2026-12-04"
                 body: |
                   There are places on our planet where the usual ideas about the weather literally cease to work. Somewhere the temperature rises above 50 ° C, somewhere it drops to almost -90 ° C, and about a year falls as much rain as in other regions happens for several decades.
 
@@ -107,6 +108,7 @@ prokhover:
                 accent: teal
                 image: five-unique-water-dwellers-basilisk.avif
                 position: 2
+                published-on: "2026-12-04"
                 body: |
                   There are beings on our planet whose abilities are so extraordinary that they can easily be mistaken for fiction. Some run on water, others change shape and color, others restore lost body parts or turn a jet of water into a weapon.
 
@@ -201,6 +203,7 @@ prokhover:
                 accent: amber
                 image: bees-small-part-of-huge-system-colony.avif
                 position: 6
+                published-on: "2026-12-04"
                 body: |
                   We used to think of bees primarily as honey producers. But honey is only a small part of the story.
 
@@ -303,6 +306,7 @@ prokhover:
                 accent: green
                 image: interesting-facts-about-goats-7.avif
                 position: 11
+                published-on: "2026-12-04"
                 body: |
                   Goats seem simple and a little funny animals: beard, strange eyes, love of climbing fences. But behind this habitual pattern are surprisingly intelligent, social and very well-adapted animals.
 
@@ -383,6 +387,7 @@ prokhover:
                 accent: amber
                 image: interesting-facts-about-squirrels-size-comparison.avif
                 position: 12
+                published-on: "2026-12-04"
                 body: |
                   Squirrels seem to be habitual inhabitants of parks: they jump in trees, beg for nuts and sometimes climb where no one invited them. But behind this familiar image lies a whole family of amazing animals - from tiny squirrels the size of a palm to huge species planning between trees.
 
@@ -497,6 +502,7 @@ prokhover:
                 accent: blue
                 image: islands-that-are-gradually-disappearing-maldives-side-right.avif
                 position: 19
+                published-on: "2026-12-04"
                 body: |
                   ## 1. Why the islands may disappear
 
@@ -585,6 +591,7 @@ prokhover:
                 accent: green
                 image: elephants-are-true-friends-cover.avif
                 position: 21
+                published-on: "2026-12-04"
                 body: |
                   Elephants are some of the most social animals on the planet. Their lives are not limited to simply living alongside other members of the herd. They remember acquaintances, recognize their voices, maintain stable relationships and treat close relatives and strangers differently. Some of the bonds between elephants persist for years, and observations by scientists are increasingly asking: can this relationship be called a true friendship?
 
@@ -671,6 +678,7 @@ prokhover:
                 accent: amber
                 image: ol-doinyo-lengai-black-lava-cover.avif
                 position: 26
+                published-on: "2026-12-04"
                 body: |
                   ## 1. A volcano that is unlike any other.
 
@@ -743,6 +751,7 @@ prokhover:
                 accent: green
                 image: panda-predator-that-eats-bamboo-cover.avif
                 position: 33
+                published-on: "2026-12-04"
                 body: |
                   The panda is one of the most recognizable animals in the world. The black and white coat, round face and habit of sitting for hours among bamboo made it a symbol of calmness and good-naturedness.
 
@@ -897,6 +906,7 @@ prokhover:
                 accent: blue
                 image: how-mirages-form-cover.avif
                 position: 34
+                published-on: "2026-12-04"
                 body: |
                   Mirages have long been considered something almost mystical. Travelers told of cities emerging from the desert, ships hovering over the sea and distant shores that suddenly appeared on the horizon. However, the mirage is not a hallucination or a mistake of human vision. This is a real optical phenomenon related to how light passes through the layers of the atmosphere.
 
@@ -1033,6 +1043,7 @@ prokhover:
                 accent: teal
                 image: echolocation-animals-see-with-sound-point-2.avif
                 position: 36
+                published-on: "2026-12-04"
                 body: |
                   ## 1. What is echolocation?
 
@@ -1161,6 +1172,7 @@ prokhover:
                 accent: blue
                 image: twenty-six-hour-time-difference-cover.avif
                 position: 37
+                published-on: "2026-12-04"
                 body: |
                   It seems that the maximum time difference on our planet should be exactly 24 hours. The day is the time when the earth rotates around its axis. But in practice, there is a difference of 26 hours between some territories.
 
@@ -1267,6 +1279,7 @@ prokhover:
                 accent: amber
                 image: fire-rainbow-rare-phenomenon-cover.avif
                 position: 42
+                published-on: "2026-12-04"
                 body: |
                   Sometimes in the sky you can see an amazing sight: a huge bright band, shimmering with red, orange, yellow, green and blue shades. At first glance, it seems as if a rainbow appeared among the clouds, engulfed in flames.
 
@@ -1311,6 +1324,7 @@ prokhover:
                 accent: green
                 image: petrichor-smell-after-rain-cover.avif
                 position: 43
+                published-on: "2026-12-04"
                 body: |
                   There are smells that cannot be confused with anything. One of them appears after a long drought, when the first drops of rain fall on dry land. In the air there is a fresh, humid, slightly earthy aroma - familiar to almost every person.
 
@@ -1401,6 +1415,7 @@ prokhover:
                 accent: coral
                 image: what-do-you-know-about-earthquakes-cover.avif
                 position: 45
+                published-on: "2026-12-04"
                 body: |
                   Earthquakes seem chaotic and unpredictable, but scientists already know quite a lot about how they occur and why the effects are sometimes so devastating. Some facts about earthquakes can surprise even those who are interested in geology.
 
@@ -1475,6 +1490,7 @@ prokhover:
                 accent: amber
                 image: bear-hibernation-cover.avif
                 position: 51
+                published-on: "2026-12-04"
                 body: |
                   ## 1. Does the bear really sleep all winter?
 
@@ -1607,6 +1623,7 @@ prokhover:
                 accent: amber
                 image: first-ten-domesticated-animals-point-1.avif
                 position: 58
+                published-on: "2026-12-04"
                 body: |
                   Today it is difficult to imagine a life without pets. Dogs live next to us, cows give milk, horses help transport people and cats guard houses from mice.
 
@@ -1819,6 +1836,7 @@ prokhover:
                 accent: teal
                 image: northern-white-rhino-cover.avif
                 position: 59
+                published-on: "2026-12-04"
                 body: |
                   When we talk about endangered animals, we usually imagine a distant moment in the future: one day there will be the last representative of the species, after which it will disappear forever.
 
@@ -2116,6 +2134,7 @@ prokhover:
                 accent: teal
                 image: how-clouds-and-rain-form-cover.avif
                 position: 60
+                published-on: "2026-12-04"
                 body: |
                   We are used to looking at clouds almost without noticing them. Some look like white lumps of cotton wool, others stretch in a thin veil all over the sky, and still others turn into huge dark towers before a thunderstorm.
 
@@ -2338,6 +2357,7 @@ prokhover:
                 accent: teal
                 image: rhino-species-indian.avif
                 position: 62
+                published-on: "2026-12-04"
                 body: |
                   Five rhino species survive today. Two live in Africa and three in Asia. Black, Javan and Sumatran rhinos are Critically Endangered.
 

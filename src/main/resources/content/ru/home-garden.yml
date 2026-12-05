@@ -23,6 +23,7 @@ prokhover:
                 accent: green
                 image: useful-garden-tips-soil-care.avif
                 position: 4
+                published-on: "2026-12-04"
                 body: |
                   Садоводство в разных странах часто строится на одном и том же принципе: не заставлять природу работать против себя. Почву стараются меньше травмировать, воду - доставлять туда, где она действительно нужна, вредителей - сдерживать без лишнего ущерба для полезных обитателей сада.
 
@@ -155,6 +156,7 @@ prokhover:
                 accent: green
                 image: top-5-garden-pests-slugs.avif
                 position: 8
+                published-on: "2026-12-04"
                 body: |
                   Сад редко предупреждает о проблеме заранее. Вчера листья выглядели плотными и зелёными, а сегодня на них появились рваные отверстия, верхушки побегов свернулись, рассада стала вялой, а на нижней стороне листа кто-то оставил целую колонию.
 
@@ -237,6 +239,7 @@ prokhover:
                 accent: green
                 image: potato-sweet-potato-or-jerusalem-artichoke-potato.avif
                 position: 16
+                published-on: "2026-12-04"
                 body: |
                   Картофель, батат и топинамбур часто используют похожим образом — их варят, запекают, добавляют в супы и превращают в пюре. Но по вкусу и составу это совершенно разные продукты.
 
@@ -345,6 +348,7 @@ prokhover:
                 accent: amber
                 image: sunflower-sun-among-plants-origin.avif
                 position: 22
+                published-on: "2026-12-04"
                 body: |
                   Среди тысяч растений подсолнух трудно спутать с каким-либо другим. Высокий стебель, широкие листья и огромная золотистая корзинка сделали его одним из самых узнаваемых растений в мире. Кажется, будто этот цветок специально создан как маленькое изображение солнца: жёлтые лепестки напоминают лучи, а тёмная середина — солнечный диск.
 
@@ -434,6 +438,7 @@ prokhover:
                 accent: green
                 image: ten-nutrient-rich-foods-point-1.avif
                 position: 23
+                published-on: "2026-12-04"
                 body: |
                   # 10 продуктов-чемпионов по содержанию полезных веществ
 
@@ -709,6 +714,7 @@ prokhover:
                 accent: teal
                 image: home-cleaning-hacks-point-1.avif
                 position: 24
+                published-on: "2026-12-04"
                 body: |
                   # 6 лайфхаков для уборки дома
 
@@ -782,6 +788,7 @@ prokhover:
                 accent: teal
                 image: kombucha-living-tea-drink-cover.avif
                 position: 29
+                published-on: "2026-12-04"
                 body: |
                   # Камбуча: как чай превращается в живой напиток
 
@@ -892,6 +899,7 @@ prokhover:
                 accent: amber
                 image: cozy-autumn-dishes-cover.avif
                 position: 31
+                published-on: "2026-12-04"
                 body: |
                   # Осенние блюда с домашней атмосферой 
 
@@ -971,6 +979,7 @@ prokhover:
                 accent: amber
                 image: saffron-red-gold-most-expensive-spice-cover.avif
                 position: 46
+                published-on: "2026-12-04"
                 body: |
                   # Шафран — «красное золото». Самая дорогая специя
 
@@ -1091,6 +1100,7 @@ prokhover:
                 # readable text, numbers, logos, hands, decorative wheel, or generated typography.
                 image: time-management-weekly-plan.avif
                 position: 61
+                published-on: "2026-12-04"
                 life-wheel: true
                 body: |
                   # Тайм-менеджмент без перегруза

@@ -23,6 +23,7 @@ prokhover:
                 accent: blue
                 image: how-painkillers-work-early-painkillers.avif
                 position: 5
+                published-on: "2026-12-04"
                 body: |
                   Боль кажется простой: что-то заболело, мы выпили таблетку, стало легче.
 
@@ -174,6 +175,7 @@ prokhover:
                 accent: blue
                 image: water-in-the-body-benefits-balance-and-needs-body-water.avif
                 position: 20
+                published-on: "2026-12-04"
                 body: |
                   Мы привыкли воспринимать воду как что-то совершенно обычное: стакан на столе, бутылка в сумке, чай или суп. Но с точки зрения физиологии вода — одна из главных составляющих человеческого организма. Она необходима клеткам, крови, почкам, мозгу и практически каждой системе организма.
 
@@ -298,6 +300,7 @@ prokhover:
                 accent: blue
                 image: running-against-autumn-blues-point-1.avif
                 position: 25
+                published-on: "2026-12-04"
                 body: |
                   # Бег против осенней хандры
 
@@ -421,6 +424,7 @@ prokhover:
                 accent: blue
                 image: hydrogel-tissue-regeneration-cover.avif
                 position: 27
+                published-on: "2026-12-04"
                 body: |
                   # Гидрогель. Новая технология регенерации тканей
 
@@ -549,6 +553,7 @@ prokhover:
                 accent: green
                 image: types-of-football-point-1.avif
                 position: 38
+                published-on: "2026-12-04"
                 body: |
                   # Какие бывают виды футбола
 
@@ -707,6 +712,7 @@ prokhover:
                 accent: teal
                 image: seaweed-baths-cover.avif
                 position: 47
+                published-on: "2026-12-04"
                 body: |
                   Представьте себе необычную ванну: вместо пены и ароматических солей в ней лежит целая охапка свежих морских водорослей. Они плавают в горячей морской воде, выделяя характерный морской запах, а человек погружается в эту тёмную, тёплую массу и остаётся в ней на несколько минут.
 
@@ -833,6 +839,7 @@ prokhover:
                 accent: teal
                 image: how-the-body-grows-and-ages-cover.avif
                 position: 53
+                published-on: "2026-12-04"
                 body: |
                   **Как клетки строят тело, поддерживают его работу и постепенно теряют способность к восстановлению.**
 

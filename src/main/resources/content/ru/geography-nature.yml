@@ -25,6 +25,7 @@ prokhover:
                 accent: amber
                 image: five-extreme-nature-records-death-valley.avif
                 position: 1
+                published-on: "2026-12-04"
                 body: |
                   На нашей планете есть места, где привычные представления о погоде буквально перестают работать. Где-то температура поднимается выше 50 °C, где-то опускается почти до -90 °C, а где-то за год выпадает столько дождя, сколько в других регионах бывает за несколько десятилетий.
 
@@ -107,6 +108,7 @@ prokhover:
                 accent: teal
                 image: five-unique-water-dwellers-basilisk.avif
                 position: 2
+                published-on: "2026-12-04"
                 body: |
                   На нашей планете есть существа, чьи способности настолько необычны, что их легко принять за выдумку. Одни бегут по воде, другие меняют форму и цвет, третьи восстанавливают потерянные части тела или превращают струю воды в оружие.
 
@@ -201,6 +203,7 @@ prokhover:
                 accent: amber
                 image: bees-small-part-of-huge-system-colony.avif
                 position: 6
+                published-on: "2026-12-04"
                 body: |
                   Мы привыкли думать о пчёлах прежде всего как о производителях мёда. Но мёд - лишь небольшая часть истории.
 
@@ -303,6 +306,7 @@ prokhover:
                 accent: green
                 image: interesting-facts-about-goats-7.avif
                 position: 11
+                published-on: "2026-12-04"
                 body: |
                   Козы кажутся простыми и немного смешными животными: борода, странные глаза, любовь к лазанию по заборам. Но за этим привычным образом скрываются удивительно умные, социальные и очень хорошо приспособленные животные.
 
@@ -383,6 +387,7 @@ prokhover:
                 accent: amber
                 image: interesting-facts-about-squirrels-size-comparison.avif
                 position: 12
+                published-on: "2026-12-04"
                 body: |
                   Белки кажутся привычными обитателями парков: они прыгают по деревьям, выпрашивают орехи и иногда забираются туда, куда их никто не приглашал. Но за этим знакомым образом скрывается целое семейство удивительных животных — от крошечных белок размером с ладонь до огромных видов, планирующих между деревьями.
 
@@ -498,6 +503,7 @@ prokhover:
                 accent: blue
                 image: islands-that-are-gradually-disappearing-maldives-side-right.avif
                 position: 19
+                published-on: "2026-12-04"
                 body: |
                   ## 1. Почему острова могут исчезнуть
 
@@ -587,6 +593,7 @@ prokhover:
                 accent: green
                 image: elephants-are-true-friends-cover.avif
                 position: 21
+                published-on: "2026-12-04"
                 body: |
                   Слоны — одни из самых социальных животных на планете. Их жизнь не ограничивается простым существованием рядом с другими членами стада. Они запоминают знакомых, узнают их голоса, поддерживают устойчивые отношения и по-разному относятся к близким сородичам и незнакомцам. Некоторые связи между слонами сохраняются годами, а наблюдения учёных всё чаще заставляют задуматься: можно ли назвать эти отношения настоящей дружбой?
 
@@ -673,6 +680,7 @@ prokhover:
                 accent: amber
                 image: ol-doinyo-lengai-black-lava-cover.avif
                 position: 26
+                published-on: "2026-12-04"
                 body: |
                   # Вулкан Ол-Доиньо-Ленгаи. Почему лава черная?
 
@@ -747,6 +755,7 @@ prokhover:
                 accent: green
                 image: panda-predator-that-eats-bamboo-cover.avif
                 position: 33
+                published-on: "2026-12-04"
                 body: |
                   # Панда: хищник, который ест бамбук
 
@@ -903,6 +912,7 @@ prokhover:
                 accent: blue
                 image: how-mirages-form-cover.avif
                 position: 34
+                published-on: "2026-12-04"
                 body: |
                   Миражи издавна считались чем-то почти мистическим. Путешественники рассказывали о городах, возникающих среди пустыни, кораблях, парящих над морем, и далёких берегах, которые неожиданно появлялись на горизонте. Однако мираж — это не галлюцинация и не ошибка человеческого зрения. Это реальное **оптическое явление**, связанное с тем, как свет проходит через слои атмосферы.
 
@@ -1040,6 +1050,7 @@ prokhover:
                 accent: teal
                 image: echolocation-animals-see-with-sound-point-2.avif
                 position: 36
+                published-on: "2026-12-04"
                 body: |
                   # Эхолокация. Как животные «видят» с помощью звука
 
@@ -1171,6 +1182,7 @@ prokhover:
                 accent: blue
                 image: twenty-six-hour-time-difference-cover.avif
                 position: 37
+                published-on: "2026-12-04"
                 body: |
                   # День длится  26 часов?
 
@@ -1279,6 +1291,7 @@ prokhover:
                 accent: amber
                 image: fire-rainbow-rare-phenomenon-cover.avif
                 position: 42
+                published-on: "2026-12-04"
                 body: |
                   # Огненная радуга. Очень редкое явление
 
@@ -1325,6 +1338,7 @@ prokhover:
                 accent: green
                 image: petrichor-smell-after-rain-cover.avif
                 position: 43
+                published-on: "2026-12-04"
                 body: |
                   # Петрикор. Почему после дождя земля пахнет так приятно
 
@@ -1417,6 +1431,7 @@ prokhover:
                 accent: coral
                 image: what-do-you-know-about-earthquakes-cover.avif
                 position: 45
+                published-on: "2026-12-04"
                 body: |
                   # Что вы знаете о землетрясениях ?
 
@@ -1493,6 +1508,7 @@ prokhover:
                 accent: amber
                 image: bear-hibernation-cover.avif
                 position: 51
+                published-on: "2026-12-04"
                 body: |
                   ## 1. Медведь действительно спит всю зиму?
 
@@ -1625,6 +1641,7 @@ prokhover:
                 accent: amber
                 image: first-ten-domesticated-animals-point-1.avif
                 position: 58
+                published-on: "2026-12-04"
                 body: |
                   Сегодня трудно представить жизнь человека без домашних животных. Собаки живут рядом с нами, коровы дают молоко, лошади помогают перевозить людей, а кошки охраняют дома от мышей.
 
@@ -1837,6 +1854,7 @@ prokhover:
                 accent: teal
                 image: northern-white-rhino-cover.avif
                 position: 59
+                published-on: "2026-12-04"
                 body: |
                   Когда говорят о вымирающих животных, обычно представляют далёкий момент в будущем: когда-нибудь останется последний представитель вида, после чего он исчезнет навсегда.
 
@@ -2134,6 +2152,7 @@ prokhover:
                 accent: teal
                 image: how-clouds-and-rain-form-cover.avif
                 position: 60
+                published-on: "2026-12-04"
                 body: |
                   Мы привыкли смотреть на облака почти не замечая их. Одни похожи на белые комки ваты, другие растягиваются тонкой пеленой по всему небу, а третьи превращаются в огромные тёмные башни перед грозой.
 
@@ -2356,6 +2375,7 @@ prokhover:
                 accent: teal
                 image: rhino-species-indian.avif
                 position: 62
+                published-on: "2026-12-04"
                 body: |
                   Сегодня живут пять видов носорогов. Два обитают в Африке, три — в Азии. Чёрный, яванский и суматранский носороги находятся на грани исчезновения.
 

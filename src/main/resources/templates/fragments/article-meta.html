@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div class="article-meta" th:fragment="meta(publishedOn, readTime)" th:if="${publishedOn != null or readTime != null}">
+  <time th:if="${publishedOn != null}" th:attr="datetime=${publishedOn.toString()}"
+        th:text="${language.formatDate(publishedOn)}">4 December 2026</time>
+  <span th:if="${publishedOn != null and readTime != null}" aria-hidden="true">·</span>
+  <span th:if="${readTime != null}" th:text="${readTime}">6 min read</span>
+</div>
+</body>
+</html>

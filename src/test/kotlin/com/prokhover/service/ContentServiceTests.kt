@@ -1,5 +1,6 @@
 package com.prokhover.service
 
+import com.prokhover.model.Article
 import com.prokhover.model.SiteLanguage
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
@@ -15,7 +16,7 @@ class ContentServiceTests @Autowired constructor(private val content: ContentSer
         for (language in SiteLanguage.entries) {
             val site = content.site(language)
             val newest = site.categories.flatMap { it.articles }
-                .sortedByDescending { it.entry.position }
+                .sortedWith(compareByDescending<Article> { it.entry.publishedOn }.thenByDescending { it.entry.position })
                 .take(9)
             assertEquals(newest.first(), site.featured, language.code)
             assertEquals(newest.drop(1), site.latest, language.code)
