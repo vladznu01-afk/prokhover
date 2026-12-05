@@ -32,6 +32,8 @@
   <link rel="stylesheet" th:href="@{/css/site.css(v='3')}">
   <link rel="stylesheet" th:href="@{/css/dropdown.css}">
   <link rel="stylesheet" th:href="@{/css/landing.css}">
+  <link rel="stylesheet" th:href="@{/css/highways.css}"
+        th:if="${article != null and article.entry.slug == 'us-highway-numbering'}">
   <link rel="stylesheet" th:href="@{/css/learning.css}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
   <link rel="stylesheet" th:href="@{/css/explore-pagination.css}" th:if="${catalogPage != null}">
   <script defer th:src="@{/js/explore-pagination.js}" th:if="${catalogPage != null}"></script>
