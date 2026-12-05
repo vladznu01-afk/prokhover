@@ -9,6 +9,7 @@ import org.springframework.stereotype.Service
 import tools.jackson.databind.json.JsonMapper
 import java.io.StringWriter
 import java.net.URI
+import java.time.LocalDate
 import javax.xml.stream.XMLOutputFactory
 
 @Service
@@ -67,7 +68,8 @@ class SeoService(
         imagePath: String? = null,
         article: Boolean = false,
         noIndex: Boolean = false,
-        breadcrumbs: List<Breadcrumb> = emptyList()
+        breadcrumbs: List<Breadcrumb> = emptyList(),
+        publishedOn: LocalDate? = null
     ): Page {
         val alternates = alternates(path)
         val canonical = alternates.getValue(language.code)
@@ -85,7 +87,7 @@ class SeoService(
                     "@type" to "Article", "headline" to title, "description" to summary,
                     "mainEntityOfPage" to canonical, "image" to (image ?: standardImage),
                     "inLanguage" to language.code, "publisher" to publisher
-                ))
+                ) + listOfNotNull(publishedOn?.let { "datePublished" to it.toString() }))
             }
             if (breadcrumbs.isNotEmpty()) {
                 add(mapOf("@type" to "BreadcrumbList", "itemListElement" to breadcrumbs.mapIndexed { index, crumb ->

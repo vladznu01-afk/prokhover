@@ -1,6 +1,7 @@
 package com.prokhover.config
 
 import org.springframework.boot.context.properties.ConfigurationProperties
+import java.time.LocalDate
 
 @ConfigurationProperties("prokhover.content")
 data class ContentProperties(
@@ -74,6 +75,7 @@ data class ContentProperties(
         val subcategory: String = "",
         val image: String = "",
         val body: String,
-        val lifeWheel: Boolean = false
+        val lifeWheel: Boolean = false,
+        val publishedOn: LocalDate? = null
     )
 }

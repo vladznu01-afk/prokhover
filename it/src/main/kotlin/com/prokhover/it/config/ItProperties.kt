@@ -1,11 +1,14 @@
 package com.prokhover.it.config
 
 import org.springframework.boot.context.properties.ConfigurationProperties
+import java.time.LocalDate
 
 @ConfigurationProperties("prokhover.it")
 data class ItProperties(
     val labels: Map<String, Labels>,
-    val courses: List<Course>
+    val courses: List<Course>,
+    val defaultArticlePublishedOn: LocalDate? = null,
+    val articlePublishedOn: Map<String, LocalDate> = emptyMap()
 ) {
     data class Labels(
         val courses: String,

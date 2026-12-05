@@ -23,6 +23,7 @@ prokhover:
                 accent: green
                 image: useful-garden-tips-soil-care.avif
                 position: 4
+                published-on: "2026-12-04"
                 body: |
                   Gardening in different countries is often based on the same principle: not to force nature to work against itself. They try to injure the soil less, water - deliver it where it is really needed, pests - to contain without unnecessary damage to useful inhabitants of the garden.
 
@@ -155,6 +156,7 @@ prokhover:
                 accent: green
                 image: top-5-garden-pests-slugs.avif
                 position: 8
+                published-on: "2026-12-04"
                 body: |
                   The garden rarely warns of the problem in advance. Yesterday, the leaves looked dense and green, but today they appeared torn holes, the tops of the shoots curled up, seedlings became sluggish, and on the underside of the leaf someone left a colony.
 
@@ -237,6 +239,7 @@ prokhover:
                 accent: green
                 image: potato-sweet-potato-or-jerusalem-artichoke-potato.avif
                 position: 16
+                published-on: "2026-12-04"
                 body: |
                   Potatoes, sweet potatoes and Jerusalem artichoke are often used in a similar way - they are boiled, baked, added to soups and turned into puree. But in taste and composition, these are completely different products.
 
@@ -345,6 +348,7 @@ prokhover:
                 accent: amber
                 image: sunflower-sun-among-plants-origin.avif
                 position: 22
+                published-on: "2026-12-04"
                 body: |
                   Among the thousands of plants, sunflowers are difficult to confuse with any other. The tall stem, wide leaves and huge golden basket made it one of the most recognizable plants in the world. It seems as if this flower was specially created as a small image of the sun: yellow petals resemble rays, and the dark middle is a solar disk.
 
@@ -433,6 +437,7 @@ prokhover:
                 accent: green
                 image: ten-nutrient-rich-foods-point-1.avif
                 position: 23
+                published-on: "2026-12-04"
                 body: |
                   Some products are particularly distinguished by their composition. One has more omega-3s, the other contains an impressive amount of vitamin K, and the third helps to easily increase the amount of fiber or protein in your diet.
 
@@ -706,6 +711,7 @@ prokhover:
                 accent: teal
                 image: home-cleaning-hacks-point-1.avif
                 position: 24
+                published-on: "2026-12-04"
                 body: |
                   Some pollution and household problems seem small, but it is on them during cleaning often takes the most time. The wool sticks to the sofa, there is a raid on the shower waterer, the garbage can begins to smell unpleasant, and the keyboard is difficult to clean between the keys. A few simple tricks can make this work much easier.
 
@@ -776,6 +782,7 @@ prokhover:
                 accent: teal
                 image: kombucha-living-tea-drink-cover.avif
                 position: 29
+                published-on: "2026-12-04"
                 body: |
                   ## 1. What's kamboucha?
 
@@ -884,6 +891,7 @@ prokhover:
                 accent: amber
                 image: cozy-autumn-dishes-cover.avif
                 position: 31
+                published-on: "2026-12-04"
                 body: |
                   Autumn changes not only the weather outside, but also what appears on our plates. After summer salads, berries and cold drinks, the time for hot soups, baked vegetables, fragrant pastries and dishes gradually comes, which are cooked and warmed for a long time on a cool day. In many countries, it is in the autumn that the season of products begins, without which it is difficult to imagine this time of year: pumpkins, apples, pears, mushrooms, chestnuts and root vegetables.
 
@@ -960,6 +968,7 @@ prokhover:
                 accent: amber
                 image: saffron-red-gold-most-expensive-spice-cover.avif
                 position: 46
+                published-on: "2026-12-04"
                 body: |
                   Imagine a spice that requires thousands and thousands of flowers to produce, and the most valuable part of the plant has to be separated by hand. That’s why a few thin red threads can be incredibly expensive.
 
@@ -1070,6 +1079,7 @@ prokhover:
                 accent: green
                 image: time-management-weekly-plan.avif
                 position: 61
+                published-on: "2026-12-04"
                 life-wheel: true
                 body: |
                   # Time management without the overload

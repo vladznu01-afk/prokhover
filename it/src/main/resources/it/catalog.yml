@@ -1,6 +1,7 @@
 # Course descriptions and ordering from the Workflow Academy working tree.
 prokhover:
   it:
+    default-article-published-on: "2026-12-04"
     labels:
       ru:
         courses: Курсы

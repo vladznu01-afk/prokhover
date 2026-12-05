@@ -1,5 +1,6 @@
 package com.prokhover.controller
 
+import com.prokhover.model.SiteLanguage
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest
 import org.springframework.boot.test.web.server.LocalServerPort
@@ -8,6 +9,7 @@ import java.net.URI
 import java.net.http.HttpClient
 import java.net.http.HttpRequest
 import java.net.http.HttpResponse
+import java.time.LocalDate
 import javax.xml.parsers.DocumentBuilderFactory
 import org.xml.sax.InputSource
 import kotlin.test.assertEquals
@@ -36,6 +38,8 @@ class SeoTests {
         assertTrue("$origin/en/learning-mode/rope" in urls)
         assertTrue("$origin/article/rhino-species" in urls)
         assertTrue("$origin/en/article/rhino-species" in urls)
+        assertTrue("$origin/article/static-electricity" in urls)
+        assertTrue("$origin/en/article/static-electricity" in urls)
         assertTrue("$origin/learning-mode/finding-water" !in urls)
         assertTrue("$origin/en/learning-mode/finding-water" !in urls)
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
@@ -44,6 +48,24 @@ class SeoTests {
         val robots = get("/robots.txt")
         assertEquals(200, robots.statusCode())
         assertTrue("Sitemap: $origin/sitemap.xml" in robots.body())
+    }
+
+    @Test
+    fun `magazine and IT articles expose a localized machine readable publication date`() {
+        val dateElement = Regex("""<time datetime="(\d{4}-\d{2}-\d{2})">([^<]+)</time>""")
+        for (route in listOf(
+            "/article/static-electricity",
+            "/en/article/static-electricity",
+            "/category/it-tech/articles/svg/svg-introduction",
+            "/en/category/it-tech/articles/svg/svg-introduction"
+        )) {
+            val response = get(route)
+            assertEquals(200, response.statusCode(), route)
+            val (iso, label) = requireNotNull(dateElement.find(response.body())) { route }.destructured
+            val language = if (route.startsWith("/en/")) SiteLanguage.EN else SiteLanguage.RU
+            assertEquals(language.formatDate(LocalDate.parse(iso)), label)
+            assertTrue(""""datePublished":"$iso"""" in response.body(), route)
+        }
     }
 
     @Test

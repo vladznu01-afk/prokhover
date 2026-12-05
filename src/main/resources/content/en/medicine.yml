@@ -23,6 +23,7 @@ prokhover:
                 accent: blue
                 image: how-painkillers-work-early-painkillers.avif
                 position: 5
+                published-on: "2026-12-04"
                 body: |
                   The pain seems simple: something got sick, we took a pill, it became easier.
 
@@ -174,6 +175,7 @@ prokhover:
                 accent: blue
                 image: water-in-the-body-benefits-balance-and-needs-body-water.avif
                 position: 20
+                published-on: "2026-12-04"
                 body: |
                   We are used to thinking of water as something quite ordinary: a glass on the table, a bottle in a bag, tea or soup. But from the point of view of physiology, water is one of the main components of the human body. It is necessary for cells, blood, kidneys, brain and almost every system of the body.
 
@@ -298,6 +300,7 @@ prokhover:
                 accent: blue
                 image: running-against-autumn-blues-point-1.avif
                 position: 25
+                published-on: "2026-12-04"
                 body: |
                   In autumn, the usual rhythm of life gradually changes. The days are getting shorter, the sun appears less often, the temperature decreases, and time for walks and classes outside becomes less. For some people, this is accompanied not only by a desire to sleep longer, but also a noticeable decrease in mood, energy and motivation.
 
@@ -418,6 +421,7 @@ prokhover:
                 accent: blue
                 image: hydrogel-tissue-regeneration-cover.avif
                 position: 27
+                published-on: "2026-12-04"
                 body: |
                   ## 1. Why conventional dressings are not enough
 
@@ -544,6 +548,7 @@ prokhover:
                 accent: green
                 image: types-of-football-point-1.avif
                 position: 38
+                published-on: "2026-12-04"
                 body: |
                   When we hear the word football, most people think of a large green field, two teams of 11 players and a goal. But football is a whole world of different sports games. Somewhere instead of grass sand, somewhere play indoors, and somewhere the ball can not only kick, but also throw with your hands.
 
@@ -700,6 +705,7 @@ prokhover:
                 accent: teal
                 image: seaweed-baths-cover.avif
                 position: 47
+                published-on: "2026-12-04"
                 body: |
                   Imagine an unusual bath: instead of foam and aromatic salts, it contains a whole bunch of fresh seaweed. They swim in hot sea water, emitting a characteristic sea odor, and the person immerses himself in this dark, warm mass and stays in it for several minutes.
 
@@ -826,6 +832,7 @@ prokhover:
                 accent: teal
                 image: how-the-body-grows-and-ages-cover.avif
                 position: 53
+                published-on: "2026-12-04"
                 body: |
                   **How cells build the body, keep it working and gradually lose its ability to repair.**
 
