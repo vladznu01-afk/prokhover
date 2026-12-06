@@ -4,6 +4,8 @@
 
 ## Материалы, добавленные после проверки
 
+- [Холодная гора в Северной Каролине](../src/main/resources/static/images/civil-war-witnesses-cold-mountain.avif), Кен Томас, вид с Блу-Ридж-Паркуэй. Автор передал снимок в общественное достояние. Оригинал `Cold_Mountain-27527.jpg` уменьшен и переведён в AVIF без кадрирования. [Оригинал и условия использования](https://commons.wikimedia.org/wiki/File:Cold_Mountain-27527.jpg)
+
 - [Руины железнодорожного депо Атланты](../src/main/resources/static/images/civil-war-witnesses-atlanta.avif), Джордж Н. Барнард, 1864 год, цифровой скан левой половины оригинального негатива `LC-DIG-cwpb-02226`. [Архивная запись Библиотеки Конгресса и сведения о правах](https://www.loc.gov/resource/cwpb.02226/)
 - [Портрет Мэри Чеснат](../src/main/resources/static/images/civil-war-witnesses-chesnut.avif), репродукция с портрета маслом, художник в издании не указан. Скан фронтисписа `images/illus1.jpg` из первого издания *A Diary from Dixie*, Нью-Йорк, 1905 год. Издание в общественном достоянии. [Фронтиспис в Project Gutenberg](https://www.gutenberg.org/cache/epub/60908/pg60908-images.html#illus1)
 - [Укрепления на Литл-Раунд-Топ](../src/main/resources/static/images/civil-war-witnesses-round-top.avif), Тимоти О’Салливан, июль 1863 года, цифровой скан оригинального негатива `LC-DIG-cwpb-04001`. [Архивная запись Библиотеки Конгресса и сведения о правах](https://www.loc.gov/item/2018666302/)
