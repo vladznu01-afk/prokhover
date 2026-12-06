@@ -4,6 +4,8 @@
 
 ## Материалы, добавленные после проверки
 
+- [Полевой госпиталь у станции Сэвидж](../src/main/resources/static/images/civil-war-witnesses-savage-station.avif), Джеймс Ф. Гибсон, Виргиния, 1862 год. Использован скан оригинального негатива Библиотеки Конгресса США `cwpb.01063`. Снимок в общественном достоянии. Скан обрезан и переведён в AVIF, для сайта подготовлены адаптивные версии. [Оригинал в Библиотеке Конгресса](https://www.loc.gov/resource/cwpb.01063/) · [Статус общественного достояния](https://commons.wikimedia.org/wiki/File:Savage_Station,_Va._Field_hospital_after_the_battle_of_June_27_LOC_cwpb.01063.jpg)
+
 - [Карта штатов Союза и Конфедерации на июль 1863 года](../src/main/resources/static/images/yankees-civil-war-states.avif) нарисована для Prokhover по общедоступным картографическим данным Бюро переписи США `cb_2025_us_state_5m` в проекции Albers `EPSG:5070`. Принадлежность штатов сверена с исторической картой NPS на 4 июля 1863 года и документами о вступлении Западной Виргинии. Современные контуры упрощены, внутренние границы федеральных территорий опущены. Подписи на английском, карта сохранена в AVIF. [Данные Бюро переписи США](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html) · [Историческая карта NPS](https://www.nps.gov/vick/learn/education/name-that-state-map.htm) · [Документы о Западной Виргинии](https://www.archives.gov/legislative/features/west-virginia)
 
 - [Пристань Новой Англии](../src/main/resources/static/images/who-are-yankees-harbor.avif) сгенерирована встроенным ImageGen 6 декабря 2026 года без загруженных референсов. Исходник `exec-973031a7-0dca-41f8-87b3-eceb75285790.png` уменьшен и переведён в AVIF, для сайта подготовлены адаптивные копии.
