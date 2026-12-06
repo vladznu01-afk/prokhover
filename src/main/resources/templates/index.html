@@ -13,7 +13,7 @@
            th:if="${site.featured != null}">
     <a class="feature-link" th:href="@{${language.url('/article/' + article.entry.slug)}}">
       <div class="feature-image" th:if="${!article.entry.image.empty}">
-        <img th:replace="~{fragments/cover :: cover(${article}, '(max-width: 680px) 94vw, (max-width: 1248px) 58vw, 728px', ${null}, 'high')}">
+        <img th:replace="~{fragments/cover :: cover(${article}, '(max-width: 900px) 94vw, (max-width: 1248px) 55vw, 686px', ${null}, 'high')}">
       </div>
       <div class="feature-copy">
         <p class="feature-label" th:text="${site.labels.featuredStory}">Featured story</p>
