@@ -4,6 +4,8 @@
 
 ## Материалы, добавленные после проверки
 
+- [Рождественская ярмарка в Дрездене](../src/main/resources/static/images/christmas-holiday-spending-dresden.avif), Janbery, 14 декабря 2019 года. Оригинальный снимок уменьшен и переведён в AVIF, для сайта подготовлены адаптивные версии. Снимок и производные файлы распространяются по [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Оригинал и авторство](https://commons.wikimedia.org/wiki/File:Dresden_Christmas_market_2019_-_view.jpg)
+
 - [Вкладчики у Bank of United States](../src/main/resources/static/images/great-depression-bank-run.avif), Нью-Йорк, 1931 год. Снимок штатного фотографа World-Telegram, цифровой оригинал Библиотеки Конгресса США LC-DIG/cph.3c17261. Библиотека не указывает известных ограничений на публикацию штатных фотографий из этого собрания. Скан обрезан, уменьшен и переведён в AVIF, для сайта подготовлены уменьшенные копии. [Каталожная запись, оригинал и сведения о правах](https://www.loc.gov/pictures/collection/cph/item/96521489/)
 
 - [Migrant Mother](../src/main/resources/static/images/great-depression-migrant-mother.avif), Доротея Ланж, март 1936 года. Архивная копия негатива LC-DIG-fsa-8b29516 переведена в AVIF, для сайта подготовлены уменьшенные копии. Библиотека Конгресса США относит снимок к общественному достоянию и не указывает известных ограничений. [Каталожная запись, оригинал и сведения о правах](https://www.loc.gov/resource/fsa.8b29516/)
