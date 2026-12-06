@@ -4,6 +4,8 @@
 
 ## Материалы, добавленные после проверки
 
+- [Вкладчики у Bank of United States](../src/main/resources/static/images/great-depression-bank-run.avif), Нью-Йорк, 1931 год. Снимок штатного фотографа World-Telegram, цифровой оригинал Библиотеки Конгресса США LC-DIG/cph.3c17261. Библиотека не указывает известных ограничений на публикацию штатных фотографий из этого собрания. Скан обрезан, уменьшен и переведён в AVIF, для сайта подготовлены уменьшенные копии. [Каталожная запись, оригинал и сведения о правах](https://www.loc.gov/pictures/collection/cph/item/96521489/)
+
 - [Migrant Mother](../src/main/resources/static/images/great-depression-migrant-mother.avif), Доротея Ланж, март 1936 года. Архивная копия негатива LC-DIG-fsa-8b29516 переведена в AVIF, для сайта подготовлены уменьшенные копии. Библиотека Конгресса США относит снимок к общественному достоянию и не указывает известных ограничений. [Каталожная запись, оригинал и сведения о правах](https://www.loc.gov/resource/fsa.8b29516/)
 
 - [Трое пленных конфедератов под Геттисбергом](../src/main/resources/static/images/confederate-prisoners-gettysburg.avif), 1863 год, автор неизвестен. Исходник хранится в Библиотеке Конгресса США. Снимок уменьшен и переведён в AVIF. [Каталог Библиотеки Конгресса](https://www.loc.gov/item/2018666315/) · [Исходный файл и отметка об общественном достоянии](https://commons.wikimedia.org/wiki/File:Gettysburg,_Pa._Three_Confederate_prisoners.jpg)
