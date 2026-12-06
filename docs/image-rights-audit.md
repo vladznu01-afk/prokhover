@@ -1,0 +1,507 @@
+# Происхождение изображений Prokhover
+
+Проверка от 5 декабря 2026 года по состоянию проекта на `5896f3a`.
+
+## Материалы, добавленные после проверки
+
+- [Migrant Mother](../src/main/resources/static/images/great-depression-migrant-mother.avif), Доротея Ланж, март 1936 года. Архивная копия негатива LC-DIG-fsa-8b29516 переведена в AVIF, для сайта подготовлены уменьшенные копии. Библиотека Конгресса США относит снимок к общественному достоянию и не указывает известных ограничений. [Каталожная запись, оригинал и сведения о правах](https://www.loc.gov/resource/fsa.8b29516/)
+
+- [Трое пленных конфедератов под Геттисбергом](../src/main/resources/static/images/confederate-prisoners-gettysburg.avif), 1863 год, автор неизвестен. Исходник хранится в Библиотеке Конгресса США. Снимок уменьшен и переведён в AVIF. [Каталог Библиотеки Конгресса](https://www.loc.gov/item/2018666315/) · [Исходный файл и отметка об общественном достоянии](https://commons.wikimedia.org/wiki/File:Gettysburg,_Pa._Three_Confederate_prisoners.jpg)
+- [Форт Самтер после капитуляции гарнизона](../src/main/resources/static/images/fort-sumter-april-1861.avif), 15 апреля 1861 года, Алма А. Пелот. Опубликованный на Commons фрагмент стереофотографии переведён в AVIF. [Исходный файл и отметка об общественном достоянии](https://commons.wikimedia.org/wiki/File:Fort_sumter_1861.jpg)
+
+[Источники и исходники иллюстраций к статье «Будьте добрее!»](winter-pets-images.md).
+
+Адаптивные обложки в `src/main/resources/static/images/previews/` уменьшены из одноимённых обложек проекта без сторонних материалов. [Реестр исходных размеров](../src/main/resources/cover-previews.properties)
+
+Иконки `favicon-96.png` и `favicon.ico` экспортированы из [глобуса Prokhover](../src/main/resources/static/favicon.svg).
+
+[Источники и исходники иллюстраций для статьи о статическом электричестве](static-electricity-images.md).
+
+[Источники и исходники изображений для статьи о шоссе США](us-highway-images.md).
+
+## Инвентаризация на момент проверки
+
+| Статус | Файлов |
+| --- | ---: |
+| Совпали с локальными исходниками ImageGen | 14 |
+| Внешние фотографии с указанными авторами и условиями | 7 |
+| Производный файл с установленным исходником внутри проекта | 1 |
+| Происхождение пока не подтверждено | 404 |
+| **Всего** | **426** |
+
+Инвентаризация охватывает файлы изображений, хранящиеся в Git, в основном приложении, IT-разделе и познавательном режиме. Растровые изображения просмотрены по миниатюрам и сопоставлены с доступными локальными исходниками генерации. Для пяти SVG проверены исходный код и история Git. Отдельно проверены прямые ссылки на внешние картинки и строки `data:image` в контенте и шаблонах. Семь сторонних фотографий сопоставлены с изображениями на Commons. Авторы, условия публикации и изменения сверены с подписями в двух локализациях. Локальные справочные PDF вне Git в подсчёт не входят.
+
+Владелец проекта сообщает, что почти все изображения сгенерировал сам. Для старых материалов в первом коммите исходники и сведения о генерации в основном отсутствуют. Такой файл можно подтвердить по сохранённому исходнику, записи о генерации или подтверждению автора для конкретного файла или группы. Открытая лицензия проверяется у источника.
+
+## Внешние фотографии
+
+Фото растений лежат в `explore-mode/src/main/resources/static/images/learning/`, а фото носорогов в `src/main/resources/static/images/`. Уменьшение размера и конвертация в AVIF указаны в подписях.
+
+| Файл | Автор | Условия | Источник |
+| --- | --- | --- | --- |
+| `wild-garlic-leaves.avif` | Jörn Hentschel | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Файл на Commons](https://commons.wikimedia.org/wiki/File:Allium_ursinum_122962073.jpg) |
+| `autumn-crocus-leaves.avif` | Nefronus | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [Файл на Commons](https://commons.wikimedia.org/wiki/File:Colchicum_autumnale_%28fruit%29.jpg) |
+| `rhino-species-white.avif` | Charles J. Sharp | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Файл на Commons](https://commons.wikimedia.org/wiki/File:White_rhinoceros_%28Ceratotherium_simum%29_Kruger.jpg) |
+| `rhino-species-black.avif` | Yathin S Krishnappa | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Файл на Commons](https://commons.wikimedia.org/wiki/File:Diceros_bicornis_-_profile_-_Etosha_2014.jpg) |
+| `rhino-species-indian.avif` | Nejib Ahmed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Файл на Commons](https://commons.wikimedia.org/wiki/File:Greater_one-horned_rhinoceros.jpg) |
+| `rhino-species-javan.avif` | T. Dixon / Zoological Society of London | Общественное достояние по данным Commons | [Файл на Commons](https://commons.wikimedia.org/wiki/File:Rhinoceros_sondaicus_in_London_Zoo.jpg) |
+| `rhino-species-sumatran.avif` | 26Isabella | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Файл на Commons](https://commons.wikimedia.org/wiki/File:Sumatran_Rhinoceros_at_Sumatran_Rhino_Sanctuary_Lampung_Indonesia_2013.JPG) |
+
+## Исходники ImageGen
+
+Совпадения проверены после приведения опубликованного файла и исходника к одинаковому размеру. Имена исходников позволяют найти сохранённую генерацию.
+
+| Файл | Исходник |
+| --- | --- |
+| [`edible-plant-parts.avif`](../explore-mode/src/main/resources/static/images/learning/edible-plant-parts.avif) | `exec-46e1d657-6abf-4c5e-a4b5-4aef6cfe9673.png` |
+| [`fire-anatomy.avif`](../explore-mode/src/main/resources/static/images/learning/fire-anatomy.avif) | `exec-194368d9-6fed-4aaa-9e9b-df04fe3f0153.png` |
+| [`fire-ember-closeup.avif`](../explore-mode/src/main/resources/static/images/learning/fire-ember-closeup.avif) | `exec-e04e2102-b05d-4875-861f-b3493c2ed5f0.png` |
+| [`fire-friction.avif`](../explore-mode/src/main/resources/static/images/learning/fire-friction.avif) | `exec-01769a35-d224-46b6-bef9-552dfe8541ba.png` |
+| [`fire-smoke.avif`](../explore-mode/src/main/resources/static/images/learning/fire-smoke.avif) | `exec-d08ee3a4-ce88-4935-b47b-a5e6f50a4b22.png` |
+| [`fire-wet-wood.avif`](../explore-mode/src/main/resources/static/images/learning/fire-wet-wood.avif) | `exec-9eb684e3-2f27-4795-bf8e-b23864b157c0.png` |
+| [`introduction.webp`](../explore-mode/src/main/resources/static/images/learning/introduction.webp) | `exec-d225635d-2a6c-43c9-ab5f-caf0d359dc94.png` |
+| [`lever.webp`](../explore-mode/src/main/resources/static/images/learning/lever.webp) | `exec-a8ac61f8-62d9-49a4-b61f-23fe81e5e0cd.png` |
+| [`red-kidney-beans.avif`](../explore-mode/src/main/resources/static/images/learning/red-kidney-beans.avif) | `exec-64f92c4a-3b39-4b62-be1a-cca7d031f47b.png` |
+| [`rhubarb-leaf-and-stalk.avif`](../explore-mode/src/main/resources/static/images/learning/rhubarb-leaf-and-stalk.avif) | `exec-698d4895-e8bf-48e6-bf84-5f53dec09014.png` |
+| [`rope-ancient-uses.avif`](../explore-mode/src/main/resources/static/images/learning/rope-ancient-uses.avif) | `exec-c6ce0ec7-bd24-4720-bc9d-978be0a1c569.png` |
+| [`rope-hand-twist.avif`](../explore-mode/src/main/resources/static/images/learning/rope-hand-twist.avif) | `exec-9aa94ac0-7bd6-4bca-9bb0-b531e447b0c0.png` |
+| [`rope-structure.avif`](../explore-mode/src/main/resources/static/images/learning/rope-structure.avif) | `exec-78d57fa1-3cbe-48fa-8080-7cba68539354.png` |
+| [`time-management-weekly-plan.avif`](../src/main/resources/static/images/time-management-weekly-plan.avif) | `exec-4e03cd0b-e768-4141-a25e-1149ccca74db.png` |
+
+## Производный файл
+
+- `src/main/resources/static/images/prokhover-social.jpg` совпадает с обложкой `elephants-are-true-friends-cover.avif` после уменьшения. Происхождение самой обложки требует подтверждения.
+
+## Файлы для первоочередной проверки
+
+- `sentinelese-isolated-tribe-first-contact.avif` и `sentinelese-isolated-tribe-contact-risk.avif` выглядят как документальные кадры. Если изображения сгенерированы, подписи должны обозначать реконструкцию. Если это архивные фотографии, нужны точный источник и разрешение. [Интервью участницы экспедиции в National Geographic](https://www.nationalgeographic.com/premium/article/first-woman-chattopadhyay-contact-sentinelese-andaman)
+- `niesen-stairway-longer-than-a-skyscraper-stairway-run.avif` выглядит как снимок реального забега. Среди просмотренных фотографий точное совпадение не найдено. [Фотографии и информация от организатора](https://www.niesen.ch/en/stairway-run/)
+- `svg-course-ant.avif` и `svg-course-ant-blurry.avif` выглядят как общий исходник в двух версиях. Проверьте происхождение исходного снимка.
+- `history-of-friday-the-13th-cover.avif` содержит образ, похожий на персонажа франшизы «Пятница, 13-е». Генерация такого изображения сама по себе не подтверждает право использовать узнаваемый образ.
+- Изображения в статьях о рукописи Войнича, Эйфелевой башне и истории стиральной машины стилизованы под архивные материалы или похожи на репродукции. Для репродукций нужны данные о конкретном источнике. Для генераций указывайте, что это иллюстрации.
+
+## Полный список файлов с неподтверждённым происхождением
+
+Ниже базовые каталоги указаны в заголовках. Пути внутри каждого списка отсчитываются от указанного каталога. Список включает файлы для первоочередной проверки.
+
+<details>
+<summary>explore-mode/src/main/resources/static (1)</summary>
+
+- `images/learning/fire-methane-molecules.avif`
+
+</details>
+
+<details>
+<summary>it/src/main/resources/static (154)</summary>
+
+- `it-assets/images/api-design/api-design-course-cover.avif`
+- `it-assets/images/api-design/api-versioning.avif`
+- `it-assets/images/api-design/filtering.avif`
+- `it-assets/images/api-design/hateoas-overview.avif`
+- `it-assets/images/api-design/openapi-contracts.avif`
+- `it-assets/images/api-design/pagination.avif`
+- `it-assets/images/api-design/rest-best-practices.avif`
+- `it-assets/images/api-design/richardson-maturity-model.avif`
+- `it-assets/images/api-design/sorting.avif`
+- `it-assets/images/api-design/swagger-documentation.avif`
+- `it-assets/images/api-design/validation-error-handling.avif`
+- `it-assets/images/architecture/architecture-course-cover.avif`
+- `it-assets/images/architecture/clean-architecture.avif`
+- `it-assets/images/architecture/dependency-injection.avif`
+- `it-assets/images/architecture/design-patterns.avif`
+- `it-assets/images/architecture/dry-principle.avif`
+- `it-assets/images/architecture/dto-boundaries.avif`
+- `it-assets/images/architecture/hexagonal-architecture.avif`
+- `it-assets/images/architecture/kiss-principle.avif`
+- `it-assets/images/architecture/layered-architecture.avif`
+- `it-assets/images/architecture/mapper-strategies.avif`
+- `it-assets/images/architecture/solid-principles.avif`
+- `it-assets/images/architecture/transaction-boundaries.avif`
+- `it-assets/images/architecture/yagni-principle.avif`
+- `it-assets/images/build-tools/artifact-repositories.avif`
+- `it-assets/images/build-tools/bom-bill-of-materials.avif`
+- `it-assets/images/build-tools/build-plugins.avif`
+- `it-assets/images/build-tools/build-profiles.avif`
+- `it-assets/images/build-tools/build-tools-course-cover.avif`
+- `it-assets/images/build-tools/dependency-management.avif`
+- `it-assets/images/build-tools/gradle-basics.avif`
+- `it-assets/images/build-tools/maven-basics.avif`
+- `it-assets/images/build-tools/multi-module-projects.avif`
+- `it-assets/images/build-tools/packaging.avif`
+- `it-assets/images/docker/containerization-fundamentals.avif`
+- `it-assets/images/docker/data-persistence.avif`
+- `it-assets/images/docker/docker-compose.avif`
+- `it-assets/images/docker/docker-course-cover.avif`
+- `it-assets/images/docker/docker-for-spring-boot-developers.avif`
+- `it-assets/images/docker/docker-images.avif`
+- `it-assets/images/docker/docker-networking.avif`
+- `it-assets/images/docker/docker-security.avif`
+- `it-assets/images/docker/dockerfile-deep-dive.avif`
+- `it-assets/images/docker/production-docker.avif`
+- `it-assets/images/docker/working-with-containers.avif`
+- `it-assets/images/git/article-1-git-course.avif`
+- `it-assets/images/git/article-2-git-course.avif`
+- `it-assets/images/git/article-3-git-course.avif`
+- `it-assets/images/git/article-7-git-course.avif`
+- `it-assets/images/git/article-8-git-course.avif`
+- `it-assets/images/git/article-9-git-course.avif`
+- `it-assets/images/git/diagrams/git-branching-merging.avif`
+- `it-assets/images/git/diagrams/git-merge-conflict.avif`
+- `it-assets/images/git/diagrams/git-remotes-github.avif`
+- `it-assets/images/git/preview-course.avif`
+- `it-assets/images/java/diagrams/array-memory.avif`
+- `it-assets/images/java/diagrams/class-dependency.avif`
+- `it-assets/images/java/diagrams/collection-contract.avif`
+- `it-assets/images/java/diagrams/concurrency-basics-models.avif`
+- `it-assets/images/java/diagrams/exception-hierarchy.svg`
+- `it-assets/images/java/diagrams/exception-propagation.svg`
+- `it-assets/images/java/diagrams/garbage-collector.avif`
+- `it-assets/images/java/diagrams/generics-type-safety.avif`
+- `it-assets/images/java/diagrams/iterable-flow.avif`
+- `it-assets/images/java/diagrams/java-basics-platform.avif`
+- `it-assets/images/java/diagrams/jvm-jdk-jre.avif`
+- `it-assets/images/java/diagrams/lambda-functional.avif`
+- `it-assets/images/java/diagrams/list-storage-detailed.avif`
+- `it-assets/images/java/diagrams/map-storage-detailed.avif`
+- `it-assets/images/java/diagrams/memory-stack-heap.avif`
+- `it-assets/images/java/diagrams/oop-abstraction.avif`
+- `it-assets/images/java/diagrams/oop-encapsulation.avif`
+- `it-assets/images/java/diagrams/oop-inheritance.avif`
+- `it-assets/images/java/diagrams/oop-object-interactions.avif`
+- `it-assets/images/java/diagrams/oop-pillars.avif`
+- `it-assets/images/java/diagrams/oop-polymorphism.avif`
+- `it-assets/images/java/diagrams/queue-storage-detailed.avif`
+- `it-assets/images/java/diagrams/race-condition-vs-lock.avif`
+- `it-assets/images/java/diagrams/set-storage-detailed.avif`
+- `it-assets/images/java/diagrams/simple-class-diagram.avif`
+- `it-assets/images/java/diagrams/static-members.avif`
+- `it-assets/images/java/diagrams/stream-pipeline.avif`
+- `it-assets/images/java/diagrams/thread-scheduling-timeslice.avif`
+- `it-assets/images/java/diagrams/variables-box.avif`
+- `it-assets/images/java/java-core.avif`
+- `it-assets/images/jpa/diagrams/crud-service-flow.avif`
+- `it-assets/images/jpa/diagrams/entity-relationships.avif`
+- `it-assets/images/jpa/diagrams/entity-table-mapping.avif`
+- `it-assets/images/jpa/diagrams/fetch-types.avif`
+- `it-assets/images/jpa/diagrams/jpa-introduction-orm-flow.avif`
+- `it-assets/images/jpa/diagrams/jpql-vs-sql.avif`
+- `it-assets/images/jpa/diagrams/n-plus-one.avif`
+- `it-assets/images/jpa/diagrams/repository-pattern.avif`
+- `it-assets/images/jpa/diagrams/transaction-boundary.avif`
+- `it-assets/images/jpa/jpa-hibernate-fundamentals-preview.avif`
+- `it-assets/images/prompt/prompt-engineering-course-cover.avif`
+- `it-assets/images/prompt/prompt-evaluation-loop.avif`
+- `it-assets/images/prompt/prompt-injection-defense.avif`
+- `it-assets/images/prompt/prompt-pipeline.avif`
+- `it-assets/images/spring-http/diagrams/auth-strategies-comparison.avif`
+- `it-assets/images/spring-http/diagrams/browser-server-lifecycle.avif`
+- `it-assets/images/spring-http/diagrams/cookies-model.avif`
+- `it-assets/images/spring-http/diagrams/cors-preflight-flow.avif`
+- `it-assets/images/spring-http/diagrams/http-https-client-server-flow.avif`
+- `it-assets/images/spring-http/diagrams/json-api-clients-map.avif`
+- `it-assets/images/spring-http/diagrams/jwt-flow-client-gateway.avif`
+- `it-assets/images/spring-http/diagrams/jwt-flow-service-validation.avif`
+- `it-assets/images/spring-http/diagrams/jwt-structure.avif`
+- `it-assets/images/spring-http/diagrams/rest-basics-for-beginners.avif`
+- `it-assets/images/spring-http/diagrams/session-lifecycle.avif`
+- `it-assets/images/spring-http/diagrams/status-codes-map.avif`
+- `it-assets/images/spring-http/http-basics-cover.avif`
+- `it-assets/images/spring/diagrams/spring-application-context-beans.avif`
+- `it-assets/images/spring/diagrams/spring-bean-lifecycle.avif`
+- `it-assets/images/spring/diagrams/spring-boot-autoconfig.avif`
+- `it-assets/images/spring/diagrams/spring-boot-profile-config.avif`
+- `it-assets/images/spring/diagrams/spring-framework-architecture.avif`
+- `it-assets/images/spring/diagrams/spring-jpa-context.avif`
+- `it-assets/images/spring/diagrams/spring-jpa-entity-table-mapping.avif`
+- `it-assets/images/spring/diagrams/spring-layered-application-flow.avif`
+- `it-assets/images/spring/diagrams/spring-mock-replacement-scheme.avif`
+- `it-assets/images/spring/diagrams/spring-mvc-flow.avif`
+- `it-assets/images/spring/diagrams/spring-mvc-model-view-controller.avif`
+- `it-assets/images/spring/diagrams/spring-mvc-validation-exception-flow.avif`
+- `it-assets/images/spring/diagrams/spring-order-service-bean-graph.avif`
+- `it-assets/images/spring/diagrams/spring-security-auth-flow.avif`
+- `it-assets/images/spring/diagrams/spring-security-chain.avif`
+- `it-assets/images/spring/diagrams/spring-testing-pyramid.avif`
+- `it-assets/images/spring/spring-boot-basic-cover.avif`
+- `it-assets/images/sql/diagrams/db-acid.avif`
+- `it-assets/images/sql/diagrams/db-transactional.avif`
+- `it-assets/images/sql/diagrams/er-diagram-example.avif`
+- `it-assets/images/sql/diagrams/er-to-sql-mapping.avif`
+- `it-assets/images/sql/diagrams/explain-query-plan.avif`
+- `it-assets/images/sql/diagrams/group-by-having.avif`
+- `it-assets/images/sql/diagrams/isolation-levels.avif`
+- `it-assets/images/sql/diagrams/join-full.avif`
+- `it-assets/images/sql/diagrams/join-inner.avif`
+- `it-assets/images/sql/diagrams/join-left.avif`
+- `it-assets/images/sql/diagrams/join-right.avif`
+- `it-assets/images/sql/diagrams/normalization-1nf-2nf-3nf.avif`
+- `it-assets/images/sql/diagrams/relational-model-overview.avif`
+- `it-assets/images/sql/diagrams/select-filter-order.avif`
+- `it-assets/images/sql/index-db.avif`
+- `it-assets/images/sql/sql-course-cover.avif`
+- `it-assets/images/svg-blue-circle.avif`
+- `it-assets/images/svg-course-ant-blurry.avif`
+- `it-assets/images/svg-course-ant.avif`
+- `it-assets/images/svg-course-aspect-ratio-sample.avif`
+- `it-assets/images/svg-course-broke-view-box.avif`
+- `it-assets/images/svg-course-display-sequence.avif`
+- `it-assets/images/svg-course-view-box-fixed.avif`
+- `it-assets/logo.avif`
+- `it-assets/svg-course-main.avif`
+
+</details>
+
+<details>
+<summary>src/main/resources/static (249)</summary>
+
+- `favicon.svg`
+- `icons/categories.svg`
+- `images/bear-hibernation-cover.avif`
+- `images/bear-hibernation-point-2.avif`
+- `images/bear-hibernation-point-5.avif`
+- `images/bear-hibernation-point-8.avif`
+- `images/bees-small-part-of-huge-system-colony.avif`
+- `images/bees-small-part-of-huge-system-worker-roles.avif`
+- `images/bone-decorated-buildings-capuchin-crypt-side-right.avif`
+- `images/bone-decorated-buildings-evora-chapel.avif`
+- `images/bone-decorated-buildings-faro-chapel.avif`
+- `images/bone-decorated-buildings-hallstatt-skulls.avif`
+- `images/bone-decorated-buildings-paris-catacombs.avif`
+- `images/bone-decorated-buildings-san-bernardino-alle-ossa.avif`
+- `images/bone-decorated-buildings-sedlec-ossuary.avif`
+- `images/california-gold-rush-before-it-began.avif`
+- `images/california-gold-rush-forty-niners.avif`
+- `images/california-gold-rush-gold-runs-out.avif`
+- `images/california-gold-rush-news-spreads.avif`
+- `images/california-gold-rush-secret-discovery.avif`
+- `images/chained-books-and-old-libraries-cover.avif`
+- `images/chained-books-and-old-libraries-point-2.avif`
+- `images/chained-books-and-old-libraries-point-4.avif`
+- `images/chained-books-and-old-libraries-point-5.avif`
+- `images/chained-books-and-old-libraries-point-6.avif`
+- `images/chained-books-and-old-libraries-point-7.avif`
+- `images/chemistry-of-leaves-fall-colors-cover.avif`
+- `images/chemistry-of-leaves-fall-colors-point-1.avif`
+- `images/chemistry-of-leaves-fall-colors-point-3.avif`
+- `images/chemistry-of-leaves-fall-colors-point-5.avif`
+- `images/cozy-autumn-dishes-cover.avif`
+- `images/cozy-autumn-dishes-point-2-side-left.avif`
+- `images/cozy-autumn-dishes-point-4.avif`
+- `images/cozy-autumn-dishes-point-5-side-right.avif`
+- `images/echolocation-animals-see-with-sound-point-11.avif`
+- `images/echolocation-animals-see-with-sound-point-2.avif`
+- `images/echolocation-animals-see-with-sound-point-5-side-right.avif`
+- `images/echolocation-animals-see-with-sound-point-7-side-right.avif`
+- `images/eiffel-tower-project-with-obstacles-cover.avif`
+- `images/eiffel-tower-project-with-obstacles-point-1-side-left.avif`
+- `images/eiffel-tower-project-with-obstacles-point-3-side-right.avif`
+- `images/eiffel-tower-project-with-obstacles-point-7-side-right.avif`
+- `images/eiffel-tower-project-with-obstacles-point-9-side-left.avif`
+- `images/elephants-are-true-friends-comfort.avif`
+- `images/elephants-are-true-friends-cover.avif`
+- `images/elephants-are-true-friends-helping.avif`
+- `images/elephants-are-true-friends-memory.avif`
+- `images/fire-rainbow-rare-phenomenon-cover.avif`
+- `images/fire-rainbow-rare-phenomenon-point-3.avif`
+- `images/first-ten-domesticated-animals-point-1.avif`
+- `images/first-ten-domesticated-animals-point-10.avif`
+- `images/first-ten-domesticated-animals-point-2.avif`
+- `images/first-ten-domesticated-animals-point-3.avif`
+- `images/first-ten-domesticated-animals-point-4.avif`
+- `images/first-ten-domesticated-animals-point-5.avif`
+- `images/first-ten-domesticated-animals-point-6.avif`
+- `images/first-ten-domesticated-animals-point-7.avif`
+- `images/first-ten-domesticated-animals-point-8.avif`
+- `images/first-ten-domesticated-animals-point-9.avif`
+- `images/five-extreme-nature-records-atacama-desert.avif`
+- `images/five-extreme-nature-records-barrow-island-wind.avif`
+- `images/five-extreme-nature-records-cherrapunji-rainfall.avif`
+- `images/five-extreme-nature-records-death-valley.avif`
+- `images/five-extreme-nature-records-vostok-station.avif`
+- `images/five-unique-water-dwellers-archerfish.avif`
+- `images/five-unique-water-dwellers-axolotl.avif`
+- `images/five-unique-water-dwellers-basilisk.avif`
+- `images/five-unique-water-dwellers-snapping-shrimp.avif`
+- `images/from-electric-carriages-to-modern-electric-cars-point-1.avif`
+- `images/from-electric-carriages-to-modern-electric-cars-point-4.avif`
+- `images/from-electric-carriages-to-modern-electric-cars-point-7.avif`
+- `images/headless-horseman-closing.avif`
+- `images/headless-horseman-cover.avif`
+- `images/headless-horseman-middle.avif`
+- `images/history-of-ballpoint-pens-cover.avif`
+- `images/history-of-ballpoint-pens-point-3.avif`
+- `images/history-of-ballpoint-pens-point-5.avif`
+- `images/history-of-ballpoint-pens-point-8.avif`
+- `images/history-of-friday-the-13th-cover.avif`
+- `images/history-of-friday-the-13th-does-friday-the-13th-bring-more-misfortune.avif`
+- `images/history-of-halloween-arrives-in-america.avif`
+- `images/history-of-halloween-cover.avif`
+- `images/history-of-halloween-jack-o-lantern.avif`
+- `images/history-of-halloween-trick-or-treat.avif`
+- `images/history-of-hourglasses-cover.avif`
+- `images/history-of-hourglasses-point-3.avif`
+- `images/history-of-hourglasses-point-6.avif`
+- `images/home-cleaning-hacks-point-1.avif`
+- `images/home-cleaning-hacks-point-2.avif`
+- `images/home-cleaning-hacks-point-3.avif`
+- `images/home-cleaning-hacks-point-4.avif`
+- `images/home-cleaning-hacks-point-5.avif`
+- `images/home-cleaning-hacks-point-6.avif`
+- `images/how-barcodes-work-cover.avif`
+- `images/how-barcodes-work-point-1.avif`
+- `images/how-barcodes-work-point-4.avif`
+- `images/how-barcodes-work-point-5.avif`
+- `images/how-clouds-and-rain-form-cover.avif`
+- `images/how-clouds-and-rain-form-point-4-side-left.avif`
+- `images/how-clouds-and-rain-form-point-4-side-right.avif`
+- `images/how-clouds-and-rain-form-point-7.avif`
+- `images/how-clouds-and-rain-form-point-9.avif`
+- `images/how-mirages-form-cover.avif`
+- `images/how-mirages-form-point-3.avif`
+- `images/how-mirages-form-point-5.avif`
+- `images/how-mirages-form-point-9.avif`
+- `images/how-mycelium-works-cover.avif`
+- `images/how-mycelium-works-point-2-side-right.avif`
+- `images/how-mycelium-works-point-5-side-left.avif`
+- `images/how-mycelium-works-point-8-side-right.avif`
+- `images/how-painkillers-work-different-medicines.avif`
+- `images/how-painkillers-work-early-painkillers.avif`
+- `images/how-painkillers-work-pain-site-action.avif`
+- `images/how-the-body-grows-and-ages-cover.avif`
+- `images/how-the-body-grows-and-ages-point-3.avif`
+- `images/how-the-body-grows-and-ages-point-5.avif`
+- `images/how-the-brain-tricks-vision-cover.avif`
+- `images/how-the-brain-tricks-vision-point-2-side-right.avif`
+- `images/how-the-brain-tricks-vision-point-4-side-left.avif`
+- `images/how-the-brain-tricks-vision-point-5.avif`
+- `images/how-the-brain-tricks-vision-point-9.avif`
+- `images/how-to-welcome-autumn-harvest-festival-britain.avif`
+- `images/how-to-welcome-autumn-harvest-festival-france-grapes.avif`
+- `images/how-to-welcome-autumn-harvest-festival-germany.avif`
+- `images/how-to-welcome-autumn-harvest-festival-japan-rice.avif`
+- `images/how-to-welcome-autumn-harvest-festival-thanksgiving.avif`
+- `images/hydrogel-tissue-regeneration-cover.avif`
+- `images/hydrogel-tissue-regeneration-point-4-side-right.avif`
+- `images/hydrogel-tissue-regeneration-point-6.avif`
+- `images/interesting-facts-about-goats-1.avif`
+- `images/interesting-facts-about-goats-5.avif`
+- `images/interesting-facts-about-goats-7.avif`
+- `images/interesting-facts-about-goats-9.avif`
+- `images/interesting-facts-about-squirrels-flying-squirrel-gliding.avif`
+- `images/interesting-facts-about-squirrels-planting-trees.avif`
+- `images/interesting-facts-about-squirrels-power-outages.avif`
+- `images/interesting-facts-about-squirrels-prairie-dog-town.avif`
+- `images/interesting-facts-about-squirrels-size-comparison.avif`
+- `images/interesting-facts-about-squirrels-winter-shelter.avif`
+- `images/islands-that-are-gradually-disappearing-fiji.avif`
+- `images/islands-that-are-gradually-disappearing-kiribati-side-left.avif`
+- `images/islands-that-are-gradually-disappearing-maldives-side-right.avif`
+- `images/islands-that-are-gradually-disappearing-tuvalu-side-right.avif`
+- `images/islands-that-are-gradually-disappearing-vanuatu.avif`
+- `images/kombucha-living-tea-drink-cover.avif`
+- `images/kombucha-living-tea-drink-point-4.avif`
+- `images/kombucha-living-tea-drink-point-7.avif`
+- `images/niesen-stairway-longer-than-a-skyscraper-funicular-history.avif`
+- `images/niesen-stairway-longer-than-a-skyscraper-niesen-mountain.avif`
+- `images/niesen-stairway-longer-than-a-skyscraper-stairway-run.avif`
+- `images/northern-white-rhino-cover.avif`
+- `images/northern-white-rhino-point-11.avif`
+- `images/northern-white-rhino-point-3.avif`
+- `images/northern-white-rhino-point-7.avif`
+- `images/ol-doinyo-lengai-black-lava-cover.avif`
+- `images/ol-doinyo-lengai-black-lava-point-3.avif`
+- `images/ol-doinyo-lengai-black-lava-point-5.avif`
+- `images/ol-doinyo-lengai-black-lava-point-7.avif`
+- `images/panda-predator-that-eats-bamboo-cover.avif`
+- `images/panda-predator-that-eats-bamboo-point-3.avif`
+- `images/panda-predator-that-eats-bamboo-point-5-side-right.avif`
+- `images/panda-predator-that-eats-bamboo-point-8.avif`
+- `images/petrichor-smell-after-rain-cover.avif`
+- `images/petrichor-smell-after-rain-point-4.avif`
+- `images/petrichor-smell-after-rain-point-8.avif`
+- `images/potato-sweet-potato-or-jerusalem-artichoke-jerusalem-artichoke.avif`
+- `images/potato-sweet-potato-or-jerusalem-artichoke-other-root-crops.avif`
+- `images/potato-sweet-potato-or-jerusalem-artichoke-potato.avif`
+- `images/potato-sweet-potato-or-jerusalem-artichoke-sweet-potato.avif`
+- `images/running-against-autumn-blues-point-1.avif`
+- `images/running-against-autumn-blues-point-3-side-right.avif`
+- `images/running-against-autumn-blues-point-6.avif`
+- `images/running-against-autumn-blues-point-9.avif`
+- `images/saffron-red-gold-most-expensive-spice-cover.avif`
+- `images/saffron-red-gold-most-expensive-spice-point-4-side-right.avif`
+- `images/saffron-red-gold-most-expensive-spice-point-7-side-left.avif`
+- `images/seaweed-baths-cover.avif`
+- `images/seaweed-baths-point-3.avif`
+- `images/seaweed-baths-point-5.avif`
+- `images/sentinelese-isolated-tribe-contact-risk.avif`
+- `images/sentinelese-isolated-tribe-first-contact.avif`
+- `images/sentinelese-isolated-tribe-north-sentinel-island.avif`
+- `images/space-debris-scientists-warn-cover.avif`
+- `images/space-debris-scientists-warn-point-2.avif`
+- `images/sun-now-what-happens-to-our-star-cover.avif`
+- `images/sun-now-what-happens-to-our-star-point-10-side-right.avif`
+- `images/sun-now-what-happens-to-our-star-point-14.avif`
+- `images/sun-now-what-happens-to-our-star-point-3.avif`
+- `images/sun-now-what-happens-to-our-star-point-5-side-right.avif`
+- `images/sun-now-what-happens-to-our-star-point-8.avif`
+- `images/sunflower-sun-among-plants-heliotropism.avif`
+- `images/sunflower-sun-among-plants-origin.avif`
+- `images/sunflower-sun-among-plants-seeds.avif`
+- `images/ten-nutrient-rich-foods-point-1.avif`
+- `images/ten-nutrient-rich-foods-point-10.avif`
+- `images/ten-nutrient-rich-foods-point-2.avif`
+- `images/ten-nutrient-rich-foods-point-3.avif`
+- `images/ten-nutrient-rich-foods-point-4.avif`
+- `images/ten-nutrient-rich-foods-point-5.avif`
+- `images/ten-nutrient-rich-foods-point-6.avif`
+- `images/ten-nutrient-rich-foods-point-7.avif`
+- `images/ten-nutrient-rich-foods-point-8.avif`
+- `images/ten-nutrient-rich-foods-point-9.avif`
+- `images/top-5-garden-pests-aphids.avif`
+- `images/top-5-garden-pests-cabbage-white.avif`
+- `images/top-5-garden-pests-colorado-beetle.avif`
+- `images/top-5-garden-pests-slugs.avif`
+- `images/top-5-garden-pests-spider-mite.avif`
+- `images/twenty-six-hour-time-difference-cover.avif`
+- `images/twenty-six-hour-time-difference-point-3.avif`
+- `images/types-of-football-point-1.avif`
+- `images/types-of-football-point-10.avif`
+- `images/types-of-football-point-2.avif`
+- `images/types-of-football-point-3.avif`
+- `images/types-of-football-point-5.avif`
+- `images/types-of-football-point-7.avif`
+- `images/useful-garden-tips-pest-control-alt.avif`
+- `images/useful-garden-tips-pest-control.avif`
+- `images/useful-garden-tips-soil-care.avif`
+- `images/useful-garden-tips-watering-methods.avif`
+- `images/useful-garden-tips-weed-control.avif`
+- `images/uses-of-seaweed-cover.avif`
+- `images/uses-of-seaweed-point-1.avif`
+- `images/uses-of-seaweed-point-3.avif`
+- `images/uses-of-seaweed-point-7.avif`
+- `images/voynich-manuscript-unreadable-book-cover.avif`
+- `images/voynich-manuscript-unreadable-book-point-2-side-right.avif`
+- `images/voynich-manuscript-unreadable-book-point-6-side-right.avif`
+- `images/water-in-the-body-benefits-balance-and-needs-body-water.avif`
+- `images/water-in-the-body-benefits-balance-and-needs-dehydration.avif`
+- `images/water-in-the-body-benefits-balance-and-needs-hydration-signs.avif`
+- `images/what-do-you-know-about-earthquakes-cover.avif`
+- `images/what-do-you-know-about-earthquakes-point-4.avif`
+- `images/what-do-you-know-about-earthquakes-point-6.avif`
+- `images/who-are-yankees-cover.avif`
+- `images/who-are-yankees-point-3.avif`
+- `images/who-are-yankees-point-6.avif`
+- `images/who-invented-the-washing-machine-automatic.avif`
+- `images/who-invented-the-washing-machine-cover.avif`
+- `images/who-invented-the-washing-machine-drum.avif`
+- `images/who-invented-the-washing-machine-electric.avif`
+- `images/who-invented-the-washing-machine-schaeffer.avif`
+- `images/why-conductors-use-batons-cover.avif`
+- `images/why-conductors-use-batons-point-5.avif`
+- `images/why-conductors-use-batons-point-8.avif`
+- `images/wind-turbines-energy-created-by-wind-cover.avif`
+- `images/wind-turbines-energy-created-by-wind-how-it-works-side-right.avif`
+- `images/wind-turbines-energy-created-by-wind-wind-farm.avif`
+- `logo.svg`
+
+</details>
