@@ -8,7 +8,7 @@ Winding the clock raises the weight. As it falls, it turns a drum that drives th
 
 ## Anchor escapement {#escapement}
 
-The anchor has two projections called pallets. They alternately lock the escape wheel and let it advance by a small step. In return, the wheel gives the pendulum a small impulse to replace the energy lost to friction. Gears convey the steps to the hands. [The Book, pp. 166–167](https://hungryminds.com/en-gb/products/the-book) · [Pendulums and anchor escapements, Metropolitan Museum of Art](https://www.metmuseum.org/de/essays/european-clocks-in-the-seventeenth-and-eighteenth-century)
+The anchor has two projections called pallets. They alternately lock the escape wheel and let it advance by a small step. In return, the wheel gives the pendulum a small impulse to replace the energy lost to friction. Gears convey the steps to the hands. [Pendulums and anchor escapements, Metropolitan Museum of Art](https://www.metmuseum.org/de/essays/european-clocks-in-the-seventeenth-and-eighteenth-century)
 
 ## Pendulum {#pendulum}
 

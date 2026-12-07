@@ -20,7 +20,7 @@ A crane follows the same principle as a [lever](/en/learning-mode/lever). The mo
 
 ### What a hook block does
 
-In the simplest arrangement with a moving pulley, two sections of rope support the hook. Ideally, each carries half the weight. To raise the load by one metre, the hoist must take in about two metres of rope. Like a lever, the pulley trades distance for force. [The Book, pp. 168–169](https://hungryminds.com/en-gb/products/the-book) · [Pulleys and simple machines, OpenStax](https://openstax.org/books/physics/pages/9-3-simple-machines)
+In the simplest arrangement with a moving pulley, two sections of rope support the hook. Ideally, each carries half the weight. To raise the load by one metre, the hoist must take in about two metres of rope. Like a lever, the pulley trades distance for force. [Pulleys and simple machines, OpenStax](https://openstax.org/books/physics/pages/9-3-simple-machines)
 
 ## Why the load swings
 

@@ -1,6 +1,6 @@
 # Simple tools
 
-To strip bark, you need a cutting edge. An axe can shape a thick branch, and a drill can make a hole in a bone pendant. Long before metalworking, people made tools like these from stone, wood and bone. The shapes and marks on surviving objects offer clues to how they were used. [The “Simple Tools” spread in The Book, pp. 20–21](https://hungryminds.com/en-gb/products/the-book)
+To strip bark, you need a cutting edge. An axe can shape a thick branch, and a drill can make a hole in a bone pendant. Long before metalworking, people made tools like these from stone, wood and bone. The shapes and marks on surviving objects offer clues to how they were used.
 
 ## Stone with a cutting edge
 

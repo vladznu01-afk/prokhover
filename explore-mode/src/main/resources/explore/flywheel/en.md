@@ -4,7 +4,7 @@ A motor can turn a shaft in pulses even though a machine needs steady rotation. 
 
 ## Heavy rim {#rim}
 
-A light spool is easy to spin up. A heavy rim of the same size is harder to start and changes speed more slowly. Shape matters too. Moving mass farther from the axis raises the **moment of inertia**, which measures how hard it is to change the rotation speed. That is why many flywheels carry much of their mass in the rim. [The Book, pp. 172–173](https://hungryminds.com/en-gb/products/the-book) · [Mass distribution and rotational energy, OpenStax](https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy)
+A light spool is easy to spin up. A heavy rim of the same size is harder to start and changes speed more slowly. Shape matters too. Moving mass farther from the axis raises the **moment of inertia**, which measures how hard it is to change the rotation speed. That is why many flywheels carry much of their mass in the rim. [Mass distribution and rotational energy, OpenStax](https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy)
 
 ## Shaft {#shaft}
 

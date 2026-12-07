@@ -4,7 +4,7 @@ A loom makes cloth from threads. A sewing machine joins layers of existing cloth
 
 ## Loom {#loom}
 
-The stretched lengthwise threads are the **warp**. The thread that passes across them is the **weft**. The loom raises one set of warp threads and lowers the other, opening a passage for the shuttle. After the shuttle passes, a bar presses the new thread against the edge of the cloth. In plain weave the sets swap places, so the next weft passes over the threads the previous one passed under. [The Book, pp. 170–171](https://hungryminds.com/en-gb/products/the-book) · [An example of plain weave, Smithsonian](https://learninglab.si.edu/resources/view/566928)
+The stretched lengthwise threads are the **warp**. The thread that passes across them is the **weft**. The loom raises one set of warp threads and lowers the other, opening a passage for the shuttle. After the shuttle passes, a bar presses the new thread against the edge of the cloth. In plain weave the sets swap places, so the next weft passes over the threads the previous one passed under. [An example of plain weave, Smithsonian](https://learninglab.si.edu/resources/view/566928)
 
 ## Sewing machine {#needle}
 

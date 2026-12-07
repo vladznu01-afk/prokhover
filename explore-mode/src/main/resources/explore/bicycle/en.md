@@ -4,7 +4,7 @@ When the pedals turn, the front chainring pulls the chain. The chain turns the r
 
 ## Chain and sprockets {#chain}
 
-The links are evenly spaced along the chain. A 48-tooth chainring advances the chain by 48 links in one turn. A 16-tooth rear sprocket needs 16 links to turn once. While the rider is pedalling and the hub is engaged, the rear wheel makes **48 ÷ 16 = 3 turns**. [The Book, pp. 164–165](https://hungryminds.com/en-gb/products/the-book) · [Gear ratios, British Cycling](https://www.britishcycling.org.uk/knowledge/nutrition/article/izn20130703-Understanding-gears-0)
+The links are evenly spaced along the chain. A 48-tooth chainring advances the chain by 48 links in one turn. A 16-tooth rear sprocket needs 16 links to turn once. While the rider is pedalling and the hub is engaged, the rear wheel makes **48 ÷ 16 = 3 turns**. [Gear ratios, British Cycling](https://www.britishcycling.org.uk/knowledge/nutrition/article/izn20130703-Understanding-gears-0)
 
 ## Rear sprocket {#rear}
 

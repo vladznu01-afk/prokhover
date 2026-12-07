@@ -8,7 +8,7 @@
 
 ## Анкерный спуск {#escapement}
 
-Анкер — деталь с двумя выступами. Они по очереди запирают зубчатое спусковое колесо и отпускают его на небольшой шаг. Колесо в ответ даёт маятнику небольшой толчок, который возмещает потери энергии на трение. Передача сообщает эти шаги стрелкам. [The Book, с. 166–167](https://hungryminds.com/en-gb/products/the-book) · [Маятник и анкерный спуск, Metropolitan Museum of Art](https://www.metmuseum.org/de/essays/european-clocks-in-the-seventeenth-and-eighteenth-century)
+Анкер — деталь с двумя выступами. Они по очереди запирают зубчатое спусковое колесо и отпускают его на небольшой шаг. Колесо в ответ даёт маятнику небольшой толчок, который возмещает потери энергии на трение. Передача сообщает эти шаги стрелкам. [Маятник и анкерный спуск, Metropolitan Museum of Art](https://www.metmuseum.org/de/essays/european-clocks-in-the-seventeenth-and-eighteenth-century)
 
 ## Маятник {#pendulum}
 

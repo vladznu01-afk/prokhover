@@ -4,7 +4,7 @@ A motor turns quickly, while the rolls of a mill need to draw in and squeeze met
 
 ## Gear pair {#gears}
 
-Take a gear with **20 teeth** that drives one with **40 teeth**. In one revolution, the driver moves 20 teeth through the mesh. The driven gear therefore makes **half a turn**. In an ideal gearbox it delivers twice the torque. Two meshing external gears turn in opposite directions. [The Book, pp. 162–163](https://hungryminds.com/en-gb/products/the-book)
+Take a gear with **20 teeth** that drives one with **40 teeth**. In one revolution, the driver moves 20 teeth through the mesh. The driven gear therefore makes **half a turn**. In an ideal gearbox it delivers twice the torque. Two meshing external gears turn in opposite directions.
 
 ## Rolls {#rolls}
 
