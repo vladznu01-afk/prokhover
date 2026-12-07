@@ -2325,7 +2325,6 @@ prokhover:
                       <div><dt>Acquiring and processing</dt><dd>$0.30</dd></div>
                       <div><dt>Platform</dt><dd>$0.20</dd></div>
                     </dl>
-                    <figcaption>Illustrative amounts, not Adyen’s rates. The colored segments are shares of the $2 fee.</figcaption>
                   </figure>
 
                   - **$1.20 to the customer’s bank.** This is **interchange**. In the typical setup, the merchant’s acquirer pays it to the card issuer. The merchant covers the cost through its card acceptance fee. [How interchange works — Visa](https://www.visa.com/en-us/support/business/regulation-fees)
