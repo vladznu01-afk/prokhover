@@ -1,13 +1,19 @@
-<section xmlns:th="http://www.thymeleaf.org" th:fragment="experiment" id="laboratory"
-         class="lab-lesson" aria-labelledby="laboratory-heading">
-  <h2 id="laboratory-heading" th:text="${laboratoryLabel}">Laboratory</h2>
-  <div id="mechanics-lab"
-       th:attr="data-title=${laboratoryExperiment.title},data-description=${laboratoryExperiment.description},
-                data-status=${laboratoryExperiment.status}">
-    <div class="lab-experiment">
-      <h3 th:text="${laboratoryExperiment.title}">Lever</h3>
-      <p class="lab-status" th:text="${laboratoryExperiment.status}"></p>
-      <p th:text="${laboratoryExperiment.description}"></p>
+<div xmlns:th="http://www.thymeleaf.org" th:fragment="experiment" class="lever-playground" id="lever-playground">
+  <template id="lever-copy">
+    <span th:each="label : ${laboratoryExperiment.labels}" th:data-label="${label.key}" th:text="${label.value}"></span>
+  </template>
+  <section id="lever-animation" class="lab-lesson" aria-labelledby="lever-animation-heading">
+    <h2 id="lever-animation-heading" th:text="${laboratoryExperiment.animationTitle}">Animation</h2>
+    <p class="lab-intro" th:text="${laboratoryExperiment.animationIntro}"></p>
+    <div id="lever-demo">
+      <p th:text="${laboratoryExperiment.fallback}"></p>
     </div>
-  </div>
-</section>
+  </section>
+  <section id="laboratory" class="lab-lesson" aria-labelledby="laboratory-heading">
+    <h2 id="laboratory-heading" th:text="${laboratoryLabel}">Laboratory</h2>
+    <p class="lab-intro" th:text="${laboratoryExperiment.description}"></p>
+    <div id="mechanics-lab">
+      <p th:text="${laboratoryExperiment.fallback}"></p>
+    </div>
+  </section>
+</div>

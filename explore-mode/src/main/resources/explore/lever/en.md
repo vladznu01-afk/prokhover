@@ -1,19 +1,21 @@
 # How a lever works
 
-A stone can be hard to lift by hand. A long board and a pivot let you lift it with less force. What matters is how far from the pivot you push.
+**Theory.** A lever is a rigid beam that turns around a pivot. A rock sits on the left of the pivot. Push down on the right, and the left end rises with the rock.
 
 ## Load {#load}
 
-The stone rests on the short end of the board. The closer it is to the pivot, the less force you need to lift it.
+The rock pushes down with its weight. The distance from the pivot to the point where it presses on the board is the **load arm**.
 
 ## Pivot {#pivot}
 
-The board turns on the pivot. Moving it closer to the stone shortens the load arm and lengthens the arm where you push.
+The board turns around this point. Both arms are measured from here. In this example the board starts horizontal and both forces act straight down.
 
 ## Effort {#effort}
 
-Push down on the long end and the short end rises. The farther from the pivot you push, the easier it is to move the stone.
+The distance from the pivot to the point where you push is the **effort arm**. A longer effort arm needs less force to balance the same load.
 
-## Why your end moves farther
+## Predict the movement
 
-A lever trades distance for force. If your arm is twice as long as the load arm, you need half as much force under ideal conditions. Your end of the board moves twice as far.
+**Torque = force × arm length.** Compare how strongly the load and the push turn the board in opposite directions. Equal torques balance the board. If the torque from the push is greater, the load rises.
+
+For example, a **100 N** load sits **0.5 m** from the pivot. Its torque is **50 N·m**. If you push **1 m** from the pivot, **50 N** balances the load. A little more lifts it. The point where you push moves down twice as far as the load moves up. [Levers and mechanical advantage, OpenStax](https://openstax.org/books/physics/pages/9-3-simple-machines)

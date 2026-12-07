@@ -8,10 +8,62 @@ prokhover:
         chapter: mechanics
         translations:
           ru:
-            title: Рычаг
-            description: В этом опыте можно будет менять точку нажатия и видеть, как меняется усилие.
-            status: Опыт в разработке
+            animation-title: Анимация
+            animation-intro: Подними один и тот же камень на одинаковую высоту. Сравни два положения нажима и посмотри, сколько силы требуется в каждом случае.
+            description: Задай вес груза, расстояния до опоры и силу нажима. Запусти опыт и проверь, в какую сторону повернётся доска.
+            fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
+            labels:
+              diagram: Деревянная доска на опоре. Слева лежит камень, справа отмечена точка нажима.
+              load: Груз
+              pivot: Опора
+              effort: Нажим
+              near: Нажать ближе
+              far: Нажать дальше
+              needed: Сила для равновесия
+              travel: Путь точки нажима
+              loadWeight: Вес груза
+              loadArm: Плечо груза
+              effortArm: Плечо нажима
+              appliedForce: Сила нажима
+              loadTorque: Момент груза
+              effortTorque: Момент нажима
+              lift: Груз поднимается
+              drop: Груз опускается
+              balance: Рычаг в равновесии
+              run: Запустить опыт
+              reset: Сбросить
+              newton: Н
+              metre: м
+              centimetre: см
+              torque: Н·м
+              assumptions: Модель считает начальный поворот от горизонтали. Доска невесомая, груз не скользит, опора свободно вращается.
           en:
-            title: Lever
-            description: This experiment will let you move the point where you push and see how much force it takes.
-            status: Experiment in development
+            animation-title: Animation
+            animation-intro: Lift the same rock to the same height. Compare two push positions and see how much force each one takes.
+            description: Set the load weight, both distances from the pivot and the force of the push. Run the experiment to see which way the board turns.
+            fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
+            labels:
+              diagram: A wooden board rests on a pivot. A rock sits on the left and the point where you push is marked on the right.
+              load: Load
+              pivot: Pivot
+              effort: Push
+              near: Push closer
+              far: Push farther
+              needed: Force to balance
+              travel: Distance your end moves
+              loadWeight: Load weight
+              loadArm: Load arm
+              effortArm: Effort arm
+              appliedForce: Applied force
+              loadTorque: Load torque
+              effortTorque: Effort torque
+              lift: The load rises
+              drop: The load falls
+              balance: The lever balances
+              run: Run experiment
+              reset: Reset
+              newton: N
+              metre: m
+              centimetre: cm
+              torque: N·m
+              assumptions: The model shows the initial rotation from horizontal. The board is massless, the load stays in place, and the pivot is frictionless.

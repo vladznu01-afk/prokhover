@@ -19,4 +19,10 @@ class LaboratoryCatalog(
     data class TopicExperiment(val chapter: String, val translations: Map<String, Experiment>)
 }
 
-data class Experiment(val title: String, val description: String, val status: String)
+data class Experiment(
+    val animationTitle: String,
+    val animationIntro: String,
+    val description: String,
+    val fallback: String,
+    val labels: Map<String, String>
+)

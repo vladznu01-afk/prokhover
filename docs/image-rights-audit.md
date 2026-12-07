@@ -4,6 +4,8 @@
 
 ## Материалы, добавленные после проверки
 
+- Векторная сцена рычага для демонстрации и лаборатории нарисована вручную в [lever-scene.tsx](../laboratory-ui/src/lever-scene.tsx). SVG собирается из примитивов в React и раздаётся в сборке лаборатории. Сторонние рисунки и референсы отсутствуют.
+
 - [Выбор места выше ложбины](../explore-mode/src/main/resources/static/images/learning/housing-site.avif) сгенерировано встроенным ImageGen 7 декабря 2026 года без загруженных референсов. Исходник `exec-4de0ec48-6f17-4176-b5e2-ef719354e54b.png` кадрирован по прозрачному полю и переведён в AVIF.
   Запрос: «Original textbook vignette for an outdoor encyclopedia. One wide clean oblique terrain cross-section at small scale, from shallow grassy natural drainage dip on the left with a narrow blue trickle and puddle to a broad gently raised, nearly level dry terrace on the right, with a bright camping mat set horizontally on the upper terrace to show the prospective sleeping area, small gravel at terrace edge. Compare positions in one continuous cross-section with no steep mountain, no structure, no people. Contemporary editorial scientific hand drawing, precise fine ink hatch and restrained ochre, moss, blue watercolor. Entire isolated soil slice with a crisp boundary visible and truly transparent background. No text, numbers, arrows, borders, panel dividers, brands or watermarks.».
 

@@ -1,31 +1,179 @@
+.lever-playground {
+  display: grid;
+  gap: inherit;
+}
+
 .lab-lesson {
-  padding: clamp(20px, 3.2vw, 44px);
+  padding: clamp(18px, 3.2vw, 44px);
   scroll-margin-block-start: 16px;
-  border: 1px solid #c9d6c6;
-  background: #edf2e8;
-  color: #233e36;
+  border: 1px solid #d5c7aa;
+  background: #fffaf0;
+  color: #30291f;
   font-family: Georgia, "Times New Roman", serif;
 }
 
 .lab-lesson > h2 {
   margin: 0 0 .45rem;
-  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  font-size: clamp(1.7rem, 3vw, 2.45rem);
   font-weight: 500;
 }
 
-.lab-experiment h3 {
-  margin: 0 0 .35rem;
-  font-size: 1.15rem;
-}
-
-.lab-experiment p {
-  max-width: 62ch;
-  margin: 0;
+.lab-intro {
+  max-width: 64ch;
+  margin: 0 0 1.15rem;
+  color: #625545;
+  font-size: 1.0625rem;
   line-height: 1.55;
 }
 
-.lab-experiment .lab-status {
-  margin-bottom: .45rem;
-  color: #715029;
-  font: 650 .85rem/1.4 system-ui, sans-serif;
+.lever-figure {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(.45rem, 2vw, 1rem);
+  border: 1px solid #dbcfb5;
+  border-radius: .4rem;
+  background: linear-gradient(160deg, #f8efdb, #fbf8eb);
+}
+
+.lever-figure svg {
+  display: block;
+  width: 100%;
+  max-width: 630px;
+  height: auto;
+  margin-inline: auto;
+}
+
+.lever-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .35rem 1rem;
+  font: 500 .875rem/1.35 system-ui, sans-serif;
+}
+
+.lever-key {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+}
+
+.lever-key::before {
+  width: .62rem;
+  height: .62rem;
+  border: 1px solid #5b5443;
+  border-radius: 50%;
+  background: var(--lever-swatch);
+  content: "";
+}
+
+.lever-key-load { --lever-swatch: #97988b; }
+.lever-key-pivot { --lever-swatch: #52685d; }
+.lever-key-effort { --lever-swatch: #ad533a; }
+
+.lever-lab-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(12rem, 1fr);
+  align-items: start;
+  gap: clamp(.9rem, 3vw, 2rem);
+}
+
+.lever-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-block: 1rem;
+}
+
+.lever-actions button {
+  min-height: 44px;
+  padding: .5rem .85rem;
+  border: 1px solid #878568;
+  border-radius: .32rem;
+  background: #fffaf0;
+  color: #294f42;
+  cursor: pointer;
+  font: 650 .9375rem/1.25 system-ui, sans-serif;
+}
+
+.lever-actions button:hover { background: #e7ecdd; }
+
+.lever-actions button[aria-pressed="true"], .lever-actions .lever-primary {
+  border-color: #31574a;
+  background: #31574a;
+  color: #fffdf6;
+}
+
+.lever-actions :is(button[aria-pressed="true"], .lever-primary):hover { background: #244338; }
+
+.lever-actions button:focus-visible, .lever-control input:focus-visible {
+  outline: 2px solid #245c4e;
+  outline-offset: 3px;
+}
+
+.lever-controls {
+  display: grid;
+  gap: .72rem;
+  font: 550 .9rem/1.35 system-ui, sans-serif;
+}
+
+.lever-control {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .25rem .4rem;
+}
+
+.lever-control output, .lever-metrics dd {
+  color: #285447;
+  font-variant-numeric: tabular-nums;
+}
+
+.lever-control input {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-height: 24px;
+  margin: 0;
+  accent-color: #31574a;
+}
+
+.lever-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .55rem;
+  margin: 0;
+  font: 500 .875rem/1.4 system-ui, sans-serif;
+}
+
+.lever-metrics > div {
+  padding: .55rem .65rem;
+  border-inline-start: 2px solid #91a28a;
+  background: #f0f2e8;
+}
+
+.lever-metrics dd {
+  margin: .15rem 0 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.lever-result {
+  margin: .8rem 0 .25rem;
+  color: #285447;
+  font: 700 .95rem/1.4 system-ui, sans-serif;
+}
+
+.lever-assumptions {
+  max-width: 70ch;
+  margin: 0;
+  color: #625545;
+  font-size: .95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 680px) {
+  .lever-lab-layout { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 350px) {
+  .lever-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lever-metrics > div:last-child { grid-column: 1 / -1; }
 }
