@@ -1,23 +1,17 @@
 prokhover:
   laboratory:
-    pages:
-      ru:
-        title: Лаборатория механики
-        intro: Опыты о том, как силы заставляют простые механизмы работать.
-        learning-mode-label: ← Познавательный режим
-        experiment:
-          title: Рычаг
-          description: В этом опыте можно будет менять точку нажатия и видеть, как меняется усилие.
-          status: Опыт в разработке
-          lesson-label: Читать урок о рычаге
-          lesson-path: /learning-mode/lever
-      en:
-        title: Mechanics Laboratory
-        intro: Experiments that show how forces make simple machines work.
-        learning-mode-label: ← Learning Mode
-        experiment:
-          title: Lever
-          description: This experiment will let you move the point where you push and see how much force it takes.
-          status: Experiment in development
-          lesson-label: Read the lever lesson
-          lesson-path: /learning-mode/lever
+    labels:
+      ru: Лаборатория
+      en: Laboratory
+    experiments:
+      lever:
+        chapter: mechanics
+        translations:
+          ru:
+            title: Рычаг
+            description: В этом опыте можно будет менять точку нажатия и видеть, как меняется усилие.
+            status: Опыт в разработке
+          en:
+            title: Lever
+            description: This experiment will let you move the point where you push and see how much force it takes.
+            status: Experiment in development

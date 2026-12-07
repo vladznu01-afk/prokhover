@@ -32,6 +32,7 @@ prokhover:
           - slug: simple-housing
             title: { ru: "Простое жилище", en: "Simple Housing" }
             lesson: simple-housing
+            follow-up-lessons: [housing-tarp, housing-bed, housing-check]
           - slug: soap
             title: { ru: "Мыло", en: "Soap" }
             lesson: soap

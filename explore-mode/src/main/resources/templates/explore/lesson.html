@@ -39,7 +39,7 @@
           </th:block>
         </figure>
 
-        <ul class="lesson-notes" role="list">
+        <ul class="lesson-notes" role="list" th:unless="${lesson.notes.isEmpty()}">
           <li class="lesson-note" th:each="note, iter : ${lesson.notes}" th:id="|${notePrefix}${note.id}|" tabindex="-1">
             <span class="lesson-note-number" th:if="${numbered}" aria-hidden="true" th:text="${iter.count}">1</span>
             <div>
@@ -57,6 +57,9 @@
         <div th:utext="${section.html}"></div>
       </section>
     </section>
+    <th:block th:if="${laboratoryExperiment != null}">
+      <section th:replace="~{laboratory/experiment :: experiment}"></section>
+    </th:block>
   </article>
 </main>
 <script th:src="@{/js/lesson-terms.js}" type="module"></script>

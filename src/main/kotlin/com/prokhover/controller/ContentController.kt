@@ -1,9 +1,8 @@
 package com.prokhover.controller
 
-import com.prokhover.laboratory.LaboratoryCatalog
-
 import com.prokhover.config.ContentProperties.InfoPage
 import com.prokhover.explore.service.LearningLessonService
+import com.prokhover.laboratory.LaboratoryCatalog
 import com.prokhover.model.SiteLanguage
 import com.prokhover.model.SiteRoutes
 import com.prokhover.service.ContentService
@@ -25,6 +24,7 @@ import org.springframework.web.servlet.view.RedirectView
 class ContentController(
     private val content: ContentService,
     private val learning: LearningLessonService,
+    private val laboratory: LaboratoryCatalog,
     private val seo: SeoService
 ) {
     private val formerCategories = mapOf(
@@ -91,7 +91,8 @@ class ContentController(
         ))
         model.addAttribute("localizedPath", path)
         model.addAttribute("catalogPage", catalogPage)
-        model.addAttribute("mechanicsLaboratoryPath", LaboratoryCatalog.PATH)
+        model.addAttribute("laboratoryChapters", laboratory.chapters)
+        model.addAttribute("laboratoryLabel", laboratory.label(language.code))
         model.addAttribute("chapters", learning.chapters)
         model.addAttribute("chapterPaths", learning.chapterPages.mapValues { (slug, number) ->
             "${catalogPath(number)}#chapter-$slug"
@@ -124,6 +125,11 @@ class ContentController(
         val spreads = (listOf(firstLesson) + topic.followUpLessons).associateWith { learning.lesson(it, language.code) }
         val lesson = spreads.getValue(firstLesson)
         model.addAttribute("lessonSpreads", spreads)
+        laboratory.experiment(topic.urlSlug, language.code)?.let { experiment ->
+            model.addAttribute("laboratoryExperiment", experiment)
+            model.addAttribute("laboratoryLabel", laboratory.label(language.code))
+            model.addAttribute("laboratoryUi", laboratory.ui)
+        }
         model.addAttribute("seo", seo.page(
             language, topic.path, lesson.title, lesson.description, lesson.illustration.src, article = true,
             breadcrumbs = listOf(Breadcrumb(labels.learningMode, SiteRoutes.learningCatalog), Breadcrumb(lesson.title, topic.path))

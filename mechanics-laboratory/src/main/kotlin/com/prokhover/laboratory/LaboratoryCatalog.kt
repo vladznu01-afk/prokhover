@@ -5,28 +5,18 @@ import org.springframework.boot.context.properties.ConfigurationProperties
 @ConfigurationProperties("prokhover.laboratory")
 class LaboratoryCatalog(
     val ui: UiAssets,
-    private val pages: Map<String, LaboratoryPage>
+    private val labels: Map<String, String>,
+    private val experiments: Map<String, TopicExperiment>
 ) {
-    companion object {
-        const val PATH = "/laboratory"
-    }
+    val chapters: Set<String> = experiments.values.map { it.chapter }.toSet()
 
-    fun page(language: String): LaboratoryPage = pages[language] ?: pages.getValue("en")
+    fun label(language: String): String = labels[language] ?: labels.getValue("en")
+
+    fun experiment(topic: String, language: String): Experiment? =
+        experiments[topic]?.let { it.translations[language] ?: it.translations.getValue("en") }
 
     data class UiAssets(val script: String, val stylesheet: String)
+    data class TopicExperiment(val chapter: String, val translations: Map<String, Experiment>)
 }
 
-data class LaboratoryPage(
-    val title: String,
-    val intro: String,
-    val learningModeLabel: String,
-    val experiment: Experiment
-)
-
-data class Experiment(
-    val title: String,
-    val description: String,
-    val status: String,
-    val lessonLabel: String,
-    val lessonPath: String
-)
+data class Experiment(val title: String, val description: String, val status: String)

@@ -23,14 +23,44 @@ prokhover:
             en: A stone-headed hammer, a wooden wedge in a log, and a board resting on a stone pivot.
       simple-housing:
         markdown: { ru: explore/simple-housing/ru.md, en: explore/simple-housing/en.md }
-        layout: feature
+        layout: sequence
         illustration:
-          src: /images/learning/simple-housing.avif
-          width: 1176
-          height: 784
+          src: /images/learning/housing-site.avif
+          width: 1096
+          height: 376
           alt:
-            ru: Деревянное укрытие с крышей на стойках и приподнятым настилом.
-            en: A timber shelter with a pitched roof on posts and a raised floor.
+            ru: Вода собирается в ложбине слева. Спальный коврик лежит выше, на ровной площадке справа.
+            en: Water collects in the dip at left. The sleeping pad is higher up on a level patch to the right.
+      housing-tarp:
+        markdown: { ru: explore/simple-housing/tarp-ru.md, en: explore/simple-housing/tarp-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/housing-tarp.avif
+          width: 1096
+          height: 556
+          alt:
+            ru: Тент перекинут через шнур между двумя деревьями. Четыре оттяжки идут от углов к колышкам.
+            en: A tarp hangs over a cord between two trees, with four guylines from the corners to the stakes.
+      housing-bed:
+        markdown: { ru: explore/simple-housing/bed-ru.md, en: explore/simple-housing/bed-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/housing-floor.avif
+          width: 1096
+          height: 556
+          alt:
+            ru: Слои спального места снизу вверх. Грунт, водостойкая подстилка, утепляющий коврик и спальник.
+            en: The layers of a sleeping area from the bottom up. Soil, waterproof groundsheet, insulated pad and sleeping bag.
+      housing-check:
+        markdown: { ru: explore/simple-housing/check-ru.md, en: explore/simple-housing/check-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/housing-check.avif
+          width: 1096
+          height: 569
+          alt:
+            ru: Угол тента натянут оттяжкой. Капли падают с края крыши за пределами спального места.
+            en: A guyline holds the tarp corner taut. Water drips from the roof edge outside the sleeping area.
       soap:
         markdown: { ru: explore/soap/ru.md, en: explore/soap/en.md }
         layout: feature

@@ -1,40 +1,31 @@
-.mechanics-laboratory {
-  max-width: 760px;
-  margin-inline: auto;
-  padding-block: clamp(2.5rem, 7vw, 5rem);
+.lab-lesson {
+  padding: clamp(20px, 3.2vw, 44px);
+  scroll-margin-block-start: 16px;
+  border: 1px solid #c9d6c6;
+  background: #edf2e8;
   color: #233e36;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
-.mechanics-laboratory h1 {
-  margin: .75rem 0 1rem;
-  font: 600 clamp(2.25rem, 7vw, 4rem)/1.07 Georgia, serif;
-}
-
-.lab-intro {
-  max-width: 58ch;
-  margin: 0 0 1.75rem;
-  font: 1.125rem/1.65 Georgia, serif;
-}
-
-.lab-experiment {
-  padding: clamp(1.05rem, 4vw, 1.75rem);
-  border: 1px solid #c9dbd1;
-  border-radius: .65rem;
-  background: #f0f5ef;
-}
-
-.lab-experiment h2 {
+.lab-lesson > h2 {
   margin: 0 0 .45rem;
-  font: 600 1.65rem/1.2 Georgia, serif;
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  font-weight: 500;
 }
 
-.lab-experiment p { margin: 0 0 .8rem; }
-.lab-experiment .lab-status { color: #715029; font: 650 .85rem/1.4 system-ui, sans-serif; }
-
-.mechanics-laboratory a {
-  color: #1d6251;
-  text-decoration: underline;
-  text-underline-offset: .17em;
+.lab-experiment h3 {
+  margin: 0 0 .35rem;
+  font-size: 1.15rem;
 }
 
-.mechanics-laboratory a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.lab-experiment p {
+  max-width: 62ch;
+  margin: 0;
+  line-height: 1.55;
+}
+
+.lab-experiment .lab-status {
+  margin-bottom: .45rem;
+  color: #715029;
+  font: 650 .85rem/1.4 system-ui, sans-serif;
+}

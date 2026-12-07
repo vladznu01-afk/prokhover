@@ -58,6 +58,28 @@ class SeoTests {
     }
 
     @Test
+    fun `mechanics laboratory is embedded in the lever lesson`() {
+        for (prefix in listOf("", "/en")) {
+            val lessonPath = "$prefix/learning-mode/lever"
+            val oldPage = get("$prefix/laboratory")
+            assertEquals(301, oldPage.statusCode())
+            val target = URI.create(oldPage.headers().firstValue("location").orElseThrow())
+            assertEquals(lessonPath, target.path)
+            assertEquals("laboratory", target.fragment)
+
+            val lesson = get(lessonPath)
+            assertEquals(200, lesson.statusCode())
+            assertTrue("""id="laboratory"""" in lesson.body())
+            assertTrue("""src="/lab-assets/""" in lesson.body())
+
+            val unrelatedLesson = get("$prefix/learning-mode/rope")
+            assertEquals(200, unrelatedLesson.statusCode())
+            assertTrue("""id="laboratory"""" !in unrelatedLesson.body())
+            assertTrue("/lab-assets/" !in unrelatedLesson.body())
+        }
+    }
+
+    @Test
     fun `old catalog topic links redirect to anchors on the canonical catalog page`() {
         for (prefix in listOf("", "/en")) {
             val base = "$prefix/learning-mode"

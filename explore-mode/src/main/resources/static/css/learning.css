@@ -193,7 +193,11 @@
 #lesson-campfire .lesson-figure { width: 100%; }
 #lesson-campfire .lesson-figure img { aspect-ratio: 3.2; }
 
-:is(#lesson-rope-twisting, #lesson-rope-ancient-uses) .lesson-figure img { aspect-ratio: auto; }
+/* Diagrams need their full image area so the edges and anchors stay visible. */
+:is(
+  #lesson-rope-twisting, #lesson-rope-ancient-uses, #lesson-finding-water, #lesson-simple-tools,
+  #lesson-simple-housing, #lesson-housing-tarp, #lesson-housing-bed, #lesson-housing-check
+) .lesson-figure img { aspect-ratio: auto; }
 
 #lesson-edible-plants { --plant-wash: #e6edda; --plant-accent: #607347; }
 #lesson-plant-safety { --plant-wash: #f5e4d7; --plant-accent: #a46142; }
@@ -547,11 +551,23 @@
 }
 
 .explore-chapter-nav a {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: .35rem;
   padding: 5px 5px 5px 0;
   color: var(--lesson-muted);
   font-size: .9375rem;
   line-height: 1.25;
+}
+
+.explore-lab-badge {
+  display: inline-grid;
+  flex: 0 0 1.15rem;
+  height: 1.15rem;
+  place-items: center;
+  border-radius: .25rem;
+  background: #e8efe2;
+  color: #295340;
 }
 
 .explore-chapter-nav a.is-visible {
@@ -591,20 +607,6 @@
   font-size: clamp(1.45rem, 2.8vw, 2.05rem);
   font-weight: 500;
 }
-
-.explore-lab-link {
-  padding: .3rem .7rem;
-  border: 1px solid #91aa96;
-  border-radius: .4rem;
-  background: #e8efe2;
-  color: #234b39;
-  font: 650 .85rem/1.35 system-ui, sans-serif;
-  text-decoration: underline;
-  text-underline-offset: .15em;
-}
-
-.explore-lab-link:hover { background: #dce8d9; }
-.explore-lab-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 .explore-topic-state {
   color: var(--lesson-accent);

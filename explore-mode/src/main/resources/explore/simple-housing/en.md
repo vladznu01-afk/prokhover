@@ -1,17 +1,13 @@
-# Simple Housing
+# Simple shelter: choosing where to sleep
 
-A basic shelter has three jobs: keep rain off you, give that water somewhere to go, and separate your sleeping area from wet ground. Look at what the roof, posts, and raised floor each contribute.
+Rain is forecast for the evening. You have a tarp, a waterproof sheet, along with cord, stakes, a sleeping pad and a sleeping bag. That's enough to see how a simple shelter comes together at an ordinary campsite. Choose the site, put up a roof, insulate your bed from the ground and check the setup before dark.
 
-## The site decides where water collects
+## Step 1. Follow the path rainwater would take
 
-Imagine two identical shelters. One stands on level ground just above a dip. The other stands in the dip. After heavy rain, water can pool under the second even if its roof keeps rain out. Choose a level campsite away from hollows, channels at risk of flash flooding, and dead trees that could fall. [How to choose a campsite, US National Park Service](https://home.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm)
+Imagine two level patches of ground. One lies at the bottom of a shallow dip. The other sits a little higher. In the illustration, water collects in the lower patch. Even if your roof sheds rain, runoff can reach the dip from the side. Choose the higher patch if it's level, safe and open to camping.
 
-## The roof sheds rain and the posts carry the load
+1. **Look down.** Silt, small channels and lines of leaves left by runoff can show where water has flowed. Stay clear of streambeds, ravines and places that could flood.
+2. **Look up.** Check the trees and large branches overhead. Move if there is a dead trunk or broken limb above you.
+3. **Check the wind.** Look for a spot sheltered by the terrain or healthy woodland. At an established campground, use the designated tent pad if it is safe in the current conditions. [Choosing a campsite, U.S. National Park Service](https://home.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm)
 
-The roof in the illustration slopes in two directions. Rain runs down each slope and drops beyond the edge. Higher rows overlap lower ones, letting water run down across the joints on the outside. The roof’s weight travels through the wooden posts to the ground.
-
-## The floor separates you from wet ground
-
-A raised deck breaks direct contact with wet soil. Insulation is a separate job: air under an exposed deck can still carry heat away. In a tent, a sleeping mat helps reduce that loss, while a sleeping bag helps keep warmth around your body.
-
-As you look at a shelter, trace a drop from the roof to the edge and then across the ground. If it ends up under the sleeping area, a waterproof roof alone is only doing part of the job.
+Walk around your chosen spot before setting up. Leave enough room for the roof, stakes and a clear way in. Now you can put up the tarp.

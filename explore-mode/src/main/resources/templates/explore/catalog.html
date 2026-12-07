@@ -18,9 +18,18 @@
           <summary th:text="${site.labels.exploreChapters}">Chapters</summary>
           <nav th:aria-label="${site.labels.exploreChapters}">
             <ul role="list">
-              <li th:each="chapter : ${chapters}">
+              <li th:each="chapter : ${chapters}" th:with="hasLaboratory=${laboratoryChapters.contains(chapter.slug)}">
                 <a th:classappend="${catalogPage.chapters.contains(chapter) ? 'is-visible' : null}"
-                   th:data-chapter-link="${chapter.slug}" th:href="@{${language.url(chapterPaths[chapter.slug])}}" th:text="${chapter.title[language.code]}">Chapter</a>
+                   th:data-chapter-link="${chapter.slug}" th:href="@{${language.url(chapterPaths[chapter.slug])}}"
+                   th:aria-label="${hasLaboratory ? chapter.title[language.code] + ' · ' + laboratoryLabel : null}">
+                  <span th:text="${chapter.title[language.code]}">Chapter</span>
+                  <span class="explore-lab-badge" th:if="${hasLaboratory}" th:title="${laboratoryLabel}" aria-hidden="true">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7"
+                         stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                      <use th:href="@{/icons/categories.svg#science}"></use>
+                    </svg>
+                  </span>
+                </a>
               </li>
             </ul>
           </nav>

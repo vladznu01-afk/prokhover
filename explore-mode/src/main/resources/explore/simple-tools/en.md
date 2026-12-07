@@ -1,17 +1,21 @@
-# Simple Tools
+# Simple tools
 
-Moving a stone, splitting a log, and driving a peg into the ground call for different actions. A simple tool helps direct effort to where it will do the needed work.
+You're getting a spot ready for a shelter. There's a rock on the ground, a stake won't go into the hard soil and the lid of your tool box keeps closing. These are three different jobs: lift an edge, drive something in and hold a gap open. The illustration shows three tools for these jobs: a board on a pivot, a hammer and a wedge.
 
-## A hammer delivers a blow
+## 1. Raise an edge when you cannot get a grip
 
-A hammerstone lets you strike a peg without pressing on it with your palm. The stone gains speed as you swing it. When it stops on impact, it transfers momentum to the peg. A brief strike can drive a peg into firm ground even when steady pressure from your hand barely moves it.
+Try this on a table with an eraser. Lay a pencil across the table and balance a stiff ruler on it. The pencil is your **pivot**. Slide the short end of the ruler under the eraser and press down on the long end. The end beneath the eraser rises. A lever like this helps start the movement when there is too little space to get your fingers under a load.
 
-## A wedge pushes material apart
+Move the pencil closer to the eraser and try again. Your finger is now farther from the pivot, and the load is closer to it. You need less force, but your hand moves farther down than the load moves up. The lever trades force for distance. Use a light object for the demonstration. [See the pivot and lever arms in the lever lesson](/en/learning-mode/lever)
 
-A wedge is like two ramps placed back to back. When it enters an existing split in a log, its sloping faces press against the sides and push them apart. The wedge moves along the split while the wood moves sideways. A doorstop works in a similar way: its thin end enters the gap, the thicker part lifts the door slightly, and friction holds it in place. [Wedges and simple machines, OpenStax](https://openstax.org/books/physics/pages/9-3-simple-machines)
+## 2. Drive a stake when steady pressure is not enough
 
-## A lever changes where you apply force
+On the left of the illustration, a stone head is fixed to a handle. The handle of a modern mallet serves a similar purpose: it lets you speed up the head and guide it toward the top of the stake. On impact the head gives the stake a brief push, driving it a little deeper. A series of short taps moves it step by step. If the stake hits a rock, move it and start again.
 
-Rest a board on a support near the stone and see which side has more length free. For a load in the same position, the farther from the pivot you push, the less force you need to balance it. When the board turns, its longer end travels farther. [See the pivot and lever arms in the lever lesson](/en/learning-mode/lever)
+## 3. Use a wedge to spread the sides of a gap
 
-Look for these actions around you. A rubber mallet delivers a blow, a doorstop acts as a wedge, and a handle near the edge of a door helps you turn it around its hinges.
+In the centre of the illustration, the thin end of a wedge enters a split in a log. As the thicker part advances, it pushes the sides across its direction of travel and widens the split. A doorstop works on the same principle. The thin edge slides under the door, then the wedge presses against both the door and the floor. Friction holds it in place. [Wedges and levers in OpenStax Physics](https://openstax.org/books/physics/pages/9-3-simple-machines)
+
+### Choose by the job
+
+Decide first where the object needs to move. To lift an edge, set a pivot under a lever. To drive a stake along its length, aim the blow at the top. To widen a gap, slip the thin end of a wedge inside it. The job tells you where to apply the force.
