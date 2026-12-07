@@ -1659,17 +1659,15 @@ prokhover:
                       <use href="/images/statistics/charts.svg?v=2#delivery-grid"></use>
                       <text x="47" y="23" fill="#233e36" font-size="16">Days</text>
                       <text x="384" y="249" fill="#233e36" font-size="16" text-anchor="end">Order</text>
-                      <rect class="statistics-mark statistics-bar" x="64" y="192.8" width="36" height="11.2" rx="3" fill="#2c7967"/>
-                      <rect class="statistics-mark statistics-bar" x="130" y="187.2" width="36" height="16.8" rx="3" fill="#2c7967"/>
-                      <rect class="statistics-mark statistics-bar" x="196" y="187.2" width="36" height="16.8" rx="3" fill="#2c7967"/>
-                      <rect class="statistics-mark statistics-bar" x="262" y="181.6" width="36" height="22.4" rx="3" fill="#2c7967"/>
-                      <rect class="statistics-mark statistics-bar" x="328" y="47.2" width="36" height="156.8" rx="3" fill="#b87430"/>
-                      <g class="statistics-mark"><path d="M47 159.2H384" stroke="#79430e" stroke-width="2" stroke-dasharray="6 4"/><text x="51" y="152" fill="#79430e" font-size="16">Mean · 8</text></g>
-                      <g class="statistics-mark"><path d="M47 187.2H384" stroke="#174e42" stroke-width="2"/><text x="190" y="182" fill="#174e42" font-size="16">Median · 3</text></g>
+                      <rect x="64" y="192.8" width="36" height="11.2" rx="3" fill="#2c7967"/>
+                      <rect x="130" y="187.2" width="36" height="16.8" rx="3" fill="#2c7967"/>
+                      <rect x="196" y="187.2" width="36" height="16.8" rx="3" fill="#2c7967"/>
+                      <rect x="262" y="181.6" width="36" height="22.4" rx="3" fill="#2c7967"/>
+                      <rect x="328" y="47.2" width="36" height="156.8" rx="3" fill="#b87430"/>
+                      <g><path d="M47 159.2H384" stroke="#79430e" stroke-width="2" stroke-dasharray="6 4"/><text x="51" y="152" fill="#79430e" font-size="16">Mean · 8</text></g>
+                      <g><path d="M47 187.2H384" stroke="#174e42" stroke-width="2"/><text x="190" y="182" fill="#174e42" font-size="16">Median · 3</text></g>
                       <text x="346" y="41" fill="#79430e" font-size="16" text-anchor="middle">28</text>
                     </svg>
-                    <figcaption>Four orders arrived within four days. The fifth pulled the mean up to eight days.</figcaption>
-                    <button type="button" hidden>Draw the chart</button>
                   </figure>
 
                   - **The mean is 8 days.** Add the five times and divide by five: 40 ÷ 5 = 8. The 28-day delivery pulls the mean up. This measure helps a shop estimate the total time that a batch of orders will spend in transit.
@@ -1735,20 +1733,19 @@ prokhover:
                       <use href="/images/statistics/charts.svg?v=2#scatter-grid"></use>
                       <text x="47" y="23" fill="#233e36" font-size="16">Bottles</text>
                       <text x="384" y="249" fill="#233e36" font-size="16" text-anchor="end">Temperature, °C</text>
-                      <circle class="statistics-mark" cx="63.85" cy="172" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="97.55" cy="154" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="131.25" cy="148" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="164.95" cy="160" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="181.8" cy="124" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="215.5" cy="136" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="249.2" cy="104" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="266.05" cy="116" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="299.75" cy="80" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="333.45" cy="92" r="6" fill="#2c7967"/>
-                      <circle class="statistics-mark" cx="367.15" cy="54" r="6" fill="#2c7967"/>
+                      <circle cx="63.85" cy="172" r="6" fill="#2c7967"/>
+                      <circle cx="97.55" cy="154" r="6" fill="#2c7967"/>
+                      <circle cx="131.25" cy="148" r="6" fill="#2c7967"/>
+                      <circle cx="164.95" cy="160" r="6" fill="#2c7967"/>
+                      <circle cx="181.8" cy="124" r="6" fill="#2c7967"/>
+                      <circle cx="215.5" cy="136" r="6" fill="#2c7967"/>
+                      <circle cx="249.2" cy="104" r="6" fill="#2c7967"/>
+                      <circle cx="266.05" cy="116" r="6" fill="#2c7967"/>
+                      <circle cx="299.75" cy="80" r="6" fill="#2c7967"/>
+                      <circle cx="333.45" cy="92" r="6" fill="#2c7967"/>
+                      <circle cx="367.15" cy="54" r="6" fill="#2c7967"/>
                     </svg>
                     <figcaption>Each point represents one day. In this example, higher temperatures usually go with higher sales.</figcaption>
-                    <button type="button" hidden>Plot the points</button>
                   </figure>
 
                   The dots generally rise as you move to the right. The kiosk tended to sell more water on hotter days. That’s a **positive correlation**. The pattern is handy for stocking the kiosk, though some days don’t follow it. A nearby festival or a late opening could change sales. If a statistician fits a line to the dots to make a rough sales prediction, that’s a simple **regression**. It’s harder to rely on that line for temperatures outside the observed range.
@@ -1765,12 +1762,11 @@ prokhover:
                     <svg viewBox="0 0 400 208" role="img" aria-label="Difference of 2 percentage points. The approximate 95% interval, from minus 0.7 to plus 4.7 points, crosses zero." width="400" height="208">
                       <use href="/images/statistics/charts.svg?v=2#test-grid"></use>
                       <text x="62" y="26" fill="#233e36" font-size="16">Difference, percentage points</text>
-                      <g class="statistics-mark statistics-range" stroke="#2c7967" stroke-width="3"><path d="M77.6 111H358.4 M77.6 101V121 M358.4 101V121"/></g>
-                      <circle class="statistics-mark" cx="218" cy="111" r="7" fill="#174e42"/>
-                      <g class="statistics-mark" fill="#233e36" font-size="16" text-anchor="middle"><text x="77.6" y="88">−0.7</text><text x="218" y="88">+2</text><text x="358.4" y="88">+4.7</text></g>
+                      <g stroke="#2c7967" stroke-width="3"><path d="M77.6 111H358.4 M77.6 101V121 M358.4 101V121"/></g>
+                      <circle cx="218" cy="111" r="7" fill="#174e42"/>
+                      <g fill="#233e36" font-size="16" text-anchor="middle"><text x="77.6" y="88">−0.7</text><text x="218" y="88">+2</text><text x="358.4" y="88">+4.7</text></g>
                     </svg>
                     <figcaption>Zero means equal click rates. The dot is the observed difference. The line is the approximate 95% confidence interval.</figcaption>
-                    <button type="button" hidden>Draw the interval</button>
                   </figure>
 
                   Random assignment makes the comparison fairer. A repeat test could still produce slightly different numbers simply because the visitors change. A **confidence interval** helps show that uncertainty. In this example, a rough 95% interval runs from **−0.7 to +4.7 points**. It includes zero, so the result is compatible with no difference and with an improvement. This test on its own gives us little reason to declare a clear winner. [Comparing two proportions in OpenStax](https://openstax.org/books/introductory-statistics-2e/pages/10-introduction)
