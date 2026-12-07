@@ -1202,34 +1202,96 @@ prokhover:
                 position: 78
                 published-on: "2026-12-07"
                 body: |
-                  On January 1, you decide to read for half an hour every evening. On the first working Tuesday, dinner runs late, a work message arrives, and the phone is already in your hand. You still want to read the book. But work, rest, and your usual way of unwinding are all competing for the same half hour. That evening shows why making a resolution and following through a few days later are two different psychological tasks.
+                  On January 1, you decide to read for half an hour every evening. A few days later the book still sounds good, but work and your usual way of unwinding are competing for the same time. The same plan looks different when you make it and when you have to act on it.
 
-                  ## Why January 1 makes change seem possible
+                  <figure class="resolution-visual">
+                    <ol class="resolution-steps" role="list">
+                      <li><strong>January 1</strong>“I’ll read for 30 minutes every evening.”</li>
+                      <li class="resolution-obstacle"><strong>A working Tuesday</strong>Dinner runs late. A work message comes in.</li>
+                      <li><strong>The first step</strong>The book is in another room and the phone is already in your hand.</li>
+                    </ol>
+                  </figure>
 
-                  The start of a year is a **temporal landmark**, a date that separates one stretch of life from another. Behavioral researchers Hengchen Dai, Katherine Milkman, and Jason Riis called the accompanying rise in interest in personal goals the *fresh start effect*. In their early studies, people searched more often for information about diets, visited the gym more, and made more commitments to pursue goals around the start of new periods. The researchers proposed that a landmark puts psychological distance between us and our previous setbacks. Last year’s routine feels like part of a chapter that has closed. [The study on the fresh start effect](https://doi.org/10.1287/mnsc.2014.1901)
+                  ## Why January 1 feels like a fresh start
 
-                  In one experiment, participants chose when they would receive a reminder about a personal goal. One group saw March 20 described as the first day of spring. The other saw it described as the third Thursday in March. **25.6%** of the first group chose that date, compared with **7.2%** of the second. The date stayed the same and only its description changed. The study measured the choice of a reminder. Whether participants were still doing the activity months later is a separate question. [The experiment with two descriptions of the same date](https://pmc.ncbi.nlm.nih.gov/articles/PMC4839284/)
+                  January 1 is a **temporal landmark**, a date that separates one stretch of life from another. Behavioral researchers Hengchen Dai, Katherine Milkman, and Jason Riis called the rise in interest in goals around these dates the *fresh start effect*. Their explanation is that a new period makes it easier to put past setbacks behind you. [The study on the fresh start effect](https://doi.org/10.1287/mnsc.2014.1901)
 
-                  ## Why a strong intention can fall short in the moment
+                  <figure class="resolution-visual resolution-chart">
+                    <strong class="resolution-chart-title">Participants who chose March 20 for a goal reminder</strong>
+                    <dl>
+                      <div class="resolution-chart-row">
+                        <dt>“First day of spring”</dt><dd>25.6%</dd>
+                        <dd class="resolution-chart-track" aria-hidden="true"><span style="--chart-fill: 85.333%"></span></dd>
+                      </div>
+                      <div class="resolution-chart-row">
+                        <dt>“Third Thursday in March”</dt><dd>7.2%</dd>
+                        <dd class="resolution-chart-track" aria-hidden="true"><span style="--chart-fill: 24.000%"></span></dd>
+                      </div>
+                    </dl>
+                    <div class="resolution-axis" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span></div>
+                    <figcaption>Both groups saw the same date described in different ways.</figcaption>
+                  </figure>
 
-                  “I’ll read more” expresses what you want. That evening, you still need to decide when you’ll open the book, where it is, and what you’ll set aside. Psychologists Thomas Webb and Paschal Sheeran pooled data from 47 experiments in which researchers tried to strengthen intentions. On average, behavior changed less than intentions did. This is the **intention–behavior gap**. On a given day, that gap can appear when a workable opportunity is missing, another obligation takes priority, or you underestimated the effort involved in getting started. [The meta-analysis of intentions and behavior](https://pubmed.ncbi.nlm.nih.gov/16536643/)
+                  [In the experiment](https://journals.sagepub.com/doi/10.1177/0956797615605818), participants chose a day to receive a reminder about a personal goal. More people picked the same date when it was presented as the start of a season. The study measured the choice of a date. It didn’t track whether participants followed through months later.
 
-                  Timing matters for the payoff, too. The satisfaction of finishing a book may be weeks away, while answering a message feels like getting something done right now. In studies by Kaitlin Woolley and Ayelet Fishbach on long-term goals, including New Year’s resolutions, enjoyment during the activity predicted persistence better than the perceived importance of the long-term benefits. That gives you something concrete to try with reading: compare which book you come back to in the evening, one you chose out of duty or one whose story you want to follow. [Research on immediate rewards](https://doi.org/10.1177/0146167216676480)
+                  ## Where a resolution gets stuck on a weekday
 
-                  ## Why the old habit returns
+                  Psychologists Thomas Webb and Paschal Sheeran pooled results from 47 experiments. When researchers strengthened people’s intentions, behavior changed less. This is the **intention–behavior gap**. Come evening, you still need an opportunity to take the first step. [The meta-analysis of intentions and behavior](https://pubmed.ncbi.nlm.nih.gov/16536643/)
 
-                  A familiar action can be prompted by a **situational cue**: a place, an object, or something you just did. If you usually pick up your phone after dinner, clearing your plate and seeing the phone on the table become part of a familiar sequence. When the date changes, those cues are still there. In a study by Phillippa Lally and colleagues, volunteers spent 12 weeks repeating a chosen action in the same context, such as after breakfast. Their self-reports showed that the action became more automatic over time, at different rates. Missing one opportunity had little effect on habit formation in that sample. [The study on how habits form](https://doi.org/10.1002/ejsp.674)
+                  <figure class="resolution-visual">
+                    <ol class="resolution-steps" role="list">
+                      <li><strong>Reward now</strong>Reply to the message and the task feels done.</li>
+                      <li><strong>Reward later</strong>Finishing the book will take several more evenings.</li>
+                      <li><strong>Reward as you read</strong>An absorbing chapter is enjoyable now.</li>
+                    </ol>
+                  </figure>
 
-                  A missed evening and a recurring obstacle call for different responses. If dinner ran late once, you can try again at the next opportunity. If work messages arrive every evening, the conflict is built into your schedule. Morning coffee may provide a steadier opportunity to read than the end of the working day.
+                  In studies by Kaitlin Woolley and Ayelet Fishbach, enjoying an activity was a better predictor of sticking with it than how valuable people thought its long-term benefits were. Try that with reading: which book do you come back to more readily, one you picked out of duty or one whose story you want to follow? [Research on immediate rewards](https://doi.org/10.1177/0146167216676480)
 
-                  ## What a study of actual New Year’s resolutions found
+                  ## Why you reach for the phone again
 
-                  Martin Oscarsson and colleagues recruited **1,066 volunteers** and followed their New Year’s resolutions. Among those who responded after a year, **55%** considered themselves successful. People who set **approach goals**, describing something they wanted to do or attain, reported success more often than people who set **avoidance goals**, describing something they wanted to stop or prevent: **58.9% versus 47.1%**. “I’ll read after dinner” gives you something to do. “I’ll stop spending time on my phone” leaves that choice for later. Participants picked their own goals and judged their own success, so the percentages show an association. They cannot tell us how much changing the wording alone would improve any individual’s odds. [The New Year’s resolution study in PLOS ONE](https://doi.org/10.1371/journal.pone.0234097)
+                  A **situational cue** is a place, object, or action that prompts a habit. Dinner is over, the phone is on the table, and you reach for it. The date has changed, but the setting is familiar.
 
-                  ## A resolution you can act on next Tuesday
+                  <figure class="resolution-visual">
+                    <img src="/images/new-years-resolutions-habit-cues.avif" alt="Two views of one dinner table. A phone is beside the plate on the left. An open book takes its place on the right." width="1200" height="600" loading="lazy" decoding="async">
+                    <figcaption>Same moment after dinner. On the left, the phone catches your eye. On the right, the book is already within reach.</figcaption>
+                  </figure>
 
-                  Psychologist Peter Gollwitzer described **if–then plans**: choose a situation in advance and decide what action will follow. For reading, an example would be “If I put my dinner plate in the sink, then I’ll sit down and read two pages.” The cue is observable and the first step takes only a few minutes. You can leave the book by your chair beforehand. If you need to work late again, the fallback could be two pages over morning coffee. This is an example of applying the method, rather than a routine evaluated in the research. [A meta-analysis of if–then plans](https://doi.org/10.1016/S0065-2601(06)38002-1)
+                  In Phillippa Lally’s study, volunteers spent 12 weeks repeating a chosen action in the same context. Their self-reports showed that the action became more automatic at different rates. Missing one opportunity had little effect on habit formation in that sample. If work keeps taking up your evenings, try finding a different time to read. [The study on how habits form](https://doi.org/10.1002/ejsp.674)
 
-                  January 1 gives you an occasion to choose a change. Ordinary days test whether there’s a recognizable moment to act, an easy first step, and an activity worth returning to. If your plan repeatedly breaks in the same situation, start by looking closely at that situation.
+                  ## Which resolutions did people keep more often?
+
+                  Martin Oscarsson and colleagues began their study with **1,066 volunteers**. After a year, **55%** of those who responded considered themselves successful. The researchers also compared two types of goals.
+
+                  <figure class="resolution-visual resolution-chart">
+                    <strong class="resolution-chart-title">Participants who considered their resolution a success after one year</strong>
+                    <dl>
+                      <div class="resolution-chart-row">
+                        <dt>Approach goal · “I’ll read after dinner”</dt><dd>58.9%</dd>
+                        <dd class="resolution-chart-track" aria-hidden="true"><span style="--chart-fill: 58.900%"></span></dd>
+                      </div>
+                      <div class="resolution-chart-row">
+                        <dt>Avoidance goal · “I’ll spend less time on my phone”</dt><dd>47.1%</dd>
+                        <dd class="resolution-chart-track" aria-hidden="true"><span style="--chart-fill: 47.100%"></span></dd>
+                      </div>
+                    </dl>
+                    <div class="resolution-axis" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+                    <figcaption>Self-reports from one-year respondents, grouped by the kind of goal they chose.</figcaption>
+                  </figure>
+
+                  Participants chose their own goals and judged their own success. The comparison shows an association between how they set their goals and what they reported. It can’t tell us how much changing the wording alone would improve any individual’s odds. [The New Year’s resolution study in PLOS ONE](https://doi.org/10.1371/journal.pone.0234097)
+
+                  ## A plan for an ordinary Tuesday
+
+                  Psychologist Peter Gollwitzer described **if–then plans**: pick a situation you’ll recognize and decide ahead of time what you’ll do when it occurs. Here’s how a broad resolution about reading can become a concrete plan. [A meta-analysis of if–then plans](https://doi.org/10.1016/S0065-2601(06)38002-1)
+
+                  <figure class="resolution-visual">
+                    <ol class="resolution-steps" role="list">
+                      <li><strong>If…</strong>I put my dinner plate in the sink.</li>
+                      <li><strong>Then…</strong>I’ll sit down and read two pages. The book is already nearby.</li>
+                      <li class="resolution-obstacle"><strong>If the evening is busy…</strong>I’ll read two pages over morning coffee.</li>
+                    </ol>
+                    <figcaption>An example with a familiar cue, an action you can start right away, and a fallback.</figcaption>
+                  </figure>
 
                   [Why does December feel so short?](/en/article/why-time-feels-faster-during-the-holidays)

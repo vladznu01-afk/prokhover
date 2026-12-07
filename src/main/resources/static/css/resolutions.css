@@ -1,0 +1,96 @@
+.markdown-content .resolution-visual {
+  margin: 1.6rem 0 2rem;
+  padding: clamp(.85rem, 3vw, 1.45rem);
+  border: 1px solid #d5ded2;
+  border-radius: .65rem;
+  background: #f3f6ee;
+  color: #233e36;
+  font: .9rem/1.5 system-ui, sans-serif;
+}
+
+.resolution-visual figcaption {
+  margin-top: .75rem;
+  color: #435b51;
+}
+
+.markdown-content .resolution-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown-content .resolution-steps li {
+  margin: 0;
+  padding: .8rem 1rem;
+  border-inline-start: .22rem solid #4d806a;
+  border-radius: .35rem;
+  background: #fff;
+}
+
+.resolution-steps strong {
+  display: block;
+  margin-bottom: .2rem;
+  color: #174e42;
+}
+
+.resolution-steps .resolution-obstacle { border-inline-start-color: #b27841; }
+
+.resolution-chart-title {
+  display: block;
+  margin-bottom: .75rem;
+  color: #174e42;
+  font-size: 1rem;
+}
+
+.resolution-chart dl {
+  display: grid;
+  gap: .8rem;
+  margin: 0;
+}
+
+.resolution-chart-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .25rem .75rem;
+}
+
+.resolution-chart-row dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.resolution-chart-track {
+  grid-column: 1 / -1;
+  height: .85rem;
+  border-radius: .25rem;
+  background: #dfe9df;
+}
+
+.resolution-chart-track span {
+  display: block;
+  width: var(--chart-fill);
+  height: 100%;
+  border-radius: inherit;
+  background: #2b755f;
+}
+
+.resolution-chart-row:last-child .resolution-chart-track span { background: #9a5c2c; }
+
+.resolution-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: .3rem;
+  color: #435b51;
+  font-size: .75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.markdown-content .resolution-visual img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
