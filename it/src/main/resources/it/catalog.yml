@@ -331,7 +331,7 @@ prokhover:
         description: { ru: "Девять практических уроков. От первой команды в Bash до поиска по журналам, проверки HTTP, диагностики портов и работы по SSH.", en: "Nine practical lessons, from your first Bash command to searching logs, checking HTTP responses and listening ports, and working over SSH." }
         level: { ru: "Начальный", en: "Beginner" }
         focus: { ru: "Инструменты разработчика", en: "Developer Tools" }
-        image: /it-assets/images/linux/course-cover.avif
+        image: /it-assets/images/linux/course-overview.avif
         articles:
           - linux-command-line-basics/terminal-basics
           - linux-command-line-basics/navigation

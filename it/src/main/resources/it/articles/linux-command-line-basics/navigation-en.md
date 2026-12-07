@@ -2,11 +2,6 @@
 
 When a path doesn’t start with `/`, a command normally looks it up from the **current directory**. The same command can work in one directory and report a missing file in another. Use `pwd` to see where you are and `ls` to see what’s there.
 
-<figure class="article-figure">
-  <img src="/it-assets/images/linux/navigation-en.avif" alt="From service, a single dot is the current directory, logs is a child, and two dots lead to the parent." width="840" height="420" decoding="async">
-  <figcaption>A relative path depends on where you start.</figcaption>
-</figure>
-
 ## Walk through a directory tree
 
 ```bash
@@ -24,6 +19,11 @@ pwd
 
 `mktemp -d` makes a fresh temporary directory. The `$(...)` expression captures its path in the variable `lab`. Quotes keep the path together as one argument. The first `ls` prints `service`. The first `pwd` shows a path ending in `/service`. The `-a` option includes names that start with a dot. Among them are `.`, the current directory, and `..`, its parent. After `cd logs`, `cd ..` takes you back to `service`, which the second `pwd` confirms.
 
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/directory-tree-en.avif" alt="The service directory is inside $lab. From service, cd logs descends into logs and cd .. goes back up." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>The cd .. arrow leads to the parent, no matter how you entered logs. You’ll create release notes later.</figcaption>
+</figure>
+
 ## Two paths to the same directory
 
 While in `service`, run:
@@ -36,6 +36,11 @@ ls "$lab/service/logs"
 Both commands look in the same empty directory. In the first command, `logs` is a **relative path**. Bash passes it to the program, which looks under the current directory. The second command gets an **absolute path**: `lab` starts with `/`, the filesystem root. That path works from any directory. `cd ~` takes you to your home directory and `cd -` takes you to your previous working directory. You can combine `ls` options: `ls -lah` lists details and hidden names, with sizes shown in readable units.
 
 Try `cd "$lab"; ls logs`. There’s no `logs` at that level. Find it at `service/logs` and check where you are with `pwd`.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/path-resolution-en.avif" alt="ls logs starts from service, while ls $lab/service/logs receives a path starting at the root. Both reach the same directory." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>From another working directory, logs may refer to a different location. The absolute path still points to the practice directory.</figcaption>
+</figure>
 
 ## Why a space can change a path
 

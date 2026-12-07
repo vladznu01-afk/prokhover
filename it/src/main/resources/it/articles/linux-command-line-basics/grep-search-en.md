@@ -2,11 +2,6 @@
 
 When an application writes hundreds of events to a log, `grep` can find lines containing specific text. This exercise starts with three lines: a successful startup, a connection error, and a retry.
 
-<figure class="article-figure">
-  <img src="/it-assets/images/linux/grep-search-en.avif" alt="-F matches literal text, -n adds a line number, and 2:ERROR points to line two." width="840" height="420" decoding="async">
-  <figcaption>The pattern and line number take you from a message to its place in the file.</figcaption>
-</figure>
-
 ```bash
 lab=$(mktemp -d)
 cd "$lab"
@@ -16,6 +11,11 @@ grep -nF 'ERROR' logs/app.log
 ```
 
 The result is `2:ERROR database unavailable`. `-n` adds the line number and `-F` searches for literal text. Quotes pass the search term as one argument. `grep` prints the whole matching line, so you can see what failed.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/grep-filter-en.avif" alt="grep reads three log lines. Only line 2 matches ERROR, so grep returns that line with its number." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>grep -nF keeps all of line 2. ERROR determines which line passes the filter.</figcaption>
+</figure>
 
 ## Change what you’re looking for
 
@@ -53,6 +53,11 @@ grep -ncF 'INFO' logs/app.log
 ```
 
 The first command shows the startup, error, and retry. The second keeps just the `ERROR` line, because `-v` selects lines without a match. The third prints `2`. `-c` counts matching lines, even if a phrase appears several times on one line.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/grep-context-en.avif" alt="grep finds ERROR on line 3. -B 1 adds line 2, which contains a disk usage warning." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>Only ERROR matches the pattern. WARN appears because of -B 1. You’ll create this log in the final exercise.</figcaption>
+</figure>
 
 ## Why a dot matches more than you expect
 

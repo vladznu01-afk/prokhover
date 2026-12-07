@@ -2,11 +2,6 @@
 
 `curl` contacts a server and shows its response. A browser displays a page, while `curl` lets you see the HTTP status, headers, and raw body. The status shows how the server handled the request. Headers describe the response, such as its format. The body carries the document or data itself.
 
-<figure class="article-figure">
-  <img src="/it-assets/images/linux/curl-en.avif" alt="HTTP 200 is a successful response, 404 is a missing resource, and curl error 7 means the connection failed." width="840" height="420" decoding="async">
-  <figcaption>The server supplies an HTTP status. curl reports a connection failure.</figcaption>
-</figure>
-
 ## Start a local server
 
 This exercise requires `python3` and `curl`. In your first terminal, run:
@@ -26,6 +21,11 @@ curl -i http://127.0.0.1:8000/health.json
 ```
 
 curl sends a `GET` request by default. `-i` shows the response headers along with its body. Look for `200 OK`, the `Content-Type` header, and the blank line before `{"status":"ok"}`. The HTTP version and other headers may vary.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/http-exchange-en.avif" alt="curl sends GET /health.json. Python sends one response with a status, a Content-Type header, and the JSON body." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>Find those three parts in your own curl -i output. A blank line separates the headers from the body.</figcaption>
+</figure>
 
 ## A response can still report an error
 
@@ -63,6 +63,11 @@ curl -iL http://127.0.0.1:8000/guide
 ```
 
 The first request gets `301` and a `Location: /guide/` header. Python adds a trailing slash to the directory URL. `-L` tells curl to make a second request, so you also get `200` and `Guide is here`. You can diagnose ordinary redirects to HTTPS or a different path in the same way: start by looking at the destination the server sends.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/http-redirect-en.avif" alt="GET /guide receives a 301 pointing to /guide/. With -L, curl sends a second GET and receives 200." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>Read from top to bottom. The 301 ends the first request. The URL in Location becomes the target of the second.</figcaption>
+</figure>
 
 ## Practice: tell three outcomes apart
 

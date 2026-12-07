@@ -2,11 +2,6 @@
 
 SSH opens an encrypted connection to a remote computer. Your terminal stays on your machine, but after login the server runs your commands. For this exercise, use a training server you have permission to access. Replace `alex` and `server.example` with your assigned username and server address. The example address is a placeholder.
 
-<figure class="article-figure">
-  <img src="/it-assets/images/linux/ssh-en.avif" alt="SSH resolves the host name, verifies the server with its host key, and authenticates the account with the user key." width="840" height="420" decoding="async">
-  <figcaption>Host verification and user authentication happen at different stages.</figcaption>
-</figure>
-
 ## Check where each command runs
 
 In your local terminal, run:
@@ -31,6 +26,11 @@ On the first connection, SSH may display a **host key fingerprint**, a short rep
 ## How the server checks who you are
 
 For key-based login, you have a public key and a private key. The public key is installed under your account on the server. You keep the private key. The client proves it holds that key without sending the private key itself. If you see `Permission denied (publickey)`, start by checking the username and which public key the administrator installed for that account.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/ssh-identity-en.avif" alt="The client connects, checks the server host key, proves possession of the user key, and gains access." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>The client checks the server’s identity first. The server authenticates the user afterward.</figcaption>
+</figure>
 
 ## Run one remote command and copy one file
 
@@ -70,5 +70,10 @@ printf '%s\n' "$?"
 ```
 
 If the contents match, `cmp` prints nothing and returns `0`. If they differ, it reports where the first difference occurs. Before running the commands, use `pwd` to check where your shell is. Run the download locally in the directory where you created `hello.txt`.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/scp-directions-en.avif" alt="hello.txt goes from the local machine to the server. On the way back, the remote file becomes the source and the downloaded copy gets a new name." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>Before running cmp you have two local files: the original hello.txt and the downloaded downloaded-hello.txt.</figcaption>
+</figure>
 
 [OpenSSH login manual](https://man.openbsd.org/ssh) · [scp manual](https://man.openbsd.org/scp) · [Back to the course](/en/category/it-tech/courses/linux-command-line)

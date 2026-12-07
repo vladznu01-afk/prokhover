@@ -2,11 +2,6 @@
 
 Команда, которую вы запустили, может создать **процесс** — работающий экземпляр программы. Если два человека запускают `sleep`, у них будут отдельные процессы. Ядро присваивает каждому **PID** — числовой идентификатор. По нему можно узнать, какой процесс выполняется, и послать сигнал именно ему.
 
-<figure class="article-figure">
-  <img src="/it-assets/images/linux/processes-ru.avif" alt="sleep запускается в фоне, ps проверяет процесс по PID, kill -TERM запрашивает завершение." width="840" height="420" decoding="async">
-  <figcaption>Проверяйте PID перед отправкой сигнала.</figcaption>
-</figure>
-
 ## Запустите собственный процесс и найдите его
 
 ```bash
@@ -25,6 +20,11 @@ ps -p "$demo_pid" -o pid,ppid,stat,etime,args
 `PPID` — PID родительского процесса, здесь вашей оболочки. `S` означает, что процесс спит, то есть ждёт события. `ELAPSED` показывает время с запуска, а `COMMAND` — запущенную команду с аргументами. PID и время будут отличаться.
 
 `ps` делает снимок на момент запуска команды. Если нужно видеть, как меняется загрузка CPU или памяти, откройте `top`, а затем выйдите клавишей `q`. Низкая загрузка CPU — нормальное состояние для `sleep`.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/process-spawn-ru.avif" alt="После sleep 120 &amp; Bash возвращает приглашение, а sleep остаётся на отдельной линии времени." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>По верхней линии можно продолжать вводить команды. По нижней sleep всё ещё ждёт окончания 120 секунд.</figcaption>
+</figure>
 
 ## Завершите только учебный процесс
 
@@ -57,5 +57,10 @@ ps -p "$short_pid,$long_pid" -o pid,ppid,etime,args
 ## Практика: остановите один из двух
 
 Выполните `kill -TERM "$short_pid"`, затем `wait "$short_pid"`. Снова сделайте запрос к `ps` из примера. В списке должен остаться только `sleep 120`, если он ещё не успел закончиться. После проверки завершите его через `kill -TERM "$long_pid"`. В реальной диагностике из этого упражнения полезна привычка: сначала установить точный PID и сверить команду, затем выполнить действие и перепроверить результат.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/process-signal-ru.avif" alt="До TERM ps видит процессы 2410 и 2411. После сигнала 2410 исчезает, а 2411 продолжает работать." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>Числа на схеме условные. В упражнении подставляется PID из переменной short_pid, затем ps показывает, кто остался.</figcaption>
+</figure>
 
 [Справочник ps](https://man7.org/linux/man-pages/man1/ps.1.html) · [Руководство Bash по управлению задачами](https://www.gnu.org/software/bash/manual/html_node/Job-Control-Builtins.html) · [Дальше: адреса и порты](/category/it-tech/articles/linux-command-line-basics/ports)

@@ -2,11 +2,6 @@
 
 A shell variable stores a value in your current Bash session. The **environment** is a set of name–value pairs that the shell passes to a program it starts. A server, for example, might read `PORT` from its environment at startup. The same program can receive different settings on different runs.
 
-<figure class="article-figure">
-  <img src="/it-assets/images/linux/environment-variables-en.avif" alt="A PORT assignment affects Bash, export passes it to new child processes, and an assignment before bash applies to one invocation." width="840" height="420" decoding="async">
-  <figcaption>How you assign a value determines which processes can see it.</figcaption>
-</figure>
-
 ## What a child Bash can see
 
 ```bash
@@ -20,6 +15,11 @@ bash -c 'printf "%s\n" "$DEMO_PORT"'
 
 The first `printf` prints `8080`, the next prints a blank line, and the last prints `8080` again. `bash -c` launches another Bash and runs the command you supply. The single quotes leave `$DEMO_PORT` for the child shell to expand. Before `export`, the child doesn’t receive the value. After `export`, newly launched programs can read it.
 
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/env-inheritance-en.avif" alt="The first child Bash starts before export and cannot see DEMO_PORT. A child started after export receives 8080." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>Compare two separate launches. export changes the environment supplied to future child processes.</figcaption>
+</figure>
+
 ## Give one command a different value
 
 ```bash
@@ -28,6 +28,11 @@ printf '%s\n' "$DEMO_PORT"
 ```
 
 You get `9090`, then `8080`. The assignment before `bash` changes the environment of that invocation. A process that is already running will keep its settings until it reloads them or starts again with a new environment.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/env-override-en.avif" alt="The assignment before the command gives the new Bash 9090, while the original shell retains 8080." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>The two branches show the value of the same variable in different processes.</figcaption>
+</figure>
 
 ## How Bash finds a program
 

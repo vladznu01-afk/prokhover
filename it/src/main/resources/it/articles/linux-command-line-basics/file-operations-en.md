@@ -2,11 +2,6 @@
 
 Suppose you want to keep an original settings file before changing it. `cp` makes a copy, `mv` moves or renames a file, and `rm` removes its name. All the paths in this exercise are inside a new temporary directory.
 
-<figure class="article-figure">
-  <img src="/it-assets/images/linux/file-operations-en.avif" alt="cp creates a second file, mv renames the copy, and rm -i asks before removing it." width="840" height="420" decoding="async">
-  <figcaption>Three operations on a single practice copy.</figcaption>
-</figure>
-
 ## Create a file and read it back
 
 ```bash
@@ -32,6 +27,11 @@ ls backup
 
 `cat` prints `PORT=9090` and then `PORT=8080`, in the order you passed the files. After `mv`, `backup` contains `app.env.saved`. The `-i` option makes `cp` and `mv` ask before overwriting a destination file. If you give either command an existing directory as the destination, it uses the original filename inside that directory.
 
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/file-copy-en.avif" alt="cp creates backup/app.env with 8080. A later write changes the original to 9090, while the copy retains 8080." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>Compare the lower files after the write. The backup still contains the original value.</figcaption>
+</figure>
+
 ## Remove the practice copy
 
 ```bash
@@ -54,6 +54,11 @@ cat changes.log
 ```
 
 You get two lines in the order they were written. Replace `>>` with `>` in the second command and only `changed port` remains. Bash sets up the redirection before running `printf`. If the destination directory is missing, the error appears before the program can write anything. That’s why the exercise starts with `mkdir -p`.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/append-or-replace-en.avif" alt="Starting with created config, &gt; leaves only changed port, while &gt;&gt; preserves both lines." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>Both branches start from the same file contents. The chosen operator determines the result.</figcaption>
+</figure>
 
 ## Copy a whole directory
 
