@@ -11,7 +11,7 @@
   const pager = document.querySelector('.explore-pager');
   const previous = pager.querySelector('[rel="prev"]');
   const next = pager.querySelector('[rel="next"]');
-  const languageLinks = [...document.querySelectorAll('.language-switch a, link[rel="alternate"][hreflang]')];
+  const languageLinks = [...document.querySelectorAll('.language-switch a')];
   const narrowScreen = window.matchMedia('(max-width: 860px)');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const chapters = [...source.content.children];
@@ -21,6 +21,7 @@
   const serverTopic = panel.querySelector('[data-topic]')?.dataset.topic;
   if (!serverTopic || !chapters.length) return;
   const firstCatalogTopic = firstTopicByChapter.values().next().value;
+  const catalogUrls = new Map(chapterLinks.map((link) => [link.dataset.chapterLink, link.href]));
 
   const measure = document.createElement('div');
   measure.className = 'explore-page-measure';
@@ -37,17 +38,16 @@
   let resizeTimer;
 
   function locationForTopic(topic) {
-    const url = new URL(window.location.href);
-    url.hash = '';
-    url.search = '';
-    if (topic !== firstCatalogTopic) url.searchParams.set('topic', topic);
+    const url = new URL(catalogUrls.get(topic.split('/')[0]));
+    url.hash = topic === firstCatalogTopic ? '' : 'topic-' + topic;
     return url;
   }
 
   function locationTopic() {
     const url = new URL(window.location.href);
+    if (url.hash.startsWith('#topic-')) return url.hash.slice('#topic-'.length);
     const chapter = url.hash.startsWith('#chapter-') ? url.hash.slice('#chapter-'.length) : '';
-    return firstTopicByChapter.get(chapter) ?? url.searchParams.get('topic')
+    return firstTopicByChapter.get(chapter)
       ?? (url.searchParams.has('page') ? serverTopic : firstCatalogTopic);
   }
 
@@ -117,10 +117,11 @@
     }
     updatePagerLink(previous, current - 1);
     updatePagerLink(next, current + 1);
+    const topicUrl = locationForTopic(currentTopic);
     for (const link of languageLinks) {
       const url = new URL(link.href);
-      url.hash = '';
-      url.search = locationForTopic(currentTopic).search;
+      url.hash = topicUrl.hash;
+      url.search = topicUrl.search;
       link.href = url.href;
     }
   }

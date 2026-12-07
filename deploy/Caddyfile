@@ -8,3 +8,7 @@ www.prokhover.com {
 	header Strict-Transport-Security "max-age=31536000"
 	redir https://prokhover.com{uri} permanent
 }
+
+http://www.prokhover.com {
+	redir https://prokhover.com{uri} permanent
+}

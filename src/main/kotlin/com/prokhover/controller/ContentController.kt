@@ -67,19 +67,27 @@ class ContentController(
         @RequestParam(defaultValue = "1") page: Int,
         @RequestParam(required = false) topic: String?,
         model: Model
-    ): String {
-        val topicChapter = topic?.substringBefore('/')?.let(learning::chapter)
-        val topicPage = topicChapter?.takeIf { chapter ->
-            chapter.topics.any { "${chapter.slug}/${it.slug}" == topic }
-        }?.let { learning.chapterPages.getValue(it.slug) }
-        val catalogPage = learning.catalogPage(topicPage ?: page)
+    ): Any {
+        if (topic != null) {
+            val chapter = learning.chapter(topic.substringBefore('/'))
+            if (chapter != null && chapter.topics.any { "${chapter.slug}/${it.slug}" == topic }) {
+                val path = catalogPath(learning.chapterPages.getValue(chapter.slug))
+                return RedirectView(language.url("$path#topic-$topic"), true).apply {
+                    setStatusCode(HttpStatus.MOVED_PERMANENTLY)
+                    setExposeModelAttributes(false)
+                }
+            }
+        }
+        val catalogPage = learning.catalogPage(page)
         val labels = content.site(language).labels
-        val description = if (language == SiteLanguage.RU)
-            "Иллюстрированные уроки о явлениях природы, устройстве вещей и принципах работы механизмов."
-        else
-            "Explore illustrated lessons on natural phenomena, everyday objects, and how mechanisms work."
-        model.addAttribute("seo", seo.page(language, catalogPath(catalogPage.number), labels.learningMode, description))
-        model.addAttribute("localizedPath", topicPage?.let { "/learning-mode?topic=$topic" } ?: catalogPath(catalogPage.number))
+        val path = catalogPath(catalogPage.number)
+        val sections = catalogPage.chapters.joinToString(", ") { it.title.getValue(language.code) }
+        val description = if (language == SiteLanguage.RU) "Разделы оглавления: $sections."
+            else "Chapters in this part of the catalog: $sections."
+        model.addAttribute("seo", seo.page(
+            language, path, paginatedTitle(labels.learningMode, labels.explorePage, catalogPage.number), description
+        ))
+        model.addAttribute("localizedPath", path)
         model.addAttribute("catalogPage", catalogPage)
         model.addAttribute("chapters", learning.chapters)
         model.addAttribute("chapterPaths", learning.chapterPages.mapValues { (slug, number) ->
@@ -143,6 +151,9 @@ class ContentController(
 
     private fun catalogPath(page: Int): String = SiteRoutes.page(SiteRoutes.learningCatalog, page)
 
+    private fun paginatedTitle(title: String, pageLabel: String, page: Int): String =
+        if (page == 1) title else "$title · $pageLabel $page"
+
     @GetMapping("/categories")
     fun categories(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
         val labels = content.site(language).labels
@@ -181,6 +192,9 @@ class ContentController(
         val offset = (currentPage - 1) * articlesPerPage
         val pagePath = SiteRoutes.page(path, currentPage)
         val pageTitle = selected?.name ?: category.name
+        val visibleArticles = articles.subList(offset, minOf(offset + articlesPerPage, articles.size))
+        val description = if (currentPage > 1) visibleArticles.take(3).joinToString(" · ") { it.entry.title }
+            else selected?.let { "${it.name}. ${category.description}" } ?: category.description
         val breadcrumbs = buildList {
             add(Breadcrumb(site.labels.mainNavigation, SiteRoutes.categories))
             add(Breadcrumb(category.name, if (selected == null) pagePath else categoryPath))
@@ -191,14 +205,14 @@ class ContentController(
         model.addAttribute("activeCategory", category.slug)
         model.addAttribute("category", category)
         model.addAttribute("subcategory", selected)
-        model.addAttribute("articles", articles.subList(offset, minOf(offset + articlesPerPage, articles.size)))
+        model.addAttribute("articles", visibleArticles)
         model.addAttribute("articleOffset", offset)
         model.addAttribute("currentPage", currentPage)
         model.addAttribute("totalPages", pageCount)
         model.addAttribute("categoryPath", path)
         model.addAttribute("localizedPath", pagePath)
         model.addAttribute("seo", seo.page(
-            language, pagePath, pageTitle, selected?.let { "${it.name}. ${category.description}" } ?: category.description,
+            language, pagePath, paginatedTitle(pageTitle, site.labels.explorePage, currentPage), description,
             breadcrumbs = breadcrumbs
         ))
         return "category"

@@ -43,11 +43,31 @@ class SeoTests {
         assertTrue("$origin/learning-mode/finding-water" !in urls)
         assertTrue("$origin/en/learning-mode/finding-water" !in urls)
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
+        assertTrue(urls.none { "?topic=" in it })
+        assertTrue("$origin/en/learning-mode?page=7" in urls)
         assertEquals(urls.size * 3, xml.getElementsByTagNameNS("http://www.w3.org/1999/xhtml", "link").length)
 
         val robots = get("/robots.txt")
         assertEquals(200, robots.statusCode())
         assertTrue("Sitemap: $origin/sitemap.xml" in robots.body())
+    }
+
+    @Test
+    fun `old catalog topic links redirect to anchors on the canonical catalog page`() {
+        for (prefix in listOf("", "/en")) {
+            val base = "$prefix/learning-mode"
+            val response = get("$base?topic=art%2Fpoetry")
+            assertEquals(301, response.statusCode())
+            val target = URI.create(response.headers().firstValue("location").orElseThrow())
+            assertEquals(base, target.path)
+            assertEquals("page=7", target.query)
+            assertEquals("topic-art/poetry", target.fragment)
+
+            val catalog = get("$base?page=7")
+            assertEquals(200, catalog.statusCode())
+            assertTrue("""rel="canonical" href="$origin$base?page=7"""" in catalog.body())
+            assertTrue("""id="topic-art/poetry"""" in catalog.body())
+        }
     }
 
     @Test
@@ -77,7 +97,9 @@ class SeoTests {
         assertTrue("application/ld+json" in lesson && """"@type":"Article"""" in lesson)
         assertTrue("""name="robots" content="noindex,follow"""" in get("/learning-mode/finding-water").body())
         val secondPage = "/category/geography-nature?page=2"
-        assertTrue("""rel="canonical" href="$origin$secondPage"""" in get(secondPage).body())
+        val secondCategoryPage = get(secondPage).body()
+        assertTrue("""rel="canonical" href="$origin$secondPage"""" in secondCategoryPage)
+        assertTrue("· Страница 2 — Prokhover</title>" in secondCategoryPage)
         assertEquals(404, get("/article/no-such-article").statusCode())
     }
 
