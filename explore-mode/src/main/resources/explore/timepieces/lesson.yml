@@ -14,6 +14,6 @@ prokhover:
             ru: Часы с открытой дверцей. Под циферблатом видны зубчатое колесо, продолговатая гиря слева и маятник с круглым грузом внизу.
             en: A clock with its door open. Below the dial are a toothed wheel, a hanging cylindrical weight on the left and a pendulum with a round bob.
         points:
-          weight: { x: 23, y: 66 }
-          escapement: { x: 43, y: 46 }
-          pendulum: { x: 42, y: 80 }
+          weight: { x: 36, y: 65 }
+          escapement: { x: 50, y: 36 }
+          pendulum: { x: 50, y: 79 }

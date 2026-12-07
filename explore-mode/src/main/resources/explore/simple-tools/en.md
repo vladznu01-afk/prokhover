@@ -1,9 +1,11 @@
 # Simple tools
 
-To lift the edge of a crate, slip the end of a sturdy board underneath and rest the board on a support. To drive a stake into firm ground, reach for a hammer. To keep a door from swinging shut, slide a wedge underneath it. In each case, the tool delivers the force where it is needed.
+To strip bark, you need a cutting edge. An axe can shape a thick branch, and a drill can make a hole in a bone pendant. Long before metalworking, people made tools like these from stone, wood and bone. The shapes and marks on surviving objects offer clues to how they were used. [The “Simple Tools” spread in The Book, pp. 20–21](https://hungryminds.com/en-gb/products/the-book)
 
-## Three jobs, three tools
+## Stone with a cutting edge
 
-- **A lever helps lift a heavy edge.** The board rests on a support. Press down on one side of the support and the other end rises.
-- **A hammer moves an object with a brief blow.** You swing the head, and on impact it drives the stake farther into the ground.
-- **A wedge can open a gap or hold a moving part in place.** As the thin end goes in, a thicker part of the wedge fills the gap. In a log, this pushes the sides of the split apart. Under a door, the wedge jams between the door and the floor.
+The illustration shows three objects. On the left is a **hammerstone**, a rounded stone with impact marks. In the middle is a **core**, the stone from which pieces were removed. On the right is a **flake**, one of those pieces. Where the surfaces of the flake meet at a narrow angle, they form a cutting edge. That edge can trim bark or cut the fibres used to twist [cord](/en/learning-mode/rope).
+
+Toolkits like this have been found in Africa dating to around 2.6 million years ago. A hammerstone bears pits from repeated blows, while a core bears scars where flakes came away. These marks help archaeologists distinguish deliberately worked stone from fragments that broke naturally. [Hammerstones, cores and flakes, Smithsonian Institution](https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools)
+
+*Illustration adapted from Suyash Dwivedi’s [Oldowan toolkit](https://commons.wikimedia.org/wiki/File:Oldowan_toolkit.jpg). The objects are redrawn and arranged separately. This illustration is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*

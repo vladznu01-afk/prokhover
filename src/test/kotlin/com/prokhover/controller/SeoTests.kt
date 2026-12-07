@@ -64,7 +64,7 @@ class SeoTests {
     @Test
     fun `tools and soap render all four spreads in reading order`() {
         val expected = mapOf(
-            "simple-tools" to listOf("simple-tools", "tools-lift", "tools-hammer", "tools-wedge"),
+            "simple-tools" to listOf("simple-tools", "tools-spear", "tools-axe", "tools-drill"),
             "soap" to listOf("soap", "soap-molecule", "soap-history", "soap-making")
         )
         val spreadId = Regex("""<section[^>]*\bid="lesson-([a-z-]+)"""")

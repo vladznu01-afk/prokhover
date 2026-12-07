@@ -6,52 +6,123 @@ import { usePlayback } from './physics/use-playback';
 import { ToothedWheel } from './toothed-wheel';
 import { useVisibleLoop } from './use-visible-loop';
 
-function ClockScene({ length, angle, ticks, copy }: { length: number; angle: number; ticks: number; copy: Copy }) {
-  const rod = 60 + length * 86;
+const driveTeeth = 28;
+const pinionTeeth = 12;
+const gearModule = 3.5;
+const driveRadius = driveTeeth * gearModule / 2;
+const pinionRadius = pinionTeeth * gearModule / 2;
+const gearY = 108;
+const driveX = 84;
+const pinionX = driveX + driveRadius + pinionRadius;
+
+const escapeTeeth = 15;
+const escapePitch = 360 / escapeTeeth;
+const escapeRadius = 45;
+const escapeX = 266;
+const anchorY = 41;
+const maxAnchorAngle = 7;
+
+function polar(radius: number, degrees: number) {
+  const angle = degrees * radiansPerDegree;
+  return { x: radius * Math.cos(angle), y: radius * Math.sin(angle) };
+}
+
+const escapeOutline = Array.from({ length: escapeTeeth }, (_, tooth) => {
+  const tip = -150 + tooth * escapePitch;
+  return [
+    polar(escapeRadius - 8, tip - escapePitch * .59),
+    polar(escapeRadius, tip),
+    polar(escapeRadius - 8, tip + escapePitch * .09),
+  ].map(({ x, y }) => `${x},${y}`).join(' ');
+}).join(' ');
+
+// The locking points are half a tooth pitch out of phase. Map them back to the anchor at rest.
+const pallets = [-150, -42].map((contact, index) => {
+  const point = polar(escapeRadius, contact);
+  const height = point.y + gearY - anchorY;
+  const inverse = (index === 0 ? maxAnchorAngle : -maxAnchorAngle) * radiansPerDegree;
+  return {
+    x: point.x * Math.cos(inverse) - height * Math.sin(inverse),
+    y: point.x * Math.sin(inverse) + height * Math.cos(inverse),
+  };
+});
+
+function ClockScene({ length, angle, ticks, sinceTick, copy }: {
+  length: number; angle: number; ticks: number; sinceTick: number; copy: Copy;
+}) {
+  const rod = 82 + length * 72;
   const swing = angle / radiansPerDegree;
-  const numbers = [12, 3, 6, 9];
+  const anchorRotation = -Math.max(-maxAnchorAngle, Math.min(maxAnchorAngle, swing * 2));
+  const step = ticks - (ticks ? Math.max(0, 1 - sinceTick / .13) : 0);
+  const wheelRotation = step * escapePitch / 2;
+  // The pinion and escape wheel share a shaft; the offset in the drawing exposes both.
+  const driveRotation = -(wheelRotation * pinionTeeth + 360 * .375) / driveTeeth;
+  const pinionRotation = wheelRotation + 360 * .125 / pinionTeeth;
+  const weightY = 179 + Math.min(step, 12) * 2;
+  const palletEngaged = sinceTick >= .13 && Math.abs(anchorRotation) > maxAnchorAngle - .05;
   return (
     <figure className="crane-figure timepiece-figure">
-      <svg viewBox="0 0 655 330" role="img" aria-label={copy.diagram}>
-        <rect x="58" y="12" width="294" height="305" rx="14" fill="#806146" stroke="#60452f" strokeWidth="3" />
-        <rect x="69" y="24" width="272" height="283" rx="8" fill="#f3e7cb" stroke="#ad845b" strokeWidth="3" />
-        <path d="M75 30h261m-261 269h261" stroke="#c4a878" strokeWidth="2" />
-        <path d={`M124 88V${158 + Math.min(ticks, 12) * 2}`} stroke="#695442" strokeWidth="2" />
-        <g transform={`translate(124 ${158 + Math.min(ticks, 12) * 2})`}>
-          <ellipse rx="15" ry="5" fill="#c6a05d" stroke="#836132" strokeWidth="2" />
-          <path d="M-15 0v41q15 9 30 0V0" fill="#b08b50" stroke="#836132" strokeWidth="2" />
-          <path d="M-8 7v32" stroke="#e1bd79" strokeWidth="2" />
+      <svg viewBox="0 0 536 269" role="img" aria-label={copy.diagram}>
+        <rect x="14" y="13" width="331" height="243" rx="12" fill="#faf2db" stroke="#dacba7" strokeWidth="2" />
+        <path d="M366 44v181" stroke="#d6c6a5" strokeWidth="2" />
+        <path d={`M${pinionX} ${gearY}H${escapeX}`} stroke="#725f44" strokeWidth="3" strokeDasharray="4 5" />
+        <path d={`M${driveX - 18} ${gearY}V${weightY}`} stroke="#695442" strokeWidth="2" />
+        <g transform={`translate(${driveX - 18} ${weightY})`}>
+          <rect x="-12" width="24" height="37" rx="5" fill="#ad8547" stroke="#745634" strokeWidth="2" />
+          <path d="M-5 7v23" stroke="#e0bf79" strokeWidth="2" strokeLinecap="round" />
         </g>
 
-        <g transform={`translate(149 85) rotate(${-ticks * 18})`}>
-          <ToothedWheel radius={26} teeth={10} fill="#b99457" />
+        <g transform={`translate(${driveX} ${gearY}) rotate(${driveRotation})`}>
+          <ToothedWheel radius={driveRadius + 2.5} toothDepth={5.8} teeth={driveTeeth} fill="#b99457" />
+          <circle r="18" fill="#aa8050" stroke="#6b5238" strokeWidth="2" />
+          <circle r="4" fill="#5c4d39" />
         </g>
-        <g transform={`translate(205 101) rotate(${ticks * 12})`} data-clock-escape-ticks={ticks}>
-          <ToothedWheel radius={38} teeth={15} fill="#dbb869" />
+        <g transform={`translate(${pinionX} ${gearY}) rotate(${pinionRotation})`}>
+          <ToothedWheel radius={pinionRadius + 2.5} toothDepth={5.8} teeth={pinionTeeth} fill="#ddb467" />
         </g>
-        <path d="M205 66v225" stroke="#9aa89a" strokeOpacity=".7" strokeWidth="2" strokeDasharray="4 5" />
-        <g transform={`translate(205 54) rotate(${swing})`} data-clock-angle={swing}>
-          <path d={`M0 10V${rod}`} stroke="#65563d" strokeWidth="4" />
-          <ellipse cy={rod} rx="24" ry="20" fill="#bd914c" stroke="#815f32" strokeWidth="3" />
-          <ellipse cy={rod - 1} rx="17" ry="13" fill="#dfbd79" stroke="#ac8244" strokeWidth="1.5" />
-          <path d="M-34 34 -30 20 Q0-5 30 20l5 14-9-3-3-9Q0 6-23 22l-3 9Z" fill="#416155" stroke="#344d43" strokeWidth="2" />
-        </g>
-        <circle cx="205" cy="54" r="5" fill="#50594d" />
 
-        <circle cx="494" cy="161" r="105" fill="#826446" stroke="#60452f" strokeWidth="3" />
-        <circle cx="494" cy="161" r="96" fill="#faf2db" stroke="#b5956f" strokeWidth="2" />
-        {Array.from({ length: 60 }, (_, index) => (
-          <path key={index} d={index % 5 === 0 ? 'M494 74v9' : 'M494 75v4'}
-                transform={`rotate(${index * 6} 494 161)`} stroke="#645844" strokeWidth={index % 5 === 0 ? 2 : 1} />
-        ))}
-        {numbers.map((number, index) => (
-          <text key={number} x={494 + Math.sin(index * Math.PI / 2) * 67}
-                y={166 - Math.cos(index * Math.PI / 2) * 67} textAnchor="middle" fill="#534631" fontSize="18">{number}</text>
-        ))}
-        <path d="M494 161 464 135m30 26 19-51" fill="none" stroke="#324940" strokeWidth="5" strokeLinecap="round" />
-        <path d="M494 172V94" transform={`rotate(${ticks * 6} 494 161)`} data-clock-hand-ticks={ticks}
-              stroke="#b65035" strokeWidth="2.7" strokeLinecap="round" />
-        <circle cx="494" cy="161" r="5" fill="#324940" />
+        <path d={`M${escapeX} ${anchorY + 9}v184`} stroke="#796b52" strokeOpacity=".36" strokeWidth="1.5" strokeDasharray="4 5" />
+        <g transform={`translate(${escapeX} ${anchorY}) rotate(${swing})`} data-clock-angle={swing}>
+          <path d={`M0 10V${rod}`} stroke="#6f5c43" strokeWidth="4" />
+          <circle cy={rod} r="17" fill="#bd914c" stroke="#815f32" strokeWidth="2" />
+          <path d={`M-8 ${rod}a8 8 0 0 1 8-8`} fill="none" stroke="#e8c989" strokeWidth="2" />
+        </g>
+        <g transform={`translate(${escapeX} ${gearY}) rotate(${wheelRotation})`} data-clock-escape-ticks={ticks}>
+          <polygon points={escapeOutline} fill="#d9b167" stroke="#79603b" strokeWidth="1.6" />
+          <circle r="29" fill="none" stroke="#f8dfa6" strokeWidth="2" />
+          <path d="M-23 0H23M0-23V23" stroke="#8d7042" strokeWidth="2" />
+          <circle r="5" fill="#6b563b" />
+        </g>
+        <g transform={`translate(${escapeX} ${anchorY}) rotate(${anchorRotation})`}>
+          <path d={`M${pallets[0].x} ${pallets[0].y - 4}Q-30 6 0 0Q30 6 ${pallets[1].x} ${pallets[1].y - 4}`}
+                fill="none" stroke="#3b5f51" strokeWidth="5.5" strokeLinecap="round" />
+          {pallets.map(({ x, y }, index) => {
+            const engaged = palletEngaged && ticks % 2 === index;
+            return (
+              <path key={index} d={`M${x} ${y - 7}v6`}
+                    stroke={engaged ? '#bb623c' : '#3b5f51'} strokeWidth="5"
+                    strokeLinecap="round" data-clock-pallet={engaged ? 'engaged' : 'released'} />
+            );
+          })}
+        </g>
+        <circle cx={escapeX} cy={anchorY} r="5" fill="#3b5f51" stroke="#faf2db" strokeWidth="1.5" />
+
+        <g transform="translate(448 133)">
+          <circle r="70" fill="#eddcba" stroke="#806146" strokeWidth="2.5" />
+          <circle r="63" fill="#fff9e9" stroke="#b5956f" strokeWidth="1.5" />
+          {Array.from({ length: 60 }, (_, index) => (
+            <path key={index} d={index % 5 === 0 ? 'M0-58v7' : 'M0-58v3'}
+                  transform={`rotate(${index * 6})`} stroke="#645844" strokeWidth={index % 5 === 0 ? 2 : 1} />
+          ))}
+          {[12, 3, 6, 9].map((number, index) => {
+            const { x, y } = polar(40, index * 90 - 90);
+            return <text key={number} x={x} y={y + 4.5} textAnchor="middle" fill="#534631" fontSize="14">{number}</text>;
+          })}
+          <path d="M-21-19 0 0 12-33" fill="none" stroke="#324940" strokeWidth="4.5" strokeLinecap="round" />
+          <path d="M0 10V-50" transform={`rotate(${ticks * 6})`} data-clock-hand-ticks={ticks}
+                stroke="#b65035" strokeWidth="2.5" strokeLinecap="round" />
+          <circle r="4" fill="#324940" />
+        </g>
       </svg>
     </figure>
   );
@@ -64,7 +135,7 @@ export function ClockDemo({ copy }: { copy: Copy }) {
   return (
     <div ref={panel}>
       <div style={{ opacity: Math.min(1, time / 250, (6000 - time) / 250) }}>
-        <ClockScene copy={copy} length={1} angle={angle} ticks={ticks} />
+        <ClockScene copy={copy} length={1} angle={angle} ticks={ticks} sinceTick={(time + 500) / 1000 - ticks} />
       </div>
       <ul className="mechanism-key" role="list">
         <li>{copy.movement}</li>
@@ -87,7 +158,7 @@ export function ClockExperiment({ copy }: { copy: Copy }) {
     <div data-react-experiment>
       <div className="lever-lab-layout">
         <ClockScene copy={copy} length={inputs.length} angle={frame?.rotation.angle ?? inputs.amplitude * radiansPerDegree}
-                    ticks={frame?.ticks ?? 0} />
+                    ticks={frame?.ticks ?? 0} sinceTick={frame ? frame.time - frame.lastTick : 1} />
         <div className="lever-controls">
           {controls.map(({ key, min, max, step, unit }) => (
             <label key={key} className="lever-control">

@@ -1,8 +1,8 @@
-export function ToothedWheel({ radius, teeth, fill }: { radius: number; teeth: number; fill: string }) {
+export function ToothedWheel({ radius, teeth, fill, toothDepth = 3 }: { radius: number; teeth: number; fill: string; toothDepth?: number }) {
   // Tooth spacing and highlights stay consistent across mechanisms.
   const teethPath = Array.from({ length: teeth * 4 }, (_, index) => {
     const angle = 2 * Math.PI * index / (teeth * 4);
-    const edge = index % 4 === 1 || index % 4 === 2 ? radius : radius - 3;
+    const edge = index % 4 === 1 || index % 4 === 2 ? radius : radius - toothDepth;
     return `${edge * Math.cos(angle)},${edge * Math.sin(angle)}`;
   }).join(' ');
 

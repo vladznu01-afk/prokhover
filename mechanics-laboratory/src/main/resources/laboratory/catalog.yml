@@ -194,12 +194,12 @@ prokhover:
         translations:
           ru:
             animation-title: Как качание превращается в тиканье
-            animation-intro: Проследи за маятником слева. Когда он проходит через середину, спусковое колесо делает шаг, а секундная стрелка на циферблате смещается на одно деление.
+            animation-intro: Следите за двумя концами зелёного анкера. Они по очереди удерживают колесо. При каждом шаге колеса секундная стрелка смещается на одно деление.
             description: Измени длину маятника и угол, с которого его отпускают. Сравни время между двумя щелчками и время полного качания туда и обратно.
             fallback: Длинный маятник качается медленнее. У маятника длиной около метра между соседними щелчками проходит примерно секунда.
             labels:
               diagram: Слева часовой механизм с гирей, зубчатым колесом, анкером и маятником. Справа циферблат с красной секундной стрелкой.
-              movement: Слева — маятник и спуск
+              movement: Пунктир между колёсами показывает общий вал
               dial: Справа — циферблат
               length: Длина маятника
               amplitude: Начальный угол
@@ -211,15 +211,15 @@ prokhover:
               second: с
               run: Запустить опыт
               reset: Сбросить
-              assumptions: Модель рассчитывает свободное качание без трения. Шаг колеса и стрелки привязан к проходу через середину. Контакт зубьев и импульс от анкера показаны схематически.
+              assumptions: Модель рассчитывает свободное качание без трения. Шаг колеса и стрелки привязан к проходу через середину. Сцепление показано схематически. Небольшой толчок маятнику приходит от колеса и в расчёте не учитывается.
           en:
             animation-title: How a swing becomes a tick
-            animation-intro: Follow the pendulum on the left. As it passes through the middle, the escape wheel takes a step and the seconds hand on the dial advances by one mark.
+            animation-intro: Watch the two ends of the green anchor. They take turns holding the wheel. Each step of the wheel moves the seconds hand by one mark.
             description: Change the pendulum length and the angle from which it is released. Compare the time between ticks with the time for a full swing out and back.
             fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
             labels:
               diagram: The clock movement is on the left, with a weight, escape wheel, anchor and pendulum. The dial on the right has a red seconds hand.
-              movement: Left — pendulum and escapement
+              movement: The dashed link between the wheels shows a shared shaft
               dial: Right — dial
               length: Pendulum length
               amplitude: Starting angle
@@ -231,7 +231,7 @@ prokhover:
               second: s
               run: Run experiment
               reset: Reset
-              assumptions: The model calculates a free swing without friction. The wheel and hand advance when the pendulum passes through the middle. Tooth contact and the impulse from the anchor are schematic.
+              assumptions: The model calculates a free swing without friction. The wheel and hand advance when the pendulum passes through the middle. The contacts are schematic. The calculation omits the small impulse that the wheel gives the pendulum.
       gearbox-and-rolling-mill:
         chapter: mechanics
         translations:

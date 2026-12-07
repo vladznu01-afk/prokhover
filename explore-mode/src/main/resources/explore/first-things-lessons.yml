@@ -15,42 +15,42 @@ prokhover:
         markdown: { ru: explore/simple-tools/ru.md, en: explore/simple-tools/en.md }
         layout: sequence
         illustration:
-          src: /images/learning/simple-tools.avif
-          width: 1176
-          height: 796
+          src: /images/learning/tools-stone-flake.avif
+          width: 1144
+          height: 547
           alt:
-            ru: Каменный молоток с рукоятью, деревянный клин в полене и доска на каменной опоре.
-            en: A stone-headed hammer, a wooden wedge in a log, and a board resting on a stone pivot.
-      tools-lift:
-        markdown: { ru: explore/simple-tools/lever-ru.md, en: explore/simple-tools/lever-en.md }
+            ru: Слева округлый отбойник, в центре каменное ядрище со следами сколов, справа тонкий отщеп с острой кромкой.
+            en: A rounded hammerstone on the left, a stone core with flake scars in the centre, and a thin sharp-edged flake on the right.
+      tools-spear:
+        markdown: { ru: explore/simple-tools/spear-ru.md, en: explore/simple-tools/spear-en.md }
         layout: sequence
         illustration:
-          src: /images/learning/tools-lift.avif
-          width: 980
-          height: 490
+          src: /images/learning/tools-wooden-spear.avif
+          width: 1144
+          height: 126
           alt:
-            ru: Палец нажимает на длинный конец линейки. Карандаш служит опорой, а короткий конец поднимает ластик.
-            en: A finger presses the long end of a ruler. A pencil acts as the pivot and the short end raises the eraser.
-      tools-hammer:
-        markdown: { ru: explore/simple-tools/hammer-ru.md, en: explore/simple-tools/hammer-en.md }
+            ru: Тонкое деревянное копьё VI из Шёнингена показано горизонтально. Иллюстрация по археологической фотографии.
+            en: The slender wooden spear VI from Schöningen is shown horizontally in a drawing based on an archaeological photograph.
+      tools-axe:
+        markdown: { ru: explore/simple-tools/axe-ru.md, en: explore/simple-tools/axe-en.md }
         layout: sequence
         illustration:
-          src: /images/learning/tools-peg.avif
-          width: 765
-          height: 540
+          src: /images/learning/tools-stone-axe.avif
+          width: 1144
+          height: 309
           alt:
-            ru: Киянка поднята точно над плоским торцом колышка, который уже входит в землю.
-            en: A mallet is held directly above the flat top of a stake partly driven into the ground.
-      tools-wedge:
-        markdown: { ru: explore/simple-tools/wedge-ru.md, en: explore/simple-tools/wedge-en.md }
+            ru: Деревянная рукоять проходит через отверстие в каменной головке топора из Винельца.
+            en: A wooden handle passes through a hole in the stone axe head from Vinelz.
+      tools-drill:
+        markdown: { ru: explore/simple-tools/drill-ru.md, en: explore/simple-tools/drill-en.md }
         layout: sequence
         illustration:
-          src: /images/learning/tools-wedge.avif
-          width: 980
-          height: 342
+          src: /images/learning/tools-drill-saw.avif
+          width: 1144
+          height: 534
           alt:
-            ru: Дверной клин лежит на полу, его тонкий край заходит под дверь, а толстый остаётся снаружи.
-            en: A door wedge rests on the floor, with its thin end under the door and the thick end sticking out.
+            ru: Слева кремнёвое остриё сверлит отверстие в зелёной каменной заготовке. Справа край кремнёвой пластинки прорезает борозду.
+            en: On the left, a flint point bores a hole in a green stone blank. On the right, the edge of a flint blade cuts a groove.
       simple-housing:
         markdown: { ru: explore/simple-housing/ru.md, en: explore/simple-housing/en.md }
         layout: sequence
