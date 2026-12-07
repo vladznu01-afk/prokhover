@@ -171,9 +171,6 @@ function LeverExperiment({ copy }: { copy: Copy }) {
       </div>
       <div className="lever-actions">
         <button type="button" className="lever-primary" onClick={() => run(inputs)}>{copy.run}</button>
-        <button type="button" onClick={() => run({ loadWeight: 40, loadArm: 0.95, effortArm: 1.3, appliedForce: 180 })}>
-          {copy.strongPush}
-        </button>
         <button type="button" onClick={reset}>{copy.reset}</button>
       </div>
       <dl className="lever-metrics">

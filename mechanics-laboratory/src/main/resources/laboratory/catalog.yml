@@ -30,7 +30,6 @@ prokhover:
               drop: Груз опускается
               airborne: Камень оторвался от доски
               landed: Камень приземлился
-              strongPush: Пример с сильным нажимом
               launchSpeed: Скорость при отрыве
               speedUnit: м/с
               balance: Рычаг в равновесии
@@ -64,7 +63,6 @@ prokhover:
               drop: The load falls
               airborne: The rock has left the board
               landed: The rock has landed
-              strongPush: Try a stronger push
               launchSpeed: Speed at release
               speedUnit: m/s
               balance: The lever balances
