@@ -97,13 +97,13 @@
 
 .lever-actions button:hover { background: #e7ecdd; }
 
-.lever-actions button[aria-pressed="true"], .lever-actions .lever-primary {
+.lever-actions .lever-primary {
   border-color: #31574a;
   background: #31574a;
   color: #fffdf6;
 }
 
-.lever-actions :is(button[aria-pressed="true"], .lever-primary):hover { background: #244338; }
+.lever-actions .lever-primary:hover { background: #244338; }
 
 .lever-actions button:focus-visible, .lever-control input:focus-visible {
   outline: 2px solid #245c4e;
@@ -177,3 +177,63 @@
   .lever-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lever-metrics > div:last-child { grid-column: 1 / -1; }
 }
+
+.lever-demo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.45rem, 2vw, 1rem);
+}
+
+.lever-comparison {
+  min-width: 0;
+  border: 1px solid #dbcfb5;
+  border-radius: .4rem;
+  background: #fcf5e5;
+}
+
+.lever-comparison h3 {
+  margin: 0;
+  padding: .65rem .65rem 0;
+  font-size: clamp(.9rem, 2vw, 1.15rem);
+  line-height: 1.25;
+}
+
+.lever-comparison .lever-figure {
+  padding: .15rem 0;
+  border: 0;
+  background: none;
+}
+
+.lever-comparison-metrics {
+  display: grid;
+  gap: .55rem;
+  margin: 0;
+  padding: 0 .65rem .65rem;
+  font: 550 clamp(.78rem, 1.6vw, .875rem)/1.35 system-ui, sans-serif;
+}
+
+.lever-comparison-metrics > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .15rem .5rem;
+}
+
+.lever-comparison-metrics dd {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.lever-meter {
+  flex: 0 0 100%;
+  height: .5rem;
+  overflow: hidden;
+  border-radius: .18rem;
+  background: #e8dcc5;
+}
+
+.lever-meter > span { display: block; height: 100%; background: #a94026; }
+.lever-meter-travel > span { background: #137264; }

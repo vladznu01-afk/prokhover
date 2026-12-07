@@ -7,18 +7,26 @@ const pivotX = 310;
 const pivotY = 143;
 const pixelsPerMetre = 140;
 
-export function LeverScene({ inputs, angle, copy }: { inputs: LeverInputs; angle: number; copy: Copy }) {
+export function LeverScene({ inputs, angle, copy, showTravel = false, showLegend = true }: {
+  inputs: LeverInputs;
+  angle: number;
+  copy: Copy;
+  showTravel?: boolean;
+  showLegend?: boolean;
+}) {
   const id = useId();
   const rockX = -inputs.loadArm * pixelsPerMetre;
   const pressX = inputs.effortArm * pixelsPerMetre;
   const radians = angle * Math.PI / 180;
   const pressPointX = pressX * Math.cos(radians) + 10 * Math.sin(radians);
   const pressPointY = pressX * Math.sin(radians) - 10 * Math.cos(radians);
-  const arrowLength = 21 + Math.min(inputs.appliedForce / 4, 33);
+  const travelY = pressX * Math.sin(radians);
+  const markerX = pressX + 34;
+  const arrowLength = showTravel ? inputs.appliedForce * 0.75 : 21 + Math.min(inputs.appliedForce / 4, 33);
 
   return (
     <figure className="lever-figure">
-      <svg viewBox="0 0 620 248" role="img" aria-labelledby={id + '-title'}>
+      <svg viewBox={showTravel ? '48 26 524 222' : '0 0 620 248'} role="img" aria-labelledby={id + '-title'}>
         <title id={id + '-title'}>{copy.diagram}</title>
         <defs>
           <linearGradient id={id + '-wood'} x2="0" y2="100%">
@@ -56,21 +64,37 @@ export function LeverScene({ inputs, angle, copy }: { inputs: LeverInputs; angle
             </g>
             <circle cx={pressX} cy="-9" r="5" fill="#fbf4df" stroke="#9e462b" strokeWidth="2" />
           </g>
+          {showTravel && (
+            <>
+              <g stroke="#b25637" strokeWidth="3" strokeLinecap="round" fill="none">
+                <path d={`M0 94H${pressX} M0 90v8 M${pressX} 90v8`} />
+              </g>
+              <g stroke="#137264" strokeWidth="3.5" strokeLinecap="round" fill="none">
+                <path d={`M${pressX} 0H${markerX} M${pressX * Math.cos(radians)} ${travelY}H${markerX}`}
+                      strokeDasharray="3 5" />
+                <path d={`M${markerX} 0V${travelY} M${markerX - 6} 0h12 M${markerX - 6} ${travelY}h12`} />
+              </g>
+            </>
+          )}
           <circle r="8" fill="#e0e0cb" stroke="#394a3e" strokeWidth="3" />
           <circle r="2" fill="#394a3e" />
           {inputs.appliedForce > 0 && (
-            <g transform={`translate(${pressPointX} ${pressPointY - 5})`} stroke="#9e462b" strokeWidth="4"
-               strokeLinecap="round" strokeLinejoin="round" fill="none">
-              <path d={`M0 ${-arrowLength}V-3M-7-11 0-3 7-11`} />
+            <g transform={`translate(${pressPointX} ${pressPointY - 5})`}>
+              {showTravel ? (
+                <path d={`M-5 ${-arrowLength}H5V-17H13L0-2-13-17H-5Z`} fill="#a94026" />
+              ) : (
+                <path d={`M0 ${-arrowLength}V-3M-7-11 0-3 7-11`} stroke="#9e462b" strokeWidth="4"
+                      strokeLinecap="round" strokeLinejoin="round" fill="none" />
+              )}
             </g>
           )}
         </g>
       </svg>
-      <figcaption className="lever-legend">
+      {showLegend && <figcaption className="lever-legend">
         <span className="lever-key lever-key-load">{copy.load}</span>
         <span className="lever-key lever-key-pivot">{copy.pivot}</span>
         <span className="lever-key lever-key-effort">{copy.effort}</span>
-      </figcaption>
+      </figcaption>}
     </figure>
   );
 }

@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { LeverScene, type Copy } from './lever-scene';
-import { leverMotion, limitAngle, standardLever, verticalTravelCm, type LeverInputs } from './lever-model';
+import { leverMotion, standardLever, verticalTravelCm, type LeverInputs } from './lever-model';
 import './laboratory.css';
 
 const numberFormat = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 2 });
@@ -16,9 +16,9 @@ function useLeverPlayback() {
 
   useEffect(() => () => cancelAnimationFrame(frame.current), []);
 
-  function play(targetAngle: number, duration: number) {
+  const play = useCallback((targetAngle: number, duration: number) => {
     cancelAnimationFrame(frame.current);
-    if (!targetAngle || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (!targetAngle || !duration || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       setAngle(targetAngle);
       return;
     }
@@ -32,35 +32,102 @@ function useLeverPlayback() {
     }
 
     frame.current = requestAnimationFrame(animate);
-  }
+  }, []);
 
   return { angle, play };
 }
 
-function LeverDemo({ copy }: { copy: Copy }) {
-  const [effortArm, setEffortArm] = useState(0.5);
-  const { angle, play } = useLeverPlayback();
-  const inputs = { ...standardLever, effortArm };
-  const { balanceForce } = leverMotion(inputs);
-  const sceneInputs = { ...inputs, appliedForce: balanceForce };
+const comparisonArms = [0.5, 1];
+const maxComparisonForce = leverMotion({ ...standardLever, effortArm: comparisonArms[0] }).balanceForce;
+const comparisonLiftCm = 16;
+const comparisonAngle = Math.asin(comparisonLiftCm / (100 * standardLever.loadArm)) * 180 / Math.PI;
+const maxComparisonTravel = verticalTravelCm(comparisonArms[1], comparisonAngle);
 
-  function show(arm: number) {
-    setEffortArm(arm);
-    play(limitAngle, 900);
-  }
+function LeverDemo({ copy }: { copy: Copy }) {
+  const panel = useRef<HTMLDivElement>(null);
+  const [angle, setAngle] = useState(0);
+
+  useEffect(() => {
+    const element = panel.current;
+    if (!element) return;
+    if (!('IntersectionObserver' in window)) {
+      setAngle(comparisonAngle);
+      return;
+    }
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const threshold = 0.25;
+    let visible = false;
+    let frame = 0;
+
+    function updatePlayback() {
+      cancelAnimationFrame(frame);
+      if (reducedMotion.matches) {
+        setAngle(comparisonAngle);
+        return;
+      }
+      if (!visible) return;
+
+      const start = performance.now();
+
+      function animate(now: number) {
+        // Rise, hold for comparison, return, then briefly rest at horizontal.
+        const position = (now - start) % 4400;
+        const progress = Math.max(0, Math.min(1, position / 950, (3950 - position) / 950));
+        setAngle(comparisonAngle * progress ** 2 * (3 - 2 * progress));
+        frame = requestAnimationFrame(animate);
+      }
+
+      frame = requestAnimationFrame(animate);
+    }
+
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.intersectionRatio >= threshold;
+      updatePlayback();
+    }, { threshold });
+    observer.observe(element);
+    reducedMotion.addEventListener('change', updatePlayback);
+    updatePlayback();
+
+    return () => {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+      reducedMotion.removeEventListener('change', updatePlayback);
+    };
+  }, []);
 
   return (
-    <div className="lever-demo">
-      <LeverScene inputs={sceneInputs} angle={angle} copy={copy} />
-      <div className="lever-actions">
-        <button type="button" aria-pressed={effortArm === 0.5} onClick={() => show(0.5)}>{copy.near}</button>
-        <button type="button" aria-pressed={effortArm === 1} onClick={() => show(1)}>{copy.far}</button>
-      </div>
-      <dl className="lever-metrics" aria-live="polite">
-        <div><dt>{copy.effortArm}</dt><dd>{measure(effortArm, copy.metre)}</dd></div>
-        <div><dt>{copy.needed}</dt><dd>{measure(balanceForce, copy.newton)}</dd></div>
-        <div><dt>{copy.travel}</dt><dd>{measure(Math.round(verticalTravelCm(effortArm, limitAngle) * 10) / 10, copy.centimetre)}</dd></div>
-      </dl>
+    <div className="lever-demo" ref={panel}>
+      {comparisonArms.map(effortArm => {
+        const inputs = { ...standardLever, effortArm };
+        const { balanceForce } = leverMotion(inputs);
+        const travel = verticalTravelCm(effortArm, angle);
+        const fullTravel = verticalTravelCm(effortArm, comparisonAngle);
+        const distance = measure(effortArm, copy.metre);
+        const title = copy.pushAt.replace('{distance}', distance);
+
+        return (
+          <section className="lever-comparison" key={effortArm}>
+            <h3>{title}</h3>
+            <LeverScene inputs={{ ...inputs, appliedForce: balanceForce }} angle={angle} copy={copy}
+                        showTravel showLegend={false} />
+            <dl className="lever-comparison-metrics">
+              <div>
+                <dt>{copy.needed}</dt><dd>{measure(balanceForce, copy.newton)}</dd>
+                <span aria-hidden="true" className="lever-meter">
+                  <span style={{ width: `${100 * balanceForce / maxComparisonForce}%` }} />
+                </span>
+              </div>
+              <div>
+                <dt>{copy.travel}</dt><dd>{measure(Math.round(fullTravel), copy.centimetre)}</dd>
+                <span aria-hidden="true" className="lever-meter lever-meter-travel">
+                  <span style={{ width: `${100 * travel / maxComparisonTravel}%` }} />
+                </span>
+              </div>
+            </dl>
+          </section>
+        );
+      })}
     </div>
   );
 }

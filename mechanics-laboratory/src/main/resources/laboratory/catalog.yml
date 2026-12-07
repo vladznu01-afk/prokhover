@@ -8,8 +8,8 @@ prokhover:
         chapter: mechanics
         translations:
           ru:
-            animation-title: Анимация
-            animation-intro: Подними один и тот же камень на одинаковую высоту. Сравни два положения нажима и посмотри, сколько силы требуется в каждом случае.
+            animation-title: Почему дальше от опоры нажимать легче
+            animation-intro: В обоих примерах груз поднимается на 16 см. Красная стрелка показывает усилие, при котором груз остаётся на месте. Для подъёма нужно чуть больше. Зелёная скобка показывает, на сколько опускается рука за весь подъём.
             description: Задай вес груза, расстояния до опоры и силу нажима. Запусти опыт и проверь, в какую сторону повернётся доска.
             fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
             labels:
@@ -17,10 +17,9 @@ prokhover:
               load: Груз
               pivot: Опора
               effort: Нажим
-              near: Нажать ближе
-              far: Нажать дальше
-              needed: Сила для равновесия
-              travel: Путь точки нажима
+              pushAt: Точка нажима в {distance} от опоры
+              needed: Усилие для удержания груза
+              travel: Перемещение руки вниз
               loadWeight: Вес груза
               loadArm: Плечо груза
               effortArm: Плечо нажима
@@ -38,8 +37,8 @@ prokhover:
               torque: Н·м
               assumptions: Модель считает начальный поворот от горизонтали. Доска невесомая, груз не скользит, опора свободно вращается.
           en:
-            animation-title: Animation
-            animation-intro: Lift the same rock to the same height. Compare two push positions and see how much force each one takes.
+            animation-title: Why pushing farther from the pivot is easier
+            animation-intro: In both examples the load rises by 16 cm. The red arrow shows the force needed to hold it steady. Lifting takes a little more. The green bracket shows how far your hand moves down over the full lift.
             description: Set the load weight, both distances from the pivot and the force of the push. Run the experiment to see which way the board turns.
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:
@@ -47,10 +46,9 @@ prokhover:
               load: Load
               pivot: Pivot
               effort: Push
-              near: Push closer
-              far: Push farther
-              needed: Force to balance
-              travel: Distance your end moves
+              pushAt: Push point {distance} from the pivot
+              needed: Force to hold the load
+              travel: Downward hand travel
               loadWeight: Load weight
               loadArm: Load arm
               effortArm: Effort arm

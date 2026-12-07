@@ -3,11 +3,9 @@
     <span th:each="label : ${laboratoryExperiment.labels}" th:data-label="${label.key}" th:text="${label.value}"></span>
   </template>
   <section id="lever-animation" class="lab-lesson" aria-labelledby="lever-animation-heading">
-    <h2 id="lever-animation-heading" th:text="${laboratoryExperiment.animationTitle}">Animation</h2>
+    <h2 id="lever-animation-heading" th:text="${laboratoryExperiment.animationTitle}">Why pushing farther from the pivot is easier</h2>
     <p class="lab-intro" th:text="${laboratoryExperiment.animationIntro}"></p>
-    <div id="lever-demo">
-      <p th:text="${laboratoryExperiment.fallback}"></p>
-    </div>
+    <div id="lever-demo"></div>
   </section>
   <section id="laboratory" class="lab-lesson" aria-labelledby="laboratory-heading">
     <h2 id="laboratory-heading" th:text="${laboratoryLabel}">Laboratory</h2>
