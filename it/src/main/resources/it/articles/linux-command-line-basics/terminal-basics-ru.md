@@ -29,7 +29,7 @@ Hello, Linux
 Bash выделяет имя команды и передаёт программе два аргумента. Сама `ls` распознаёт `-l` как опцию.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/command-parts-ru.avif" alt="Bash разбивает ls -l /tmp на имя команды ls, опцию -l и аргумент /tmp." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/command-parts-en.avif" alt="Bash разбивает ls -l /tmp на имя команды ls, опцию -l и аргумент /tmp." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Если заменить /tmp на /home, изменится каталог. Формат вывода останется подробным благодаря -l.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ printf '%s\n' "$status"
 ```
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/output-streams-ru.avif" alt="Для отсутствующего пути внутри $lab команда ls оставляет stdout пустым, пишет сообщение в stderr и передаёт оболочке код завершения." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/output-streams-en.avif" alt="Для отсутствующего пути внутри $lab команда ls оставляет stdout пустым, пишет сообщение в stderr и передаёт оболочке код завершения." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>В stdout.log ноль байт. В stderr.log — сообщение о недостающем пути. GNU ls возвращает код 2.</figcaption>
 </figure>
 

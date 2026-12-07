@@ -28,7 +28,7 @@ ls backup
 `cat` покажет `PORT=9090`, затем `PORT=8080`. Порядок файлов совпадает с порядком аргументов. `mv` оставит в `backup` имя `app.env.saved`. Опция `-i` у `cp` и `mv` просит подтверждение перед перезаписью файла назначения. Если назначение — существующий каталог, команда использует исходное имя внутри него.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/file-copy-ru.avif" alt="cp создаёт backup/app.env со значением 8080. Последующая запись меняет оригинал на 9090, копия сохраняет 8080." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/file-copy-en.avif" alt="cp создаёт backup/app.env со значением 8080. Последующая запись меняет оригинал на 9090, копия сохраняет 8080." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Сравните нижние файлы после записи. Изменение оригинала не передаётся в резервную копию.</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ cat changes.log
 Результат — две строки в порядке записи. Если во второй строке команды заменить `>>` на `>`, останется только `changed port`. Перенаправление выполняет Bash ещё до запуска `printf`. Если каталог назначения отсутствует, ошибка появится до того, как программа сможет что-то записать. Это объясняет, почему `mkdir -p` ставят в начало упражнения.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/append-or-replace-ru.avif" alt="Из файла с created config оператор &gt; оставляет только новую строку changed port, а &gt;&gt; сохраняет обе строки." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/append-or-replace-en.avif" alt="Из файла с created config оператор &gt; оставляет только новую строку changed port, а &gt;&gt; сохраняет обе строки." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Обе ветки начинаются с одного состояния файла. Результат зависит от того, какой оператор вы использовали.</figcaption>
 </figure>
 

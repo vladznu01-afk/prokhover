@@ -20,7 +20,7 @@ pwd
 `mktemp -d` создаёт отдельный временный каталог, а `$(...)` подставляет его путь в переменную `lab`. Кавычки сохраняют путь одним аргументом. Первый `ls` покажет `service`. Первый `pwd` покажет путь, оканчивающийся на `/service`. Ключ `-a` включает имена, начинающиеся с точки. Среди них `.` для текущего каталога и `..` для родительского. После `cd logs` команда `cd ..` вернёт вас в `service`. Второй `pwd` это подтвердит.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/directory-tree-ru.avif" alt="Каталог service лежит внутри $lab. Команда cd logs ведёт из service в logs, а cd .. возвращает обратно." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/directory-tree-en.avif" alt="Каталог service лежит внутри $lab. Команда cd logs ведёт из service в logs, а cd .. возвращает обратно." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Стрелка cd .. ведёт к родителю, даже если вы попали в logs из другого каталога. Папку release notes создадим ниже.</figcaption>
 </figure>
 
@@ -38,7 +38,7 @@ ls "$lab/service/logs"
 Попробуйте `cd "$lab"; ls logs`. Каталога `logs` на этом уровне нет. Найдите его по пути `service/logs` и проверьте себя с помощью `pwd`.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/path-resolution-ru.avif" alt="ls logs начинает поиск из service, а ls $lab/service/logs получает путь от корня. Оба приходят в один каталог." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/path-resolution-en.avif" alt="ls logs начинает поиск из service, а ls $lab/service/logs получает путь от корня. Оба приходят в один каталог." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Из другого рабочего каталога короткий путь logs может вести в другое место. Абсолютный путь продолжит указывать на учебный logs.</figcaption>
 </figure>
 

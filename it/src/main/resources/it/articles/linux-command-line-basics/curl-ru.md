@@ -23,7 +23,7 @@ curl -i http://127.0.0.1:8000/health.json
 По умолчанию это запрос `GET`. `-i` показывает заголовки вместе с телом. Ищите строку с `200 OK`, заголовок `Content-Type` и пустую строку перед `{"status":"ok"}`. Версия HTTP и остальные заголовки могут отличаться.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/http-exchange-ru.avif" alt="curl отправляет GET /health.json. Python возвращает один ответ со статусом, заголовком Content-Type и телом JSON." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/http-exchange-en.avif" alt="curl отправляет GET /health.json. Python возвращает один ответ со статусом, заголовком Content-Type и телом JSON." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Найдите эти три части в собственном выводе curl -i. Пустая строка отделяет заголовки от тела.</figcaption>
 </figure>
 
@@ -65,7 +65,7 @@ curl -iL http://127.0.0.1:8000/guide
 Первый запрос получит `301` и заголовок `Location: /guide/`. Python добавляет завершающую косую черту к адресу каталога. Опция `-L` просит curl сделать второй запрос, поэтому следом вы увидите `200` и `Guide is here`. Так же можно диагностировать обычные перенаправления на HTTPS или на другой путь: сначала посмотрите, какой адрес предлагает сервер.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/http-redirect-ru.avif" alt="GET /guide получает 301 с адресом /guide/. Опция -L заставляет curl выполнить второй GET и получить 200." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/http-redirect-en.avif" alt="GET /guide получает 301 с адресом /guide/. Опция -L заставляет curl выполнить второй GET и получить 200." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Идём сверху вниз. Ответ 301 заканчивает первый запрос, а URL из Location становится целью второго.</figcaption>
 </figure>
 

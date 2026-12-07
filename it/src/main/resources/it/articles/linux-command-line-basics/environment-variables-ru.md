@@ -16,7 +16,7 @@ bash -c 'printf "%s\n" "$DEMO_PORT"'
 Первая команда `printf` печатает `8080`, следующая — пустую строку, а последняя снова `8080`. `bash -c` запускает отдельный Bash и выполняет переданную ему команду. Одинарные кавычки оставляют `$DEMO_PORT` для этого дочернего Bash. До `export` он не получает значение. После `export` новые процессы, запущенные из текущего Bash, смогут его прочитать.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/env-inheritance-ru.avif" alt="Первый дочерний Bash запускается до экспорта и не видит DEMO_PORT. Запущенный после экспорта Bash получает 8080." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/env-inheritance-en.avif" alt="Первый дочерний Bash запускается до экспорта и не видит DEMO_PORT. Запущенный после экспорта Bash получает 8080." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Сравните два отдельных запуска. export меняет окружение для будущих дочерних процессов.</figcaption>
 </figure>
 
@@ -30,7 +30,7 @@ printf '%s\n' "$DEMO_PORT"
 Сначала будет `9090`, затем `8080`. Присваивание перед вызовом `bash` меняет окружение этого запуска. Уже работающий процесс тоже сохранит свои настройки, пока сам их не перечитает или не будет запущен заново с новым окружением.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/env-override-ru.avif" alt="Присваивание перед вызовом даёт новому Bash 9090, а в исходной оболочке сохраняется 8080." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/env-override-en.avif" alt="Присваивание перед вызовом даёт новому Bash 9090, а в исходной оболочке сохраняется 8080." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Обе ветки показывают, чему равна одна переменная внутри разных процессов.</figcaption>
 </figure>
 

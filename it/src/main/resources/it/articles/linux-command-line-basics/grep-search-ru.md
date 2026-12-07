@@ -13,7 +13,7 @@ grep -nF 'ERROR' logs/app.log
 Результат — `2:ERROR database unavailable`. Опция `-n` добавляет номер строки, а `-F` ищет текст буквально. Кавычки передают поисковую фразу одним аргументом. `grep` выводит всю совпавшую строку, поэтому сразу видно, где возникла ошибка.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/grep-filter-ru.avif" alt="Три строки журнала проходят через grep. Совпадает только строка 2, поэтому grep возвращает её вместе с номером." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/grep-filter-en.avif" alt="Три строки журнала проходят через grep. Совпадает только строка 2, поэтому grep возвращает её вместе с номером." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>grep -nF сохраняет всю строку 2. Слово ERROR определяет, какая строка пройдёт фильтр.</figcaption>
 </figure>
 
@@ -55,7 +55,7 @@ grep -ncF 'INFO' logs/app.log
 Первая команда покажет запуск, ошибку и повторную попытку. Вторая оставит только строку `ERROR`, потому что `-v` выбирает строки без совпадения. Третья напечатает `2`. `-c` считает подходящие строки, даже если на одной строке фраза встречается несколько раз.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/grep-context-ru.avif" alt="grep находит ERROR на третьей строке. Ключ -B 1 добавляет вторую строку с предупреждением об использовании диска." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/grep-context-en.avif" alt="grep находит ERROR на третьей строке. Ключ -B 1 добавляет вторую строку с предупреждением об использовании диска." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Здесь шаблон совпал только с ERROR. Строка WARN появилась благодаря -B 1. Этот журнал мы создадим в последнем упражнении.</figcaption>
 </figure>
 

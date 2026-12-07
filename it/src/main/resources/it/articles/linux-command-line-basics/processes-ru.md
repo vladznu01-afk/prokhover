@@ -22,7 +22,7 @@ ps -p "$demo_pid" -o pid,ppid,stat,etime,args
 `ps` делает снимок на момент запуска команды. Если нужно видеть, как меняется загрузка CPU или памяти, откройте `top`, а затем выйдите клавишей `q`. Низкая загрузка CPU — нормальное состояние для `sleep`.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/process-spawn-ru.avif" alt="После sleep 120 &amp; Bash возвращает приглашение, а sleep остаётся на отдельной линии времени." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/process-spawn-en.avif" alt="После sleep 120 &amp; Bash возвращает приглашение, а sleep остаётся на отдельной линии времени." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>По верхней линии можно продолжать вводить команды. По нижней sleep всё ещё ждёт окончания 120 секунд.</figcaption>
 </figure>
 
@@ -59,7 +59,7 @@ ps -p "$short_pid,$long_pid" -o pid,ppid,etime,args
 Выполните `kill -TERM "$short_pid"`, затем `wait "$short_pid"`. Снова сделайте запрос к `ps` из примера. В списке должен остаться только `sleep 120`, если он ещё не успел закончиться. После проверки завершите его через `kill -TERM "$long_pid"`. В реальной диагностике из этого упражнения полезна привычка: сначала установить точный PID и сверить команду, затем выполнить действие и перепроверить результат.
 
 <figure class="article-figure">
-  <img src="/it-assets/images/linux/process-signal-ru.avif" alt="До TERM ps видит процессы 2410 и 2411. После сигнала 2410 исчезает, а 2411 продолжает работать." width="760" height="440" loading="lazy" decoding="async">
+  <img src="/it-assets/images/linux/process-signal-en.avif" alt="До TERM ps видит процессы 2410 и 2411. После сигнала 2410 исчезает, а 2411 продолжает работать." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Числа на схеме условные. В упражнении подставляется PID из переменной short_pid, затем ps показывает, кто остался.</figcaption>
 </figure>
 
