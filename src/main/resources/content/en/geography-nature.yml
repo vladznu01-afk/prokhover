@@ -2700,8 +2700,8 @@ prokhover:
                 excerpt: Why snow crunches underfoot, how snowflakes and frost grow, and what you can see in a simple ice-and-salt experiment.
                 read-time: 5 min read
                 accent: teal
-                image: winter-under-the-microscope-cover.avif
-                image-alt: A close-up of a six-armed snow crystal against a dark blue background.
+                image: winter-under-the-microscope-window.avif
+                image-alt: Feathery ice crystals spread across a window with a streetlamp in the background.
                 position: 82
                 published-on: "2026-12-07"
                 body: |
@@ -2720,16 +2720,16 @@ prokhover:
 
                   ## How does frost make patterns on windows?
 
-                  <figure class="article-figure">
-                    <img src="/images/winter-under-the-microscope-window.avif" width="1248" height="999" loading="lazy" decoding="async" alt="Feathery ice crystals spread across a window with a streetlamp in the background.">
-                    <figcaption>Ice branches grow across the glass as more moisture arrives from the air.</figcaption>
-                  </figure>
-
                   When moist air meets glass that is cold enough, water vapour can turn directly into ice on the surface. This change from gas to solid is called **deposition**. There is another route as well: droplets can first condense on the glass and then freeze as the surface cools.
 
                   Branches grow out from the first crystals. Their shape depends on glass temperature, the amount of moisture and even tiny marks or imperfections in the surface. That helps explain why a window can show fine needles in one spot and a fern-like pattern beside them. [Window frost patterns — Caltech](https://www.its.caltech.edu/~atomic/snowcrystals/frost2/frost2.htm)
 
                   ## Why do snowflakes often have six arms?
+
+                  <figure class="article-figure">
+                    <img src="/images/winter-under-the-microscope-cover.avif" width="1402" height="1122" loading="lazy" decoding="async" alt="A close-up of a six-armed snow crystal against a dark blue background.">
+                    <figcaption>Six arms grow out from the corners of the ice plate at the centre.</figcaption>
+                  </figure>
 
                   A snow crystal grows in a cloud when water molecules from vapour join ice that has already formed. In ordinary ice, the molecules are arranged so that the crystal has six equivalent directions of growth. In a star-shaped snowflake, the arms extend from the six corners of a tiny plate of ice.
 
