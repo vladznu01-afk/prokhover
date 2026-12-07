@@ -380,3 +380,55 @@
   .textile-stages { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .textile-step-detail { min-block-size: 4.2em; }
 }
+
+.energy-bench svg {
+  max-inline-size: 34rem;
+}
+
+.energy-ideas {
+  margin-block-start: 1.25rem;
+}
+
+.energy-ideas > h3 {
+  margin-block: 0 .65rem;
+}
+
+.energy-idea-grid {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.energy-idea {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: .6rem 1rem;
+  align-items: end;
+  padding: .65rem .85rem 1rem;
+}
+
+.energy-idea .crane-figure {
+  grid-row: span 2;
+}
+
+.energy-idea p:last-child {
+  align-self: start;
+}
+
+@media (max-width: 700px) {
+  .energy-idea { grid-template-columns: 1fr; }
+  .energy-idea .crane-figure { grid-row: auto; }
+}
+
+.energy-idea p {
+  margin: .4rem 0 0;
+  color: #564837;
+  font: .9rem/1.45 system-ui, sans-serif;
+}
+
+.energy-idea p:last-child {
+  color: #31574a;
+}
+
+@media (max-width: 600px) {
+  .energy-bench-comparison { grid-template-columns: 1fr; }
+}

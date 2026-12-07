@@ -1,7 +1,7 @@
 import { useId } from 'react';
 import { measure, type Copy } from './format';
 import { DemoCard, MechanicsLab } from './mechanics-lab';
-import { energyDefaults, flywheelDefaults, initialRotorEnergy, simulateEnergy, simulateFlywheel } from './mechanics-models';
+import { flywheelDefaults, simulateFlywheel } from './mechanics-models';
 import { radiansPerDegree } from './physics/planar';
 import { useVisibleLoop } from './use-visible-loop';
 
@@ -82,36 +82,4 @@ export function FlywheelExperiment({ copy }: { copy: Copy }) {
         { key: 'stored', value: inertia * speed ** 2 / 2, unit: 'joule' },
       ];
     }} />;
-}
-
-export function EnergyDemo({ copy }: { copy: Copy }) {
-  const { panel, time } = useVisibleLoop(6500, 5000);
-  const seconds = Math.min(6, time / 1000);
-  const slower = 8 * Math.exp(-0.4 * seconds);
-  return <div ref={panel} className="lever-demo">
-    <DemoCard title={copy.unpowered}>
-      <Rotor copy={copy} angle={20 * -Math.expm1(-0.4 * seconds)} heat={initialRotorEnergy - slower ** 2} />
-      <dl className="lever-comparison-metrics"><div><dt>{copy.stored}</dt><dd>{measure(slower ** 2, copy.joule)}</dd></div></dl>
-    </DemoCard>
-    <DemoCard title={copy.powered}>
-      <Rotor copy={copy} angle={8 * seconds} power heat={6.4 * 8 * seconds} />
-      <dl className="lever-comparison-metrics"><div><dt>{copy.stored}</dt><dd>{measure(initialRotorEnergy, copy.joule)}</dd></div></dl>
-    </DemoCard>
-  </div>;
-}
-
-export function EnergyExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab copy={copy} defaults={energyDefaults}
-    controls={[
-      { key: 'resistance', min: 0.4, max: 1.4, step: 0.2, unit: 'resistanceUnit' },
-      { key: 'motorTorque', min: 0, max: 10, step: 0.2, unit: 'torqueUnit' },
-    ]}
-    simulate={simulateEnergy}
-    scene={(settings, frame, labels) => <Rotor copy={labels} angle={frame?.rotation.angle ?? 0}
-                                                power={settings.motorTorque > 0} heat={frame?.heat} />}
-    metrics={(_, frame) => [
-      { key: 'stored', value: frame?.energy ?? initialRotorEnergy, unit: 'joule' },
-      { key: 'workIn', value: frame?.workIn ?? 0, unit: 'joule' },
-      { key: 'heat', value: frame?.heat ?? 0, unit: 'joule' },
-    ]} />;
 }

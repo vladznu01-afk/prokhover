@@ -1,15 +1,25 @@
 # Why perpetual motion machines do not work
 
-A spinning disk can keep turning for a long time. In an ideal model with no resistance it would keep its speed indefinitely. If you draw energy from it, by attaching a generator for example, its stored motion starts to run down. A perpetual motion machine would have to provide useful work without replenishing that supply.
+Lift the front wheel of a bicycle and spin it by hand. It keeps turning for a while. Gently apply the brake and it stops much faster, while the brake pads warm up. These events are related. Your hand gave energy to the wheel, and the brake made it give up that energy faster.
+
+The illustration shows the same idea on a test stand, a rigid base that holds the parts. A plug supplies the electric motor on the left. A support sits in the middle, and a disk spins on the right. You can trace the energy from the electric supply to rotation and heating. [See the stand in motion](#perpetual-motion-animation)
+
+## Flywheel {#wheel}
+
+A flywheel is a heavy disk that stores energy while it spins. It takes effort to spin it up. After that effort stops, the disk can turn a connected part for a while. The orange mark makes this visible: if it passes the top less often in the same amount of time, the disk has slowed. [Read the flywheel lesson](/en/learning-mode/flywheel)
+
+## Shaft {#shaft}
+
+A shaft is a metal rod that carries rotation. On the stand, it runs from the motor to the centre of the flywheel. The disk is fixed to the shaft, so they turn together. The long visible piece of metal between the motor and the support is part of that same shaft.
 
 ## Bearing {#bearing}
 
-The bearing and the air resist motion. The rotor slows, and some mechanical energy becomes heat. The wheel has less rotational energy, while total energy is conserved. [Mechanical energy and friction, OpenStax](https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy)
+A bearing holds the shaft at the right height and lets it turn. In the illustration it sits inside the green support. The support is bolted to the base, so it stays still. The next spread shows what happens inside it.
 
-## Why shifting weights do not supply energy on their own
+## Electric motor {#motor}
 
-Some perpetual motion designs shift weights around a wheel so that one side supposedly keeps pulling down. Follow a weight for a complete turn. A weight that moves down must also come back up. When it returns to its starting point, it has the same potential energy. Different positions change the torque along the way, but a full cycle supplies no extra energy. [Historical proposals, The Book, pp. 174–175](https://hungryminds.com/en-gb/products/the-book)
+The motor receives electrical energy through its cable and turns the shaft. Once the motor stops pushing, the flywheel can still turn on its stored energy. If the running motor makes up the losses as they occur, the disk can maintain its speed for as long as it gets power.
 
-## How to read the experiment
+## What perpetual motion actually promises
 
-Both disks begin with the same energy. Friction gradually turns the first disk's stored energy into heat. On the second, a motor can make up that loss. In the laboratory the accounting balances: **initial energy + motor work = rotational energy + heat**.
+There is a difference between a wheel that turns for a long time and one that turns something else for a long time. A wheel can light a lamp through a generator, for example. It then gives up energy and needs a new supply to keep its speed. A **perpetual motion machine** promises to deliver useful work over and over without a corresponding source of energy. To test that promise, see what happens at the end of one cycle and what pays for the next one.

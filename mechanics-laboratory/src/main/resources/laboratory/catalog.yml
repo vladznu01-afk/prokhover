@@ -415,36 +415,72 @@ prokhover:
         chapter: mechanics
         translations:
           ru:
-            animation-title: Почему один диск замедляется, а второй нет
-            animation-intro: В начале оба диска вращаются одинаково. Левый постепенно теряет энергию вращения. Справа двигатель восполняет её и поддерживает скорость.
-            description: Измени сопротивление подшипника и момент двигателя. Сравни энергию вращения, работу двигателя и энергию, ушедшую в нагрев.
-            fallback: При выключенном двигателе трение переводит начальную энергию вращения в тепло. Постоянная скорость при трении требует постоянного подвода энергии.
+            animation-title: Маховик на стенде и три идеи вечного двигателя
+            animation-intro: Оранжевая метка показывает вращение маховика. Слева он замедляется, справа его крутит двигатель с внешним питанием. Ниже три схемы показывают, где каждой идее нужен источник энергии.
+            description: Сравните торможение, идеальное вращение без трения и вращение от двигателя. В начале у маховика 64 Дж.
+            fallback: При выключенном двигателе трение переводит начальную энергию вращения в нагрев. Сопротивление можно поставить на ноль и сравнить результат.
             labels:
-              diagram: Диск со спицами вращается на опоре. Цвет вокруг подшипника показывает нагрев, а прямоугольный блок слева обозначает включённый двигатель.
+              diagram: Маховик с оранжевой меткой закреплён на валу, который проходит через подшипник. Двигатель отключён.
+              diagramPowered: Слева мотор с кабелем. Он вращает вал, который проходит через подшипник и несёт маховик с оранжевой меткой.
+              partWheel: Маховик
+              partBearing: Подшипник
+              partShaft: Вал
+              partMotor: Электромотор
               unpowered: Без двигателя
-              powered: С двигателем
-              resistance: Сопротивление подшипника
-              motorTorque: Момент двигателя
+              powered: Двигатель подключён
+              ideasTitle: На каком шаге ломается каждая идея
+              weightTitle: Колесо с грузами
+              weightDiagram: Один груз опускается с колесом. Пунктирная стрелка слева показывает путь обратного подъёма.
+              weightPromise: На спуске груз толкает колесо вперёд.
+              weightCatch: Каждый оборот требует поднять тот же груз на прежнюю высоту.
+              magnetTitle: Магнит и шарик
+              magnetDiagram: Шарик поднимается по наклонной дорожке к магниту. Пунктирная стрелка показывает направление возврата.
+              magnetPromise: Магнит притягивает шарик даже вверх по склону.
+              magnetCatch: Чтобы повторить цикл, шарик надо отвести от магнита.
+              waterTitle: Водяное колесо с насосом
+              waterDiagram: Верхний бак опустошается, вода скапливается в нижнем. Пунктирная труба показывает путь, для которого нужен насос.
+              waterPromise: Падающая вода крутит колесо.
+              waterCatch: Реальное колесо отдаёт меньше энергии, чем нужно насосу для возврата воды.
+              resistance: Сопротивление вращению
+              motorTorque: Усилие мотора на валу
               stored: Энергия вращения
               workIn: Работа двигателя
-              heat: Энергия, ушедшая в тепло
+              heat: Энергия, ушедшая в нагрев
               run: Запустить опыт
               reset: Сбросить
               resistanceUnit: Н·м·с/рад
               torqueUnit: Н·м
               joule: Дж
-              assumptions: Модель считает сопротивление пропорциональным угловой скорости. Начальная энергия вращения плюс работа двигателя равны текущей энергии вращения и энергии, ушедшей в тепло.
+              assumptions: Модель считает сопротивление пропорциональным скорости вращения. Оранжевый цвет отмечает нагрев условно. Начальная энергия плюс работа двигателя равны энергии вращения и энергии, ушедшей в нагрев.
           en:
-            animation-title: Why one rotor slows while the other keeps turning
-            animation-intro: Both rotors start at the same speed. The rotor on the left gradually loses rotational energy. On the right, a motor replenishes it and maintains the speed.
-            description: Change the bearing resistance and motor torque. Compare the rotational energy, the work supplied by the motor and the energy dissipated as heat.
-            fallback: With the motor switched off, friction turns the initial rotational energy into heat. Maintaining speed against friction requires a continuous input of energy.
+            animation-title: A flywheel on a test stand and three perpetual motion ideas
+            animation-intro: Follow the orange mark on the flywheel. The left wheel slows down. The right wheel is turned by an externally powered motor. The three diagrams below show where each proposal needs an energy input.
+            description: Compare slowing under resistance, ideal frictionless motion and motor-driven rotation. The flywheel starts with 64 J.
+            fallback: With the motor switched off, friction turns the initial rotational energy into heating. Set the resistance to zero to compare.
             labels:
-              diagram: A spoked rotor spins in a bearing. Colour around the bearing shows heating, and the block on the left indicates a powered motor.
+              diagram: A marked flywheel is attached to a shaft that runs through a bearing. The motor is off.
+              diagramPowered: An electric motor and its cable are on the left. The motor turns a shaft held by a bearing, with a marked flywheel on the right.
+              partWheel: Flywheel
+              partBearing: Bearing
+              partShaft: Shaft
+              partMotor: Electric motor
               unpowered: Without a motor
-              powered: With a motor
-              resistance: Bearing resistance
-              motorTorque: Motor torque
+              powered: Powered motor
+              ideasTitle: Where each idea runs out of energy
+              weightTitle: Wheel with weights
+              weightDiagram: A weight descends as the wheel turns. A dashed arrow on the left traces the climb it must make to return.
+              weightPromise: As the weight falls, it turns the wheel.
+              weightCatch: Every full turn must lift that same weight back to its original height.
+              magnetTitle: Magnet and steel ball
+              magnetDiagram: A ball rises up a ramp towards a magnet. A dashed arrow shows the return direction.
+              magnetPromise: A magnet can pull the ball uphill.
+              magnetCatch: To repeat the cycle, the ball has to be pulled away from the magnet.
+              waterTitle: Waterwheel with a pump
+              waterDiagram: The upper tank drains and water collects in the lower one. A dashed pipe shows the path that requires a pump.
+              waterPromise: Falling water turns the wheel.
+              waterCatch: A real wheel delivers less energy than the pump needs to send the water back up.
+              resistance: Resistance to rotation
+              motorTorque: Motor turning force
               stored: Rotational energy
               workIn: Motor work
               heat: Energy dissipated as heat
@@ -453,4 +489,4 @@ prokhover:
               resistanceUnit: N·m·s/rad
               torqueUnit: N·m
               joule: J
-              assumptions: The model makes resistance proportional to angular speed. The initial rotational energy plus motor work equals the current rotational energy plus the energy dissipated as heat.
+              assumptions: The model makes resistance proportional to angular speed. Orange marks heating schematically. Initial rotational energy plus motor work equals the current rotational energy plus the energy dissipated as heat.

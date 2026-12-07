@@ -126,6 +126,19 @@ test('a flywheel with four times the inertia has one fourth the speed fluctuatio
   assert.ok(Math.abs(range(4) - 4 * range(16)) < 1e-8);
 });
 
+test('an ideal flywheel keeps its energy without torque and gains only supplied work', () => {
+  const coasting = simulateEnergy({ resistance: 0, motorTorque: 0 }).frames.at(-1);
+  assert.equal(coasting.rotation.angularVelocity, 8);
+  assert.equal(coasting.energy, initialRotorEnergy);
+  assert.equal(coasting.workIn, 0);
+  assert.equal(coasting.heat, 0);
+
+  const driven = simulateEnergy({ resistance: 0, motorTorque: 6 }).frames.at(-1);
+  assert.ok(driven.rotation.angularVelocity > 8);
+  assert.ok(Math.abs(driven.energy - initialRotorEnergy - driven.workIn) < 1e-8);
+  assert.ok(driven.heat < 1e-8);
+});
+
 test('rotor energy accounting balances with or without a motor', () => {
   const passive = simulateEnergy(energyDefaults).frames.at(-1);
   const powered = simulateEnergy({ ...energyDefaults, motorTorque: 6.4 }).frames.at(-1);

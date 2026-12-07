@@ -50,11 +50,17 @@ export function simulateEnergy({ resistance, motorTorque }: typeof energyDefault
   return simulate(initial, (frame, dt) => {
     const time = frame.time + dt;
     // Closed form for I·dω/dt = motorTorque − resistance·ω.
-    const cruisingSpeed = motorTorque / resistance;
-    const transient = 8 - cruisingSpeed;
     const decay = resistance / energyInertia;
-    const angularVelocity = cruisingSpeed + transient * Math.exp(-decay * time);
-    const angle = cruisingSpeed * time + transient * -Math.expm1(-decay * time) / decay;
+    // The limit at zero resistance is constant angular acceleration.
+    const acceleration = motorTorque / energyInertia;
+    let angularVelocity = 8 + acceleration * time;
+    let angle = 8 * time + acceleration * time ** 2 / 2;
+    if (decay > 0) {
+      const cruisingSpeed = motorTorque / resistance;
+      const transient = 8 - cruisingSpeed;
+      angularVelocity = cruisingSpeed + transient * Math.exp(-decay * time);
+      angle = cruisingSpeed * time + transient * -Math.expm1(-decay * time) / decay;
+    }
     const workIn = motorTorque * angle;
     const energy = energyInertia * angularVelocity ** 2 / 2;
     return {

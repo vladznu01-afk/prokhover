@@ -42,13 +42,81 @@ prokhover:
           shaft: { x: 66, y: 55 }
       perpetual-motion:
         markdown: { ru: explore/perpetual-motion/ru.md, en: explore/perpetual-motion/en.md }
-        layout: diagram
+        layout: annotated
         illustration:
-          src: /images/learning/perpetual-theory.avif
-          width: 1022
-          height: 689
+          src: /images/learning/perpetual-test-stand.avif
+          width: 1140
+          height: 590
           alt:
-            ru: Диск вращается на опорах. Оранжевый цвет у правого подшипника условно показывает нагрев.
-            en: A disk spins on bearings. Orange shading at the right bearing represents heat.
+            ru: Слева электродвигатель с кабелем. Вал проходит через зелёный подшипник и несёт стальной маховик с оранжевой меткой справа.
+            en: On the left is a motor with its cable. A shaft passes through the green bearing and carries a steel flywheel marked in orange on the right.
         points:
-          bearing: { x: 83, y: 53 }
+          wheel: { x: 91, y: 33 }
+          shaft: { x: 48, y: 47 }
+          bearing: { x: 63, y: 36 }
+          motor: { x: 26, y: 32 }
+      perpetual-bearing:
+        markdown: { ru: explore/perpetual-motion/bearing-ru.md, en: explore/perpetual-motion/bearing-en.md }
+        layout: annotated
+        illustration:
+          src: /images/learning/perpetual-bearing.avif
+          width: 780
+          height: 427
+          alt:
+            ru: Вид вдоль вала. В центре торец вала, за ним синее внутреннее кольцо, светлые шарики и зелёное наружное кольцо в корпусе.
+            en: End view along the shaft. Its circular end is surrounded by a blue inner ring, light balls and a green outer ring in a housing.
+        points:
+          shaft: { x: 50, y: 50 }
+          inner: { x: 40, y: 59 }
+          balls: { x: 55, y: 20 }
+          outer: { x: 30, y: 20 }
+      perpetual-energy:
+        markdown: { ru: explore/perpetual-motion/energy-ru.md, en: explore/perpetual-motion/energy-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/perpetual-energy.avif
+          width: 900
+          height: 375
+          alt:
+            ru: Стрелка ведёт от электрического ввода к диску, вторая — от диска к символу нагрева.
+            en: An arrow leads from the electrical input to the disk, and another leads from the disk to a heating symbol.
+      perpetual-weights:
+        markdown: { ru: explore/perpetual-motion/weights-ru.md, en: explore/perpetual-motion/weights-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/perpetual-weights.avif
+          width: 900
+          height: 375
+          alt:
+            ru: Груз на колесе опустился справа. Пунктирная дуга слева ведёт обратно к верхней точке.
+            en: A weight has descended on the right of a wheel. A dashed arc on the left leads back to the top.
+      perpetual-magnet:
+        markdown: { ru: explore/perpetual-motion/magnet-ru.md, en: explore/perpetual-motion/magnet-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/perpetual-magnet.avif
+          width: 900
+          height: 375
+          alt:
+            ru: Шарик находится на наклонной дорожке. Сплошная стрелка ведёт вверх к магниту, пунктирная — обратно.
+            en: A ball rests on a ramp. The solid arrow leads uphill towards a magnet, and the dashed arrow points back.
+      perpetual-water:
+        markdown: { ru: explore/perpetual-motion/water-ru.md, en: explore/perpetual-motion/water-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/perpetual-water.avif
+          width: 900
+          height: 375
+          alt:
+            ru: Вода падает из верхнего бака на колесо. Пунктирная труба показывает обратный путь из нижнего бака.
+            en: Water falls from an upper tank onto a wheel. A dashed pipe shows the return path from the lower tank.
+      perpetual-heat:
+        markdown: { ru: explore/perpetual-motion/heat-ru.md, en: explore/perpetual-motion/heat-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/perpetual-heat.avif
+          width: 900
+          height: 367
+          alt:
+            ru: Тепло идёт слева от горячего источника в двигатель и из двигателя вправо в холодную среду. Стрелка вверх показывает полезную работу.
+            en: Heat moves from a hot source on the left into an engine and then into a cooler sink on the right. The upward arrow represents useful work.
