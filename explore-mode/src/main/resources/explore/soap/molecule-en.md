@@ -1,11 +1,9 @@
-# What soap does to a drop of grease
+# How soap is built
 
-A soap molecule has two parts. Its tail interacts readily with grease, and its head interacts with water. The dark tails in the illustration point into the oil droplet, while the round heads face outward.
+A soap particle has two different ends. Its long **tail** mixes more readily with grease, and its charged **head** interacts with water. In the illustration the tails point inward, towards the grease, and the heads point outward, into the water.
 
-## How this helps rinse away grease
+## How grease gets into the rinse water
 
-When the film breaks into tiny droplets, soap lines up along their surface. The exposed heads interact with water, so the droplets can stay suspended long enough to rinse away. The oil remains in droplets. In a soapy solution, soap molecules also gather in clusters called **micelles** that help trap grease and dirt. [Soap and micelles, CDC](https://www.cdc.gov/clean-hands/faq/index.html)
-
-### How soap molecules are made
-
-In older soap-making methods, wood ash supplied alkali. When fat reacts with a suitable alkali, it forms glycerol and salts of fatty acids. Those salts are soap, and the reaction is called **saponification**. Use ready-made liquid soap for the comparison below. [The Book, pp. 24–25](https://hungryminds.com/en-gb/products/the-book) · [What saponification produces, American Chemical Society](https://www.acs.org/content/dam/acsorg/education/resources/highschool/chemmatters/archive/teachers-guide-october-2011-pdf.pdf#page=51)
+1. **Soap settles at the boundary between grease and water.** The tails face the greasy film, while the heads stay in the water.
+2. **Rubbing breaks the film into tiny droplets.** Soap coats their surfaces. The heads on the outside help the droplets stay dispersed in water instead of quickly merging again.
+3. **Rinsing carries the droplets away.** Soap in water can also gather into tiny clusters called **micelles**. Their tails are tucked inside, where small amounts of grease can collect. [Micelle diagram and the chemistry of cleaning, OpenStax](https://openstax.org/books/organic-chemistry/pages/27-2-soap)

@@ -4,6 +4,12 @@
 
 ## Материалы, добавленные после проверки
 
+- [Зола и масло в раннем мыловарении](../explore-mode/src/main/resources/static/images/learning/soap-history.avif) — оригинальная условная иллюстрация к уроку о мыле, созданная встроенным ImageGen 7 декабря 2026 года без загруженных референсов. Исходник `exec-ec65fcc9-6b66-4b88-99f7-46bfd51e5cd8.png` кадрирован по прозрачному полю и переведён в AVIF.
+  - Запрос в этой задаче: натюрморт с древесной золой в глиняной миске, горшком с нагретой смесью и кувшином масла на прозрачном фоне, в стиле раскрашенной гравюры без надписей.
+
+- [Мыльная масса, форма и бруски](../explore-mode/src/main/resources/static/images/learning/soap-making.avif) — оригинальная иллюстрация к уроку о мыле, созданная встроенным ImageGen 7 декабря 2026 года без загруженных референсов. Исходник `exec-187714e0-b514-4616-9a6e-809f9a3b47aa.png` кадрирован по прозрачному полю и переведён в AVIF.
+  - Запрос в этой задаче: два состояния при изготовлении мыла, заливка густой массы в прямоугольную форму и затвердевший брусок с тремя отрезанными кусками, в стиле раскрашенной гравюры на прозрачном фоне без надписей.
+
 - [Упор и линейка](../explore-mode/src/main/resources/static/images/learning/tools-lift.avif) создано встроенным ImageGen 7 декабря 2026 года без загруженных референсов. Исходник `exec-dd1e7624-1c2f-4e20-aa8b-244a348bd456.png` кадрирован по прозрачному полю и переведён в AVIF.
   - Запрос: Original educational field-book engraving against a genuinely transparent background. A single clear side-on tabletop mechanics demonstration: a stiff flat light-wood ruler rests on top of a small round pencil oriented perpendicular to the ruler, seen mostly as a small round cross section, closer to the left ruler end than the right. A plain green rectangular eraser sits on the short left end. On the right a single natural human index finger presses down on the long free end, which is slightly down, and the eraser is visibly rising on the short left end. Show all exactly three named objects and finger cleanly, whole isolated silhouette, restrained watercolor over fine ink hatching, muted sepia moss and ochre. No writing or tick marks on ruler, no text, arrows, numbering, frame, brand or watermark. Wide 2:1, no background and no horizontal support surface except a short hint of tabletop underneath.
 

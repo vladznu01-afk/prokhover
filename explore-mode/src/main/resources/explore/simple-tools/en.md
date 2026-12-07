@@ -1,11 +1,9 @@
 # Simple tools
 
-The illustration shows three tools. A board on a pivot lifts one end when you press the other. A hammer delivers a short blow. A wedge slides into a gap and pushes its sides apart. Each action has its own example below.
+To lift the edge of a crate, slip the end of a sturdy board underneath and rest the board on a support. To drive a stake into firm ground, reach for a hammer. To keep a door from swinging shut, slide a wedge underneath it. In each case, the tool delivers the force where it is needed.
 
-## Decide what needs to move first
+## Three jobs, three tools
 
-- **Lift the edge of an object.** Slide a lever underneath and press down on the other side of the pivot.
-- **Drive a stake into the ground.** Aim the blow at the top, along the length of the stake.
-- **Push the sides of a gap apart.** The wedge moves forward while its sloping faces push the sides outwards.
-
-The direction you need the object to move tells you which tool to use. Next, lift a light object and compare two pivot positions.
+- **A lever helps lift a heavy edge.** The board rests on a support. Press down on one side of the support and the other end rises.
+- **A hammer moves an object with a brief blow.** You swing the head, and on impact it drives the stake farther into the ground.
+- **A wedge can open a gap or hold a moving part in place.** As the thin end goes in, a thicker part of the wedge fills the gap. In a log, this pushes the sides of the split apart. Under a door, the wedge jams between the door and the floor.

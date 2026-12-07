@@ -37,7 +37,7 @@ prokhover:
           - slug: soap
             title: { ru: "Мыло", en: "Soap" }
             lesson: soap
-            follow-up-lessons: [soap-molecule, soap-washing, soap-jars]
+            follow-up-lessons: [soap-molecule, soap-history, soap-making]
       - slug: medicine
         title: { ru: "Медицина", en: "Medicine" }
         topics:

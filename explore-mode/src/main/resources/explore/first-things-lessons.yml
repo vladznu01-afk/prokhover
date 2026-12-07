@@ -95,12 +95,12 @@ prokhover:
         markdown: { ru: explore/soap/ru.md, en: explore/soap/en.md }
         layout: sequence
         illustration:
-          src: /images/learning/soap-grease.avif
+          src: /images/learning/soap-rinse.avif
           width: 980
-          height: 481
+          height: 506
           alt:
-            ru: Слева на тарелке масляная плёнка. Справа на той же плёнке после ополаскивания видны капли воды.
-            en: On the left, a plate has an oily film. On the right, water beads sit on the same film after rinsing.
+            ru: Слева руки растирают пену, справа смывают её под струёй воды.
+            en: On the left, hands rub in lather. On the right, running water rinses the lather away.
       soap-molecule:
         markdown: { ru: explore/soap/molecule-ru.md, en: explore/soap/molecule-en.md }
         layout: sequence
@@ -111,23 +111,23 @@ prokhover:
           alt:
             ru: Молекулы мыла вокруг капли жира. Тёмные хвосты обращены к маслу, круглые головки — к воде.
             en: Soap molecules around an oil droplet, with dark tails facing the oil and round heads facing the water.
-      soap-washing:
-        markdown: { ru: explore/soap/washing-ru.md, en: explore/soap/washing-en.md }
+      soap-history:
+        markdown: { ru: explore/soap/history-ru.md, en: explore/soap/history-en.md }
         layout: sequence
         illustration:
-          src: /images/learning/soap-rinse.avif
-          width: 980
-          height: 506
+          src: /images/learning/soap-history.avif
+          width: 1120
+          height: 546
           alt:
-            ru: Слева руки растирают пену, справа смывают её под струёй воды.
-            en: On the left, hands rub in lather. On the right, running water rinses the lather away.
-      soap-jars:
-        markdown: { ru: explore/soap/jars-ru.md, en: explore/soap/jars-en.md }
+            ru: Древесная зола в глиняной миске, кувшин с маслом и горшок с нагретой смесью.
+            en: Wood ash in an earthenware bowl, a jug of oil, and a pot holding a heated mixture.
+      soap-making:
+        markdown: { ru: explore/soap/making-ru.md, en: explore/soap/making-en.md }
         layout: sequence
         illustration:
-          src: /images/learning/soap-jars.avif
-          width: 782
-          height: 540
+          src: /images/learning/soap-making.avif
+          width: 1120
+          height: 510
           alt:
-            ru: В левой банке масло собралось над прозрачной водой. В правой банке под пеной видна мутная смесь.
-            en: In the left jar, oil forms a layer above clear water. In the right jar, the mixture below the foam is cloudy.
+            ru: Мыльную массу выливают в форму. Рядом затвердевший брусок и три отрезанных куска мыла.
+            en: Soap mixture pouring into a mould, next to a solid block and three cut bars of soap.

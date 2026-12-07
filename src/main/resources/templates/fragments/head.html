@@ -43,7 +43,7 @@
         th:if="${article != null and (article.entry.slug == 'what-is-money' or article.entry.slug == 'where-card-payment-fees-go')}">
   <link rel="stylesheet" th:href="@{/css/resolutions.css}"
         th:if="${article != null and article.entry.slug == 'why-we-make-and-break-new-years-resolutions'}">
-  <link rel="stylesheet" th:href="@{/css/learning.css(v=7)}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
+  <link rel="stylesheet" th:href="@{/css/learning.css(v=8)}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
   <link rel="stylesheet" th:href="@{/css/explore-pagination.css}" th:if="${catalogPage != null}">
   <script defer th:src="@{/js/explore-pagination.js(v=2)}" th:if="${catalogPage != null}"></script>
   <link rel="stylesheet" th:href="@{/css/it.css(v=2)}" th:if="${#strings.startsWith(localizedPath, '/category/it-tech')}">

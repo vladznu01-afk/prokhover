@@ -1,13 +1,11 @@
-# Drive a stake with short blows
+# Why a blow drives a stake into the ground
 
-A hand can apply steadily increasing pressure to a stake. A mallet head picks up speed before contact and transfers momentum to the stake in a short time. Each blow sends the stake a little deeper.
+Imagine pressing down on a stake with a wooden mallet, then striking it with the same mallet. During the swing, the head picks up speed. On contact, it slows abruptly. For a brief moment it exerts more force than a steady push. If the point moves, the stake goes deeper into the ground.
 
-## Watch where the blow goes
+## Where the blow should land
 
-1. Set the point of the stake against the ground and press it in lightly so it stays in place.
-2. Aim short, controlled blows at the centre of the top, along the stake. A blow from the side can push it out of line.
-3. If the stake stops against a rock, move it. Hitting harder wastes effort.
+In the illustration, the flat face of the mallet is directly above the top of the stake. A blow to the centre, along the length of the stake, directs the force towards its point. A blow near the edge can tilt the stake.
 
-### How a blow helped make another tool
+## How a blow produced a cutting edge
 
-Early stone toolkits contain hammerstones with battered surfaces, cores with flake scars and thin flakes. Together, they show that a blow could remove a piece of stone with a usable cutting edge. [The Book, pp. 20–21](https://hungryminds.com/en-gb/products/the-book) · [Early Stone Age tools, Smithsonian Institution](https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools)
+Among African stone tools from about 2.6 million years ago are **hammerstones**, stones with marks left by repeated blows. A second stone served as the core. When a piece broke off, it left a scar on the core and produced a flake with a sharp edge. Archaeologists find hammerstones, scarred cores and the flakes themselves. Together, they show how a blow could make a cutting edge. [Photographs of early stone tools, Smithsonian Institution](https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools)

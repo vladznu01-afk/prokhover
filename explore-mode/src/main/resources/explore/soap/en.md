@@ -1,7 +1,7 @@
-# Soap: how grease goes away with water
+# Soap: how water washes away grease
 
-After a salad, an oily film stays on the plate. Hold the plate under the tap and the water runs off, but the plate still feels greasy. In the illustration, water beads up on the oily patch.
+Soap is a cleaner that helps water wash away grease and the dirt that clings to it. Traditional soap starts with vegetable oil or animal fat. Its cleaning ingredients are **fatty acid salts**, substances that form when oil or fat reacts with an alkali. [What soap is made of, OpenStax](https://openstax.org/books/organic-chemistry/pages/27-2-soap)
 
-## Why water alone leaves grease behind
+## Why soap helps
 
-Water and oil do not mix well. Even if the stream loosens a few drops of grease, part of the film stays on the plate. Something similar happens on skin: some dirt clings to the greasy layer. To rinse it away, first loosen the grease, then keep the small droplets in the water long enough for the flow to carry them off. [How oil and water behave, American Chemical Society](https://www.acs.org/content/dam/acsorg/education/resources/k-8/science-activities/chemicalphysicalchange/dissolving/if-mixing-is-urgent-science-for-kids.pdf)
+If your hands are greasy, water can run off your skin while the greasy film stays behind. Rub soap over wet hands and some of that film breaks away into tiny droplets. Soap helps keep those droplets dispersed in water until the rinse carries them away. The reason lies in the structure of soap itself.
