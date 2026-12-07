@@ -6,6 +6,8 @@ You've run out of drinking water at camp. The map shows a tap at a lodge, a spri
 
 Where you know the area, check for a working drinking-water tap, a supply point or a site local authorities identify as safe. Use sealed bottled water when available. A spring symbol on a trail map tells you where water comes out of the ground. A sign marked “non-potable” tells you the water at that tap is unsuitable for drinking.
 
+If it starts raining at camp, the book suggests considering rain as another source of water. Collect it in a clean container. Drops that run off a roof or tarp can pick up dust and other contaminants from the surface. Keep collected rainwater separate from your drinking-water supply. [The Book, pp. 14–15](https://hungryminds.com/en-gb/products/the-book) · [What to consider when collecting rainwater, CDC](https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html)
+
 ## 2. Read the terrain when looking for a natural source
 
 In the illustration, rain soaks into sand on a hillside. Beneath the sand is a denser layer that water passes through less easily. Some water follows the top of that layer and emerges where the slope cuts across it. This is one way springs form. Elsewhere, water can emerge from cracks in rock. [How springs form, U.S. Geological Survey](https://www.usgs.gov/water-science-school/science/springs-and-water-cycle)

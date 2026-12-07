@@ -2,6 +2,10 @@
 
 Pour a little water into a clear jar with a lid, add a few drops of cooking oil and shake gently. You'll see tiny droplets at first. Once you set the jar down, the oil gathers at the top again. Something similar happens on your hands: water can rinse away sweat and some dirt, while a greasy film clings to the skin. Here's what changes when you add soap.
 
+## Where soap comes from
+
+Wood ash was once a source of alkali for making soap. When fat or oil reacts with a suitable alkali, it forms glycerol and salts of fatty acids. This reaction is called **saponification**, and the resulting salts are soap. Their particles have the heads and tails shown in the illustration below. Alkaline solutions can burn skin, so use ready-made liquid soap for the comparison below. [The Book, pp. 24–25](https://hungryminds.com/en-gb/products/the-book) · [What soap is made from, American Chemical Society](https://www.acs.org/content/dam/acsorg/education/resources/highschool/chemmatters/archive/teachers-guide-october-2011-pdf.pdf#page=51)
+
 ## 1. Find the two parts of a soap molecule
 
 A soap molecule has a head that interacts well with water and a tail that is attracted to grease. In the diagram, the tails point toward the oil while the round heads face out into the water. This is how soap molecules line up where the two liquids meet.

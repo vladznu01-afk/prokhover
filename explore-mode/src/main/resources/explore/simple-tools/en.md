@@ -16,6 +16,10 @@ On the left of the illustration, a stone head is fixed to a handle. The handle o
 
 In the centre of the illustration, the thin end of a wedge enters a split in a log. As the thicker part advances, it pushes the sides across its direction of travel and widens the split. A doorstop works on the same principle. The thin edge slides under the door, then the wedge presses against both the door and the floor. Friction holds it in place. [Wedges and levers in OpenStax Physics](https://openstax.org/books/physics/pages/9-3-simple-machines)
 
+## How one stone became a tool for making another
+
+Archaeologists find battered hammerstones, larger stones with scars from removed flakes, and sharp flakes in early stone toolkits. Together they show the sequence. A hammerstone struck the larger stone, a flake broke away, and its thin edge could be used for cutting. The same kind of impact you've seen with a hammer created the working edge of a different tool. [The Book, pp. 20–21](https://hungryminds.com/en-gb/products/the-book) · [Early Stone Age tools, Smithsonian Institution](https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools)
+
 ### Choose by the job
 
 Decide first where the object needs to move. To lift an edge, set a pivot under a lever. To drive a stake along its length, aim the blow at the top. To widen a gap, slip the thin end of a wedge inside it. The job tells you where to apply the force.
