@@ -1,5 +1,6 @@
 import { useId } from 'react';
-import type { LeverInputs } from './lever-model';
+import { leverGeometry, type LeverInputs } from './lever-model';
+import type { Point } from './physics/planar';
 
 export type Copy = Record<string, string>;
 
@@ -7,12 +8,35 @@ const pivotX = 310;
 const pivotY = 143;
 const pixelsPerMetre = 140;
 
-export function LeverScene({ inputs, angle, copy, showTravel = false, showLegend = true }: {
+type FlightView = {
+  extent: { minX: number; maxX: number; maxY: number };
+  stone?: Point;
+  trail: Point[];
+};
+
+function stoneTransform({ x, y }: Point) {
+  return `translate(${x * pixelsPerMetre} ${(leverGeometry.stoneRadius - y) * pixelsPerMetre})`;
+}
+
+function Rock({ gradient }: { gradient: string }) {
+  return (
+    <>
+      <path d="M-32 0 -35-11 -24-27 -12-41 10-44 27-32 34-17 31-4 22 0Z"
+            fill={`url(#${gradient})`} stroke="#4e574b" strokeWidth="2" />
+      <path d="M-35-11 -12-14 5-24 10-44 27-32 19-16 31-4 22 0H-32Z" fill="#525c52" opacity=".32" />
+      <path d="M-24-27 -12-41 10-44 5-24 -12-14Z" fill="#d2cdad" opacity=".55" />
+      <path d="m-14-10 8 2m18-22 8 6m-36-5 5-4m20 11 4 5" stroke="#575e53" strokeWidth="1.4" strokeLinecap="round" />
+    </>
+  );
+}
+
+export function LeverScene({ inputs, angle, copy, showTravel = false, showLegend = true, flight }: {
   inputs: LeverInputs;
   angle: number;
   copy: Copy;
   showTravel?: boolean;
   showLegend?: boolean;
+  flight?: FlightView;
 }) {
   const id = useId();
   const rockX = -inputs.loadArm * pixelsPerMetre;
@@ -24,9 +48,14 @@ export function LeverScene({ inputs, angle, copy, showTravel = false, showLegend
   const markerX = pressX + 34;
   const arrowLength = showTravel ? inputs.appliedForce * 0.75 : 21 + Math.min(inputs.appliedForce / 4, 33);
 
+  const minX = Math.min(0, pivotX + (flight?.extent.minX ?? 0) * pixelsPerMetre - 52);
+  const maxX = Math.max(620, pivotX + (flight?.extent.maxX ?? 0) * pixelsPerMetre + 52);
+  const minY = Math.min(0, pivotY - (flight?.extent.maxY ?? 0) * pixelsPerMetre - 40);
+  const viewBox = showTravel ? '48 26 524 222' : `${minX} ${minY} ${maxX - minX} ${248 - minY}`;
+
   return (
-    <figure className="lever-figure">
-      <svg viewBox={showTravel ? '48 26 524 222' : '0 0 620 248'} role="img" aria-labelledby={id + '-title'}>
+    <figure className={flight ? 'lever-figure lever-flight-figure' : 'lever-figure'}>
+      <svg viewBox={viewBox} role="img" aria-labelledby={id + '-title'}>
         <title id={id + '-title'}>{copy.diagram}</title>
         <defs>
           <linearGradient id={id + '-wood'} x2="0" y2="100%">
@@ -43,7 +72,7 @@ export function LeverScene({ inputs, angle, copy, showTravel = false, showLegend
           </linearGradient>
         </defs>
 
-        <path d="M66 224H554" stroke="#cbc2aa" strokeWidth="2" />
+        <path d={`M${minX + 66} 224H${maxX - 66}`} stroke="#cbc2aa" strokeWidth="2" />
         <path d="M80 224h460M138 232h57m230 0h57" stroke="#cbc2aa" strokeWidth="1" opacity=".55" />
         <path d="M79 143H541" stroke="#ac9f83" strokeDasharray="5 6" opacity=".55" />
         <g transform={`translate(${pivotX} ${pivotY})`}>
@@ -55,13 +84,11 @@ export function LeverScene({ inputs, angle, copy, showTravel = false, showLegend
             <path d="M-218-4q46 7 100 0t104 1 116 0 114 0M-216 6q62-6 125 0t126 0 109-1 75 0"
                   fill="none" stroke="#70482d" strokeWidth="1.2" opacity=".55" />
             <path d="M-190 1q8-5 16 0-8 5-16 0m345 1q10-5 19 0-9 4-19 0" fill="#935b39" opacity=".65" />
-            <g transform={`translate(${rockX} -10)`}>
-              <path d="M-32 0 -35-11 -24-27 -12-41 10-44 27-32 34-17 31-4 22 0Z"
-                    fill={`url(#${id}-rock)`} stroke="#4e574b" strokeWidth="2" />
-              <path d="M-35-11 -12-14 5-24 10-44 27-32 19-16 31-4 22 0H-32Z" fill="#525c52" opacity=".32" />
-              <path d="M-24-27 -12-41 10-44 5-24 -12-14Z" fill="#d2cdad" opacity=".55" />
-              <path d="m-14-10 8 2m18-22 8 6m-36-5 5-4m20 11 4 5" stroke="#575e53" strokeWidth="1.4" strokeLinecap="round" />
-            </g>
+            {!flight?.stone && (
+              <g transform={`translate(${rockX} -10)`}>
+                <Rock gradient={id + '-rock'} />
+              </g>
+            )}
             <circle cx={pressX} cy="-9" r="5" fill="#fbf4df" stroke="#9e462b" strokeWidth="2" />
           </g>
           {showTravel && (
@@ -73,6 +100,16 @@ export function LeverScene({ inputs, angle, copy, showTravel = false, showLegend
                 <path d={`M${pressX} 0H${markerX} M${pressX * Math.cos(radians)} ${travelY}H${markerX}`}
                       strokeDasharray="3 5" />
                 <path d={`M${markerX} 0V${travelY} M${markerX - 6} 0h12 M${markerX - 6} ${travelY}h12`} />
+              </g>
+            </>
+          )}
+          {flight?.stone && (
+            <>
+              <polyline data-flight-trail
+                        points={flight.trail.map(({ x, y }) => `${x * pixelsPerMetre},${-y * pixelsPerMetre}`).join(' ')}
+                        fill="none" stroke="#277467" strokeWidth="3" strokeDasharray="4 6" />
+              <g transform={stoneTransform(flight.stone)} data-detached-stone>
+                <Rock gradient={id + '-rock'} />
               </g>
             </>
           )}

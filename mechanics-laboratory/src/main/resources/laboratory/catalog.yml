@@ -10,7 +10,7 @@ prokhover:
           ru:
             animation-title: Почему дальше от опоры нажимать легче
             animation-intro: В обоих примерах груз поднимается на 16 см. Красная стрелка показывает усилие, при котором груз остаётся на месте. Для подъёма нужно чуть больше. Зелёная скобка показывает, на сколько опускается рука за весь подъём.
-            description: Задай вес груза, расстояния до опоры и силу нажима. Запусти опыт и проверь, в какую сторону повернётся доска.
+            description: Задай вес груза, расстояния до опоры и силу нажима. Запусти опыт и проверь, повернётся ли доска и оторвётся ли камень.
             fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
             labels:
               diagram: Деревянная доска на опоре. Слева лежит камень, справа отмечена точка нажима.
@@ -28,6 +28,11 @@ prokhover:
               effortTorque: Момент нажима
               lift: Груз поднимается
               drop: Груз опускается
+              airborne: Камень оторвался от доски
+              landed: Камень приземлился
+              strongPush: Пример с сильным нажимом
+              launchSpeed: Скорость при отрыве
+              speedUnit: м/с
               balance: Рычаг в равновесии
               run: Запустить опыт
               reset: Сбросить
@@ -35,11 +40,11 @@ prokhover:
               metre: м
               centimetre: см
               torque: Н·м
-              assumptions: Модель считает начальный поворот от горизонтали. Доска невесомая, груз не скользит, опора свободно вращается.
+              assumptions: Доска массой 7 кг вращается до упора. Если в этот момент камень движется вверх, он сохраняет скорость и летит по инерции. До отрыва камень не скользит. Полёт рассчитан без сопротивления воздуха и заканчивается при первом касании доски или земли. Воспроизведение замедлено.
           en:
             animation-title: Why pushing farther from the pivot is easier
             animation-intro: In both examples the load rises by 16 cm. The red arrow shows the force needed to hold it steady. Lifting takes a little more. The green bracket shows how far your hand moves down over the full lift.
-            description: Set the load weight, both distances from the pivot and the force of the push. Run the experiment to see which way the board turns.
+            description: Set the load weight, both distances from the pivot and the force of the push. Run the experiment to see how the board turns and whether the rock lifts off.
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:
               diagram: A wooden board rests on a pivot. A rock sits on the left and the point where you push is marked on the right.
@@ -57,6 +62,11 @@ prokhover:
               effortTorque: Effort torque
               lift: The load rises
               drop: The load falls
+              airborne: The rock has left the board
+              landed: The rock has landed
+              strongPush: Try a stronger push
+              launchSpeed: Speed at release
+              speedUnit: m/s
               balance: The lever balances
               run: Run experiment
               reset: Reset
@@ -64,4 +74,4 @@ prokhover:
               metre: m
               centimetre: cm
               torque: N·m
-              assumptions: The model shows the initial rotation from horizontal. The board is massless, the load stays in place, and the pivot is frictionless.
+              assumptions: The 7 kg board rotates until it hits a stop. If the rock is moving upwards at that moment, it keeps its velocity and leaves the board. The rock does not slide before release. Flight ignores air resistance and ends at first contact with the board or the ground. Playback is slowed down.

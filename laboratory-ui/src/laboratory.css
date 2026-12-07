@@ -237,3 +237,15 @@
 
 .lever-meter > span { display: block; height: 100%; background: #a94026; }
 .lever-meter-travel > span { background: #137264; }
+
+.lever-flight-figure svg {
+  aspect-ratio: 620 / 300;
+}
+
+.lever-telemetry {
+  margin: 0 0 .45rem;
+  color: #285447;
+  font: .9rem/1.35 system-ui, sans-serif;
+}
+
+.lever-telemetry strong { margin-inline-start: .25rem; }

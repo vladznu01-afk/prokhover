@@ -37,3 +37,14 @@ tasks.register('packageLaboratoryUi', Sync) {
 tasks.named('assemble') {
     dependsOn tasks.named('packageLaboratoryUi')
 }
+
+def testPhysics = tasks.register('testPhysics', com.github.gradle.node.npm.task.NpmTask) {
+    args = ['test']
+    inputs.files('package.json')
+    inputs.files(fileTree('src') { include '**/*.ts' })
+    inputs.dir('test')
+}
+
+tasks.named('check') {
+    dependsOn testPhysics
+}

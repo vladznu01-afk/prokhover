@@ -1,7 +1,9 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { LeverScene, type Copy } from './lever-scene';
-import { leverMotion, standardLever, verticalTravelCm, type LeverInputs } from './lever-model';
+import { leverForces, simulateLever, standardLever, verticalTravelCm, type LeverFrame, type LeverInputs } from './lever-model';
+import { radiansPerDegree } from './physics/planar';
+import { usePlayback } from './physics/use-playback';
 import './laboratory.css';
 
 const numberFormat = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 2 });
@@ -10,35 +12,8 @@ function measure(value: number, unit: string) {
   return `${numberFormat.format(value)}\u00a0${unit}`;
 }
 
-function useLeverPlayback() {
-  const [angle, setAngle] = useState(0);
-  const frame = useRef(0);
-
-  useEffect(() => () => cancelAnimationFrame(frame.current), []);
-
-  const play = useCallback((targetAngle: number, duration: number) => {
-    cancelAnimationFrame(frame.current);
-    if (!targetAngle || !duration || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setAngle(targetAngle);
-      return;
-    }
-    setAngle(0);
-    const start = performance.now();
-
-    function animate(now: number) {
-      const elapsed = Math.min(1, (now - start) / duration);
-      setAngle(targetAngle * elapsed ** 2);
-      if (elapsed < 1) frame.current = requestAnimationFrame(animate);
-    }
-
-    frame.current = requestAnimationFrame(animate);
-  }, []);
-
-  return { angle, play };
-}
-
 const comparisonArms = [0.5, 1];
-const maxComparisonForce = leverMotion({ ...standardLever, effortArm: comparisonArms[0] }).balanceForce;
+const maxComparisonForce = leverForces({ ...standardLever, effortArm: comparisonArms[0] }).balanceForce;
 const comparisonLiftCm = 16;
 const comparisonAngle = Math.asin(comparisonLiftCm / (100 * standardLever.loadArm)) * 180 / Math.PI;
 const maxComparisonTravel = verticalTravelCm(comparisonArms[1], comparisonAngle);
@@ -100,7 +75,7 @@ function LeverDemo({ copy }: { copy: Copy }) {
     <div className="lever-demo" ref={panel}>
       {comparisonArms.map(effortArm => {
         const inputs = { ...standardLever, effortArm };
-        const { balanceForce } = leverMotion(inputs);
+        const { balanceForce } = leverForces(inputs);
         const travel = verticalTravelCm(effortArm, angle);
         const fullTravel = verticalTravelCm(effortArm, comparisonAngle);
         const distance = measure(effortArm, copy.metre);
@@ -141,23 +116,47 @@ const controls = [
 
 function LeverExperiment({ copy }: { copy: Copy }) {
   const [inputs, setInputs] = useState(standardLever);
-  const { angle, play } = useLeverPlayback();
-  const motion = leverMotion(inputs);
+  const { playback, play, clear } = usePlayback<LeverFrame>();
+  const forces = leverForces(inputs);
+  const simulation = playback?.simulation;
+  const frame = playback && simulation?.frames[playback.index];
+  const extent = useMemo(() => {
+    const points = simulation?.frames.map(state => state.stone.position) ?? [];
+    return {
+      minX: Math.min(0, ...points.map(point => point.x)),
+      maxX: Math.max(0, ...points.map(point => point.x)),
+      maxY: Math.max(0, ...points.map(point => point.y)),
+    };
+  }, [simulation]);
+  const detached = frame?.phase === 'airborne' || frame?.phase === 'landed';
+  const trail = detached && playback && simulation
+    ? simulation.frames.slice(0, playback.index + 1)
+      .filter((state, index) => state.launchSpeed > 0 && (index % 4 === 0 || index === playback.index))
+      .map(state => state.stone.position)
+    : [];
+  const phaseLabel = frame?.phase === 'airborne' ? copy.airborne
+    : frame?.phase === 'landed' ? copy.landed : copy[forces.outcome];
 
   function update(key: keyof LeverInputs, value: number) {
-    play(0, 0);
+    clear();
     setInputs(previous => ({ ...previous, [key]: value }));
   }
 
+  function run(settings: LeverInputs) {
+    setInputs(settings);
+    play(simulateLever(settings), 0.65);
+  }
+
   function reset() {
-    play(0, 0);
+    clear();
     setInputs(standardLever);
   }
 
   return (
     <div className="lever-lab" data-react-experiment>
       <div className="lever-lab-layout">
-        <LeverScene inputs={inputs} angle={angle} copy={copy} />
+        <LeverScene inputs={inputs} angle={-(frame?.rotation.angle ?? 0) / radiansPerDegree} copy={copy}
+                    flight={{ extent, stone: detached ? frame.stone.position : undefined, trail }} />
         <div className="lever-controls">
           {controls.map(({ key, min, max, step, unit }) => (
             <label key={key} className="lever-control">
@@ -171,15 +170,21 @@ function LeverExperiment({ copy }: { copy: Copy }) {
         </div>
       </div>
       <div className="lever-actions">
-        <button type="button" className="lever-primary" onClick={() => play(motion.angle, motion.duration)}>{copy.run}</button>
+        <button type="button" className="lever-primary" onClick={() => run(inputs)}>{copy.run}</button>
+        <button type="button" onClick={() => run({ loadWeight: 40, loadArm: 0.95, effortArm: 1.3, appliedForce: 180 })}>
+          {copy.strongPush}
+        </button>
         <button type="button" onClick={reset}>{copy.reset}</button>
       </div>
       <dl className="lever-metrics">
-        <div><dt>{copy.loadTorque}</dt><dd>{measure(motion.loadTorque, copy.torque)}</dd></div>
-        <div><dt>{copy.effortTorque}</dt><dd>{measure(motion.effortTorque, copy.torque)}</dd></div>
-        <div><dt>{copy.needed}</dt><dd>{measure(motion.balanceForce, copy.newton)}</dd></div>
+        <div><dt>{copy.loadTorque}</dt><dd>{measure(forces.loadTorque, copy.torque)}</dd></div>
+        <div><dt>{copy.effortTorque}</dt><dd>{measure(forces.effortTorque, copy.torque)}</dd></div>
+        <div><dt>{copy.needed}</dt><dd>{measure(forces.balanceForce, copy.newton)}</dd></div>
       </dl>
-      <p className="lever-result" role="status">{copy[motion.outcome]}</p>
+      <p className="lever-result" role="status">{phaseLabel}</p>
+      {!!frame?.launchSpeed && <p className="lever-telemetry">
+        {copy.launchSpeed} <strong>{measure(frame.launchSpeed, copy.speedUnit)}</strong>
+      </p>}
       <p className="lever-assumptions">{copy.assumptions}</p>
     </div>
   );
