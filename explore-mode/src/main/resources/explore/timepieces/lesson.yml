@@ -1,0 +1,19 @@
+prokhover:
+  explore:
+    lessons:
+      timepieces:
+        markdown:
+          ru: explore/timepieces/ru.md
+          en: explore/timepieces/en.md
+        layout: diagram
+        illustration:
+          src: /images/learning/pendulum-theory.avif
+          width: 568
+          height: 924
+          alt:
+            ru: Часы с открытой дверцей. Под циферблатом видны зубчатое колесо, продолговатая гиря слева и маятник с круглым грузом внизу.
+            en: A clock with its door open. Below the dial are a toothed wheel, a hanging cylindrical weight on the left and a pendulum with a round bob.
+        points:
+          weight: { x: 23, y: 66 }
+          escapement: { x: 43, y: 46 }
+          pendulum: { x: 42, y: 80 }

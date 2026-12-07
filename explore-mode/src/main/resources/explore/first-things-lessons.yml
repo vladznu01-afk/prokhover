@@ -21,6 +21,36 @@ prokhover:
           alt:
             ru: Каменный молоток с рукоятью, деревянный клин в полене и доска на каменной опоре.
             en: A stone-headed hammer, a wooden wedge in a log, and a board resting on a stone pivot.
+      tools-lift:
+        markdown: { ru: explore/simple-tools/lever-ru.md, en: explore/simple-tools/lever-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/tools-lift.avif
+          width: 980
+          height: 490
+          alt:
+            ru: Палец нажимает на длинный конец линейки. Карандаш служит опорой, а короткий конец поднимает ластик.
+            en: A finger presses the long end of a ruler. A pencil acts as the pivot and the short end raises the eraser.
+      tools-hammer:
+        markdown: { ru: explore/simple-tools/hammer-ru.md, en: explore/simple-tools/hammer-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/tools-peg.avif
+          width: 765
+          height: 540
+          alt:
+            ru: Киянка поднята точно над плоским торцом колышка, который уже входит в землю.
+            en: A mallet is held directly above the flat top of a stake partly driven into the ground.
+      tools-wedge:
+        markdown: { ru: explore/simple-tools/wedge-ru.md, en: explore/simple-tools/wedge-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/tools-wedge.avif
+          width: 980
+          height: 342
+          alt:
+            ru: Дверной клин лежит на полу, его тонкий край заходит под дверь, а толстый остаётся снаружи.
+            en: A door wedge rests on the floor, with its thin end under the door and the thick end sticking out.
       simple-housing:
         markdown: { ru: explore/simple-housing/ru.md, en: explore/simple-housing/en.md }
         layout: sequence
@@ -63,11 +93,41 @@ prokhover:
             en: A guyline holds the tarp corner taut. Water drips from the roof edge outside the sleeping area.
       soap:
         markdown: { ru: explore/soap/ru.md, en: explore/soap/en.md }
-        layout: feature
+        layout: sequence
+        illustration:
+          src: /images/learning/soap-grease.avif
+          width: 980
+          height: 481
+          alt:
+            ru: Слева на тарелке масляная плёнка. Справа на той же плёнке после ополаскивания видны капли воды.
+            en: On the left, a plate has an oily film. On the right, water beads sit on the same film after rinsing.
+      soap-molecule:
+        markdown: { ru: explore/soap/molecule-ru.md, en: explore/soap/molecule-en.md }
+        layout: sequence
         illustration:
           src: /images/learning/soap.avif
           width: 1176
           height: 794
           alt:
-            ru: Молекулы мыла вокруг капли жира. Хвосты направлены внутрь капли, круглые головки обращены наружу.
-            en: Soap molecules around an oil droplet, with tails pointing into the oil and round heads facing outward.
+            ru: Молекулы мыла вокруг капли жира. Тёмные хвосты обращены к маслу, круглые головки — к воде.
+            en: Soap molecules around an oil droplet, with dark tails facing the oil and round heads facing the water.
+      soap-washing:
+        markdown: { ru: explore/soap/washing-ru.md, en: explore/soap/washing-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/soap-rinse.avif
+          width: 980
+          height: 506
+          alt:
+            ru: Слева руки растирают пену, справа смывают её под струёй воды.
+            en: On the left, hands rub in lather. On the right, running water rinses the lather away.
+      soap-jars:
+        markdown: { ru: explore/soap/jars-ru.md, en: explore/soap/jars-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/soap-jars.avif
+          width: 782
+          height: 540
+          alt:
+            ru: В левой банке масло собралось над прозрачной водой. В правой банке под пеной видна мутная смесь.
+            en: In the left jar, oil forms a layer above clear water. In the right jar, the mixture below the foam is cloudy.

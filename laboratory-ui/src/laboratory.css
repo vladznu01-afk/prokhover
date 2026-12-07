@@ -198,7 +198,7 @@
   line-height: 1.25;
 }
 
-.lever-comparison .lever-figure {
+.lever-comparison :is(.lever-figure, .crane-figure) {
   padding: .15rem 0;
   border: 0;
   background: none;
@@ -291,4 +291,15 @@
 @media (max-width: 480px) {
   .crane-phases { grid-template-columns: 1fr; }
   .crane-phases li { border-block-start: 0; border-inline-start: 2px solid #c2b598; }
+}
+
+.mechanism-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1rem;
+  margin: .65rem 0 0;
+  padding: 0;
+  list-style: none;
+  color: #625545;
+  font: .9rem/1.35 system-ui, sans-serif;
 }

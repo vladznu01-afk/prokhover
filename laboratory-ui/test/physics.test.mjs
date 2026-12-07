@@ -1,7 +1,12 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { firstContact, gravity, integrateBody, integrateRotation, rotate, tangentVelocity } from '../src/physics/planar.ts';
+import { bicycleTransmission, simulateBicycle, standardBicycle } from '../src/bicycle-model.ts';
+import { simulateClock, standardClock } from '../src/clock-model.ts';
 import { craneMoment, simulateCrane, standardCrane, startReach } from '../src/crane-model.ts';
+import {
+  energyDefaults, flywheelDefaults, initialRotorEnergy, rollingMill, simulateEnergy, simulateFlywheel, stitching,
+} from '../src/mechanics-models.ts';
 import { simulate } from '../src/physics/simulation.ts';
 import { leverForces, simulateLever, standardLever } from '../src/lever-model.ts';
 
@@ -78,4 +83,56 @@ test('load mass changes the static moment while leaving the ideal swing unchange
   const heavy = simulateCrane({ ...standardCrane, mass: standardCrane.mass * 2 }).frames.at(-1);
   assert.ok(Math.abs(light.peakSway - heavy.peakSway) < 1e-8);
   assert.equal(craneMoment(2, 20), 2 * craneMoment(2, 10));
+});
+
+test('bicycle gearing trades wheel torque for travel and speed at a set cadence', () => {
+  const lower = { front: 32, rear: 32, cadence: 60 };
+  const higher = { front: 48, rear: 16, cadence: 60 };
+  const low = bicycleTransmission(lower);
+  const high = bicycleTransmission(higher);
+  assert.equal(high.ratio, 3 * low.ratio);
+  assert.ok(Math.abs(high.speed - 3 * low.speed) < 1e-8);
+  assert.equal(high.torqueMultiplier, low.torqueMultiplier / 3);
+  assert.equal(simulateBicycle(higher).frames.at(-1), 2);
+  assert.ok(simulateBicycle({ ...standardBicycle, cadence: 40 }).frames.length >
+    simulateBicycle({ ...standardBicycle, cadence: 100 }).frames.length);
+});
+
+test('a longer pendulum extends the time between ticks and produces fewer ticks', () => {
+  const short = simulateClock({ ...standardClock, length: 0.4 }).frames.at(-1);
+  const long = simulateClock({ ...standardClock, length: 1.4 }).frames.at(-1);
+  const metre = simulateClock(standardClock).frames.at(-1);
+  assert.ok(long.halfCycle > short.halfCycle);
+  assert.ok(long.ticks < short.ticks);
+  assert.ok(Math.abs(metre.halfCycle - 1) < 0.02);
+});
+
+test('reduction trades output turns for torque and rolling conserves strip volume', () => {
+  const result = rollingMill({ driveTeeth: 20, drivenTeeth: 40, thickness: 4 });
+  assert.deepEqual(result, { turns: 0.5, torqueRatio: 2, lengthRatio: 2 });
+  assert.equal(rollingMill({ driveTeeth: 20, drivenTeeth: 40, thickness: 8 }).lengthRatio, 1);
+});
+
+test('longer stitches reduce density and increase feed at the same needle rate', () => {
+  assert.deepEqual(stitching({ stitchLength: 2, stitchesPerMinute: 60 }), { density: 50, feed: 120 });
+  assert.deepEqual(stitching({ stitchLength: 5, stitchesPerMinute: 60 }), { density: 20, feed: 300 });
+});
+
+test('a flywheel with four times the inertia has one fourth the speed fluctuation', () => {
+  const range = rimMass => {
+    const final = simulateFlywheel({ ...flywheelDefaults, rimMass }).frames.at(-1);
+    return final.maxSpeed - final.minSpeed;
+  };
+  assert.ok(Math.abs(range(4) - 4 * range(16)) < 1e-8);
+});
+
+test('rotor energy accounting balances with or without a motor', () => {
+  const passive = simulateEnergy(energyDefaults).frames.at(-1);
+  const powered = simulateEnergy({ ...energyDefaults, motorTorque: 6.4 }).frames.at(-1);
+  assert.ok(passive.energy < initialRotorEnergy);
+  assert.ok(Math.abs(powered.energy - initialRotorEnergy) < 1e-8);
+  assert.ok(powered.workIn > 0);
+  for (const result of [passive, powered]) {
+    assert.ok(Math.abs(initialRotorEnergy + result.workIn - result.energy - result.heat) < 1e-8);
+  }
 });

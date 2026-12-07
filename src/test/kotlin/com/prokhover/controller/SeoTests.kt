@@ -21,6 +21,10 @@ class SeoTests {
     private var port: Int = 0
     private val http = HttpClient.newHttpClient()
     private val origin = "https://prokhover.com"
+    private val mechanicsLessons = listOf(
+        "gearbox-and-rolling-mill", "bicycle", "timepieces", "crane",
+        "loom-and-sewing-machine", "flywheel", "perpetual-motion", "lever"
+    )
 
     @Test
     fun `sitemap lists canonical translations and omits locked topics`() {
@@ -41,10 +45,10 @@ class SeoTests {
         assertTrue("$origin/article/static-electricity" in urls)
         assertTrue("$origin/en/article/static-electricity" in urls)
         for (prefix in listOf("", "/en")) {
-            for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap", "crane")) {
+            for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap") + mechanicsLessons) {
                 assertTrue("$origin$prefix/learning-mode/$slug" in urls)
             }
-            assertTrue("$origin$prefix/learning-mode/bicycle" !in urls)
+            assertTrue("$origin$prefix/learning-mode/lenses-and-refraction" !in urls)
             assertTrue("$origin$prefix/laboratory" !in urls)
         }
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
@@ -55,6 +59,22 @@ class SeoTests {
         val robots = get("/robots.txt")
         assertEquals(200, robots.statusCode())
         assertTrue("Sitemap: $origin/sitemap.xml" in robots.body())
+    }
+
+    @Test
+    fun `tools and soap render all four spreads in reading order`() {
+        val expected = mapOf(
+            "simple-tools" to listOf("simple-tools", "tools-lift", "tools-hammer", "tools-wedge"),
+            "soap" to listOf("soap", "soap-molecule", "soap-washing", "soap-jars")
+        )
+        val spreadId = Regex("""<section[^>]*\bid="lesson-([a-z-]+)"""")
+        for (prefix in listOf("", "/en")) {
+            for ((slug, ids) in expected) {
+                val response = get("$prefix/learning-mode/$slug")
+                assertEquals(200, response.statusCode())
+                assertEquals(ids, spreadId.findAll(response.body()).map { it.groupValues[1] }.toList())
+            }
+        }
     }
 
     @Test
@@ -72,11 +92,13 @@ class SeoTests {
             assertTrue("""id="laboratory"""" in lesson.body())
             assertTrue("""src="/lab-assets/""" in lesson.body())
 
-            val crane = get("$prefix/learning-mode/crane")
-            assertEquals(200, crane.statusCode())
-            assertTrue("""id="crane-animation"""" in crane.body())
-            assertTrue("""data-laboratory-topic="crane"""" in crane.body())
-            assertTrue("""id="laboratory"""" in crane.body())
+            for (slug in mechanicsLessons) {
+                val experiment = get("$prefix/learning-mode/$slug")
+                assertEquals(200, experiment.statusCode())
+                assertTrue("""id="$slug-animation"""" in experiment.body())
+                assertTrue("""data-laboratory-topic="$slug"""" in experiment.body())
+                assertTrue("""id="laboratory"""" in experiment.body())
+            }
 
             val unrelatedLesson = get("$prefix/learning-mode/rope")
             assertEquals(200, unrelatedLesson.statusCode())
@@ -128,7 +150,7 @@ class SeoTests {
         assertTrue("""href="$origin/learning-mode/making-fire" hreflang="ru"""" in lesson ||
             """hreflang="ru" href="$origin/learning-mode/making-fire"""" in lesson)
         assertTrue("application/ld+json" in lesson && """"@type":"Article"""" in lesson)
-        assertTrue("""name="robots" content="noindex,follow"""" in get("/learning-mode/bicycle").body())
+        assertTrue("""name="robots" content="noindex,follow"""" in get("/learning-mode/lenses-and-refraction").body())
         val secondPage = "/category/geography-nature?page=2"
         val secondCategoryPage = get(secondPage).body()
         assertTrue("""rel="canonical" href="$origin$secondPage"""" in secondCategoryPage)

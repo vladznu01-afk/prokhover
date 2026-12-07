@@ -1,0 +1,54 @@
+prokhover:
+  explore:
+    lessons:
+      gearbox-and-rolling-mill:
+        markdown: { ru: explore/gearbox-and-rolling-mill/ru.md, en: explore/gearbox-and-rolling-mill/en.md }
+        layout: diagram
+        illustration:
+          src: /images/learning/rolling-theory.avif
+          width: 1144
+          height: 546
+          alt:
+            ru: Слева малая и большая шестерни в зацеплении. Справа металлическая полоса проходит между двумя валками.
+            en: A small and large gear mesh on the left. A strip of metal passes between two rolls on the right.
+        points:
+          gears: { x: 25, y: 58 }
+          rolls: { x: 76, y: 54 }
+      loom-and-sewing-machine:
+        markdown: { ru: explore/loom-and-sewing-machine/ru.md, en: explore/loom-and-sewing-machine/en.md }
+        layout: diagram
+        illustration:
+          src: /images/learning/textile-theory.avif
+          width: 1144
+          height: 584
+          alt:
+            ru: Деревянный ткацкий станок с натянутыми нитями и швейная машинка с иглой над тканью.
+            en: A wooden loom with taut threads and a sewing machine with its needle over fabric.
+        points:
+          loom: { x: 25, y: 48 }
+          needle: { x: 60, y: 74 }
+      flywheel:
+        markdown: { ru: explore/flywheel/ru.md, en: explore/flywheel/en.md }
+        layout: diagram
+        illustration:
+          src: /images/learning/flywheel-theory.avif
+          width: 975
+          height: 689
+          alt:
+            ru: Маховик с толстым металлическим ободом, спицами и валом на опорах.
+            en: A flywheel with a thick metal rim, spokes and a shaft on bearings.
+        points:
+          rim: { x: 32, y: 56 }
+          shaft: { x: 66, y: 55 }
+      perpetual-motion:
+        markdown: { ru: explore/perpetual-motion/ru.md, en: explore/perpetual-motion/en.md }
+        layout: diagram
+        illustration:
+          src: /images/learning/perpetual-theory.avif
+          width: 1022
+          height: 689
+          alt:
+            ru: Диск вращается на опорах. Оранжевый цвет у правого подшипника условно показывает нагрев.
+            en: A disk spins on bearings. Orange shading at the right bearing represents heat.
+        points:
+          bearing: { x: 83, y: 53 }

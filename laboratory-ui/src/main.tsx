@@ -2,6 +2,11 @@ import { useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { LeverScene } from './lever-scene';
 import { CraneDemo, CraneExperiment } from './crane';
+import { BicycleDemo, BicycleExperiment } from './bicycle';
+import { ClockDemo, ClockExperiment } from './timepieces';
+import { RollingDemo, RollingExperiment } from './rolling';
+import { TextileDemo, TextileExperiment } from './textile';
+import { EnergyDemo, EnergyExperiment, FlywheelDemo, FlywheelExperiment } from './rotors';
 import { measure, type Copy } from './format';
 import { useVisibleLoop } from './use-visible-loop';
 import { leverForces, simulateLever, standardLever, verticalTravelCm, type LeverFrame, type LeverInputs } from './lever-model';
@@ -140,6 +145,12 @@ function LeverExperiment({ copy }: { copy: Copy }) {
 const experiments = {
   lever: { Demo: LeverDemo, Lab: LeverExperiment },
   crane: { Demo: CraneDemo, Lab: CraneExperiment },
+  bicycle: { Demo: BicycleDemo, Lab: BicycleExperiment },
+  timepieces: { Demo: ClockDemo, Lab: ClockExperiment },
+  'gearbox-and-rolling-mill': { Demo: RollingDemo, Lab: RollingExperiment },
+  'loom-and-sewing-machine': { Demo: TextileDemo, Lab: TextileExperiment },
+  flywheel: { Demo: FlywheelDemo, Lab: FlywheelExperiment },
+  'perpetual-motion': { Demo: EnergyDemo, Lab: EnergyExperiment },
 };
 
 const playground = document.querySelector<HTMLElement>('[data-laboratory-topic]');
@@ -147,8 +158,8 @@ const template = playground?.querySelector<HTMLTemplateElement>('[data-laborator
 const demo = playground?.querySelector('[data-laboratory-demo]');
 const lab = playground?.querySelector('[data-laboratory-mount]');
 const topic = playground?.dataset.laboratoryTopic;
-if (template && demo && lab && (topic === 'lever' || topic === 'crane')) {
-  const { Demo, Lab } = experiments[topic];
+if (template && demo && lab && topic && Object.hasOwn(experiments, topic)) {
+  const { Demo, Lab } = experiments[topic as keyof typeof experiments];
   const copy = Object.fromEntries(Array.from(template.content.querySelectorAll<HTMLElement>('[data-label]'), label =>
     [label.dataset.label, label.textContent ?? ''],
   ));

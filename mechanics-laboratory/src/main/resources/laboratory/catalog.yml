@@ -138,3 +138,277 @@ prokhover:
               acceleration: m/s²
               torque: kN·m
               assumptions: The load swings like a pendulum in one plane. The rope length is fixed during each run. The model includes damping, ignores wind and shows only the load's contribution to the moment. It does not calculate the crane's lifting capacity.
+      bicycle:
+        chapter: mechanics
+        translations:
+          ru:
+            animation-title: Один оборот педалей на двух передачах
+            animation-intro: Обе пары педалей делают по одному обороту. Красная метка на заднем колесе показывает, сколько оборотов успевает сделать колесо, а полоса под схемой — какой путь проехал бы велосипед.
+            description: Поменяй число зубьев на передней и задней звёздах и частоту педалирования. Опыт показывает два оборота педалей.
+            fallback: При 32 зубьях на обеих звёздах колесо делает один оборот на оборот педалей. При 48 зубьях спереди и 16 сзади оно делает три.
+            labels:
+              diagram: Велосипед сбоку. Цепь связывает переднюю звезду у педалей с задней звездой в центре колеса. Красные метки показывают вращение колёс.
+              low: Передняя звезда 32, задняя 32
+              high: Передняя звезда 48, задняя 16
+              front: Зубья передней звезды
+              rear: Зубья задней звезды
+              cadence: Частота педалирования
+              ratio: Обороты колеса на оборот педалей
+              distance: Путь за оборот педалей
+              speed: Скорость при заданном темпе
+              torque: Отношение момента на колесе к моменту на педалях
+              run: Запустить опыт
+              reset: Сбросить
+              teeth: зуб.
+              rpm: об/мин
+              turns: об.
+              metre: м
+              speedUnit: км/ч
+              assumptions: Модель считает передачу при постоянном темпе. Окружность колеса 2,1 м, колёса катятся без проскальзывания. Сопротивление дороги и потери в цепи не учитываются.
+          en:
+            animation-title: One pedal turn in two gears
+            animation-intro: Both sets of pedals turn once. The red mark on each rear wheel shows its rotation, and the bar shows how far the bicycle would travel.
+            description: Change the tooth counts on the front and rear sprockets and the pedalling cadence. The experiment plays two pedal revolutions.
+            fallback: With 32 teeth on both sprockets the wheel turns once per turn of the pedals. With 48 teeth at the front and 16 at the back it turns three times.
+            labels:
+              diagram: A bicycle seen from the side. The chain links the chainring at the pedals to the sprocket at the centre of the rear wheel. Red markers show wheel rotation.
+              low: 32 teeth front, 32 rear
+              high: 48 teeth front, 16 rear
+              front: Front chainring teeth
+              rear: Rear sprocket teeth
+              cadence: Pedalling cadence
+              ratio: Wheel turns per pedal turn
+              distance: Distance per pedal turn
+              speed: Speed at this cadence
+              torque: Wheel torque relative to pedal torque
+              run: Run experiment
+              reset: Reset
+              teeth: teeth
+              rpm: rpm
+              turns: rev
+              metre: m
+              speedUnit: km/h
+              assumptions: The model holds cadence constant. Wheel circumference is 2.1 m and the tyres roll without slipping. Road resistance and drivetrain losses are ignored.
+      timepieces:
+        chapter: mechanics
+        translations:
+          ru:
+            animation-title: Как качание превращается в тиканье
+            animation-intro: Проследи за маятником слева. Когда он проходит через середину, спусковое колесо делает шаг, а секундная стрелка на циферблате смещается на одно деление.
+            description: Измени длину маятника и угол, с которого его отпускают. Сравни время между двумя щелчками и время полного качания туда и обратно.
+            fallback: Длинный маятник качается медленнее. У маятника длиной около метра между соседними щелчками проходит примерно секунда.
+            labels:
+              diagram: Слева часовой механизм с гирей, зубчатым колесом, анкером и маятником. Справа циферблат с красной секундной стрелкой.
+              movement: Слева — маятник и спуск
+              dial: Справа — циферблат
+              length: Длина маятника
+              amplitude: Начальный угол
+              halfCycle: Между щелчками
+              period: Полный цикл маятника
+              ticks: Число щелчков
+              metre: м
+              degree: °
+              second: с
+              run: Запустить опыт
+              reset: Сбросить
+              assumptions: Модель рассчитывает свободное качание без трения. Шаг колеса и стрелки привязан к проходу через середину. Контакт зубьев и импульс от анкера показаны схематически.
+          en:
+            animation-title: How a swing becomes a tick
+            animation-intro: Follow the pendulum on the left. As it passes through the middle, the escape wheel takes a step and the seconds hand on the dial advances by one mark.
+            description: Change the pendulum length and the angle from which it is released. Compare the time between ticks with the time for a full swing out and back.
+            fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
+            labels:
+              diagram: The clock movement is on the left, with a weight, escape wheel, anchor and pendulum. The dial on the right has a red seconds hand.
+              movement: Left — pendulum and escapement
+              dial: Right — dial
+              length: Pendulum length
+              amplitude: Starting angle
+              halfCycle: Time between ticks
+              period: Full swing period
+              ticks: Tick count
+              metre: m
+              degree: °
+              second: s
+              run: Run experiment
+              reset: Reset
+              assumptions: The model calculates a free swing without friction. The wheel and hand advance when the pendulum passes through the middle. Tooth contact and the impulse from the anchor are schematic.
+      gearbox-and-rolling-mill:
+        chapter: mechanics
+        translations:
+          ru:
+            animation-title: От вращения шестерён до выхода полосы
+            animation-intro: Слева малая шестерня вращает большую медленнее. Справа валки вращаются навстречу друг другу и протягивают металл через узкий зазор.
+            description: Поменяй число зубьев и толщину полосы после прокатки. Сравни, сколько оборотов передаётся валу и как меняется длина полосы при той же ширине.
+            fallback: При 20 зубьях на ведущей шестерне и 40 на ведомой выходной вал делает пол-оборота на один оборот входного. Полоса толщиной 8 мм, прокатанная до 4 мм без изменения ширины, становится примерно вдвое длиннее.
+            labels:
+              diagram: Слева пара шестерён. Справа металлическая полоса проходит между двумя вращающимися валками.
+              left: Слева — зубчатая передача
+              right: Справа — проход между валками
+              driveTeeth: Зубья ведущей шестерни
+              drivenTeeth: Зубья ведомой шестерни
+              thickness: Толщина полосы после прокатки
+              turns: Выходных оборотов на один входной
+              torqueRatio: Выигрыш в моменте
+              lengthRatio: Длина полосы относительно исходной
+              run: Запустить опыт
+              reset: Сбросить
+              teeth: зуб.
+              mm: мм
+              revolutions: об.
+              times: ×
+              assumptions: Модель считает передачу без потерь и прокатку без изменения ширины и объёма. Начальная толщина полосы 8 мм.
+          en:
+            animation-title: From turning gears to a rolled strip
+            animation-intro: On the left, the small gear turns the large gear more slowly. On the right, two rolls turn in opposite directions and pull metal through a narrow gap.
+            description: Change the tooth counts and the strip thickness after rolling. Compare the output turns and the change in strip length at the same width.
+            fallback: With 20 teeth on the driver and 40 on the driven gear, one input turn gives half an output turn. An 8 mm strip rolled to 4 mm at the same width grows to about twice its length.
+            labels:
+              diagram: A pair of gears on the left. On the right, a metal strip passes between two rotating rolls.
+              left: Left — gear pair
+              right: Right — pass through the rolls
+              driveTeeth: Driver teeth
+              drivenTeeth: Driven gear teeth
+              thickness: Strip thickness after rolling
+              turns: Output turns per input turn
+              torqueRatio: Torque multiplication
+              lengthRatio: Strip length relative to start
+              run: Run experiment
+              reset: Reset
+              teeth: teeth
+              mm: mm
+              revolutions: rev
+              times: ×
+              assumptions: The model ignores gear losses and assumes the strip keeps its width and volume. The starting thickness is 8 mm.
+      loom-and-sewing-machine:
+        chapter: mechanics
+        translations:
+          ru:
+            animation-title: Как станок ткёт, а машинка шьёт
+            animation-intro: Слева челнок проводит нить между нитями основы. Справа игла проходит через два слоя ткани, а нижняя нить подхватывается петлёй верхней.
+            description: Настрой длину стежка и частоту работы иглы. Сравни, сколько стежков помещается на 10 см и сколько ткани проходит за минуту.
+            fallback: Ткацкий станок переплетает нити в полотно. Швейная машинка соединяет готовую ткань. Стежок 2 мм даёт 50 стежков на 10 см, а стежок 5 мм даёт 20.
+            labels:
+              weave: Ткацкий станок
+              sew: Швейная машинка
+              loomDiagram: Челнок проходит поперёк натянутых нитей основы, добавляя очередную нить утка.
+              sewingDiagram: Игла проводит красную верхнюю нить через ткань. Под тканью зелёная нить идёт от шпульки.
+              stitchLength: Длина стежка
+              stitchesPerMinute: Стежков в минуту
+              density: Стежков на 10 см
+              feed: Подача ткани
+              run: Запустить опыт
+              reset: Сбросить
+              mm: мм
+              perMinute: стежков/мин
+              stitches: стежков
+              feedUnit: мм/мин
+              assumptions: В опыте за цикл иглы получается один стежок. Подача ткани и захват петли показаны схематически.
+          en:
+            animation-title: How a loom weaves and a machine sews
+            animation-intro: On the left, the shuttle carries a thread across the warp. On the right, the needle passes through two layers of cloth and the top thread loops around the lower thread.
+            description: Set the stitch length and needle rate. Compare the stitches that fit into 10 cm with how much fabric feeds through per minute.
+            fallback: A loom interlaces threads to make cloth. A sewing machine joins existing fabric. A 2 mm stitch gives 50 stitches per 10 cm, while a 5 mm stitch gives 20.
+            labels:
+              weave: Loom
+              sew: Sewing machine
+              loomDiagram: A shuttle moves across the stretched warp and adds another weft thread.
+              sewingDiagram: The needle carries a red top thread through fabric. A green thread comes from the bobbin below.
+              stitchLength: Stitch length
+              stitchesPerMinute: Stitches per minute
+              density: Stitches per 10 cm
+              feed: Fabric feed
+              run: Run experiment
+              reset: Reset
+              mm: mm
+              perMinute: stitches/min
+              stitches: stitches
+              feedUnit: mm/min
+              assumptions: Each needle cycle makes one stitch in this experiment. Fabric feed and thread pickup are shown schematically.
+      flywheel:
+        chapter: mechanics
+        translations:
+          ru:
+            animation-title: Одинаковый толчок, разный ход
+            animation-intro: Привод у обоих колёс работает одинаковыми импульсами. У колеса с тяжёлым ободом метка движется ровнее, а разница между наибольшей и наименьшей скоростью меньше.
+            description: Измени массу обода и силу импульсов привода. Проверь, на сколько меняется скорость за цикл и сколько энергии хранится во вращении.
+            fallback: При одинаковом импульсе колесо с большим моментом инерции меняет скорость меньше.
+            labels:
+              diagram: Вращающееся колесо со спицами, тяжёлым ободом и видимой отметкой на ободе.
+              light: Лёгкий обод
+              heavy: Тяжёлый обод
+              rimMass: Масса обода
+              pulse: Отклонение момента привода от среднего
+              speed: Угловая скорость
+              variation: Размах скорости
+              stored: Энергия вращения
+              run: Запустить опыт
+              reset: Сбросить
+              kg: кг
+              torqueUnit: Н·м
+              angularUnit: рад/с
+              joule: Дж
+              assumptions: Масса сосредоточена на ободе радиусом 0,5 м. Привод поочерёдно даёт момент выше и ниже постоянного сопротивления. Средний момент привода в опыте равен моменту сопротивления.
+          en:
+            animation-title: The same pulses, different speed changes
+            animation-intro: Both drives deliver identical pulses. The marker on the heavier rim moves more steadily, with a smaller difference between the highest and lowest speeds.
+            description: Change the rim mass and the strength of the drive pulses. Compare how much the speed varies and how much energy is stored in the rotation.
+            fallback: Given the same pulse, a wheel with greater rotational inertia changes speed less.
+            labels:
+              diagram: A rotating spoked wheel with a heavy rim and a visible marker on the rim.
+              light: Light rim
+              heavy: Heavy rim
+              rimMass: Rim mass
+              pulse: Drive torque variation from the mean
+              speed: Angular speed
+              variation: Speed range
+              stored: Rotational energy
+              run: Run experiment
+              reset: Reset
+              kg: kg
+              torqueUnit: N·m
+              angularUnit: rad/s
+              joule: J
+              assumptions: Mass is concentrated on a rim of radius 0.5 m. The drive alternates between torque above and below the constant resisting torque. Its mean torque equals the resisting torque in this experiment.
+      perpetual-motion:
+        chapter: mechanics
+        translations:
+          ru:
+            animation-title: Почему один диск замедляется, а второй нет
+            animation-intro: В начале оба диска вращаются одинаково. Левый постепенно теряет энергию вращения. Справа двигатель восполняет её и поддерживает скорость.
+            description: Измени сопротивление подшипника и момент двигателя. Сравни энергию вращения, работу двигателя и энергию, ушедшую в нагрев.
+            fallback: При выключенном двигателе трение переводит начальную энергию вращения в тепло. Постоянная скорость при трении требует постоянного подвода энергии.
+            labels:
+              diagram: Диск со спицами вращается на опоре. Цвет вокруг подшипника показывает нагрев, а прямоугольный блок слева обозначает включённый двигатель.
+              unpowered: Без двигателя
+              powered: С двигателем
+              resistance: Сопротивление подшипника
+              motorTorque: Момент двигателя
+              stored: Энергия вращения
+              workIn: Работа двигателя
+              heat: Энергия, ушедшая в тепло
+              run: Запустить опыт
+              reset: Сбросить
+              resistanceUnit: Н·м·с/рад
+              torqueUnit: Н·м
+              joule: Дж
+              assumptions: Модель считает сопротивление пропорциональным угловой скорости. Начальная энергия вращения плюс работа двигателя равны текущей энергии вращения и энергии, ушедшей в тепло.
+          en:
+            animation-title: Why one rotor slows while the other keeps turning
+            animation-intro: Both rotors start at the same speed. The rotor on the left gradually loses rotational energy. On the right, a motor replenishes it and maintains the speed.
+            description: Change the bearing resistance and motor torque. Compare the rotational energy, the work supplied by the motor and the energy dissipated as heat.
+            fallback: With the motor switched off, friction turns the initial rotational energy into heat. Maintaining speed against friction requires a continuous input of energy.
+            labels:
+              diagram: A spoked rotor spins in a bearing. Colour around the bearing shows heating, and the block on the left indicates a powered motor.
+              unpowered: Without a motor
+              powered: With a motor
+              resistance: Bearing resistance
+              motorTorque: Motor torque
+              stored: Rotational energy
+              workIn: Motor work
+              heat: Energy dissipated as heat
+              run: Run experiment
+              reset: Reset
+              resistanceUnit: N·m·s/rad
+              torqueUnit: N·m
+              joule: J
+              assumptions: The model makes resistance proportional to angular speed. The initial rotational energy plus motor work equals the current rotational energy plus the energy dissipated as heat.

@@ -29,6 +29,7 @@ prokhover:
           - slug: simple-tools
             title: { ru: "Простейшие орудия", en: "Simple Tools" }
             lesson: simple-tools
+            follow-up-lessons: [tools-lift, tools-hammer, tools-wedge]
           - slug: simple-housing
             title: { ru: "Простое жилище", en: "Simple Housing" }
             lesson: simple-housing
@@ -36,6 +37,7 @@ prokhover:
           - slug: soap
             title: { ru: "Мыло", en: "Soap" }
             lesson: soap
+            follow-up-lessons: [soap-molecule, soap-washing, soap-jars]
       - slug: medicine
         title: { ru: "Медицина", en: "Medicine" }
         topics:
@@ -239,25 +241,25 @@ prokhover:
         topics:
           - slug: gearbox-and-rolling-mill
             title: { ru: "Редуктор и прокатный стан", en: "Gearbox and Rolling Mill" }
-            locked: true
+            lesson: gearbox-and-rolling-mill
           - slug: bicycle
             title: { ru: "Велосипед", en: "Bicycle" }
-            locked: true
+            lesson: bicycle
           - slug: timepieces
             title: { ru: "Часы", en: "Timepieces" }
-            locked: true
+            lesson: timepieces
           - slug: crane
             title: { ru: "Подъёмный кран", en: "Tower Crane" }
             lesson: crane
           - slug: loom-and-sewing-machine
             title: { ru: "Ткацкий станок и швейная машинка", en: "Loom and Sewing Machine" }
-            locked: true
+            lesson: loom-and-sewing-machine
           - slug: flywheel
             title: { ru: "Маховик", en: "Flywheel" }
-            locked: true
+            lesson: flywheel
           - slug: perpetual-motion
             title: { ru: "Вечное движение", en: "Perpetual Motion" }
-            locked: true
+            lesson: perpetual-motion
           - slug: lever
             title: { ru: "Как работает рычаг", en: "How a Lever Works" }
             lesson: lever

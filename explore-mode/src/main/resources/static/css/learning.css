@@ -174,6 +174,8 @@
 
 .lesson-spread--feature .lesson-figure { width: min(100%, 620px); }
 
+#lesson-timepieces .lesson-figure { max-width: 290px; }
+
 #lesson-lever .lesson-summary > div { max-width: 76ch; }
 
 #lesson-lever .lesson-note p { line-height: 1.5; }
@@ -200,8 +202,14 @@
 /* Diagrams need their full image area so the edges and anchors stay visible. */
 :is(
   #lesson-rope-twisting, #lesson-rope-ancient-uses, #lesson-finding-water, #lesson-simple-tools,
-  #lesson-simple-housing, #lesson-housing-tarp, #lesson-housing-bed, #lesson-housing-check
+  #lesson-simple-housing, #lesson-housing-tarp, #lesson-housing-bed, #lesson-housing-check,
+  #lesson-tools-lift, #lesson-tools-hammer, #lesson-tools-wedge,
+  #lesson-soap, #lesson-soap-molecule, #lesson-soap-washing, #lesson-soap-jars
 ) .lesson-figure img { aspect-ratio: auto; }
+
+#lesson-soap-molecule .lesson-figure { width: min(100%, 520px); }
+
+:is(#lesson-tools-hammer, #lesson-soap-jars) .lesson-figure { width: min(100%, 610px); }
 
 #lesson-edible-plants { --plant-wash: #e6edda; --plant-accent: #607347; }
 #lesson-plant-safety { --plant-wash: #f5e4d7; --plant-accent: #a46142; }

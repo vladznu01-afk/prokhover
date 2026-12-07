@@ -19,6 +19,9 @@ spring:
       - classpath:explore/rope/lesson.yml
       - classpath:explore/lever/lesson.yml
       - classpath:explore/crane/lesson.yml
+      - classpath:explore/mechanics-lessons.yml
+      - classpath:explore/bicycle/lesson.yml
+      - classpath:explore/timepieces/lesson.yml
       - classpath:content/ru/site.yml
       - classpath:content/ru/science.yml
       - classpath:content/ru/home-garden.yml
