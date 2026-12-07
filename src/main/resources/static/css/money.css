@@ -1,0 +1,60 @@
+.markdown-content .money-diagram {
+  margin: 1.65rem 0 2rem;
+  padding: clamp(.85rem, 3vw, 1.55rem);
+  border: 1px solid #cadbd2;
+  border-radius: .65rem;
+  background: #f5f8f3;
+  color: #233e36;
+  font: .9rem/1.5 system-ui, sans-serif;
+}
+
+.markdown-content .money-diagram ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown-content .money-diagram li {
+  position: relative;
+  margin: 0;
+  padding: .8rem;
+  border: 1px solid #c5d6cb;
+  border-radius: .4rem;
+  background: #fff;
+}
+
+.money-diagram li + li::before {
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  width: 1.4rem;
+  transform: translateY(-50%);
+  color: #487264;
+  content: "→" / "";
+  text-align: center;
+}
+
+.money-diagram .money-ledger li + li::before { content: none; }
+
+.money-diagram strong {
+  display: block;
+  margin-bottom: .2rem;
+  color: #174e42;
+}
+
+.money-diagram figcaption { margin-top: .8rem; }
+
+@media (max-width: 640px) {
+  .markdown-content .money-diagram ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .money-diagram li + li::before {
+    inset: auto auto 100% 50%;
+    transform: translateX(-50%);
+    content: "↓" / "";
+  }
+}

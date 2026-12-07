@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="delivery-grid" viewBox="0 0 400 255">
+    <g fill="none" stroke="#cdded8">
+      <path d="M47 36H384 M47 92H384 M47 148H384"/>
+      <path d="M47 36V204H384" stroke="#718880"/>
+    </g>
+    <g fill="#37554c" font-size="16" text-anchor="end">
+      <text x="36" y="42">30</text><text x="36" y="98">20</text>
+      <text x="36" y="154">10</text><text x="36" y="210">0</text>
+    </g>
+    <g fill="#37554c" font-size="16" text-anchor="middle">
+      <text x="82" y="226">1</text><text x="148" y="226">2</text>
+      <text x="214" y="226">3</text><text x="280" y="226">4</text>
+      <text x="346" y="226">5</text>
+    </g>
+  </symbol>
+
+  <symbol id="sample-grid" viewBox="0 0 400 182">
+    <rect x="12" y="39" width="172" height="130" rx="8" fill="#e4eee9"/>
+    <rect x="216" y="39" width="172" height="130" rx="8" fill="#f3eadc"/>
+  </symbol>
+
+  <symbol id="scatter-grid" viewBox="0 0 400 255">
+    <g fill="none" stroke="#cdded8">
+      <path d="M47 44H384 M47 84H384 M47 124H384 M47 164H384"/>
+      <path d="M47 44V204H384" stroke="#718880"/>
+    </g>
+    <g fill="#37554c" font-size="16" text-anchor="end">
+      <text x="36" y="50">80</text><text x="36" y="90">60</text>
+      <text x="36" y="130">40</text><text x="36" y="170">20</text>
+      <text x="36" y="210">0</text>
+    </g>
+    <g fill="#37554c" font-size="16" text-anchor="middle">
+      <text x="47" y="226">15°</text><text x="131.25" y="226">20°</text>
+      <text x="215.5" y="226">25°</text><text x="299.75" y="226">30°</text>
+      <text x="384" y="226">35°</text>
+    </g>
+  </symbol>
+
+  <symbol id="test-grid" viewBox="0 0 400 208">
+    <g fill="none" stroke="#cdded8">
+      <path d="M62 167H374 M62 76V173 M166 76V173 M270 76V173 M374 76V173"/>
+      <path d="M114 43V173" stroke="#867152" stroke-dasharray="4 5"/>
+    </g>
+    <g fill="#37554c" font-size="16" text-anchor="middle">
+      <text x="62" y="191">−1</text><text x="114" y="191">0</text>
+      <text x="166" y="191">+1</text><text x="218" y="191">+2</text>
+      <text x="270" y="191">+3</text><text x="322" y="191">+4</text>
+      <text x="374" y="191">+5</text>
+    </g>
+  </symbol>
+</svg>
