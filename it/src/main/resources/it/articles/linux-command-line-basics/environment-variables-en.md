@@ -2,6 +2,11 @@
 
 A shell variable stores a value in your current Bash session. The **environment** is a set of name–value pairs that the shell passes to a program it starts. A server, for example, might read `PORT` from its environment at startup. The same program can receive different settings on different runs.
 
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/environment-variables-en.avif" alt="A PORT assignment affects Bash, export passes it to new child processes, and an assignment before bash applies to one invocation." width="840" height="420" decoding="async">
+  <figcaption>How you assign a value determines which processes can see it.</figcaption>
+</figure>
+
 ## What a child Bash can see
 
 ```bash
@@ -29,5 +34,33 @@ You get `9090`, then `8080`. The assignment before `bash` changes the environmen
 `PATH` is a list of directories separated by colons. When you type an external command name without a `/`, Bash searches those directories for an executable with that name. `command -v curl` shows what would run, and `printf '%s\n' "$PATH"` displays the search list. A `.env` file needs a tool or application to load it before its values are available.
 
 Use dummy values in practice. Keep passwords and tokens out of commands recorded in shell history and out of logs.
+
+## Quotes and the equals sign
+
+Bash assignments have no spaces around `=`. If you write `DEMO_MODE = test`, the shell tries to run `DEMO_MODE` as a command with `=` and `test` as arguments. If the value itself contains a space, quote it.
+
+```bash
+DEMO_LABEL='development server'
+export DEMO_LABEL
+bash -c 'printf "[%s]\n" "$DEMO_LABEL"'
+unset DEMO_LABEL
+bash -c 'printf "[%s]\n" "$DEMO_LABEL"'
+```
+
+You’ll see `[development server]`, then `[]`. Quoting `"$DEMO_LABEL"` passes the value as one argument. `unset` removes the variable from the current shell and from the environment of future child processes.
+
+## Why two terminals can have different values
+
+Two terminal windows usually run separate shells. If you `export DEMO_PORT=8080` in one, the other window won’t acquire that update. An export in an interactive SSH session likewise applies to that remote shell and its descendants. A systemd-managed service starts through the service manager with its own configured settings. If it sees a different port, inspect how the service is launched as well as what `echo` prints in your terminal.
+
+## Practice: set a fallback value
+
+```bash
+unset DEMO_PORT
+bash -c 'printf "%s\n" "${DEMO_PORT:-8000}"'
+DEMO_PORT=9000 bash -c 'printf "%s\n" "${DEMO_PORT:-8000}"'
+```
+
+You’ll get `8000` and `9000`. `${DEMO_PORT:-8000}` uses the fallback when the variable is missing or empty. Check the second case by putting an empty assignment, `DEMO_PORT=`, before `bash`. The command prints `8000` again. This form is useful for a setting that may be omitted, such as a port in a practice script.
 
 [Bash manual on the environment](https://www.gnu.org/software/bash/manual/html_node/Environment.html) · [Next: processes and PIDs](/en/category/it-tech/articles/linux-command-line-basics/processes)

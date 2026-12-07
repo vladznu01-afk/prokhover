@@ -4,6 +4,8 @@
 
 ## Материалы, добавленные после проверки
 
+- [Обложка курса Linux и схемы девяти уроков](../it/src/main/resources/static/it-assets/images/linux/) нарисованы для Prokhover программно через Pillow. Исходник — [скрипт с текстом и композицией обеих локализаций](../scripts/build-linux-course-diagrams.py). Сторонние иллюстрации и референсы не использованы. Подписи набраны системными Arial и Courier New, файлы шрифтов в репозиторий не добавлялись. Обложка и схемы сохранены в AVIF.
+
 - Обложка [christmas-tree-tradition-cover.avif](../src/main/resources/static/images/christmas-tree-tradition-cover.avif) сгенерирована встроенным ImageGen 7 декабря 2026 года без загруженных референсов. Исходник `exec-16703e8e-7087-4f27-b3c2-b401519ea548.png` переведён в AVIF, для обложки созданы адаптивные версии.
   - Запрос: Use case: historical-scene. Wide 3:2 editorial illustration showing an imagined early seventeenth-century Alsatian home at winter twilight. One small fir with red apples and folded colored paper roses, set upright by a simple timber bench, candlelight from a lantern on the bench, rough plaster and a plain wooden window behind, restrained handmade decorations, centered full tree and floor, lived-in historical material realism. No glass baubles, electric lights, modern objects, people, readable text, logos, or watermark. Original scene with no reference images.
 

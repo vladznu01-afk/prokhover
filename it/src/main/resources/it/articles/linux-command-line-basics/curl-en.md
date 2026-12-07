@@ -2,6 +2,11 @@
 
 `curl` contacts a server and shows its response. A browser displays a page, while `curl` lets you see the HTTP status, headers, and raw body. The status shows how the server handled the request. Headers describe the response, such as its format. The body carries the document or data itself.
 
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/curl-en.avif" alt="HTTP 200 is a successful response, 404 is a missing resource, and curl error 7 means the connection failed." width="840" height="420" decoding="async">
+  <figcaption>The server supplies an HTTP status. curl reports a connection failure.</figcaption>
+</figure>
+
 ## Start a local server
 
 This exercise requires `python3` and `curl`. In your first terminal, run:
@@ -10,6 +15,7 @@ This exercise requires `python3` and `curl`. In your first terminal, run:
 lab=$(mktemp -d)
 cd "$lab"
 printf '%s\n' '{"status":"ok"}' > health.json
+pwd
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
@@ -39,5 +45,34 @@ curl -i -H 'Content-Type: application/json' --data '{"name":"demo"}' http://127.
 ```
 
 `--data` selects `POST`. The practice server serves files and has no handler for `POST`, so it responds with `501`. When you’re done, stop the server with Ctrl+C in the first terminal.
+
+## See where a redirect leads
+
+Restart the practice server if you already stopped it. Create a `guide` directory with an `index.html` file in the server’s working directory. Use a separate terminal and navigate to the path shown by `pwd` before starting the server. If you don’t know that path, stop the server with Ctrl+C, create the directory in that terminal, and restart it.
+
+```bash
+mkdir -p guide
+printf '%s\n' 'Guide is here' > guide/index.html
+```
+
+In the second terminal, compare:
+
+```bash
+curl -i http://127.0.0.1:8000/guide
+curl -iL http://127.0.0.1:8000/guide
+```
+
+The first request gets `301` and a `Location: /guide/` header. Python adds a trailing slash to the directory URL. `-L` tells curl to make a second request, so you also get `200` and `Guide is here`. You can diagnose ordinary redirects to HTTPS or a different path in the same way: start by looking at the destination the server sends.
+
+## Practice: tell three outcomes apart
+
+With the server running, request `/health.json` and `/missing.json`. Then stop the server with Ctrl+C and try `/health.json` again:
+
+```bash
+curl -sS --connect-timeout 2 --max-time 5 http://127.0.0.1:8000/health.json
+printf '%s\n' "$?"
+```
+
+First you received a file, then an HTTP `404` from a working server. With the server stopped and the port free, curl usually reports `Failed to connect` and exits with `7`. There was no HTTP response at all. `--connect-timeout` limits the connection phase, while `--max-time` limits the entire operation. This tells you whether to check the application path or the process and port themselves.
 
 [curl option reference](https://curl.se/docs/manpage.html) · [Next: environment variables](/en/category/it-tech/articles/linux-command-line-basics/environment-variables)

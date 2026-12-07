@@ -2,6 +2,11 @@
 
 When an application writes hundreds of events to a log, `grep` can find lines containing specific text. This exercise starts with three lines: a successful startup, a connection error, and a retry.
 
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/grep-search-en.avif" alt="-F matches literal text, -n adds a line number, and 2:ERROR points to line two." width="840" height="420" decoding="async">
+  <figcaption>The pattern and line number take you from a message to its place in the file.</figcaption>
+</figure>
+
 ```bash
 lab=$(mktemp -d)
 cd "$lab"
@@ -36,5 +41,31 @@ printf '%s\n' "$?"
 ```
 
 You get `1`, then `2`. First, the program read the file and found no match. Second, `grep` prints an error because the file is missing. Exit status `0` means that a match was found. To check your understanding, search for `database unavailable` regardless of case and print its line number.
+
+## Find the surrounding context
+
+An `ERROR` line often shows the symptom, while nearby lines tell you what happened just before. Use `-B` for lines before a match and `-A` for lines after it. The numbers tell grep how many lines to include on each side.
+
+```bash
+grep -n -B 1 -A 1 -F 'ERROR' logs/app.log
+grep -nFv 'INFO' logs/app.log
+grep -ncF 'INFO' logs/app.log
+```
+
+The first command shows the startup, error, and retry. The second keeps just the `ERROR` line, because `-v` selects lines without a match. The third prints `2`. `-c` counts matching lines, even if a phrase appears several times on one line.
+
+## Why a dot matches more than you expect
+
+Try `printf '%s\n' '10.0.0.1' '10x0x0x1' | grep '10.0.0.1'`. Both lines appear because a `.` in a regular expression matches any one character. Repeat with `grep -F '10.0.0.1'`. Now only the exact address matches. Single quotes protect the pattern from the shell’s parsing. The mode selected in `grep` determines what the dot means.
+
+## Practice: find events across several files
+
+```bash
+printf '%s\n' 'INFO ready' 'WARN disk usage high' 'ERROR write failed' > logs/worker.log
+grep -rnF 'ERROR' logs
+grep -n -B 1 -F 'ERROR' logs/worker.log
+```
+
+The recursive search finds one error in `app.log` and one in `worker.log`. The last command shows that the write error in `worker.log` follows a disk warning. That’s a reason to check available space. Two neighboring entries alone do not establish which event caused the failure.
 
 [GNU grep manual](https://www.gnu.org/software/grep/manual/grep.html) · [Next: make HTTP requests with curl](/en/category/it-tech/articles/linux-command-line-basics/curl)
