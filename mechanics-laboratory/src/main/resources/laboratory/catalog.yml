@@ -284,14 +284,35 @@ prokhover:
         translations:
           ru:
             animation-title: Как станок ткёт, а машинка шьёт
-            animation-intro: Слева челнок проводит нить между нитями основы. Справа игла проходит через два слоя ткани, а нижняя нить подхватывается петлёй верхней.
+            animation-intro: Станок снова и снова проводит новую нить поперёк основы. В машинке игла и крючок переплетают две нити в каждом стежке.
             description: Настрой длину стежка и частоту работы иглы. Сравни, сколько стежков помещается на 10 см и сколько ткани проходит за минуту.
             fallback: Ткацкий станок переплетает нити в полотно. Швейная машинка соединяет готовую ткань. Стежок 2 мм даёт 50 стежков на 10 см, а стежок 5 мм даёт 20.
             labels:
               weave: Ткацкий станок
               sew: Швейная машинка
-              loomDiagram: Челнок проходит поперёк натянутых нитей основы, добавляя очередную нить утка.
-              sewingDiagram: Игла проводит красную верхнюю нить через ткань. Под тканью зелёная нить идёт от шпульки.
+              loomDiagram: Вид сверху. Челнок тянет оранжевый уток между синими нитями основы. Планка придвигает уток к краю ткани.
+              sewingDiagram: Разрез машинки. Игла опускает красную нить под два слоя ткани. Крючок ведёт петлю вокруг шпульки с зелёной нитью.
+              loomEndView: Проход для челнока. Вид вдоль основы
+              warpThread: Основа
+              weftThread: Уток
+              upperThread: Верхняя нить
+              lowerThread: Нить со шпульки
+              loomOpen: Открыть проход
+              loomOpenDetail: Часть синих нитей поднимается. Под ними открывается проход для челнока.
+              loomPass: Провести уток
+              loomPassDetail: Челнок идёт поперёк станка и тянет за собой оранжевую нить.
+              loomPack: Прижать нить
+              loomPackDetail: Золотистая планка придвигает оранжевую нить к краю полотна.
+              loomSwap: Сменить нити
+              loomSwapDetail: Прежде поднятые нити опускаются. На обратном пути челнок проходит под другой группой.
+              sewPierce: Проколоть ткань
+              sewPierceDetail: Игла проводит красную нить через оба слоя. Ткань в этот момент стоит на месте.
+              sewCatch: Подхватить петлю
+              sewCatchDetail: Игла начинает подниматься. Крючок цепляет красную петлю и протягивает её вокруг шпульки.
+              sewTighten: Затянуть стежок
+              sewTightenDetail: Петля стягивается к ткани и захватывает зелёную нить. Нити сцепляются между слоями.
+              sewFeed: Сдвинуть ткань
+              sewFeedDetail: Игла вышла из ткани. Зубчатая рейка сдвигает её на длину стежка.
               stitchLength: Длина стежка
               stitchesPerMinute: Стежков в минуту
               density: Стежков на 10 см
@@ -305,14 +326,35 @@ prokhover:
               assumptions: В опыте за цикл иглы получается один стежок. Подача ткани и захват петли показаны схематически.
           en:
             animation-title: How a loom weaves and a machine sews
-            animation-intro: On the left, the shuttle carries a thread across the warp. On the right, the needle passes through two layers of cloth and the top thread loops around the lower thread.
+            animation-intro: The loom repeatedly carries a new thread across the warp. In the sewing machine, the needle and hook lock two threads together at each stitch.
             description: Set the stitch length and needle rate. Compare the stitches that fit into 10 cm with how much fabric feeds through per minute.
             fallback: A loom interlaces threads to make cloth. A sewing machine joins existing fabric. A 2 mm stitch gives 50 stitches per 10 cm, while a 5 mm stitch gives 20.
             labels:
               weave: Loom
               sew: Sewing machine
-              loomDiagram: A shuttle moves across the stretched warp and adds another weft thread.
-              sewingDiagram: The needle carries a red top thread through fabric. A green thread comes from the bobbin below.
+              loomDiagram: Top view. A shuttle carries orange weft through blue warp threads. The reed pushes the weft to the edge of the cloth.
+              sewingDiagram: Cutaway view. A needle takes red thread through two layers of fabric. The hook guides the loop around the green bobbin thread.
+              loomEndView: Shuttle passage viewed along the warp
+              warpThread: Warp
+              weftThread: Weft
+              upperThread: Upper thread
+              lowerThread: Bobbin thread
+              loomOpen: Open the shed
+              loomOpenDetail: Some blue threads rise, opening a passage below them for the shuttle.
+              loomPass: Carry the weft
+              loomPassDetail: The shuttle crosses the loom and draws the orange thread behind it.
+              loomPack: Pack the weft
+              loomPackDetail: The gold reed pushes the orange thread up against the edge of the cloth.
+              loomSwap: Switch the warp
+              loomSwapDetail: The raised threads drop. On its way back, the shuttle travels beneath the other group.
+              sewPierce: Pierce the fabric
+              sewPierceDetail: The needle takes the red thread through both layers. The fabric stays still.
+              sewCatch: Catch the loop
+              sewCatchDetail: The needle starts to rise. The hook catches the red loop and takes it around the bobbin.
+              sewTighten: Tighten the stitch
+              sewTightenDetail: The loop tightens towards the fabric, catching the green thread. The two threads lock between the layers.
+              sewFeed: Feed the fabric
+              sewFeedDetail: Once the needle clears the fabric, the feed teeth move it by one stitch length.
               stitchLength: Stitch length
               stitchesPerMinute: Stitches per minute
               density: Stitches per 10 cm

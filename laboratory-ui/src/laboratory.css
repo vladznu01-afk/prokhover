@@ -303,3 +303,80 @@
   color: #625545;
   font: .9rem/1.35 system-ui, sans-serif;
 }
+
+.textile-demo {
+  display: grid;
+  gap: 1rem;
+}
+
+.textile-scene {
+  display: grid;
+  gap: .6rem;
+  padding: .5rem .85rem .75rem;
+  font: 500 .9rem/1.4 system-ui, sans-serif;
+}
+
+.textile-scene .crane-figure svg {
+  max-width: 33rem;
+}
+
+.textile-key,
+.textile-stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .8rem;
+  margin: 0;
+  padding: 0;
+}
+
+.textile-key {
+  list-style: none;
+}
+
+.textile-key li::before {
+  display: inline-block;
+  inline-size: .85em;
+  block-size: .3em;
+  margin-inline-end: .4em;
+  border-radius: 2px;
+  background: var(--thread);
+  vertical-align: .12em;
+  content: "";
+}
+
+.textile-warp { --thread: #2c6579; }
+.textile-weft { --thread: #a64b2a; }
+.textile-upper { --thread: #bf422d; }
+.textile-lower { --thread: #087669; }
+
+.textile-stages {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .35rem;
+  padding: 0;
+  list-style-position: inside;
+}
+
+.textile-stages li {
+  padding: .32rem .45rem;
+  border-block-start: 2px solid #d6c6a9;
+  color: #564837;
+  font-size: .82rem;
+}
+
+.textile-stages [aria-current="step"] {
+  border-color: #31574a;
+  background: #e8eee1;
+  color: #264537;
+  font-weight: 700;
+}
+
+.textile-step-detail {
+  min-block-size: 2.8em;
+  margin: 0;
+}
+
+@media (max-width: 540px) {
+  .textile-stages { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .textile-step-detail { min-block-size: 4.2em; }
+}
