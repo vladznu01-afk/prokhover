@@ -2,7 +2,7 @@ import { useId } from 'react';
 import { leverGeometry, type LeverInputs } from './lever-model';
 import type { Point } from './physics/planar';
 
-export type Copy = Record<string, string>;
+import type { Copy } from './format';
 
 const pivotX = 310;
 const pivotY = 143;

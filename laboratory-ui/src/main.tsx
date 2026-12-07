@@ -1,16 +1,13 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { LeverScene, type Copy } from './lever-scene';
+import { LeverScene } from './lever-scene';
+import { CraneDemo, CraneExperiment } from './crane';
+import { measure, type Copy } from './format';
+import { useVisibleLoop } from './use-visible-loop';
 import { leverForces, simulateLever, standardLever, verticalTravelCm, type LeverFrame, type LeverInputs } from './lever-model';
 import { radiansPerDegree } from './physics/planar';
 import { usePlayback } from './physics/use-playback';
 import './laboratory.css';
-
-const numberFormat = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 2 });
-
-function measure(value: number, unit: string) {
-  return `${numberFormat.format(value)}\u00a0${unit}`;
-}
 
 const comparisonArms = [0.5, 1];
 const maxComparisonForce = leverForces({ ...standardLever, effortArm: comparisonArms[0] }).balanceForce;
@@ -19,57 +16,10 @@ const comparisonAngle = Math.asin(comparisonLiftCm / (100 * standardLever.loadAr
 const maxComparisonTravel = verticalTravelCm(comparisonArms[1], comparisonAngle);
 
 function LeverDemo({ copy }: { copy: Copy }) {
-  const panel = useRef<HTMLDivElement>(null);
-  const [angle, setAngle] = useState(0);
-
-  useEffect(() => {
-    const element = panel.current;
-    if (!element) return;
-    if (!('IntersectionObserver' in window)) {
-      setAngle(comparisonAngle);
-      return;
-    }
-
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const threshold = 0.25;
-    let visible = false;
-    let frame = 0;
-
-    function updatePlayback() {
-      cancelAnimationFrame(frame);
-      if (reducedMotion.matches) {
-        setAngle(comparisonAngle);
-        return;
-      }
-      if (!visible) return;
-
-      const start = performance.now();
-
-      function animate(now: number) {
-        // Rise, hold for comparison, return, then briefly rest at horizontal.
-        const position = (now - start) % 4400;
-        const progress = Math.max(0, Math.min(1, position / 950, (3950 - position) / 950));
-        setAngle(comparisonAngle * progress ** 2 * (3 - 2 * progress));
-        frame = requestAnimationFrame(animate);
-      }
-
-      frame = requestAnimationFrame(animate);
-    }
-
-    const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.intersectionRatio >= threshold;
-      updatePlayback();
-    }, { threshold });
-    observer.observe(element);
-    reducedMotion.addEventListener('change', updatePlayback);
-    updatePlayback();
-
-    return () => {
-      cancelAnimationFrame(frame);
-      observer.disconnect();
-      reducedMotion.removeEventListener('change', updatePlayback);
-    };
-  }, []);
+  const { panel, time } = useVisibleLoop(4400, 1200);
+  // Rise, hold for comparison, return, then briefly rest at horizontal.
+  const progress = Math.max(0, Math.min(1, time / 950, (3950 - time) / 950));
+  const angle = comparisonAngle * progress ** 2 * (3 - 2 * progress);
 
   return (
     <div className="lever-demo" ref={panel}>
@@ -187,13 +137,21 @@ function LeverExperiment({ copy }: { copy: Copy }) {
   );
 }
 
-const template = document.querySelector<HTMLTemplateElement>('#lever-copy');
-const demo = document.getElementById('lever-demo');
-const lab = document.getElementById('mechanics-lab');
-if (template && demo && lab) {
+const experiments = {
+  lever: { Demo: LeverDemo, Lab: LeverExperiment },
+  crane: { Demo: CraneDemo, Lab: CraneExperiment },
+};
+
+const playground = document.querySelector<HTMLElement>('[data-laboratory-topic]');
+const template = playground?.querySelector<HTMLTemplateElement>('[data-laboratory-copy]');
+const demo = playground?.querySelector('[data-laboratory-demo]');
+const lab = playground?.querySelector('[data-laboratory-mount]');
+const topic = playground?.dataset.laboratoryTopic;
+if (template && demo && lab && (topic === 'lever' || topic === 'crane')) {
+  const { Demo, Lab } = experiments[topic];
   const copy = Object.fromEntries(Array.from(template.content.querySelectorAll<HTMLElement>('[data-label]'), label =>
     [label.dataset.label, label.textContent ?? ''],
   ));
-  createRoot(demo).render(<LeverDemo copy={copy} />);
-  createRoot(lab).render(<LeverExperiment copy={copy} />);
+  createRoot(demo).render(<Demo copy={copy} />);
+  createRoot(lab).render(<Lab copy={copy} />);
 }

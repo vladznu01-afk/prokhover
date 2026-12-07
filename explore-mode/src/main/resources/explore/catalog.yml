@@ -247,8 +247,8 @@ prokhover:
             title: { ru: "Часы", en: "Timepieces" }
             locked: true
           - slug: crane
-            title: { ru: "Подъемный кран", en: "Crane" }
-            locked: true
+            title: { ru: "Подъёмный кран", en: "Tower Crane" }
+            lesson: crane
           - slug: loom-and-sewing-machine
             title: { ru: "Ткацкий станок и швейная машинка", en: "Loom and Sewing Machine" }
             locked: true

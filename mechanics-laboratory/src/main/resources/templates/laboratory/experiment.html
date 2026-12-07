@@ -1,16 +1,18 @@
-<div xmlns:th="http://www.thymeleaf.org" th:fragment="experiment" class="lever-playground" id="lever-playground">
-  <template id="lever-copy">
+<div xmlns:th="http://www.thymeleaf.org" th:fragment="experiment" class="lab-playground"
+     th:data-laboratory-topic="${topic.urlSlug}">
+  <template data-laboratory-copy>
     <span th:each="label : ${laboratoryExperiment.labels}" th:data-label="${label.key}" th:text="${label.value}"></span>
   </template>
-  <section id="lever-animation" class="lab-lesson" aria-labelledby="lever-animation-heading">
-    <h2 id="lever-animation-heading" th:text="${laboratoryExperiment.animationTitle}">Why pushing farther from the pivot is easier</h2>
+  <section class="lab-lesson" th:id="|${topic.urlSlug}-animation|"
+           th:aria-labelledby="|${topic.urlSlug}-animation-heading|">
+    <h2 th:id="|${topic.urlSlug}-animation-heading|" th:text="${laboratoryExperiment.animationTitle}">Mechanism demonstration</h2>
     <p class="lab-intro" th:text="${laboratoryExperiment.animationIntro}"></p>
-    <div id="lever-demo"></div>
+    <div th:id="|${topic.urlSlug}-demo|" data-laboratory-demo></div>
   </section>
   <section id="laboratory" class="lab-lesson" aria-labelledby="laboratory-heading">
     <h2 id="laboratory-heading" th:text="${laboratoryLabel}">Laboratory</h2>
     <p class="lab-intro" th:text="${laboratoryExperiment.description}"></p>
-    <div id="mechanics-lab">
+    <div id="mechanics-lab" data-laboratory-mount>
       <p th:text="${laboratoryExperiment.fallback}"></p>
     </div>
   </section>

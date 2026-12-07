@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { firstContact, gravity, integrateBody, integrateRotation, rotate, tangentVelocity } from '../src/physics/planar.ts';
+import { craneMoment, simulateCrane, standardCrane, startReach } from '../src/crane-model.ts';
 import { simulate } from '../src/physics/simulation.ts';
 import { leverForces, simulateLever, standardLever } from '../src/lever-model.ts';
 
@@ -58,4 +59,23 @@ test('greater torque produces a faster release and higher trajectory before land
   assert.ok(strong.at(-1).launchSpeed > weak.at(-1).launchSpeed);
   const apex = frames => Math.max(...frames.map(frame => frame.stone.position.y));
   assert.ok(apex(strong) > apex(weak));
+});
+
+test('the crane accelerates, brakes and stops at the requested reach while the load swings', () => {
+  const { frames } = simulateCrane(standardCrane);
+  assert.deepEqual([...new Set(frames.map(frame => frame.phase))], ['accelerating', 'braking', 'stationary']);
+  assert.equal(frames[0].reach, startReach);
+  assert.equal(frames.at(-1).reach, standardCrane.targetReach);
+  assert.ok(frames.every(frame => frame.reach >= startReach && frame.reach <= standardCrane.targetReach));
+  assert.ok(frames.find(frame => frame.rotation.angle < 0));
+  assert.ok(frames.find(frame => frame.phase === 'stationary' && frame.rotation.angle > 0));
+  const stronger = simulateCrane({ ...standardCrane, trolleyAcceleration: 2.4 }).frames;
+  assert.ok(stronger.at(-1).peakSway > frames.at(-1).peakSway);
+});
+
+test('load mass changes the static moment while leaving the ideal swing unchanged', () => {
+  const light = simulateCrane(standardCrane).frames.at(-1);
+  const heavy = simulateCrane({ ...standardCrane, mass: standardCrane.mass * 2 }).frames.at(-1);
+  assert.ok(Math.abs(light.peakSway - heavy.peakSway) < 1e-8);
+  assert.equal(craneMoment(2, 20), 2 * craneMoment(2, 10));
 });

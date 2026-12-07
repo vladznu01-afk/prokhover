@@ -73,3 +73,68 @@ prokhover:
               centimetre: cm
               torque: N·m
               assumptions: The 7 kg board rotates until it hits a stop. If the rock is moving upwards at that moment, it keeps its velocity and leaves the board. The rock does not slide before release. Flight ignores air resistance and ends at first contact with the board or the ground. Playback is slowed down.
+      crane:
+        chapter: mechanics
+        translations:
+          ru:
+            animation-title: Как груз переезжает с одной площадки на другую
+            animation-intro: Проследи за тележкой на стреле и крюком под ней. Сначала лебёдка поднимает ящик. Затем тележка переносит его вправо и лебёдка опускает на новую площадку.
+            description: Задай вылет тележки и её ускорение. Сравни, как раскачивается ящик после разгона и торможения. Масса груза и расстояние до башни определяют его статический момент.
+            fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
+            labels:
+              diagram: Башенный кран с противовесом слева и горизонтальной стрелой справа. Под тележкой на тросе висит деревянный ящик.
+              lifting: Подъём
+              liftingDetail: Лебёдка укорачивает свободную часть троса.
+              carrying: Перенос
+              carryingDetail: Тележка перемещается вдоль стрелы.
+              lowering: Опускание
+              loweringDetail: Лебёдка отдаёт трос над площадкой.
+              mass: Масса груза
+              targetReach: Заданный вылет
+              cableLength: Длина троса
+              trolleyAcceleration: Ускорение тележки
+              actualReach: Расстояние тележки от башни
+              targetMoment: Момент на заданном вылете
+              sway: Наибольший угол качания
+              ready: Тележка у башни
+              accelerating: Тележка разгоняется
+              braking: Тележка тормозит
+              stationary: Тележка остановилась
+              run: Запустить опыт
+              reset: Сбросить
+              tonne: т
+              metre: м
+              acceleration: м/с²
+              torque: кН·м
+              assumptions: Груз на тросе движется как маятник в одной плоскости. Длина троса во время опыта постоянна. Модель учитывает затухание, работает без ветра и показывает только вклад груза в момент. Она не рассчитывает грузоподъёмность крана.
+          en:
+            animation-title: How the crane moves a load between two platforms
+            animation-intro: Watch the trolley on the jib and the hook below it. The hoist lifts the crate, the trolley carries it to the right, and the hoist lowers it onto the new platform.
+            description: Set the trolley's final reach and acceleration. Compare how the crate swings as the trolley speeds up and slows down. The load's mass and its distance from the tower determine its static moment.
+            fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
+            labels:
+              diagram: A tower crane with a counterweight on the left and a horizontal jib on the right. A wooden crate hangs below the trolley.
+              lifting: Lift
+              liftingDetail: The hoist winds in the rope.
+              carrying: Carry
+              carryingDetail: The trolley travels along the jib.
+              lowering: Lower
+              loweringDetail: The hoist pays out rope over the platform.
+              mass: Load mass
+              targetReach: Target reach
+              cableLength: Rope length
+              trolleyAcceleration: Trolley acceleration
+              actualReach: Trolley distance from the tower
+              targetMoment: Moment at target reach
+              sway: Peak swing angle
+              ready: Trolley near the tower
+              accelerating: The trolley is accelerating
+              braking: The trolley is braking
+              stationary: The trolley has stopped
+              run: Run experiment
+              reset: Reset
+              tonne: t
+              metre: m
+              acceleration: m/s²
+              torque: kN·m
+              assumptions: The load swings like a pendulum in one plane. The rope length is fixed during each run. The model includes damping, ignores wind and shows only the load's contribution to the moment. It does not calculate the crane's lifting capacity.

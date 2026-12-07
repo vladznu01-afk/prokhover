@@ -18,6 +18,7 @@ spring:
       - classpath:explore/edible-plants/lesson.yml
       - classpath:explore/rope/lesson.yml
       - classpath:explore/lever/lesson.yml
+      - classpath:explore/crane/lesson.yml
       - classpath:content/ru/site.yml
       - classpath:content/ru/science.yml
       - classpath:content/ru/home-garden.yml

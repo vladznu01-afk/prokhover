@@ -41,7 +41,7 @@ class SeoTests {
         assertTrue("$origin/article/static-electricity" in urls)
         assertTrue("$origin/en/article/static-electricity" in urls)
         for (prefix in listOf("", "/en")) {
-            for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap")) {
+            for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap", "crane")) {
                 assertTrue("$origin$prefix/learning-mode/$slug" in urls)
             }
             assertTrue("$origin$prefix/learning-mode/bicycle" !in urls)
@@ -71,6 +71,12 @@ class SeoTests {
             assertEquals(200, lesson.statusCode())
             assertTrue("""id="laboratory"""" in lesson.body())
             assertTrue("""src="/lab-assets/""" in lesson.body())
+
+            val crane = get("$prefix/learning-mode/crane")
+            assertEquals(200, crane.statusCode())
+            assertTrue("""id="crane-animation"""" in crane.body())
+            assertTrue("""data-laboratory-topic="crane"""" in crane.body())
+            assertTrue("""id="laboratory"""" in crane.body())
 
             val unrelatedLesson = get("$prefix/learning-mode/rope")
             assertEquals(200, unrelatedLesson.statusCode())

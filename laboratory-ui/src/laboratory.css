@@ -1,4 +1,4 @@
-.lever-playground {
+.lab-playground {
   display: grid;
   gap: inherit;
 }
@@ -249,3 +249,46 @@
 }
 
 .lever-telemetry strong { margin-inline-start: .25rem; }
+
+.crane-figure {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid #d6cbb1;
+  border-radius: .4rem;
+  background: linear-gradient(160deg, #f8efdb, #fbf8eb);
+}
+
+.crane-figure svg {
+  display: block;
+  width: 100%;
+  max-width: 740px;
+  height: auto;
+  margin-inline: auto;
+}
+
+.crane-phases {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .55rem;
+  margin: .85rem 0 0;
+  padding: 0;
+  list-style: none;
+  font: .9rem/1.45 system-ui, sans-serif;
+}
+
+.crane-phases li {
+  padding: .5rem .65rem;
+  border-block-start: 2px solid #c2b598;
+}
+
+.crane-phases li[aria-current="step"] {
+  border-color: #31574a;
+  background: #e8eee1;
+}
+
+.crane-phases span { display: block; }
+
+@media (max-width: 480px) {
+  .crane-phases { grid-template-columns: 1fr; }
+  .crane-phases li { border-block-start: 0; border-inline-start: 2px solid #c2b598; }
+}
