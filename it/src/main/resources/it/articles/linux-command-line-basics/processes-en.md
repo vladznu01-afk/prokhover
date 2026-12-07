@@ -1,48 +1,34 @@
-# Processes
+# Linux Processes: Finding and Stopping a Program
 
-## Зачем это нужно
+A command can create a **process**, a running instance of a program. If two people start `sleep`, each gets a separate process. The kernel assigns each a numeric **process ID**, or PID. You can use it to inspect a particular process and send a signal to it.
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
-
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/git/article-1-git-course.avif)
-
-## Основные термины
-
-Article terms: ps, top, htop, kill, Java process, PID.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
+## Start a process and find it
 
 ```bash
-ps aux | grep '[j]ava'
-kill -TERM 2481
+sleep 120 &
+demo_pid=$!
+ps -p "$demo_pid" -o pid,ppid,stat,etime,args
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+`&` starts the command in the background, so Bash returns the prompt immediately. `$!` holds the PID of the latest background job. In `ps`, `-p` selects that PID and `-o` sets the columns. Example output:
 
-## Как читать и проектировать решение
+```text
+    PID    PPID STAT     ELAPSED COMMAND
+   2410    2053 S          00:01 sleep 120
+```
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+`PPID` is the parent’s PID, here your shell. `S` means the process is sleeping, or waiting for an event. `ELAPSED` shows the time since launch, and `COMMAND` shows the command and its arguments. The IDs and time will vary.
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+`ps` takes a snapshot. To watch CPU or memory use change, open `top`, then press `q` to leave. Low CPU use is normal for `sleep`.
 
-## Последовательность работы
+## Stop the practice process
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+```bash
+kill -TERM "$demo_pid"
+wait "$demo_pid"
+ps -p "$demo_pid" -o pid,args
+```
 
-## Итог
+`kill` sends a signal. `TERM` asks the process to shut down. A program can handle it and close files before exiting. `wait` waits for your child process to finish. Bash may print a termination message, and the final `ps` shows its header with no process row. If the PID is already gone, `sleep` finished on its own. For a service managed by a service manager, identify the service and use its regular stop command. A PID can later be assigned to a different process.
 
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[ps reference](https://man7.org/linux/man-pages/man1/ps.1.html) · [Bash manual on job control](https://www.gnu.org/software/bash/manual/html_node/Job-Control-Builtins.html) · [Next: addresses and ports](/en/category/it-tech/articles/linux-command-line-basics/ports)

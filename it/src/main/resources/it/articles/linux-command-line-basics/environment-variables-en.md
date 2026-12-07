@@ -1,48 +1,33 @@
-# Environment Variables
+# Environment Variables: Passing Settings to a Program
 
-## Зачем это нужно
+A shell variable stores a value in your current Bash session. The **environment** is a set of name–value pairs that the shell passes to a program it starts. A server, for example, might read `PORT` from its environment at startup. The same program can receive different settings on different runs.
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
-
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/git/article-1-git-course.avif)
-
-## Основные термины
-
-Article terms: environment variables, export, PATH, DATABASE_URL, JWT_SECRET.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
+## What a child Bash can see
 
 ```bash
-export DATABASE_URL='jdbc:postgresql://localhost:5432/app'
-printf '%s\n' "$DATABASE_URL"
+unset DEMO_PORT
+DEMO_PORT=8080
+printf '%s\n' "$DEMO_PORT"
+bash -c 'printf "%s\n" "$DEMO_PORT"'
+export DEMO_PORT
+bash -c 'printf "%s\n" "$DEMO_PORT"'
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+The first `printf` prints `8080`, the next prints a blank line, and the last prints `8080` again. `bash -c` launches another Bash and runs the command you supply. The single quotes leave `$DEMO_PORT` for the child shell to expand. Before `export`, the child doesn’t receive the value. After `export`, newly launched programs can read it.
 
-## Как читать и проектировать решение
+## Give one command a different value
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+```bash
+DEMO_PORT=9090 bash -c 'printf "%s\n" "$DEMO_PORT"'
+printf '%s\n' "$DEMO_PORT"
+```
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+You get `9090`, then `8080`. The assignment before `bash` changes the environment of that invocation. A process that is already running will keep its settings until it reloads them or starts again with a new environment.
 
-## Последовательность работы
+## How Bash finds a program
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+`PATH` is a list of directories separated by colons. When you type an external command name without a `/`, Bash searches those directories for an executable with that name. `command -v curl` shows what would run, and `printf '%s\n' "$PATH"` displays the search list. A `.env` file needs a tool or application to load it before its values are available.
 
-## Итог
+Use dummy values in practice. Keep passwords and tokens out of commands recorded in shell history and out of logs.
 
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Bash manual on the environment](https://www.gnu.org/software/bash/manual/html_node/Environment.html) · [Next: processes and PIDs](/en/category/it-tech/articles/linux-command-line-basics/processes)

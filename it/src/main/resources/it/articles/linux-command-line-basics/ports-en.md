@@ -1,48 +1,30 @@
-# Ports
+# Linux Ports: Which Process Is Listening?
 
-## Зачем это нужно
+In `http://127.0.0.1:8000/`, `8000` is the **port**. The IP address `127.0.0.1` points to this machine, and the port helps the system deliver a TCP connection to the right program. A server ready to accept connections is **listening** on an address and port.
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
+## Find your practice server’s port
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/git/article-1-git-course.avif)
-
-## Основные термины
-
-Article terms: port, localhost, 8080, port conflict, process.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
+If the server from the curl lesson is still running, use it. Otherwise start Python in a new temporary directory in one terminal:
 
 ```bash
-lsof -i :8080
-ss -ltnp | grep 8080
+lab=$(mktemp -d)
+cd "$lab"
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Open a second terminal. The `ss` command comes with Linux’s iproute2 tools.
 
-## Как читать и проектировать решение
+```bash
+ss -ltnp 'sport = :8000'
+curl -i http://127.0.0.1:8000/
+```
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+`-l` keeps listening sockets, `-t` selects TCP, `-n` displays numeric addresses and ports, and `-p` asks for process information. The filter `sport = :8000` selects local port 8000. Look for a `LISTEN` row with `127.0.0.1:8000` in the local address column. For your own server you’ll usually see `python3` and its PID. Details about other users’ processes may be unavailable. `curl` checks the next layer: whether the application answers over HTTP.
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+`127.0.0.1` accepts local connections only. A Linux listener shown as `0.0.0.0:8000` is listening on all local IPv4 addresses. Whether other machines can reach it also depends on network rules.
 
-## Последовательность работы
+## What “address already in use” means
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+While the first server is running, try launching the same Python command in the second terminal from your temporary directory. The system reports `Address already in use` because the first server is already listening on that address and port. Stop your first server with Ctrl+C and run `ss` again. The `LISTEN` row disappears. If another application already uses the original port, choose a free port, such as `8001`, and use it in every command for the exercise.
 
-## Итог
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[ss reference](https://man7.org/linux/man-pages/man8/ss.8.html) · [Python’s local HTTP server](https://docs.python.org/3/library/http.server.html#command-line-interface) · [Next: connect over SSH](/en/category/it-tech/articles/linux-command-line-basics/ssh)

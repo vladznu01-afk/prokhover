@@ -328,8 +328,8 @@ prokhover:
           - logging-monitoring-basics/actuator
       - slug: linux-command-line
         title: { ru: "Основы Linux и командной строки", en: "Linux / Command Line Basics" }
-        description: { ru: "Linux и командная строка для начинающих разработчиков, работающих с серверами и API.", en: "Practical Linux and command-line skills for junior backend developers working with servers and APIs." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
+        description: { ru: "Девять практических уроков. От первой команды в Bash до поиска по журналам, проверки HTTP, диагностики портов и работы по SSH.", en: "Nine practical lessons, from your first Bash command to searching logs, checking HTTP responses and listening ports, and working over SSH." }
+        level: { ru: "Начальный", en: "Beginner" }
         focus: { ru: "Инструменты разработчика", en: "Developer Tools" }
         image: /it-assets/images/git/preview-course.avif
         articles:

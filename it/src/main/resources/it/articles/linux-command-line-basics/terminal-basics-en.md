@@ -1,49 +1,42 @@
-# Terminal Basics
+# The Terminal, Bash, and Your First Command
 
-## Зачем это нужно
+A terminal is the window where you type commands and see what they return. A **shell** reads those commands and decides what to run. Bash is one shell. Open a terminal on Linux and type `bash` to follow the examples in this course. Type `exit` to return to your previous shell.
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
+## How to read a command
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+The line where the terminal waits for input is the prompt. Examples often show it as `$`. Copy only what follows the prompt. The command `ls -l /tmp` has three parts:
 
-![Practical flow](/it-assets/images/git/article-1-git-course.avif)
+- `ls` is the command name. It lists the contents of a directory.
+- `-l` is an option. It asks for a detailed listing.
+- `/tmp` is an argument. It tells the command which directory to list.
 
-## Основные термины
-
-Article terms: terminal, shell, Bash, working directory, absolute path, relative path.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
+Run one line at a time. The lines under “Example output” are what the program prints.
 
 ```bash
+printf '%s\n' 'Hello, Linux'
 pwd
-printf '%s\n' "$SHELL"
-whoami
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Example output:
 
-## Как читать и проектировать решение
+```text
+Hello, Linux
+/home/alex
+```
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+`printf` prints the text you give it. `%s` inserts a string and `\n` ends the line. `pwd` prints the current directory, so the second line will look different on your machine. The quotes around `'Hello, Linux'` keep the words and the space together as one argument.
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+## Output, errors, and exit status
 
-## Последовательность работы
+```bash
+true
+printf '%s\n' "$?"
+false
+printf '%s\n' "$?"
+```
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+You’ll see `0`, then `1`. The `true` and `false` commands themselves print nothing. Bash stores the previous command’s exit status in `$?`. Zero usually means success, and other values depend on the command. Read `$?` right away because the next command replaces it. Programs typically write error messages to a separate stream, **stderr**. Regular output goes to **stdout**. Both appear in the terminal by default.
 
-## Итог
+Try `sleep 15`. The prompt stays away while the command runs. Press Ctrl+C to interrupt the wait and get the prompt back.
 
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Bash manual on exit status](https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html) · [Next: navigate directories and read paths](/en/category/it-tech/articles/linux-command-line-basics/navigation)

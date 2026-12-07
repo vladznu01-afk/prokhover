@@ -1,48 +1,47 @@
-# SSH
+# SSH: Running Commands on Another Computer
 
-## Зачем это нужно
+SSH opens an encrypted connection to a remote computer. Your terminal stays on your machine, but after login the server runs your commands. For this exercise, use a training server you have permission to access. Replace `alex` and `server.example` with your assigned username and server address. The example address is a placeholder.
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
+## Check where each command runs
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/git/article-1-git-course.avif)
-
-## Основные термины
-
-Article terms: SSH, keys, ssh, scp, remote server.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
+In your local terminal, run:
 
 ```bash
-ssh deploy@server.example.com
-scp app.jar deploy@server.example.com:/opt/app/
+hostname
+ssh alex@server.example
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+The first command shows your computer’s name. The second opens a remote shell using the server account `alex`. After a successful login, when you see the server’s prompt, run:
 
-## Как читать и проектировать решение
+```bash
+hostname
+pwd
+exit
+```
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+Now `hostname` shows the server’s name, and `pwd` prints a directory on the server. `exit` closes the remote shell and returns you to the local one.
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+On the first connection, SSH may display a **host key fingerprint**, a short representation of the server’s key. Compare it with the fingerprint shared through a trusted channel by the administrator or hosting panel before accepting. If the key changes unexpectedly on a later connection, ask the administrator what changed. The host key answers the question “Which server am I connecting to?”
 
-## Последовательность работы
+## How the server checks who you are
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+For key-based login, you have a public key and a private key. The public key is installed under your account on the server. You keep the private key. The client proves it holds that key without sending the private key itself. If you see `Permission denied (publickey)`, start by checking the username and which public key the administrator installed for that account.
 
-## Итог
+## Run one remote command and copy one file
 
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+```bash
+ssh alex@server.example 'hostname; pwd'
+```
+
+SSH runs both commands on the server and then exits. The quotes pass the whole string to the remote shell. Without quotes, local Bash would split at `;` and run `pwd` on your own machine.
+
+```bash
+lab=$(mktemp -d)
+cd "$lab"
+printf '%s\n' 'Hello from my laptop' > hello.txt
+scp hello.txt alex@server.example:./linux-course-hello.txt
+```
+
+The argument on the left is the local file. On the right, the colon separates the server name from the remote path. `./linux-course-hello.txt` names a file in the remote home directory. Use an unused filename to preserve any existing files. Check the copy with `ssh alex@server.example 'cat linux-course-hello.txt'`.
+
+[OpenSSH login manual](https://man.openbsd.org/ssh) · [scp manual](https://man.openbsd.org/scp) · [Back to the course](/en/category/it-tech/courses/linux-command-line)

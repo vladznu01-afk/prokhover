@@ -1,48 +1,40 @@
-# grep and Search
+# Searching Files with grep
 
-## Зачем это нужно
-
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
-
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/git/article-1-git-course.avif)
-
-## Основные термины
-
-Article terms: grep, grep -r, errors, logs, configuration.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
+When an application writes hundreds of events to a log, `grep` can find lines containing specific text. This exercise starts with three lines: a successful startup, a connection error, and a retry.
 
 ```bash
-grep -n "ERROR" logs/app.log
-grep -r "DATABASE_URL" /opt/course-portal
+lab=$(mktemp -d)
+cd "$lab"
+mkdir logs
+printf '%s\n' 'INFO started' 'ERROR database unavailable' 'INFO retry' > logs/app.log
+grep -nF 'ERROR' logs/app.log
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+The result is `2:ERROR database unavailable`. `-n` adds the line number and `-F` searches for literal text. Quotes pass the search term as one argument. `grep` prints the whole matching line, so you can see what failed.
 
-## Как читать и проектировать решение
+## Change what you’re looking for
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+```bash
+grep -nFi 'error database' logs/app.log
+grep -rnF 'ERROR' logs
+grep -n '^INFO ' logs/app.log
+```
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+- `-i` ignores case. The first command finds the same error even though the query is lowercase.
+- `-r` searches through a directory and its subdirectories. The second command prefixes the line number with the filename: `logs/app.log:2:ERROR database unavailable`.
+- The third command leaves out `-F`. By default, `grep` interprets a regular expression, a pattern with special characters. `^` means the start of a line, so the command finds the two `INFO` entries.
 
-## Последовательность работы
+You can leave out the filename when another command is already printing the lines. In `printf '%s\n' 'INFO ready' 'ERROR failed' | grep -F 'ERROR'`, the pipe `|` sends the regular output of the left-hand command into the right-hand command. The result is one line, `ERROR failed`.
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+## Tell an empty result from a failure
 
-## Итог
+```bash
+grep -F 'TIMEOUT' logs/app.log
+printf '%s\n' "$?"
+grep -F 'TIMEOUT' logs/missing.log
+printf '%s\n' "$?"
+```
 
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+You get `1`, then `2`. First, the program read the file and found no match. Second, `grep` prints an error because the file is missing. Exit status `0` means that a match was found. To check your understanding, search for `database unavailable` regardless of case and print its line number.
+
+[GNU grep manual](https://www.gnu.org/software/grep/manual/grep.html) · [Next: make HTTP requests with curl](/en/category/it-tech/articles/linux-command-line-basics/curl)

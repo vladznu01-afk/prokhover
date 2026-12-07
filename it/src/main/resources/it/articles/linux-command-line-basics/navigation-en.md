@@ -1,49 +1,35 @@
-# Navigation
+# Paths and Directories in Linux
 
-## Зачем это нужно
+When a path doesn’t start with `/`, a command normally looks it up from the **current directory**. The same command can work in one directory and report a missing file in another. Use `pwd` to see where you are and `ls` to see what’s there.
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
-
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/git/article-1-git-course.avif)
-
-## Основные термины
-
-Article terms: pwd, ls, cd, ls -la, directories, hidden files.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
+## Walk through a directory tree
 
 ```bash
+lab=$(mktemp -d)
+mkdir -p "$lab/service/logs"
+cd "$lab"
+ls
+cd service
 pwd
-ls -la /var/log
-cd /opt/course-portal
+ls -a
+cd logs
+cd ..
+pwd
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+`mktemp -d` makes a fresh temporary directory. The `$(...)` expression captures its path in the variable `lab`. Quotes keep the path together as one argument. The first `ls` prints `service`. The first `pwd` shows a path ending in `/service`. The `-a` option includes names that start with a dot. Among them are `.`, the current directory, and `..`, its parent. After `cd logs`, `cd ..` takes you back to `service`, which the second `pwd` confirms.
 
-## Как читать и проектировать решение
+## Two paths to the same directory
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+While in `service`, run:
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+```bash
+ls logs
+ls "$lab/service/logs"
+```
 
-## Последовательность работы
+Both commands look in the same empty directory. In the first command, `logs` is a **relative path**. Bash passes it to the program, which looks under the current directory. The second command gets an **absolute path**: `lab` starts with `/`, the filesystem root. That path works from any directory. `cd ~` takes you to your home directory and `cd -` takes you to your previous working directory. You can combine `ls` options: `ls -lah` lists details and hidden names, with sizes shown in readable units.
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+Try `cd "$lab"; ls logs`. There’s no `logs` at that level. Find it at `service/logs` and check where you are with `pwd`.
 
-## Итог
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[GNU manual on `ls`](https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html) · [Next: create and copy files](/en/category/it-tech/articles/linux-command-line-basics/file-operations)

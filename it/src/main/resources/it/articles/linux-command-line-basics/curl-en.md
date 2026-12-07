@@ -1,49 +1,43 @@
-# curl for Backend Work
+# HTTP Requests with curl
 
-## Зачем это нужно
+`curl` contacts a server and shows its response. A browser displays a page, while `curl` lets you see the HTTP status, headers, and raw body. The status shows how the server handled the request. Headers describe the response, such as its format. The body carries the document or data itself.
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
+## Start a local server
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/git/article-1-git-course.avif)
-
-## Основные термины
-
-Article terms: curl, GET, POST, headers, JSON, Authorization.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
+This exercise requires `python3` and `curl`. In your first terminal, run:
 
 ```bash
-curl -i -X POST http://localhost:8080/api/users \
-  -H 'Content-Type: application/json' \
-  -d '{"name":"Ann","email":"ann@example.com"}'
+lab=$(mktemp -d)
+cd "$lab"
+printf '%s\n' '{"status":"ok"}' > health.json
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Python serves the files in the temporary directory. Binding to `127.0.0.1` makes it reachable only from this machine. Leave the first terminal open and run this in a second one:
 
-## Как читать и проектировать решение
+```bash
+curl -i http://127.0.0.1:8000/health.json
+```
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+curl sends a `GET` request by default. `-i` shows the response headers along with its body. Look for `200 OK`, the `Content-Type` header, and the blank line before `{"status":"ok"}`. The HTTP version and other headers may vary.
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+## A response can still report an error
 
-## Последовательность работы
+```bash
+curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:8000/missing.json
+printf '%s\n' "$?"
+curl -fsS http://127.0.0.1:8000/missing.json
+printf '%s\n' "$?"
+```
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+The first command prints `404`, followed by an exit status of `0`. The server couldn’t find the file, but curl successfully received the response. `-sS` hides the progress meter and preserves errors, `-o /dev/null` discards the body, and `-w` prints the status. In the second command, `-f` makes the HTTP error produce exit status `22`.
 
-## Итог
+To send data, `-H` adds a request header and `--data` sets the body. Try sending JSON to the practice server:
 
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+```bash
+curl -i -H 'Content-Type: application/json' --data '{"name":"demo"}' http://127.0.0.1:8000/
+```
+
+`--data` selects `POST`. The practice server serves files and has no handler for `POST`, so it responds with `501`. When you’re done, stop the server with Ctrl+C in the first terminal.
+
+[curl option reference](https://curl.se/docs/manpage.html) · [Next: environment variables](/en/category/it-tech/articles/linux-command-line-basics/environment-variables)
