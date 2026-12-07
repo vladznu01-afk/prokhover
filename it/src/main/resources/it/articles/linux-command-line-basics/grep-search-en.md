@@ -1,23 +1,50 @@
-# Searching Files with grep
+# Find lines with grep
 
-When an application writes hundreds of events to a log, `grep` can find lines containing specific text. This exercise starts with three lines: a successful startup, a connection error, and a retry.
+A program has written a log full of messages, and you only want to see the errors. The `grep` command reads the file and prints the lines that contain the text you were looking for.
+
+## Make a small log file
+
+Open Bash and run these commands one at a time. They create a practice file with three lines. The `>` writes the first line to the file, and `>>` appends each subsequent line.
+
+If `cd` reports an error, stop at that line and check the path.
 
 ```bash
-lab=$(mktemp -d)
-cd "$lab"
-mkdir logs
-printf '%s\n' 'INFO started' 'ERROR database unavailable' 'INFO retry' > logs/app.log
-grep -nF 'ERROR' logs/app.log
+mkdir -p ~/linux-practice/grep-demo/logs
+cd ~/linux-practice/grep-demo
+echo 'INFO started' > logs/app.log
+echo 'ERROR database unavailable' >> logs/app.log
+echo 'INFO retrying' >> logs/app.log
 ```
 
-The result is `2:ERROR database unavailable`. `-n` adds the line number and `-F` searches for literal text. Quotes pass the search term as one argument. `grep` prints the whole matching line, so you can see what failed.
+## Find the error and its line number
+
+```bash
+grep 'ERROR' logs/app.log
+```
+
+Read the command from left to right. `grep` looks for `ERROR` in `logs/app.log`. You should see a single line:
+
+```text
+ERROR database unavailable
+```
+
+Add `-n` to see the line number. `grep -n 'ERROR' logs/app.log` prints `2:ERROR database unavailable`. The 2 tells you where to find that error in the original file.
 
 <figure class="article-figure">
   <img src="/it-assets/images/linux/grep-filter-en.avif" alt="grep reads three log lines. Only line 2 matches ERROR, so grep returns that line with its number." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>grep -nF keeps all of line 2. ERROR determines which line passes the filter.</figcaption>
 </figure>
 
+## Try it yourself
+
+Search for `INFO` instead of `ERROR`. You should see two lines, numbered `1` and `3`.
+
+<details class="it-lesson-extra">
+<summary>Include nearby lines and search several files</summary>
+
 ## Change what you’re looking for
+
+The `-F` option searches for literal text. That matters once you start using special characters. Run the following commands in `~/linux-practice/grep-demo`.
 
 ```bash
 grep -nFi 'error database' logs/app.log
@@ -72,5 +99,7 @@ grep -n -B 1 -F 'ERROR' logs/worker.log
 ```
 
 The recursive search finds one error in `app.log` and one in `worker.log`. The last command shows that the write error in `worker.log` follows a disk warning. That’s a reason to check available space. Two neighboring entries alone do not establish which event caused the failure.
+
+</details>
 
 [GNU grep manual](https://www.gnu.org/software/grep/manual/grep.html) · [Next: make HTTP requests with curl](/en/category/it-tech/articles/linux-command-line-basics/curl)

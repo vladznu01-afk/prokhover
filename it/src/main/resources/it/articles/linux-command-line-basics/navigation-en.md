@@ -1,34 +1,51 @@
-# Paths and Directories in Linux
+# How to Move Between Folders in Linux
 
-When a path doesn’t start with `/`, a command normally looks it up from the **current directory**. The same command can work in one directory and report a missing file in another. Use `pwd` to see where you are and `ls` to see what’s there.
+The terminal always has a current folder. `pwd` shows where you are, `ls` shows what’s there, and `cd` takes you to another folder.
 
-## Walk through a directory tree
+## Make a place to practice
 
 ```bash
-lab=$(mktemp -d)
-mkdir -p "$lab/service/logs"
-cd "$lab"
-ls
+cd ~
+mkdir -p linux-practice
+cd linux-practice
+mkdir -p service
 cd service
+mkdir -p logs
 pwd
-ls -a
+```
+
+`cd ~` takes you home. `mkdir` makes a folder, and `cd` moves you into it. By the last line, the path should end in `linux-practice/service`.
+
+## Go down one level and come back up
+
+```bash
 cd logs
+pwd
 cd ..
 pwd
 ```
 
-`mktemp -d` makes a fresh temporary directory. The `$(...)` expression captures its path in the variable `lab`. Quotes keep the path together as one argument. The first `ls` prints `service`. The first `pwd` shows a path ending in `/service`. The `-a` option includes names that start with a dot. Among them are `.`, the current directory, and `..`, its parent. After `cd logs`, `cd ..` takes you back to `service`, which the second `pwd` confirms.
+The first path ends in `/service/logs`. The second ends in `/service`. `..` means the folder one level above. On the diagram, `$lab` stands for your `linux-practice` folder. You can follow the diagram without typing `$lab` yet.
 
 <figure class="article-figure">
   <img src="/it-assets/images/linux/directory-tree-en.avif" alt="The service directory is inside $lab. From service, cd logs descends into logs and cd .. goes back up." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>The cd .. arrow leads to the parent, no matter how you entered logs. You’ll create release notes later.</figcaption>
 </figure>
 
+## Check your understanding
+
+In `service`, run `ls`. You’ll see `logs`. Now run `cd ..` and `ls` again. You’ll see `service` because you’re looking from one level up.
+
+<details class="it-lesson-extra">
+<summary>Read full paths and folder names with spaces</summary>
+
 ## Two paths to the same directory
 
-While in `service`, run:
+The first line saves the full path to the practice folder under the name `lab`.
 
 ```bash
+lab="$HOME/linux-practice"
+cd "$lab/service"
 ls logs
 ls "$lab/service/logs"
 ```
@@ -48,7 +65,7 @@ In the same practice directory, create a folder whose name contains a space. The
 
 ```bash
 cd "$lab"
-mkdir 'release notes'
+mkdir -p 'release notes'
 cd 'release notes'
 pwd
 cd ..
@@ -66,5 +83,7 @@ When Linux says `No such file or directory`, verify one component at a time. Sta
 ## Practice: reach a sibling directory
 
 From `"$lab/service/logs"`, run `cd ../..`. The first `..` goes up from `logs` to `service`, and the second takes you back to the practice directory. Try reaching `release notes` from `logs` with one command. The solution is `cd '../../release notes'`. Confirm it with `pwd` and then `ls -a`.
+
+</details>
 
 [GNU manual on `ls`](https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html) · [Next: create and copy files](/en/category/it-tech/articles/linux-command-line-basics/file-operations)

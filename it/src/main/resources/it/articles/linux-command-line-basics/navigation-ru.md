@@ -1,34 +1,51 @@
-# Пути и каталоги в Linux
+# Как переходить между папками в Linux
 
-Команда открывает файл относительно **текущего каталога**, если вы передали ей путь без начального `/`. Поэтому одна и та же команда может работать в одном каталоге и выдавать ошибку в другом. Спрашивайте `pwd`, где вы сейчас, и `ls`, что находится рядом.
+В терминале всегда есть текущая папка. `pwd` показывает, где вы, `ls` показывает, что лежит рядом, а `cd` открывает другую папку.
 
-## Пройдите маршрут руками
+## Создайте место для упражнений
 
 ```bash
-lab=$(mktemp -d)
-mkdir -p "$lab/service/logs"
-cd "$lab"
-ls
+cd ~
+mkdir -p linux-practice
+cd linux-practice
+mkdir -p service
 cd service
+mkdir -p logs
 pwd
-ls -a
+```
+
+`cd ~` возвращает в домашнюю папку. `mkdir` создаёт папку, а `cd` переводит вас внутрь неё. После последней строки путь будет заканчиваться на `linux-practice/service`.
+
+## Спуститесь на один уровень и вернитесь
+
+```bash
 cd logs
+pwd
 cd ..
 pwd
 ```
 
-`mktemp -d` создаёт отдельный временный каталог, а `$(...)` подставляет его путь в переменную `lab`. Кавычки сохраняют путь одним аргументом. Первый `ls` покажет `service`. Первый `pwd` покажет путь, оканчивающийся на `/service`. Ключ `-a` включает имена, начинающиеся с точки. Среди них `.` для текущего каталога и `..` для родительского. После `cd logs` команда `cd ..` вернёт вас в `service`. Второй `pwd` это подтвердит.
+Первый путь заканчивается на `/service/logs`. Второй — на `/service`. `..` означает папку на один уровень выше. На схеме `$lab` обозначает вашу учебную папку `linux-practice`. Вводить `$lab` пока не нужно.
 
 <figure class="article-figure">
   <img src="/it-assets/images/linux/directory-tree-en.avif" alt="Каталог service лежит внутри $lab. Команда cd logs ведёт из service в logs, а cd .. возвращает обратно." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Стрелка cd .. ведёт к родителю, даже если вы попали в logs из другого каталога. Папку release notes создадим ниже.</figcaption>
 </figure>
 
+## Проверьте себя
+
+Из папки `service` выполните `ls`. Вы увидите `logs`. Затем выполните `cd ..` и снова `ls`. Теперь вы увидите `service`: изменилась папка, из которой вы смотрите.
+
+<details class="it-lesson-extra">
+<summary>Как читать длинные пути и имена с пробелами</summary>
+
 ## Один каталог двумя способами
 
-Находясь в `service`, выполните:
+Первая команда ниже запоминает полный путь к учебной папке под именем `lab`.
 
 ```bash
+lab="$HOME/linux-practice"
+cd "$lab/service"
 ls logs
 ls "$lab/service/logs"
 ```
@@ -48,7 +65,7 @@ ls "$lab/service/logs"
 
 ```bash
 cd "$lab"
-mkdir 'release notes'
+mkdir -p 'release notes'
 cd 'release notes'
 pwd
 cd ..
@@ -66,5 +83,7 @@ ls -ld 'release notes'
 ## Практика: путь от дочерней папки к соседней
 
 Находясь в `"$lab/service/logs"`, выполните `cd ../..`. Первый `..` выйдет из `logs` в `service`, второй — в учебный каталог. Попробуйте добраться до папки `release notes` из `logs` одной командой. Решение — `cd '../../release notes'`. Проверьте его сначала через `pwd`, потом через `ls -a`.
+
+</details>
 
 [Руководство GNU по `ls`](https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html) · [Дальше: создание и копирование файлов](/category/it-tech/articles/linux-command-line-basics/file-operations)

@@ -1,37 +1,34 @@
-# The Terminal, Bash, and Your First Command
+# Your First Command in the Linux Terminal
 
-A terminal is the window where you type commands and see what they return. A **shell** reads those commands and decides what to run. Bash is one shell. Open a terminal on Linux and type `bash` to follow the examples in this course. Type `exit` to return to your previous shell.
+A terminal is the window where you type commands. **Bash** is a program that reads and runs them. Open a terminal on Linux. If you’re using a different shell, type `bash` and press Enter. Run one line at a time in the exercises.
 
-## How to read a command
-
-The line where the terminal waits for input is the prompt. Examples often show it as `$`. Copy only what follows the prompt. The command `ls -l /tmp` has three parts:
-
-- `ls` is the command name. It lists the contents of a directory.
-- `-l` is an option. It asks for a detailed listing.
-- `/tmp` is an argument. It tells the command which directory to list.
-
-Run one line at a time. The lines under “Example output” are what the program prints.
+## Find out where you are
 
 ```bash
-printf '%s\n' 'Hello, Linux'
 pwd
 ```
 
-Example output:
+This prints the path to your current folder, for example `/home/alex`. Your name after `/home/` may be different. Now run `ls`. This lists the files and folders at that location. An empty folder produces an empty list.
 
-```text
-Hello, Linux
-/home/alex
+## Give the command a more specific job
+
+```bash
+ls -l /tmp
 ```
 
-`printf` prints the text you give it. `%s` inserts a string and `\n` ends the line. `pwd` prints the current directory, so the second line will look different on your machine. The quotes around `'Hello, Linux'` keep the words and the space together as one argument.
-
-Bash finds the command name and passes two arguments to the program. The `ls` program interprets `-l` as its own option.
+`ls` means list the contents. `-l` asks for details. `/tmp` tells the command which folder to list. Leave off `/tmp` and it lists the current folder. The diagram breaks down that same line.
 
 <figure class="article-figure">
   <img src="/it-assets/images/linux/command-parts-en.avif" alt="Bash separates ls -l /tmp into the command ls, the option -l, and the argument /tmp." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Replace /tmp with /home to list a different directory. The -l option still requests a detailed listing.</figcaption>
 </figure>
+
+## Check your understanding
+
+Compare `ls /tmp` and `ls -l /tmp`. The names come from the same folder. The detailed view adds information beside the names. Then run `pwd` again. Your current folder is still the same because `ls` only lists its contents.
+
+<details class="it-lesson-extra">
+<summary>When a command fails: messages and exit codes</summary>
 
 ## Output, errors, and exit status
 
@@ -80,8 +77,6 @@ printf '%s\n' "$?"
 
 The first line shows what Bash would invoke for `curl` if it’s installed. For the invented name, `command -v` normally prints nothing and exits with `1`. In the last case, `ls` was found and ran, but couldn’t read the specified directory. It prints an explanation and returns a nonzero status. If you enter the invented name as a command, Bash reports `command not found` and normally returns `127`. These clues lead to different questions: “Is the command installed?” and “Did I give it the right path?”
 
-## Practice: predict what Enter will do
-
-Compare `printf '[%s]\n' one two` with `printf '[%s]\n' 'one two'`. The first prints two lines, `[one]` and `[two]`. The second prints one line, `[one two]`. Then run `pwd` and check `$?`. The path appears in regular output and status `0` confirms success. You’ve now checked how the shell divided the input, what the program printed, and how the command ended.
+</details>
 
 [Bash manual on exit status](https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html) · [Next: navigate directories and read paths](/en/category/it-tech/articles/linux-command-line-basics/navigation)

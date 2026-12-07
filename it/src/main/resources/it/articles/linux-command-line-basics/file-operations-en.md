@@ -1,47 +1,43 @@
-# Creating, Copying, and Removing Files
+# How to Create a File and Copy It
 
-Suppose you want to keep an original settings file before changing it. `cp` makes a copy, `mv` moves or renames a file, and `rm` removes its name. All the paths in this exercise are inside a new temporary directory.
+Before changing a setting, it helps to save a copy. We’ll use a practice file with just one line. Run the commands in the practice folder. To repeat the exercise, use a fresh name instead of `file-demo` so you keep the previous files.
 
-## Create a file and read it back
+## Write one value
+
+If `cd` reports an error, stop at that line and check the path.
 
 ```bash
-lab=$(mktemp -d)
-cd "$lab"
+mkdir -p ~/linux-practice/file-demo
+cd ~/linux-practice/file-demo
 mkdir -p config backup
-touch config/app.env
-printf '%s\n' 'PORT=8080' > config/app.env
+echo PORT=8080 > config/app.env
 cat config/app.env
 ```
 
-`mkdir -p` creates directories and any missing parents. `touch` creates an empty file if it doesn’t exist, or updates timestamps if it does. `>` is a shell redirection: it opens the file for writing and clears existing content. It can also create the file, so `touch` in this example is optional. `cat` prints the content, `PORT=8080`.
+`echo` normally prints text in the terminal. The `>` sign puts the text in the file you name. `cat` shows the file contents. You should see `PORT=8080`.
 
-## Make a copy and change just the original
+## Change the original and compare
 
 ```bash
-cp -i config/app.env backup/app.env
-printf '%s\n' 'PORT=9090' > config/app.env
-cat config/app.env backup/app.env
-mv -i backup/app.env backup/app.env.saved
-ls backup
+cp config/app.env backup/app.env
+echo PORT=9090 > config/app.env
+cat config/app.env
+cat backup/app.env
 ```
 
-`cat` prints `PORT=9090` and then `PORT=8080`, in the order you passed the files. After `mv`, `backup` contains `app.env.saved`. The `-i` option makes `cp` and `mv` ask before overwriting a destination file. If you give either command an existing directory as the destination, it uses the original filename inside that directory.
+With `cp`, the source comes first and the destination comes second. The first `cat` prints `PORT=9090`. The second prints `PORT=8080`. The two files are separate once you’ve made the copy.
 
 <figure class="article-figure">
   <img src="/it-assets/images/linux/file-copy-en.avif" alt="cp creates backup/app.env with 8080. A later write changes the original to 9090, while the copy retains 8080." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Compare the lower files after the write. The backup still contains the original value.</figcaption>
 </figure>
 
-## Remove the practice copy
+## Check your understanding
 
-```bash
-pwd
-ls -l backup/app.env.saved
-rm -i backup/app.env.saved
-ls backup
-```
+Run `ls backup` and confirm that it lists `app.env`. Which of the two files would you use to recover the value `8080`? Check your choice with `cat`.
 
-`rm -i` asks whether to remove the file. If you confirm, `ls backup` prints nothing. The original `config/app.env` is still there. `rm` normally bypasses the trash, so check the working directory and exact filename before deleting.
+<details class="it-lesson-extra">
+<summary>Append a line, rename a file, and remove a copy</summary>
 
 ## Replace a file or append to it
 
@@ -60,6 +56,18 @@ You get two lines in the order they were written. Replace `>>` with `>` in the s
   <figcaption>Both branches start from the same file contents. The chosen operator determines the result.</figcaption>
 </figure>
 
+## Remove the practice copy
+
+```bash
+mv -i backup/app.env backup/app.env.saved
+pwd
+ls -l backup/app.env.saved
+rm -i backup/app.env.saved
+ls backup
+```
+
+`rm -i` asks whether to remove the file. If you confirm, `ls backup` prints nothing. The original `config/app.env` is still there. `rm` normally bypasses the trash, so check the working directory and exact filename before deleting.
+
 ## Copy a whole directory
 
 ```bash
@@ -73,5 +81,7 @@ On the first run, `cp -R` creates `config-copy` and copies `app.env` into it. Th
 ## Practice: restore a setting
 
 Make another copy of the configuration as `config/app.env.bak`, write `PORT=7070` to the original, and confirm the backup still contains `PORT=9090`. Restore the original value with `cp -i config/app.env.bak config/app.env`. `-i` prompts before overwriting. After you confirm, `cat config/app.env` should print `PORT=9090`. If it still says `PORT=7070`, check the order of the source and destination and what you entered at the prompt.
+
+</details>
 
 [GNU manual on basic file operations](https://www.gnu.org/software/coreutils/manual/html_node/Basic-operations.html) · [Next: find lines with grep](/en/category/it-tech/articles/linux-command-line-basics/grep-search)

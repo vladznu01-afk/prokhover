@@ -1,23 +1,50 @@
-# Поиск в файлах с grep
+# Поиск строк с grep
 
-Когда приложение пишет сотни событий в журнал, `grep` помогает найти строки, которые содержат нужный текст. В упражнении три строки: успешный запуск, ошибка соединения и повторная попытка.
+У вас есть журнал работы программы. В нём много сообщений, а нужны только ошибки. Команда `grep` читает файл и показывает строки, в которых встретился нужный текст.
+
+## Сделайте маленький журнал
+
+Откройте Bash и выполните команды по очереди. Они создадут учебный файл из трёх строк. Знак `>` записывает первую строку в файл, а `>>` дописывает следующие в конец.
+
+Если команда `cd` сообщит об ошибке, остановитесь на этой строке и проверьте путь.
 
 ```bash
-lab=$(mktemp -d)
-cd "$lab"
-mkdir logs
-printf '%s\n' 'INFO started' 'ERROR database unavailable' 'INFO retry' > logs/app.log
-grep -nF 'ERROR' logs/app.log
+mkdir -p ~/linux-practice/grep-demo/logs
+cd ~/linux-practice/grep-demo
+echo 'INFO started' > logs/app.log
+echo 'ERROR database unavailable' >> logs/app.log
+echo 'INFO retrying' >> logs/app.log
 ```
 
-Результат — `2:ERROR database unavailable`. Опция `-n` добавляет номер строки, а `-F` ищет текст буквально. Кавычки передают поисковую фразу одним аргументом. `grep` выводит всю совпавшую строку, поэтому сразу видно, где возникла ошибка.
+## Найдите ошибку и её номер
+
+```bash
+grep 'ERROR' logs/app.log
+```
+
+Читайте команду слева направо. `grep` ищет текст `ERROR` в файле `logs/app.log`. На экране останется одна строка:
+
+```text
+ERROR database unavailable
+```
+
+Добавьте `-n`, чтобы увидеть номер строки. Команда `grep -n 'ERROR' logs/app.log` напечатает `2:ERROR database unavailable`. Двойка говорит, где искать ошибку в исходном файле.
 
 <figure class="article-figure">
   <img src="/it-assets/images/linux/grep-filter-en.avif" alt="Три строки журнала проходят через grep. Совпадает только строка 2, поэтому grep возвращает её вместе с номером." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>grep -nF сохраняет всю строку 2. Слово ERROR определяет, какая строка пройдёт фильтр.</figcaption>
 </figure>
 
+## Проверьте себя
+
+Поищите `INFO` вместо `ERROR`. Должны появиться две строки с номерами `1` и `3`.
+
+<details class="it-lesson-extra">
+<summary>Как посмотреть соседние строки и искать в нескольких файлах</summary>
+
 ## Измените условия поиска
+
+Флаг `-F` ищет текст буквально. Когда в запросе появятся специальные символы, это станет важно. Команды ниже выполняйте в папке `~/linux-practice/grep-demo`.
 
 ```bash
 grep -nFi 'error database' logs/app.log
@@ -72,5 +99,7 @@ grep -n -B 1 -F 'ERROR' logs/worker.log
 ```
 
 Рекурсивный поиск найдёт одну ошибку в `app.log` и одну в `worker.log`. Последняя команда покажет, что перед ошибкой записи в `worker.log` было предупреждение о диске. Это повод исследовать свободное место, хотя две соседние записи сами по себе ещё не доказывают причину сбоя.
+
+</details>
 
 [Руководство GNU grep](https://www.gnu.org/software/grep/manual/grep.html) · [Дальше: HTTP-запросы через curl](/category/it-tech/articles/linux-command-line-basics/curl)

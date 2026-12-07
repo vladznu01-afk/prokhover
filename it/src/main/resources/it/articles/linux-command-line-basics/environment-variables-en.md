@@ -1,28 +1,50 @@
-# Environment Variables: Passing Settings to a Program
+# Pass a setting to a program
 
-A shell variable stores a value in your current Bash session. The **environment** is a set of name–value pairs that the shell passes to a program it starts. A server, for example, might read `PORT` from its environment at startup. The same program can receive different settings on different runs.
+Programs can read settings from environment variables. A program might get its port number from a variable named `DEMO_PORT`. You’ll give that setting to a program you start from Bash.
 
-## What a child Bash can see
+## Set a value in your Bash shell
 
 ```bash
 unset DEMO_PORT
 DEMO_PORT=8080
-printf '%s\n' "$DEMO_PORT"
-bash -c 'printf "%s\n" "$DEMO_PORT"'
-export DEMO_PORT
-bash -c 'printf "%s\n" "$DEMO_PORT"'
+echo "$DEMO_PORT"
 ```
 
-The first `printf` prints `8080`, the next prints a blank line, and the last prints `8080` again. `bash -c` launches another Bash and runs the command you supply. The single quotes leave `$DEMO_PORT` for the child shell to expand. Before `export`, the child doesn’t receive the value. After `export`, newly launched programs can read it.
+The first command clears the value if you tried this exercise before. The second saves `8080` under the name `DEMO_PORT`. The `$` in the third tells Bash to substitute the saved value. You should see `8080`.
+
+## Pass the value to a new program
+
+```bash
+bash -c 'echo "Port: $DEMO_PORT"'
+```
+
+This starts another Bash. The `-c` option tells it to run the command in single quotes. It prints only `Port:` because it hasn’t received a value yet.
+
+```bash
+export DEMO_PORT
+bash -c 'echo "Port: $DEMO_PORT"'
+```
+
+After `export`, the new Bash receives a copy of the value. It now prints `Port: 8080`. Other programs you start from this Bash can receive the variable in the same way.
 
 <figure class="article-figure">
   <img src="/it-assets/images/linux/env-inheritance-en.avif" alt="The first child Bash starts before export and cannot see DEMO_PORT. A child started after export receives 8080." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Compare two separate launches. export changes the environment supplied to future child processes.</figcaption>
 </figure>
 
+## Try it yourself
+
+Change the value with `DEMO_PORT=9090` and run `bash -c 'echo "Port: $DEMO_PORT"'` again. The variable is already exported, so the output should be `Port: 9090`.
+
+<details class="it-lesson-extra">
+<summary>Give a single command a different value</summary>
+
 ## Give one command a different value
 
+Reset the value from the first example before trying this extension.
+
 ```bash
+export DEMO_PORT=8080
 DEMO_PORT=9090 bash -c 'printf "%s\n" "$DEMO_PORT"'
 printf '%s\n' "$DEMO_PORT"
 ```
@@ -67,5 +89,7 @@ DEMO_PORT=9000 bash -c 'printf "%s\n" "${DEMO_PORT:-8000}"'
 ```
 
 You’ll get `8000` and `9000`. `${DEMO_PORT:-8000}` uses the fallback when the variable is missing or empty. Check the second case by putting an empty assignment, `DEMO_PORT=`, before `bash`. The command prints `8000` again. This form is useful for a setting that may be omitted, such as a port in a practice script.
+
+</details>
 
 [Bash manual on the environment](https://www.gnu.org/software/bash/manual/html_node/Environment.html) · [Next: processes and PIDs](/en/category/it-tech/articles/linux-command-line-basics/processes)

@@ -1,31 +1,44 @@
-# Linux Ports: Which Process Is Listening?
+# Check whether a program is listening on a port
 
-In `http://127.0.0.1:8000/`, `8000` is the **port**. The IP address `127.0.0.1` points to this machine, and the port helps the system deliver a TCP connection to the right program. A server ready to accept connections is **listening** on an address and port.
+When several programs accept requests on one computer, port numbers help send each request to the right program. You’ll start a practice server on port `8000` and find it in Linux’s list of listeners.
 
-## Find your practice server’s port
+## Start the server
 
-If the server from the curl lesson is still running, use it. Otherwise start Python in a new temporary directory in one terminal:
+You’ll need Python 3. Open Bash and run:
+
+If `cd` reports an error, stop at that line and check the path.
 
 ```bash
-lab=$(mktemp -d)
-cd "$lab"
+mkdir -p ~/linux-practice/port-demo
+cd ~/linux-practice/port-demo
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open a second terminal. The `ss` command comes with Linux’s iproute2 tools.
+Leave this terminal open. `127.0.0.1:8000` means “port 8000 on this computer.” Binding to `127.0.0.1` makes the server reachable from this machine.
+
+<figure class="article-figure">
+  <img src="/it-assets/images/linux/loopback-en.avif" alt="The server listens on 127.0.0.1:8000. curl on the same host can connect, but another machine cannot use that address to reach it." width="760" height="440" loading="lazy" decoding="async">
+  <figcaption>127.0.0.1 always points back to the computer sending the request.</figcaption>
+</figure>
+
+## Find the port in a second terminal
 
 ```bash
-ss -ltnp 'sport = :8000'
-curl -i http://127.0.0.1:8000/
+ss -ltn
 ```
 
-`-l` keeps listening sockets, `-t` selects TCP, `-n` displays numeric addresses and ports, and `-p` asks for process information. The filter `sport = :8000` selects local port 8000. Look for a `LISTEN` row with `127.0.0.1:8000` in the local address column. For your own server you’ll usually see `python3` and its PID. Details about other users’ processes may be unavailable. `curl` checks the next layer: whether the application answers over HTTP.
+This lists TCP ports that are accepting connections. TCP is one way for programs to establish a connection. Find the row with `LISTEN` and `127.0.0.1:8000`. Then run `curl http://127.0.0.1:8000/`. If you see HTML, the server also answered your request. Each command checks something different: `ss` finds the listening port, while `curl` shows the program’s response.
 
-`127.0.0.1` accepts local connections only. A Linux listener shown as `0.0.0.0:8000` is listening on all local IPv4 addresses. Whether other machines can reach it also depends on network rules.
+## Try it yourself
+
+Press **Ctrl+C** in the first terminal. Run `ss -ltn` again in the second. Once the server stops, the row for port `8000` disappears, and the same `curl` request can no longer connect.
+
+<details class="it-lesson-extra">
+<summary>Handle an occupied port and compare two listeners</summary>
 
 ## What “address already in use” means
 
-While the first server is running, try launching the same Python command in the second terminal from your temporary directory. The system reports `Address already in use` because the first server is already listening on that address and port. Stop your first server with Ctrl+C and run `ss` again. The `LISTEN` row disappears. If another application already uses the original port, choose a free port, such as `8001`, and use it in every command for the exercise.
+If Python reports `Address already in use`, something is already using that address and port. Check it with the command from the lesson, then pick a free port and use it in all subsequent requests.
 
 ## What each check actually confirms
 
@@ -33,14 +46,9 @@ A `LISTEN` row says the operating system is ready to deliver new TCP connections
 
 Read the full local address to check what the server is bound to. If it listens only on `127.0.0.1:8000`, a different device can’t connect via this computer’s network address. `localhost` usually points to a loopback address, but can resolve to the IPv6 address `::1`. The examples explicitly use IPv4 `127.0.0.1` so the two addresses stay separate.
 
-<figure class="article-figure">
-  <img src="/it-assets/images/linux/loopback-en.avif" alt="The server listens on 127.0.0.1:8000. curl on the same host can connect, but another machine cannot use that address to reach it." width="760" height="440" loading="lazy" decoding="async">
-  <figcaption>127.0.0.1 always points back to the computer sending the request.</figcaption>
-</figure>
-
 ## Practice: compare two listeners
 
-Leave the server on `8000` and check that `8001` is free. In a separate terminal, launch another server from **a new temporary directory**, as in the first exercise, but specify `8001`. In a third terminal, compare:
+Restart the server on `8000` and check that `8001` is free. In a separate terminal, launch another server from **a new temporary directory**, as in the first exercise, but specify `8001`. In a third terminal, compare:
 
 ```bash
 ss -ltn 'sport = :8000'
@@ -54,5 +62,7 @@ You should see two rows with different ports and a `200` response for the second
   <img src="/it-assets/images/linux/two-listeners-en.avif" alt="Before shutdown, ss shows listeners on 8000 and 8001. After the second server stops, only 8000 remains." width="760" height="440" loading="lazy" decoding="async">
   <figcaption>Compare the LISTEN rows. The port belonging to the stopped process disappears.</figcaption>
 </figure>
+
+</details>
 
 [ss reference](https://man7.org/linux/man-pages/man8/ss.8.html) · [Python’s local HTTP server](https://docs.python.org/3/library/http.server.html#command-line-interface) · [Next: connect over SSH](/en/category/it-tech/articles/linux-command-line-basics/ssh)

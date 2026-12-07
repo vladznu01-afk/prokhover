@@ -36,7 +36,7 @@
   <link rel="stylesheet" th:href="@{/css/learning.css}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
   <link rel="stylesheet" th:href="@{/css/explore-pagination.css}" th:if="${catalogPage != null}">
   <script defer th:src="@{/js/explore-pagination.js(v=2)}" th:if="${catalogPage != null}"></script>
-  <link rel="stylesheet" th:href="@{/css/it.css}" th:if="${#strings.startsWith(localizedPath, '/category/it-tech')}">
+  <link rel="stylesheet" th:href="@{/css/it.css(v=2)}" th:if="${#strings.startsWith(localizedPath, '/category/it-tech')}">
   <th:block th:if="${article != null and article.entry.lifeWheel}">
     <link rel="stylesheet" th:href="@{/css/life-wheel.css}">
     <script defer th:src="@{/js/life-wheel.js}"></script>
