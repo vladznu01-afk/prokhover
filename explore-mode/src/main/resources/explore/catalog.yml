@@ -17,7 +17,7 @@ prokhover:
             follow-up-lessons: [friction, campfire]
           - slug: finding-water
             title: { ru: "Как найти воду?", en: "How to Find Water" }
-            locked: true
+            lesson: finding-water
           - slug: edible-plants
             title: { ru: "Съедобные и несъедобные растения", en: "Edible and Inedible Plants" }
             lesson: edible-plants
@@ -28,13 +28,13 @@ prokhover:
             follow-up-lessons: [rope-twisting, rope-ancient-uses]
           - slug: simple-tools
             title: { ru: "Простейшие орудия", en: "Simple Tools" }
-            locked: true
+            lesson: simple-tools
           - slug: simple-housing
             title: { ru: "Простое жилище", en: "Simple Housing" }
-            locked: true
+            lesson: simple-housing
           - slug: soap
             title: { ru: "Мыло", en: "Soap" }
-            locked: true
+            lesson: soap
       - slug: medicine
         title: { ru: "Медицина", en: "Medicine" }
         topics:

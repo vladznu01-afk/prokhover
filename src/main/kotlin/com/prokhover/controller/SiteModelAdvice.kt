@@ -6,7 +6,7 @@ import jakarta.servlet.http.HttpServletRequest
 import org.springframework.web.bind.annotation.ControllerAdvice
 import org.springframework.web.bind.annotation.ModelAttribute
 
-@ControllerAdvice(assignableTypes = [ContentController::class, ItController::class])
+@ControllerAdvice(assignableTypes = [ContentController::class, ItController::class, LaboratoryController::class])
 class SiteModelAdvice(private val content: ContentService) {
     @ModelAttribute("language")
     fun language(request: HttpServletRequest): SiteLanguage {

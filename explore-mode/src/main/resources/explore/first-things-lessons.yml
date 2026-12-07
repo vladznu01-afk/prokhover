@@ -1,0 +1,43 @@
+prokhover:
+  explore:
+    lessons:
+      finding-water:
+        markdown: { ru: explore/finding-water/ru.md, en: explore/finding-water/en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/finding-water.avif
+          width: 1164
+          height: 796
+          alt:
+            ru: Разрез склона. Вода просачивается через песок, движется вдоль более плотного слоя и выходит в ручей.
+            en: A hillside cross-section. Water seeps through sand, follows a denser layer, and emerges into a stream.
+      simple-tools:
+        markdown: { ru: explore/simple-tools/ru.md, en: explore/simple-tools/en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/simple-tools.avif
+          width: 1176
+          height: 796
+          alt:
+            ru: Каменный молоток с рукоятью, деревянный клин в полене и доска на каменной опоре.
+            en: A stone-headed hammer, a wooden wedge in a log, and a board resting on a stone pivot.
+      simple-housing:
+        markdown: { ru: explore/simple-housing/ru.md, en: explore/simple-housing/en.md }
+        layout: feature
+        illustration:
+          src: /images/learning/simple-housing.avif
+          width: 1176
+          height: 784
+          alt:
+            ru: Деревянное укрытие с крышей на стойках и приподнятым настилом.
+            en: A timber shelter with a pitched roof on posts and a raised floor.
+      soap:
+        markdown: { ru: explore/soap/ru.md, en: explore/soap/en.md }
+        layout: feature
+        illustration:
+          src: /images/learning/soap.avif
+          width: 1176
+          height: 794
+          alt:
+            ru: Молекулы мыла вокруг капли жира. Хвосты направлены внутрь капли, круглые головки обращены наружу.
+            en: Soap molecules around an oil droplet, with tails pointing into the oil and round heads facing outward.

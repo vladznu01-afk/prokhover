@@ -23,6 +23,7 @@ repositories {
 dependencies {
     implementation project(':explore-mode')
     implementation project(':it')
+    implementation project(':mechanics-laboratory')
     implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
     implementation "org.commonmark:commonmark:$commonmarkVersion"

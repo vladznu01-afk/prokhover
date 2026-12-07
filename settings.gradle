@@ -1,2 +1,2 @@
 rootProject.name = 'prokhover'
-include('explore-mode', 'it')
+include('explore-mode', 'it', 'mechanics-laboratory', 'laboratory-ui')

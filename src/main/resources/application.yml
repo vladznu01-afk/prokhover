@@ -9,8 +9,11 @@ spring:
       - classpath:content/it-tech.yml
       - classpath:content/life-wheel.yml
       - classpath:explore/catalog.yml
+      - classpath:laboratory/catalog.yml
+      - classpath:laboratory-ui.properties
       - classpath:explore/terms.yml
       - classpath:explore/introduction/lesson.yml
+      - classpath:explore/first-things-lessons.yml
       - classpath:explore/making-fire/lesson.yml
       - classpath:explore/edible-plants/lesson.yml
       - classpath:explore/rope/lesson.yml

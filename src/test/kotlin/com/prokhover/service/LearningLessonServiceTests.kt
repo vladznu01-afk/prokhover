@@ -16,12 +16,14 @@ class LearningLessonServiceTests @Autowired constructor(private val learning: Le
     fun `only unlocked topics with a lesson are available`() {
         val topics = learning.chapter("first-things")!!.topics
         val rope = topics.single { it.slug == "rope" }
-        val water = topics.single { it.slug == "finding-water" }
-        val lever = learning.chapter("mechanics")!!.topics.single { it.slug == "lever" }
+        val mechanics = learning.chapter("mechanics")!!.topics
+        val bicycle = mechanics.single { it.slug == "bicycle" }
+        val lever = mechanics.single { it.slug == "lever" }
 
-        assertTrue(water.locked)
-        assertNull(water.availableLesson)
-        assertNull(water.copy(locked = false).availableLesson)
+        assertTrue(topics.all { it.availableLesson != null })
+        assertTrue(bicycle.locked)
+        assertNull(bicycle.availableLesson)
+        assertNull(bicycle.copy(locked = false).availableLesson)
         assertEquals("rope", rope.availableLesson)
         assertEquals("lever", lever.availableLesson)
         assertNull(lever.copy(locked = true).availableLesson)

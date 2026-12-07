@@ -1,0 +1,39 @@
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'base'
+    id 'com.github.node-gradle.node' version '7.1.0'
+}
+
+node {
+    version = '22.23.5'
+    download = true
+    npmInstallCommand = 'ci'
+}
+
+def viteOutput = layout.buildDirectory.dir('vite')
+def webResources = layout.buildDirectory.dir('web-resources')
+def bundleUi = tasks.register('bundleLaboratoryUi', com.github.gradle.node.npm.task.NpmTask) {
+    dependsOn tasks.named('npmInstall')
+    args = ['run', 'build']
+    inputs.files('package.json', 'package-lock.json', 'tsconfig.json', 'vite.config.mjs')
+    inputs.dir('src')
+    outputs.dir(viteOutput)
+}
+
+tasks.register('packageLaboratoryUi', Sync) {
+    dependsOn bundleUi
+    into webResources
+    from(viteOutput.map { it.dir('assets') }) { into 'static/lab-assets/assets' }
+
+    doLast {
+        def manifest = viteOutput.get().file('.vite/manifest.json').asFile
+        def entry = new JsonSlurper().parse(manifest)['src/main.tsx']
+        def properties = webResources.get().file('laboratory-ui.properties').asFile
+        properties.text = "prokhover.laboratory.ui.script=/lab-assets/${entry.file}\nprokhover.laboratory.ui.stylesheet=/lab-assets/${entry.css.first()}\n"
+    }
+}
+
+tasks.named('assemble') {
+    dependsOn tasks.named('packageLaboratoryUi')
+}

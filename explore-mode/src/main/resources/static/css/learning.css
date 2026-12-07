@@ -575,6 +575,11 @@
 .explore-chapter:last-child { margin-bottom: 0; }
 
 .explore-chapter-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px 14px;
   padding-bottom: 8px;
   margin-bottom: 12px;
   border-bottom: 1px solid var(--lesson-line);
@@ -586,6 +591,20 @@
   font-size: clamp(1.45rem, 2.8vw, 2.05rem);
   font-weight: 500;
 }
+
+.explore-lab-link {
+  padding: .3rem .7rem;
+  border: 1px solid #91aa96;
+  border-radius: .4rem;
+  background: #e8efe2;
+  color: #234b39;
+  font: 650 .85rem/1.35 system-ui, sans-serif;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.explore-lab-link:hover { background: #dce8d9; }
+.explore-lab-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 .explore-topic-state {
   color: var(--lesson-accent);

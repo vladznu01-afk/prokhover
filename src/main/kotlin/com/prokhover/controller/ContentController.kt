@@ -1,5 +1,7 @@
 package com.prokhover.controller
 
+import com.prokhover.laboratory.LaboratoryCatalog
+
 import com.prokhover.config.ContentProperties.InfoPage
 import com.prokhover.explore.service.LearningLessonService
 import com.prokhover.model.SiteLanguage
@@ -89,6 +91,7 @@ class ContentController(
         ))
         model.addAttribute("localizedPath", path)
         model.addAttribute("catalogPage", catalogPage)
+        model.addAttribute("mechanicsLaboratoryPath", LaboratoryCatalog.PATH)
         model.addAttribute("chapters", learning.chapters)
         model.addAttribute("chapterPaths", learning.chapterPages.mapValues { (slug, number) ->
             "${catalogPath(number)}#chapter-$slug"

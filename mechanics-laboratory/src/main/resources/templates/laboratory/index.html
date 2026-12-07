@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<head th:replace="~{fragments/head :: head}"></head>
+<body>
+<header th:replace="~{fragments/header :: header('')}"></header>
+<main class="shell mechanics-laboratory" aria-labelledby="lab-title">
+  <a th:href="@{${language.url('/learning-mode')}}"
+     th:text="${laboratoryPage.learningModeLabel}">← Learning Mode</a>
+  <h1 id="lab-title" th:text="${laboratoryPage.title}">Mechanics Laboratory</h1>
+  <p class="lab-intro" th:text="${laboratoryPage.intro}"></p>
+  <div id="mechanics-lab" th:with="experiment=${laboratoryPage.experiment},lessonUrl=@{${language.url(experiment.lessonPath)}}"
+       th:attr="data-title=${experiment.title},data-description=${experiment.description},data-status=${experiment.status},
+                data-lesson-label=${experiment.lessonLabel},data-lesson-url=${lessonUrl}">
+    <section class="lab-experiment" aria-labelledby="lab-experiment-title">
+      <h2 id="lab-experiment-title" th:text="${experiment.title}">Lever</h2>
+      <p class="lab-status" th:text="${experiment.status}"></p>
+      <p th:text="${experiment.description}"></p>
+      <a th:href="${lessonUrl}" th:text="${experiment.lessonLabel}">Read the lever lesson</a>
+    </section>
+  </div>
+</main>
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+</body>
+</html>

@@ -3,6 +3,9 @@
          th:aria-label="${chapter.title[language.code]}">
   <div class="explore-chapter-heading" th:unless="${chapter.slug == 'introduction'}">
     <h2 th:text="${chapter.title[language.code]}">Chapter</h2>
+    <a class="explore-lab-link" th:if="${chapter.slug == 'mechanics'}"
+       th:href="@{${language.url(mechanicsLaboratoryPath)}}"
+       th:text="${language.code == 'ru' ? 'Лаборатория' : 'Laboratory'}">Laboratory</a>
   </div>
   <ul class="explore-topic-grid" role="list">
     <li th:each="topic : ${chapter.topics}" th:id="|topic-${chapter.slug}/${topic.slug}|"
