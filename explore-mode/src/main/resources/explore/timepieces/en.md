@@ -17,3 +17,7 @@ A pendulum **about one metre long** takes roughly two seconds to swing out and b
 ### When pendulums appeared in clocks
 
 In late 1656, the Dutch scientist Christiaan Huygens built a working pendulum clock. In 1657 the clockmaker Salomon Coster acquired the right to make them. These early clocks used a verge escapement. The illustration shows the later anchor arrangement. [Salomon Coster's clock, Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co1031/early-pendulum-clock-by-salomon-coster-c-1657)
+
+## One tick in three steps
+
+Look at the escape wheel and the anchor above it. One pallet holds a tooth. As the pendulum swings, that pallet moves away and the weight drives the wheel forward a step. The other pallet catches the wheel while the pendulum swings back. The close-ups below show those three moments.

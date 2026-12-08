@@ -13,7 +13,9 @@ function progress(value: number, start: number, end: number) {
   return Math.max(0, Math.min(1, (value - start) / (end - start)));
 }
 
-export function SewingScene({ copy, cycles, length }: { copy: Copy; cycles: number; length: number }) {
+export function SewingScene({ copy, cycles, length, closeUp = false }: {
+  copy: Copy; cycles: number; length: number; closeUp?: boolean;
+}) {
   const clip = useId();
   const completed = Math.min(7, Math.floor(cycles + 1e-8));
   const phase = cycles - Math.floor(cycles);
@@ -41,8 +43,10 @@ export function SewingScene({ copy, cycles, length }: { copy: Copy; cycles: numb
   ].join(' ');
 
   return (
-    <figure className="crane-figure">
-      <svg viewBox="0 0 360 238" role="img" aria-label={copy.sewingDiagram}>
+    <figure className={closeUp ? 'crane-figure mechanics-detail' : 'crane-figure'}>
+      {closeUp && <figcaption>{copy.sewCloseUp}</figcaption>}
+      <svg viewBox={closeUp ? '115 89 116 127' : '0 0 360 238'} role="img"
+           aria-label={closeUp ? copy.sewCloseUp : copy.sewingDiagram}>
         <defs><clipPath id={clip}><rect x="33" y="95" width="294" height="45" /></clipPath></defs>
         <path d="M109 61V38q0-12 13-12h172q15 0 15 15v153h-21V53H164v8Z"
               fill="#799386" stroke="#476658" strokeWidth="2.5" />

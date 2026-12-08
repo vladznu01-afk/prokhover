@@ -31,6 +31,9 @@ function BicycleScene({ inputs, turns, copy }: { inputs: BicycleInputs; turns: n
   const cosine = Math.sqrt(1 - sine ** 2);
   const left = rearX + rearR * sine;
   const right = chainringX + frontR * sine;
+  const chainLength = 2 * (chainringX - rearX) * cosine +
+    frontR * (Math.PI - 2 * Math.asin(sine)) + rearR * (Math.PI + 2 * Math.asin(sine));
+  const linkProgress = turns * 2 * Math.PI * frontR / chainLength;
   const chain = `M${left} ${axleY - rearR * cosine}
       L${right} ${axleY - frontR * cosine} A${frontR} ${frontR} 0 ${frontR > rearR ? 1 : 0} 1 ${right} ${axleY + frontR * cosine}
       L${left} ${axleY + rearR * cosine} A${rearR} ${rearR} 0 ${rearR > frontR ? 1 : 0} 1 ${left} ${axleY - rearR * cosine}`;
@@ -56,6 +59,8 @@ function BicycleScene({ inputs, turns, copy }: { inputs: BicycleInputs; turns: n
         <path d={chain} fill="none" stroke="#625945" strokeWidth="5" />
         <path d={chain} fill="none" stroke="#ead3a2" strokeWidth="2.5" strokeDasharray="4 4"
               strokeDashoffset={-turns * 2 * Math.PI * frontR} />
+        <path d={chain} fill="none" stroke="#b94c25" strokeWidth="8" strokeLinecap="round"
+              pathLength="1" strokeDasharray=".001 .999" strokeDashoffset={-linkProgress} />
       </svg>
     </figure>
   );
@@ -72,7 +77,7 @@ export function BicycleDemo({ copy }: { copy: Copy }) {
   return (
     <div className="lever-demo" ref={panel}>
       {presets.map((inputs, index) => {
-        const { ratio, distancePerTurn } = bicycleTransmission(inputs);
+        const { ratio, distancePerTurn, torqueMultiplier } = bicycleTransmission(inputs);
         return (
           <section className="lever-comparison" key={inputs.front}>
             <h3>{index === 0 ? copy.low : copy.high}</h3>
@@ -85,6 +90,7 @@ export function BicycleDemo({ copy }: { copy: Copy }) {
                   <span style={{ width: `${100 * ratio * turns / 3}%` }} />
                 </span>
               </div>
+              <div><dt>{copy.wheelTorque}</dt><dd>{measure(torqueMultiplier, '×')}</dd></div>
             </dl>
           </section>
         );

@@ -19,3 +19,5 @@ The distance from the pivot to the point where you push is the **effort arm**. A
 **Torque = force × arm length.** Compare how strongly the load and the push turn the board in opposite directions. Equal torques balance the board. If the torque from the push is greater, the load rises.
 
 For example, a **100 N** load sits **0.5 m** from the pivot. Its torque is **50 N·m**. If you push **1 m** from the pivot, **50 N** balances the load. A little more lifts it. The point where you push moves down twice as far as the load moves up. [Levers and mechanical advantage, OpenStax](https://openstax.org/books/physics/pages/9-3-simple-machines)
+
+If the board hits its stop while the rock is still moving up, the board can stop before the rock does. Watch for this in the 60 N trial. [Try it in the laboratory](#laboratory)

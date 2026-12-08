@@ -126,6 +126,17 @@ test('a flywheel with four times the inertia has one fourth the speed fluctuatio
   assert.ok(Math.abs(range(4) - 4 * range(16)) < 1e-8);
 });
 
+test('a flywheel gains energy on the strong push and returns it over the weak push', () => {
+  const { frames } = simulateFlywheel({ rimMass: 4, pulse: 3 });
+  assert.equal(frames[0].energy, 32);
+  assert.equal(frames[60].rotation.angularVelocity, 9.5);
+  assert.ok(frames[60].energy > frames[0].energy);
+  assert.equal(frames[120].energy, frames[0].energy);
+  assert.equal(frames.at(-1).time, 4);
+  assert.equal(frames.at(-1).rotation.angularVelocity, 8);
+  assert.equal(frames.at(-1).rotation.angle, 35);
+});
+
 test('an ideal flywheel keeps its energy without torque and gains only supplied work', () => {
   const coasting = simulateEnergy({ resistance: 0, motorTorque: 0 }).frames.at(-1);
   assert.equal(coasting.rotation.angularVelocity, 8);

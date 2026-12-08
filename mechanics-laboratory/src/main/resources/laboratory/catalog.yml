@@ -10,7 +10,7 @@ prokhover:
           ru:
             animation-title: Почему дальше от опоры нажимать легче
             animation-intro: В обоих примерах груз поднимается на 16 см. Красная стрелка показывает усилие, при котором груз остаётся на месте. Для подъёма нужно чуть больше. Зелёная скобка показывает, на сколько опускается рука за весь подъём.
-            description: Задай вес груза, расстояния до опоры и силу нажима. Запусти опыт и проверь, повернётся ли доска и оторвётся ли камень.
+            description: "Оставь исходные вес и расстояния. Перед каждым запуском предскажи, что произойдёт при 40, 50 и 60 Н. Посмотри, когда камень опускается, остаётся на месте и поднимается. Полёт начинается у упора."
             fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
             labels:
               diagram: Деревянная доска на опоре. Слева лежит камень, справа отмечена точка нажима.
@@ -19,7 +19,7 @@ prokhover:
               effort: Нажим
               pushAt: Точка нажима в {distance} от опоры
               needed: Усилие для удержания груза
-              travel: Перемещение руки вниз
+              travel: "Ход руки сейчас / за подъём"
               loadWeight: Вес груза
               loadArm: Плечо груза
               effortArm: Плечо нажима
@@ -43,7 +43,7 @@ prokhover:
           en:
             animation-title: Why pushing farther from the pivot is easier
             animation-intro: In both examples the load rises by 16 cm. The red arrow shows the force needed to hold it steady. Lifting takes a little more. The green bracket shows how far your hand moves down over the full lift.
-            description: Set the load weight, both distances from the pivot and the force of the push. Run the experiment to see how the board turns and whether the rock lifts off.
+            description: "Keep the original weight and distances. Predict what will happen at 40, 50 and 60 N before each run. See when the rock falls, stays still or rises. It can leave the board when the board hits its stop."
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:
               diagram: A wooden board rests on a pivot. A rock sits on the left and the point where you push is marked on the right.
@@ -52,7 +52,7 @@ prokhover:
               effort: Push
               pushAt: Push point {distance} from the pivot
               needed: Force to hold the load
-              travel: Downward hand travel
+              travel: "Hand travel now / full lift"
               loadWeight: Load weight
               loadArm: Load arm
               effortArm: Effort arm
@@ -79,9 +79,12 @@ prokhover:
           ru:
             animation-title: Как груз переезжает с одной площадки на другую
             animation-intro: Проследи за тележкой на стреле и крюком под ней. Сначала лебёдка поднимает ящик. Затем тележка переносит его вправо и лебёдка опускает на новую площадку.
-            description: Задай вылет тележки и её ускорение. Сравни, как раскачивается ящик после разгона и торможения. Масса груза и расстояние до башни определяют его статический момент.
+            description: "Сначала оставь груз 2 т и сравни момент при вылете 10 и 20 м. Затем оставь вылет 20 м и сравни угол качания при разгоне 0,6 и 2,4 м/с². Меняй по одной настройке."
             fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
             labels:
+              pulleyDetail: "Трос огибает блок. Если лебёдка выберет 2 м троса, две ветви укоротятся на 1 м каждая и крюк поднимется на 1 м."
+              pulleyDiagram: "Две ветви одного троса поддерживают блок с крюком. Конец слева закреплён, конец справа тянет лебёдка."
+              pulleyTitle: "Подвижный блок крупным планом"
               diagram: Башенный кран с противовесом слева и горизонтальной стрелой справа. Под тележкой на тросе висит деревянный ящик.
               lifting: Подъём
               liftingDetail: Лебёдка укорачивает свободную часть троса.
@@ -110,9 +113,12 @@ prokhover:
           en:
             animation-title: How the crane moves a load between two platforms
             animation-intro: Watch the trolley on the jib and the hook below it. The hoist lifts the crate, the trolley carries it to the right, and the hoist lowers it onto the new platform.
-            description: Set the trolley's final reach and acceleration. Compare how the crate swings as the trolley speeds up and slows down. The load's mass and its distance from the tower determine its static moment.
+            description: "Start with a 2 t load and compare the moment at reaches of 10 and 20 m. Then keep the reach at 20 m and compare the swing at accelerations of 0.6 and 2.4 m/s². Change one setting at a time."
             fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
             labels:
+              pulleyDetail: "The rope goes around the pulley. If the winch takes in 2 m, each supporting length shortens by 1 m and the hook rises 1 m."
+              pulleyDiagram: "Two lengths of one rope support a pulley and hook. The left end is fixed and the winch pulls the right end."
+              pulleyTitle: "A close-up of the moving pulley"
               diagram: A tower crane with a counterweight on the left and a horizontal jib on the right. A wooden crate hangs below the trolley.
               lifting: Lift
               liftingDetail: The hoist winds in the rope.
@@ -144,9 +150,10 @@ prokhover:
           ru:
             animation-title: Один оборот педалей на двух передачах
             animation-intro: Обе пары педалей делают по одному обороту. Красная метка на заднем колесе показывает, сколько оборотов успевает сделать колесо, а полоса под схемой — какой путь проехал бы велосипед.
-            description: Поменяй число зубьев на передней и задней звёздах и частоту педалирования. Опыт показывает два оборота педалей.
+            description: "Оставь переднюю звезду и темп прежними. Сравни задние звёзды на 16 и 32 зуба. Перед запуском реши, какая передача даст больший путь за оборот и на какой легче начать подъём."
             fallback: При 32 зубьях на обеих звёздах колесо делает один оборот на оборот педалей. При 48 зубьях спереди и 16 сзади оно делает три.
             labels:
+              wheelTorque: "Момент на колесе при том же нажиме"
               diagram: Велосипед сбоку. Цепь связывает переднюю звезду у педалей с задней звездой в центре колеса. Красные метки показывают вращение колёс.
               low: Передняя звезда 32, задняя 32
               high: Передняя звезда 48, задняя 16
@@ -168,9 +175,10 @@ prokhover:
           en:
             animation-title: One pedal turn in two gears
             animation-intro: Both sets of pedals turn once. The red mark on each rear wheel shows its rotation, and the bar shows how far the bicycle would travel.
-            description: Change the tooth counts on the front and rear sprockets and the pedalling cadence. The experiment plays two pedal revolutions.
+            description: "Keep the front chainring and cadence fixed. Compare rear sprockets with 16 and 32 teeth. Before running, decide which gear will travel farther per turn and which will make it easier to start climbing."
             fallback: With 32 teeth on both sprockets the wheel turns once per turn of the pedals. With 48 teeth at the front and 16 at the back it turns three times.
             labels:
+              wheelTorque: "Wheel torque for the same push"
               diagram: A bicycle seen from the side. The chain links the chainring at the pedals to the sprocket at the centre of the rear wheel. Red markers show wheel rotation.
               low: 32 teeth front, 32 rear
               high: 48 teeth front, 16 rear
@@ -195,9 +203,15 @@ prokhover:
           ru:
             animation-title: Как качание превращается в тиканье
             animation-intro: Следите за двумя концами зелёного анкера. Они по очереди удерживают колесо. При каждом шаге колеса секундная стрелка смещается на одно деление.
-            description: Измени длину маятника и угол, с которого его отпускают. Сравни время между двумя щелчками и время полного качания туда и обратно.
+            description: "Оставь начальный угол 8°. Запусти маятник длиной 0,3 м, затем 1,5 м. Сравни, сколько щелчков каждый сделает за одинаковые 8 секунд."
             fallback: Длинный маятник качается медленнее. У маятника длиной около метра между соседними щелчками проходит примерно секунда.
             labels:
+              catchToothDetail: "Второй упор ловит зуб. Стрелка продвинулась."
+              catchTooth: "Следующий захват"
+              releaseToothDetail: "Маятник отводит упор. Колесо делает шаг."
+              releaseTooth: "Зуб свободен"
+              lockToothDetail: "Анкер упирается в зуб. Колесо ждёт."
+              lockTooth: "Удержание"
               diagram: Слева часовой механизм с гирей, зубчатым колесом, анкером и маятником. Справа циферблат с красной секундной стрелкой.
               movement: Пунктир между колёсами показывает общий вал
               dial: Справа — циферблат
@@ -215,9 +229,15 @@ prokhover:
           en:
             animation-title: How a swing becomes a tick
             animation-intro: Watch the two ends of the green anchor. They take turns holding the wheel. Each step of the wheel moves the seconds hand by one mark.
-            description: Change the pendulum length and the angle from which it is released. Compare the time between ticks with the time for a full swing out and back.
+            description: "Keep the starting angle at 8°. Run the 0.3 m pendulum, then the 1.5 m pendulum. Compare how many ticks each makes over the same eight seconds."
             fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
             labels:
+              catchToothDetail: "The other pallet catches a tooth. The hand has advanced."
+              catchTooth: "Catch"
+              releaseToothDetail: "The pendulum moves the pallet. The wheel takes a step."
+              releaseTooth: "Release"
+              lockToothDetail: "The anchor holds a tooth. The wheel waits."
+              lockTooth: "Lock"
               diagram: The clock movement is on the left, with a weight, escape wheel, anchor and pendulum. The dial on the right has a red seconds hand.
               movement: The dashed link between the wheels shows a shared shaft
               dial: Right — dial
@@ -238,12 +258,21 @@ prokhover:
           ru:
             animation-title: От вращения шестерён до выхода полосы
             animation-intro: Слева малая шестерня вращает большую медленнее. Справа валки вращаются навстречу друг другу и протягивают металл через узкий зазор.
-            description: Поменяй число зубьев и толщину полосы после прокатки. Сравни, сколько оборотов передаётся валу и как меняется длина полосы при той же ширине.
+            description: "Сначала запусти передачу 20 → 40 зубьев и сравни метки после одного оборота входного вала. Затем оставь шестерни прежними и сравни полосы толщиной 8 и 4 мм по общей шкале."
             fallback: При 20 зубьях на ведущей шестерне и 40 на ведомой выходной вал делает пол-оборота на один оборот входного. Полоса толщиной 8 мм, прокатанная до 4 мм без изменения ширины, становится примерно вдвое длиннее.
             labels:
+              centimetre: "см"
+              afterRolling: "После прокатки"
+              beforeRolling: "До прокатки"
+              samePiece: "Один отрезок металла на общей шкале"
+              rollDrive: "Зелёная линия показывает путь вращения к обоим валкам. Верхний и нижний крутятся в разные стороны."
+              outputShaft: "Выход"
+              inputShaft: "Вход"
+              rollDiagram: "Разводка привода показана зелёной линией. Два валка крутятся в разные стороны и подают металл вправо."
+              gearDiagram: "Малая шестерня делает один оборот, большая поворачивает выходной вал в противоположную сторону."
               diagram: Слева пара шестерён. Справа металлическая полоса проходит между двумя вращающимися валками.
-              left: Слева — зубчатая передача
-              right: Справа — проход между валками
+              left: "Шестерни и выходной вал"
+              right: "Вращение обоих валков"
               driveTeeth: Зубья ведущей шестерни
               drivenTeeth: Зубья ведомой шестерни
               thickness: Толщина полосы после прокатки
@@ -260,12 +289,21 @@ prokhover:
           en:
             animation-title: From turning gears to a rolled strip
             animation-intro: On the left, the small gear turns the large gear more slowly. On the right, two rolls turn in opposite directions and pull metal through a narrow gap.
-            description: Change the tooth counts and the strip thickness after rolling. Compare the output turns and the change in strip length at the same width.
+            description: "First run the 20-tooth driver and 40-tooth driven gear. Compare the markers after one turn of the input shaft. Then keep the gears fixed and compare the strips at 8 mm and 4 mm on the same scale."
             fallback: With 20 teeth on the driver and 40 on the driven gear, one input turn gives half an output turn. An 8 mm strip rolled to 4 mm at the same width grows to about twice its length.
             labels:
+              centimetre: "cm"
+              afterRolling: "After rolling"
+              beforeRolling: "Before rolling"
+              samePiece: "The same strip on one scale"
+              rollDrive: "The green line traces the drive to both rolls. The upper and lower rolls turn in opposite directions."
+              outputShaft: "Output"
+              inputShaft: "Input"
+              rollDiagram: "The green line shows the drive going to both rolls. The rolls rotate in opposite directions and feed the metal to the right."
+              gearDiagram: "The small gear makes one turn while the larger gear turns the output shaft in the opposite direction."
               diagram: A pair of gears on the left. On the right, a metal strip passes between two rotating rolls.
-              left: Left — gear pair
-              right: Right — pass through the rolls
+              left: "Gears and output shaft"
+              right: "Both rolls turning"
               driveTeeth: Driver teeth
               drivenTeeth: Driven gear teeth
               thickness: Strip thickness after rolling
@@ -285,9 +323,11 @@ prokhover:
           ru:
             animation-title: Как станок ткёт, а машинка шьёт
             animation-intro: Станок снова и снова проводит новую нить поперёк основы. В машинке игла и крючок переплетают две нити в каждом стежке.
-            description: Настрой длину стежка и частоту работы иглы. Сравни, сколько стежков помещается на 10 см и сколько ткани проходит за минуту.
+            description: "Опыт со швейной машинкой. Оставь 60 стежков в минуту и сравни длину стежка 2 и 5 мм. Проверь, где шов плотнее и при какой настройке ткань движется быстрее."
             fallback: Ткацкий станок переплетает нити в полотно. Швейная машинка соединяет готовую ткань. Стежок 2 мм даёт 50 стежков на 10 см, а стежок 5 мм даёт 20.
             labels:
+              sewCloseUp: "Под тканью. Крючок подхватывает красную петлю и обводит её вокруг шпульки."
+              weaveCloseUp: "Два прохода челнока крупным планом. Красная нить проходит попеременно над синими и под ними."
               weave: Ткацкий станок
               sew: Швейная машинка
               loomDiagram: Вид сверху. Челнок тянет оранжевый уток между синими нитями основы. Планка придвигает уток к краю ткани.
@@ -327,9 +367,11 @@ prokhover:
           en:
             animation-title: How a loom weaves and a machine sews
             animation-intro: The loom repeatedly carries a new thread across the warp. In the sewing machine, the needle and hook lock two threads together at each stitch.
-            description: Set the stitch length and needle rate. Compare the stitches that fit into 10 cm with how much fabric feeds through per minute.
+            description: "Sewing machine experiment. Keep the rate at 60 stitches per minute and compare stitch lengths of 2 and 5 mm. Check which gives the closer stitches and which moves the fabric faster."
             fallback: A loom interlaces threads to make cloth. A sewing machine joins existing fabric. A 2 mm stitch gives 50 stitches per 10 cm, while a 5 mm stitch gives 20.
             labels:
+              sewCloseUp: "Below the fabric. The hook catches the red loop and carries it around the bobbin."
+              weaveCloseUp: "Two passes up close. The red thread alternates over and under the blue threads."
               weave: Loom
               sew: Sewing machine
               loomDiagram: Top view. A shuttle carries orange weft through blue warp threads. The reed pushes the weft to the edge of the cloth.
@@ -370,56 +412,85 @@ prokhover:
         chapter: mechanics
         translations:
           ru:
-            animation-title: Одинаковый толчок, разный ход
-            animation-intro: Привод у обоих колёс работает одинаковыми импульсами. У колеса с тяжёлым ободом метка движется ровнее, а разница между наибольшей и наименьшей скоростью меньше.
-            description: Измени массу обода и силу импульсов привода. Проверь, на сколько меняется скорость за цикл и сколько энергии хранится во вращении.
-            fallback: При одинаковом импульсе колесо с большим моментом инерции меняет скорость меньше.
+            animation-title: Как лёгкий и тяжёлый маховики держат скорость
+            animation-intro: Оба колеса начинают с одной скорости. На графике рыжая линия показывает лёгкий обод, зелёная — тяжёлый. На подъёме линии колесо запасает энергию, на спуске — отдаёт. График показывает одну секунду работы мотора. Через секунду начинается новый толчок, а колёса продолжают вращаться.
+            description: Запусти опыт с ободом 4 кг, затем повтори с ободом 16 кг при той же силе толчков. После каждого запуска сравни перепад скорости и запас энергии.
+            fallback: При одинаковых толчках скорость колеса с ободом 16 кг меняется в четыре раза меньше, чем с ободом 4 кг того же диаметра.
             labels:
-              diagram: Вращающееся колесо со спицами, тяжёлым ободом и видимой отметкой на ободе.
+              flowReleasing: "Мотор крутит слабее. Маховик замедляется и отдаёт часть запаса нагрузке."
+              flowCharging: "Мотор ведёт нагрузку и ускоряет колесо. Запас энергии растёт."
+              flowLoad: "Нагрузка"
+              flowWheel: "Маховик"
+              flowMotor: "Мотор"
+              diagram: Вид маховика спереди. На ободе яркая метка, центр колеса совпадает с осью вала.
+              graph: Скорость вращения по секундам. Вершина каждого пика приходится на смену сильного толчка слабым.
               light: Лёгкий обод
               heavy: Тяжёлый обод
               rimMass: Масса обода
-              pulse: Отклонение момента привода от среднего
-              speed: Угловая скорость
-              variation: Размах скорости
-              stored: Энергия вращения
+              pulse: Сила толчков мотора
+              speed: Скорость вращения
+              currentSpeed: Скорость сейчас
+              oneCycle: один цикл мотора
+              variation: Перепад скорости
+              stored: Запас энергии
+              ready: Скорость перед запуском
+              charging: Мотор разгоняет маховик
+              releasing: Маховик отдаёт энергию нагрузке
+              complete: Сравни перепад скорости за опыт
               run: Запустить опыт
               reset: Сбросить
               kg: кг
               torqueUnit: Н·м
               angularUnit: рад/с
+              secondUnit: с
               joule: Дж
-              assumptions: Масса сосредоточена на ободе радиусом 0,5 м. Привод поочерёдно даёт момент выше и ниже постоянного сопротивления. Средний момент привода в опыте равен моменту сопротивления.
+              assumptions: Радиус обода 0,5 м. Нагрузка всегда сопротивляется вращению с моментом 4 Н·м. Каждые полсекунды момент мотора меняется с 4 плюс выбранная величина на 4 минус эта величина и обратно.
           en:
-            animation-title: The same pulses, different speed changes
-            animation-intro: Both drives deliver identical pulses. The marker on the heavier rim moves more steadily, with a smaller difference between the highest and lowest speeds.
-            description: Change the rim mass and the strength of the drive pulses. Compare how much the speed varies and how much energy is stored in the rotation.
-            fallback: Given the same pulse, a wheel with greater rotational inertia changes speed less.
+            animation-title: How light and heavy flywheels hold their speed
+            animation-intro: Both wheels start at the same speed. The orange line tracks the light rim and the green line tracks the heavy rim. A climb shows energy going into the wheel. A fall shows it going back to the load. The graph follows one second of motor action. The next push begins while the wheels keep turning.
+            description: Run the experiment with a 4 kg rim, then repeat with a 16 kg rim and the same push strength. Compare how much the speed changes and how much energy the wheel stores.
+            fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
             labels:
-              diagram: A rotating spoked wheel with a heavy rim and a visible marker on the rim.
+              flowReleasing: "The motor turns less strongly. The wheel slows down and returns some of its stored energy to the load."
+              flowCharging: "The motor drives the load and speeds up the wheel. The wheel stores more energy."
+              flowLoad: "Load"
+              flowWheel: "Flywheel"
+              flowMotor: "Motor"
+              diagram: Front view of a flywheel. A bright mark shows the rim moving around the central shaft.
+              graph: Rotational speed over time. Each peak marks the switch from a strong push to a weak one.
               light: Light rim
               heavy: Heavy rim
               rimMass: Rim mass
-              pulse: Drive torque variation from the mean
-              speed: Angular speed
-              variation: Speed range
-              stored: Rotational energy
+              pulse: Motor push strength
+              speed: Rotational speed
+              currentSpeed: Current speed
+              oneCycle: one motor cycle
+              variation: Speed change
+              stored: Stored energy
+              ready: Speed before starting
+              charging: The motor speeds up the flywheel
+              releasing: The flywheel gives energy to the load
+              complete: Compare the speed change over the run
               run: Run experiment
               reset: Reset
               kg: kg
               torqueUnit: N·m
               angularUnit: rad/s
+              secondUnit: s
               joule: J
-              assumptions: Mass is concentrated on a rim of radius 0.5 m. The drive alternates between torque above and below the constant resisting torque. Its mean torque equals the resisting torque in this experiment.
+              assumptions: The rim has a radius of 0.5 m. The load always resists rotation with 4 N·m of torque. Each half-second, motor torque alternates between 4 plus and 4 minus the selected value.
       perpetual-motion:
         chapter: mechanics
         translations:
           ru:
             animation-title: Маховик на стенде и три идеи вечного двигателя
             animation-intro: Оранжевая метка показывает вращение маховика. Слева он замедляется, справа его крутит двигатель с внешним питанием. Ниже три схемы показывают, где каждой идее нужен источник энергии.
-            description: Сравните торможение, идеальное вращение без трения и вращение от двигателя. В начале у маховика 64 Дж.
+            description: "Сделай три запуска: сопротивление 0,8 при выключенном моторе, затем оба регулятора на нуле, затем сопротивление 0,8 и момент мотора 6,4 Н·м. Сравни, как меняются запас вращения и нагрев на двух полосах."
             fallback: При выключенном двигателе трение переводит начальную энергию вращения в нагрев. Сопротивление можно поставить на ноль и сравнить результат.
             labels:
+              initialEnergy: "Запас в начале"
+              totalOut: "Куда она ушла"
+              totalIn: "Энергия к этому моменту"
               diagram: Маховик с оранжевой меткой закреплён на валу, который проходит через подшипник. Двигатель отключён.
               diagramPowered: Слева мотор с кабелем. Он вращает вал, который проходит через подшипник и несёт маховик с оранжевой меткой.
               partWheel: Маховик
@@ -455,9 +526,12 @@ prokhover:
           en:
             animation-title: A flywheel on a test stand and three perpetual motion ideas
             animation-intro: Follow the orange mark on the flywheel. The left wheel slows down. The right wheel is turned by an externally powered motor. The three diagrams below show where each proposal needs an energy input.
-            description: Compare slowing under resistance, ideal frictionless motion and motor-driven rotation. The flywheel starts with 64 J.
+            description: "Run three trials: resistance of 0.8 with the motor off, both controls at zero, then resistance of 0.8 with motor torque of 6.4 N·m. Compare stored rotation and heating on the two bars."
             fallback: With the motor switched off, friction turns the initial rotational energy into heating. Set the resistance to zero to compare.
             labels:
+              initialEnergy: "Starting energy"
+              totalOut: "Where it went"
+              totalIn: "Energy supplied so far"
               diagram: A marked flywheel is attached to a shaft that runs through a bearing. The motor is off.
               diagramPowered: An electric motor and its cable are on the left. The motor turns a shaft held by a bearing, with a marked flywheel on the right.
               partWheel: Flywheel

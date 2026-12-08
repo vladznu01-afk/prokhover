@@ -83,6 +83,28 @@ export function EnergyDemo({ copy }: { copy: Copy }) {
   </>;
 }
 
+function EnergyBudget({ copy, work, stored, heat }: { copy: Copy; work: number; stored: number; heat: number }) {
+  const total = initialRotorEnergy + work;
+  const rows = [
+    { label: copy.totalIn, parts: [{ name: copy.initialEnergy, value: initialRotorEnergy, kind: 'initial' },
+                                  { name: copy.workIn, value: work, kind: 'work' }] },
+    { label: copy.totalOut, parts: [{ name: copy.stored, value: stored, kind: 'stored' },
+                                   { name: copy.heat, value: heat, kind: 'heat' }] },
+  ];
+  return <div className="energy-budget" data-energy-budget>
+    {rows.map(({ label, parts }) => <div key={label}>
+      <p><strong>{label}</strong> · {measure(total, copy.joule)}</p>
+      <div className="energy-budget-bar" aria-hidden="true">
+        {parts.map(({ kind, value }) =>
+          <span key={kind} data-energy-kind={kind} style={{ width: `${100 * value / total}%` }} />)}
+      </div>
+      <p className="energy-budget-key">{parts.map(({ kind, name, value }) => (
+        <span key={kind}><i data-energy-kind={kind} aria-hidden="true" />{name} <strong>{measure(value, copy.joule)}</strong></span>
+      ))}</p>
+    </div>)}
+  </div>;
+}
+
 export function EnergyExperiment({ copy }: { copy: Copy }) {
   return <MechanicsLab copy={copy} defaults={energyDefaults}
     controls={[
@@ -91,8 +113,12 @@ export function EnergyExperiment({ copy }: { copy: Copy }) {
     ]}
     simulate={simulateEnergy}
     scene={(settings, frame, labels) => (
-      <Bench copy={labels} angle={frame?.rotation.angle ?? 0}
-             powered={settings.motorTorque > 0} heat={frame?.heat ?? 0} />
+      <div>
+        <Bench copy={labels} angle={frame?.rotation.angle ?? 0}
+               powered={settings.motorTorque > 0} heat={frame?.heat ?? 0} />
+        <EnergyBudget copy={labels} work={frame?.workIn ?? 0}
+                      stored={frame?.energy ?? initialRotorEnergy} heat={frame?.heat ?? 0} />
+      </div>
     )}
     metrics={(_, frame) => [
       { key: 'stored', value: frame?.energy ?? initialRotorEnergy, unit: 'joule' },

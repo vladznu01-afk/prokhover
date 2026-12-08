@@ -19,6 +19,21 @@ function StageGuide({ copy, stages, stage }: { copy: Copy; stages: string[]; sta
   </>;
 }
 
+function WeaveCloseUp({ copy }: { copy: Copy }) {
+  const columns = [26, 50, 74, 98, 122];
+  return <figure className="crane-figure mechanics-detail textile-closeup">
+    <figcaption>{copy.weaveCloseUp}</figcaption>
+    <svg viewBox="0 0 148 72" role="img" aria-label={copy.weaveCloseUp}>
+      <path d="M26 8v56m24-56v56m24-56v56m24-56v56m24-56v56" stroke="#2c6579" strokeWidth="8" />
+      {[24, 48].map((row, i) => <g key={row}>
+        <path d={`M13 ${row}H135`} stroke="#a64b2a" strokeWidth="8" />
+        {columns.filter((_, n) => n % 2 === i).map(x => <path key={x}
+          d={`M${x} ${row - 6}v12`} stroke="#2c6579" strokeWidth="8" />)}
+      </g>)}
+    </svg>
+  </figure>;
+}
+
 function WeavingDemo({ copy }: { copy: Copy }) {
   const { panel, time } = useVisibleLoop(10400, 2210);
   const progress = time / 5200;
@@ -33,6 +48,7 @@ function WeavingDemo({ copy }: { copy: Copy }) {
         <li className="textile-weft">{copy.weftThread}</li>
       </ul>
       <StageGuide copy={copy} stages={loomStages} stage={stage} />
+      <WeaveCloseUp copy={copy} />
     </div>
   </DemoCard>;
 }
@@ -50,6 +66,9 @@ function StitchingDemo({ copy }: { copy: Copy }) {
         <li className="textile-lower">{copy.lowerThread}</li>
       </ul>
       <StageGuide copy={copy} stages={sewingStages} stage={stage} />
+      <div className="textile-closeup">
+        <SewingScene copy={copy} cycles={cycles + 2} length={3} closeUp />
+      </div>
     </div>
   </DemoCard>;
 }

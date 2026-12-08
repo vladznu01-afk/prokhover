@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-export function useVisibleLoop(duration: number, stillFrame: number) {
+export function useVisibleLoop(duration: number | null, stillFrame: number) {
   const panel = useRef<HTMLDivElement>(null);
   const [time, setTime] = useState(0);
 
@@ -16,6 +16,7 @@ export function useVisibleLoop(duration: number, stillFrame: number) {
     const threshold = 0.25;
     let visible = false;
     let frame = 0;
+    let elapsed = 0;
 
     function updatePlayback() {
       cancelAnimationFrame(frame);
@@ -25,10 +26,11 @@ export function useVisibleLoop(duration: number, stillFrame: number) {
       }
       if (!visible) return;
 
-      const start = performance.now();
+      const start = performance.now() - (duration === null ? elapsed : 0);
 
       function animate(now: number) {
-        setTime((now - start) % duration);
+        elapsed = Math.max(0, now - start);
+        setTime(duration === null ? elapsed : elapsed % duration);
         frame = requestAnimationFrame(animate);
       }
 

@@ -29,17 +29,32 @@ prokhover:
           needle: { x: 60, y: 74 }
       flywheel:
         markdown: { ru: explore/flywheel/ru.md, en: explore/flywheel/en.md }
-        layout: diagram
+        layout: annotated
         illustration:
-          src: /images/learning/flywheel-theory.avif
-          width: 975
-          height: 689
+          src: /images/learning/flywheel-treadle.avif
+          width: 800
+          height: 843
           alt:
-            ru: Маховик с толстым металлическим ободом, спицами и валом на опорах.
-            en: A flywheel with a thick metal rim, spokes and a shaft on bearings.
+            ru: Ножная машинка Singer. Под столом широкая педаль и большое чугунное колесо, над столом справа малое колесо.
+            en: A Singer treadle machine. Under the table are a wide treadle and a large cast-iron wheel. Above it is a smaller wheel on the right.
         points:
-          rim: { x: 32, y: 56 }
-          shaft: { x: 66, y: 55 }
+          treadle: { x: 27, y: 79 }
+          flywheel: { x: 63, y: 66 }
+          upper-wheel: { x: 65, y: 12 }
+      flywheel-energy:
+        markdown: { ru: explore/flywheel/energy-ru.md, en: explore/flywheel/energy-en.md }
+        layout: annotated
+        illustration:
+          src: /images/learning/perpetual-test-stand.avif
+          width: 1140
+          height: 590
+          alt:
+            ru: На общей станине слева электромотор, посередине опора с подшипником, справа металлический диск с оранжевой меткой.
+            en: On a common base are an electric motor on the left, a bearing housing in the middle and a metal disk with an orange mark on the right.
+        points:
+          shaft: { x: 48, y: 47 }
+          bearing: { x: 63, y: 36 }
+          rim: { x: 91, y: 33 }
       perpetual-motion:
         markdown: { ru: explore/perpetual-motion/ru.md, en: explore/perpetual-motion/en.md }
         layout: annotated

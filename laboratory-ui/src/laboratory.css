@@ -432,3 +432,166 @@
 @media (max-width: 600px) {
   .energy-bench-comparison { grid-template-columns: 1fr; }
 }
+
+.flywheel-demo .lever-comparison h3 { min-block-size: 2.5em; }
+
+.flywheel-rotor svg {
+  max-width: 17rem;
+}
+
+.flywheel-phase {
+  margin: 0 0 .7rem;
+  padding: .5rem .75rem;
+  border-radius: .35rem;
+  background: #e8dfcb;
+  color: #42392d;
+  font: 650 .9rem/1.35 system-ui, sans-serif;
+}
+
+.flywheel-phase[data-flywheel-phase="charging"] {
+  background: #f3debd;
+  color: #653916;
+}
+
+.flywheel-phase[data-flywheel-phase="releasing"] {
+  background: #dce8df;
+  color: #23574b;
+}
+
+.flywheel-speed-plot {
+  box-sizing: border-box;
+  width: min(100%, 34rem);
+  margin: .85rem auto 0;
+  padding: .7rem .45rem .25rem;
+  border: 1px solid #d6cbb1;
+  border-radius: .4rem;
+  background: #fcf8ec;
+  color: #433c31;
+  font: 650 .88rem/1.3 system-ui, sans-serif;
+}
+
+.flywheel-speed-plot figcaption { padding-inline: .35rem; }
+
+.flywheel-speed-plot svg {
+  display: block;
+  width: 100%;
+  fill: currentColor;
+  font-size: .73rem;
+}
+
+.mechanics-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .7rem;
+}
+
+.mechanics-detail {
+  overflow: hidden;
+  font: .9rem/1.45 system-ui, sans-serif;
+}
+
+.mechanics-detail figcaption,
+.mechanics-detail p {
+  margin: 0;
+  padding: .55rem .7rem;
+}
+
+.mechanics-detail figcaption { font-weight: 700; }
+.mechanics-detail p { color: #594b38; }
+
+.mechanics-lengths,
+.energy-budget {
+  display: grid;
+  gap: .6rem;
+  padding: .65rem .8rem;
+  margin-top: .75rem;
+  background: #f5ecd9;
+  border-radius: .4rem;
+  font: .875rem/1.4 system-ui, sans-serif;
+}
+
+.mechanics-length-row {
+  display: grid;
+  gap: .3rem;
+}
+
+.mechanics-length-scale {
+  width: 100%;
+  min-height: 16px;
+  background: repeating-linear-gradient(to right, #baaa8a 0 1px, transparent 1px 33.333%);
+  display: grid;
+  align-items: center;
+}
+
+.mechanics-length-scale > span {
+  display: block;
+  background: #b46131;
+  border-radius: 2px;
+}
+
+.mechanics-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  margin: 0 0 .7rem;
+  padding: 0;
+  list-style: none;
+  font: .84rem/1.35 system-ui, sans-serif;
+}
+
+.mechanics-steps li {
+  padding: .45rem;
+  border: 1px solid #d6cbb1;
+  border-radius: .35rem;
+}
+
+.mechanics-steps li[aria-current="step"] {
+  border-color: #3b5f51;
+  background: #e0ebdf;
+}
+
+.mechanics-steps svg { display: block; width: min(100%, 8rem); margin: auto; }
+.mechanics-steps strong, .mechanics-steps span { display: block; }
+.mechanics-steps span { margin-top: .2rem; }
+
+.flywheel-flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .7rem;
+  margin: -.25rem 0 .7rem;
+  font: .87rem/1.45 system-ui, sans-serif;
+}
+
+.flywheel-flow-route {
+  display: flex;
+  gap: .4rem;
+  align-items: center;
+  background: #ece5d6;
+  padding: .25rem .55rem;
+  border-radius: .35rem;
+}
+
+.flywheel-flow-extra { background: #f3debd; }
+.flywheel-flow[data-energy-phase="releasing"] .flywheel-flow-extra { background: #dce8df; }
+.flywheel-flow p { flex: 0 0 100%; margin: 0; }
+
+.crane-pulley { max-width: 22rem; margin-top: .85rem; }
+.textile-closeup { max-width: 15rem; margin: .75rem auto 0; }
+.textile-closeup svg { max-height: 13rem; }
+
+.energy-budget p { margin: 0; }
+.energy-budget-bar {
+  display: flex;
+  height: .65rem;
+  background: #e6dac1;
+  margin: .25rem 0;
+  border-radius: .2rem;
+  overflow: hidden;
+}
+
+.energy-budget-key { display: flex; flex-wrap: wrap; gap: .25rem .6rem; }
+.energy-budget-key i { display: inline-block; width: .55rem; height: .55rem; margin-inline-end: .25rem; }
+[data-energy-kind="initial"] { background: #53766b; }
+[data-energy-kind="work"] { background: #42658b; }
+[data-energy-kind="stored"] { background: #53766b; }
+[data-energy-kind="heat"] { background: #b25632; }

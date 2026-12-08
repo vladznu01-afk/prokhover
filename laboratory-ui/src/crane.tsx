@@ -36,6 +36,18 @@ export function CraneDemo({ copy }: { copy: Copy }) {
           </li>
         ))}
       </ol>
+      <figure className="crane-figure mechanics-detail crane-pulley">
+        <figcaption>{copy.pulleyTitle}</figcaption>
+        <svg viewBox="0 0 310 154" role="img" aria-label={copy.pulleyDiagram}>
+          <path d="M56 23H254" stroke="#66776e" strokeWidth="8" strokeLinecap="round" />
+          <circle cx="181" cy="96" r="26" fill="#d2a15a" stroke="#775330" strokeWidth="4" />
+          <path d="M153 23v73a28 28 0 0 0 56 0V47h37" fill="none" stroke="#31594f" strokeWidth="5" strokeLinecap="round" />
+          <path d="M181 96v28q0 11 8 11" fill="none" stroke="#775330" strokeWidth="4" />
+          <path d="M134 117V72m-5 8 5-8 5 8m88 37V72m-5 8 5-8 5 8" stroke="#974d28" strokeWidth="3" fill="none" />
+          <circle cx="249" cy="46" r="10" fill="#9ea99b" stroke="#55665a" strokeWidth="3" />
+        </svg>
+        <p>{copy.pulleyDetail}</p>
+      </figure>
     </div>
   );
 }

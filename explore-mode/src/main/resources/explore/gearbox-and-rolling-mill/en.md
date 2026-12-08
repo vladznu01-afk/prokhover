@@ -13,3 +13,9 @@ The rolls turn in opposite directions. Their surfaces move the same way through 
 ## Where the metal goes
 
 When the width changes little, the metal is spread over a greater length. An **8 mm** strip rolled to **4 mm** becomes roughly twice as long at the same width and volume. The laboratory lets you independently compare how the gears change the rotation and how the gap affects strip length.
+
+## How rotation reaches the rolls
+
+In the first diagram the driven gear is fixed to the output shaft. The motor turns the driver and its teeth turn the driven gear together with its shaft. The green line in the second diagram traces the drive to both rolls. At the gap, both roll surfaces move in the direction the metal travels.
+
+The scale below shows the same piece of metal, **10 cm before rolling**. Rolling it from 8 mm to 4 mm gives about **20 cm** if the width stays the same.

@@ -13,3 +13,7 @@ The needle takes the top thread through both layers. As the needle starts back u
 ## What stitch length changes
 
 In 10 cm you can fit about **50 stitches of 2 mm** or **20 stitches of 5 mm**. At the same needle rate, a longer stitch feeds more fabric through in the same time.
+
+## What to compare in the diagrams
+
+On the loom, follow two neighbouring crosswise threads. Wherever the first passes over a blue thread, the second passes under it. On the sewing machine, watch below the fabric. As the needle starts to rise, the red loop stays open long enough for the hook to carry it around the bobbin. When the stitch tightens, the two threads interlock inside the fabric.

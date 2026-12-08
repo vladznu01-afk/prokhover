@@ -4,6 +4,8 @@
 
 ## Материалы, добавленные после проверки
 
+- Дополнительные схемы механики выполнены вручную в коде сайта: [анкерный спуск](../laboratory-ui/src/timepieces.tsx), [привод валков](../laboratory-ui/src/rolling.tsx), [подвижный блок](../laboratory-ui/src/crane.tsx) и [переплетение нитей](../laboratory-ui/src/textile.tsx). Сторонние графические материалы не использованы.
+
 - Для статьи «Зима под микроскопом» использованы предоставленные автором сайта в задаче публикации материалы. На изображениях нет видимых водяных знаков или указаний на другого автора. Способ создания и сведения о референсах не указаны.
   - [Кристалл снега](../src/main/resources/static/images/winter-under-the-microscope-cover.avif), исходник `codex-clipboard-ac1a9f7b-4889-4aca-90d9-ce7a4b6176da.png`. Переведён в AVIF, для карточек подготовлены уменьшенные копии.
   - [Морозные узоры на стекле](../src/main/resources/static/images/winter-under-the-microscope-window.avif), исходник `codex-clipboard-d18b8325-4b14-49c6-b1cd-18fe12d71439.png`. Уменьшен и переведён в AVIF.
@@ -53,6 +55,8 @@
 
 - [Промышленный маховик](../explore-mode/src/main/resources/static/images/learning/flywheel-theory.avif) создано встроенным ImageGen 7 декабря 2026 года без загруженных референсов. Исходник `exec-26f773e1-aec5-4114-bd72-438bd05647a3.png` кадрирован по прозрачному полю и переведён в AVIF. Векторная сцена нарисована вручную в [rotors.tsx](../laboratory-ui/src/rotors.tsx).
   - Запрос: Original wide educational technical natural-history engraving of one heavy old-style industrial flywheel in three-quarter side view. Thick solid cast-iron outer rim, thin curved spokes and a clearly visible horizontal axle on a pair of small bearing mounts. A single isolated mechanical assembly; thick rim must read as the main mass. Small ochre collar on the axle, blue-grey graphite and muted warm sepia stipple. Whole object in frame with a few transparent margins. Transparent background, no text, label, arrow, people, measurements, backdrop, watermark or brands.
+
+- [Ножная швейная машинка Singer](../explore-mode/src/main/resources/static/images/learning/flywheel-treadle.avif) — Fungus Guy, [Singer sewing machine Sault Museum](https://commons.wikimedia.org/wiki/File:Singer_sewing_machine_Sault_Museum.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Фотография кадрирована вокруг машинки и педального привода, уменьшена и переведена в AVIF. Атрибуция есть в обеих версиях урока.
 
 - [Диск с опорами и подшипниками](../explore-mode/src/main/resources/static/images/learning/perpetual-theory.avif) создано встроенным ImageGen 7 декабря 2026 года без загруженных референсов. Исходник `exec-63614bc4-fe4a-424b-9f97-6d6342d5a735.png` кадрирован по прозрачному полю и переведён в AVIF. Векторная сцена нарисована вручную в [rotors.tsx](../laboratory-ui/src/rotors.tsx).
   - Запрос: Original technical textbook illustration, a freely spinning demonstrator rotor on small plain bearing blocks as a single centered engineering object. Dark sage-graphite four-spoke disk with rounded outer rim and a clearly visible horizontal axle resting on two bronze-toned supports. One small patch of warm orange shading around an axle bearing suggests heat qualitatively without flames, without smoke, and without adding an external power source. Distinct from a large factory flywheel. Accurate restrained colored printed engraving with fine ink hatching, clear silhouette, all margins free. Genuine transparent background. No words, numerals, arrows, logos, frame, background or watermark.

@@ -239,31 +239,32 @@ prokhover:
       - slug: mechanics
         title: { ru: "Механика", en: "Mechanics" }
         topics:
-          - slug: gearbox-and-rolling-mill
-            title: { ru: "Редуктор и прокатный стан", en: "Gearbox and Rolling Mill" }
-            lesson: gearbox-and-rolling-mill
-          - slug: bicycle
-            title: { ru: "Велосипед", en: "Bicycle" }
-            lesson: bicycle
-          - slug: timepieces
-            title: { ru: "Часы", en: "Timepieces" }
-            lesson: timepieces
+          - slug: lever
+            title: { ru: "Как работает рычаг", en: "How a Lever Works" }
+            lesson: lever
           - slug: crane
             title: { ru: "Подъёмный кран", en: "Tower Crane" }
             lesson: crane
+          - slug: bicycle
+            title: { ru: "Велосипед", en: "Bicycle" }
+            lesson: bicycle
+          - slug: gearbox-and-rolling-mill
+            title: { ru: "Редуктор и прокатный стан", en: "Gearbox and Rolling Mill" }
+            lesson: gearbox-and-rolling-mill
+          - slug: timepieces
+            title: { ru: "Часы", en: "Timepieces" }
+            lesson: timepieces
           - slug: loom-and-sewing-machine
             title: { ru: "Ткацкий станок и швейная машинка", en: "Loom and Sewing Machine" }
             lesson: loom-and-sewing-machine
           - slug: flywheel
             title: { ru: "Маховик", en: "Flywheel" }
             lesson: flywheel
+            follow-up-lessons: [flywheel-energy]
           - slug: perpetual-motion
             title: { ru: "Вечное движение", en: "Perpetual Motion" }
             lesson: perpetual-motion
             follow-up-lessons: [perpetual-bearing, perpetual-energy, perpetual-weights, perpetual-magnet, perpetual-water, perpetual-heat]
-          - slug: lever
-            title: { ru: "Как работает рычаг", en: "How a Lever Works" }
-            lesson: lever
       - slug: optics
         title: { ru: "Оптика", en: "Optics" }
         topics:

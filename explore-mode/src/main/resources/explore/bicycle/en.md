@@ -13,3 +13,7 @@ A smaller front chainring or larger rear sprocket reduces the number of wheel tu
 ## What the chain changed
 
 On a bicycle with its pedals fixed to the front axle, one pedal turn gave one wheel turn. A larger front wheel covered more distance per turn. Chain drive let designers get that advantage through sprocket sizes. The 1885 Rover, an early bicycle with an arrangement familiar today, already used a chain to drive the rear wheel. [1885 Rover, Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885-bicycle)
+
+## Why a larger rear sprocket helps uphill
+
+Keep the same 48-tooth chainring. With a 16-tooth rear sprocket the wheel turns three times per pedal revolution. With a 32-tooth sprocket it turns one and a half times. You travel half as far per pedal revolution. With the same push on the pedals, the ideal transmission gives the rear wheel twice as much torque. That helps you start and keep moving on a climb.
