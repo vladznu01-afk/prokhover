@@ -22,6 +22,7 @@ prokhover:
                 read-time: 10 мин чтения
                 accent: green
                 image: useful-garden-tips-soil-care.avif
+                image-alt: "Садовод раскладывает мульчу у кочанов капусты"
                 position: 4
                 published-on: "2026-12-04"
                 body: |
@@ -155,6 +156,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: green
                 image: top-5-garden-pests-slugs.avif
+                image-alt: "Слизень на листе с прогрызенными отверстиями"
                 position: 8
                 published-on: "2026-12-04"
                 body: |
@@ -238,6 +240,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: green
                 image: potato-sweet-potato-or-jerusalem-artichoke-potato.avif
+                image-alt: "Картофельные клубни рядом с цветущим кустом"
                 position: 16
                 published-on: "2026-12-04"
                 body: |
@@ -347,6 +350,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: amber
                 image: sunflower-sun-among-plants-origin.avif
+                image-alt: "Подсолнечник со схемами цветка, семян и корней"
                 position: 22
                 published-on: "2026-12-04"
                 body: |
@@ -437,6 +441,7 @@ prokhover:
                 read-time: 10 мин чтения
                 accent: green
                 image: ten-nutrient-rich-foods-point-1.avif
+                image-alt: "Авокадо, орехи, масло и овощи в виде мультяшных персонажей"
                 position: 23
                 published-on: "2026-12-04"
                 body: |
@@ -713,6 +718,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: teal
                 image: home-cleaning-hacks-point-1.avif
+                image-alt: "Рука в перчатке убирает шерсть с дивана"
                 position: 24
                 published-on: "2026-12-04"
                 body: |
@@ -787,6 +793,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: teal
                 image: kombucha-living-tea-drink-cover.avif
+                image-alt: "Чайный гриб в стеклянных банках с янтарным настоем"
                 position: 29
                 published-on: "2026-12-04"
                 body: |
@@ -898,6 +905,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: amber
                 image: cozy-autumn-dishes-cover.avif
+                image-alt: "Кресло с пледом и чашка у окна с осенними листьями"
                 position: 31
                 published-on: "2026-12-04"
                 body: |
@@ -978,6 +986,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: amber
                 image: saffron-red-gold-most-expensive-spice-cover.avif
+                image-alt: "Фиолетовый цветок шафрана с тремя красными рыльцами"
                 position: 46
                 published-on: "2026-12-04"
                 body: |

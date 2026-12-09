@@ -22,6 +22,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: blue
                 image: how-painkillers-work-early-painkillers.avif
+                image-alt: "На силуэте тела выделены болезненные участки"
                 position: 5
                 published-on: "2026-12-04"
                 body: |
@@ -174,6 +175,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: blue
                 image: water-in-the-body-benefits-balance-and-needs-body-water.avif
+                image-alt: "Схема доли воды в теле и отдельных органах"
                 position: 20
                 published-on: "2026-12-04"
                 body: |
@@ -299,6 +301,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: blue
                 image: running-against-autumn-blues-point-1.avif
+                image-alt: "Силуэт человека со схемой мозга на фоне осеннего пейзажа и ночной комнаты"
                 position: 25
                 published-on: "2026-12-04"
                 body: |
@@ -423,6 +426,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: blue
                 image: hydrogel-tissue-regeneration-cover.avif
+                image-alt: "Схема раны с гидрогелем и этапами восстановления кожи"
                 position: 27
                 published-on: "2026-12-04"
                 body: |
@@ -552,6 +556,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: green
                 image: types-of-football-point-1.avif
+                image-alt: "Футболист бьёт по мячу на стадионе"
                 position: 38
                 published-on: "2026-12-04"
                 body: |
@@ -711,6 +716,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: teal
                 image: seaweed-baths-cover.avif
+                image-alt: "Купальщица в деревянной ванне с водорослями у моря"
                 position: 47
                 published-on: "2026-12-04"
                 body: |
@@ -838,6 +844,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: teal
                 image: how-the-body-grows-and-ages-cover.avif
+                image-alt: "Силуэты от младенца до пожилого человека вдоль кривой"
                 position: 53
                 published-on: "2026-12-04"
                 body: |

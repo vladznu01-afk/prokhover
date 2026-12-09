@@ -26,6 +26,7 @@ prokhover:
                 read-time: 8 min read
                 accent: teal
                 image: wind-turbines-energy-created-by-wind-cover.avif
+                image-alt: "Wind turbines on a plain, offshore, and on hills"
                 position: 13
                 published-on: "2026-12-04"
                 body: |
@@ -119,6 +120,7 @@ prokhover:
                 read-time: 7 min read
                 accent: blue
                 image: who-invented-the-washing-machine-cover.avif
+                image-alt: "Illustrations of two early hand-operated washing machines"
                 position: 17
                 published-on: "2026-12-04"
                 body: |
@@ -243,6 +245,7 @@ prokhover:
                 read-time: 7 min read
                 accent: violet
                 image: how-the-brain-tricks-vision-cover.avif
+                image-alt: "An optical illusion with a white vase and two dark profiles"
                 position: 28
                 published-on: "2026-12-04"
                 body: |
@@ -384,6 +387,7 @@ prokhover:
                 read-time: 9 min read
                 accent: teal
                 image: from-electric-carriages-to-modern-electric-cars-point-1.avif
+                image-alt: "Two early electric carriages shown with dates"
                 position: 32
                 published-on: "2026-12-04"
                 body: |
@@ -535,6 +539,7 @@ prokhover:
                 read-time: 5 min read
                 accent: amber
                 image: chemistry-of-leaves-fall-colors-cover.avif
+                image-alt: "Red and golden trees reflected in water"
                 position: 35
                 published-on: "2026-12-04"
                 body: |
@@ -612,6 +617,7 @@ prokhover:
                 read-time: 4 min read
                 accent: blue
                 image: space-debris-scientists-warn-cover.avif
+                image-alt: "Fragments of space debris above Earth"
                 position: 40
                 published-on: "2026-12-04"
                 body: |
@@ -651,6 +657,7 @@ prokhover:
                 read-time: 10 min read
                 accent: amber
                 image: sun-now-what-happens-to-our-star-cover.avif
+                image-alt: "The glowing Sun with bright arcs above its surface"
                 position: 44
                 published-on: "2026-12-04"
                 body: |
@@ -890,6 +897,7 @@ prokhover:
                 read-time: 6 min read
                 accent: teal
                 image: how-mycelium-works-cover.avif
+                image-alt: "Fungal threads in a soil cross-section beneath a mushroom"
                 position: 49
                 published-on: "2026-12-04"
                 body: |
@@ -1057,6 +1065,7 @@ prokhover:
                 read-time: 5 min read
                 accent: amber
                 image: history-of-hourglasses-cover.avif
+                image-alt: "An hourglass against the sea at sunset"
                 position: 52
                 published-on: "2026-12-04"
                 body: |
@@ -1220,6 +1229,7 @@ prokhover:
                 read-time: 4 min read
                 accent: amber
                 image: history-of-ballpoint-pens-cover.avif
+                image-alt: "Two people write by candlelight and in daylight"
                 position: 54
                 published-on: "2026-12-04"
                 body: |
@@ -1301,6 +1311,7 @@ prokhover:
                 read-time: 5 min read
                 accent: teal
                 image: how-barcodes-work-cover.avif
+                image-alt: "Linear barcodes and square QR codes"
                 position: 55
                 published-on: "2026-12-04"
                 body: |

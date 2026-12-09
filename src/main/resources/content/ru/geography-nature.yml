@@ -24,6 +24,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: amber
                 image: five-extreme-nature-records-death-valley.avif
+                image-alt: "Сухая равнина Долины Смерти на фоне полосатых гор"
                 position: 1
                 published-on: "2026-12-04"
                 body: |
@@ -107,6 +108,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: teal
                 image: five-unique-water-dwellers-basilisk.avif
+                image-alt: "Зелёный василиск бежит по воде"
                 position: 2
                 published-on: "2026-12-04"
                 body: |
@@ -130,7 +132,7 @@ prokhover:
 
                   ## 2. Осьминог - мастер побегов и перевоплощений
 
-                  ![Пятнистый осьминог сливается с каменистым дном](/images/five-unique-water-dwellers-octopus.avif)
+                  ![Пятнистый осьминог сливается с каменистым дном](/images/five-unique-water-dwellers-octopus.avif?v=f5794a4c8af7)
 
                   Если бы среди животных существовали профессиональные иллюзионисты, осьминог наверняка оказался бы среди лучших.
 
@@ -202,6 +204,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: amber
                 image: bees-small-part-of-huge-system-colony.avif
+                image-alt: "Медоносные пчёлы на открытых сотах"
                 position: 6
                 published-on: "2026-12-04"
                 body: |
@@ -271,7 +274,7 @@ prokhover:
 
                   ## 5. Почему без пчёл изменился бы наш привычный мир
 
-                  ![Пчела с золотистой пыльцой на жёлтом цветке](/images/bees-small-part-of-huge-system-pollination.avif)
+                  ![Пчела с золотистой пыльцой на жёлтом цветке](/images/bees-small-part-of-huge-system-pollination.avif?v=01c9345dd782)
 
                   Когда пчела садится на цветок, пыльца может прилипать к её телу. Перелетая на следующий цветок, насекомое переносит часть этой пыльцы.
 
@@ -305,6 +308,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: green
                 image: interesting-facts-about-goats-7.avif
+                image-alt: "Горизонтальный зрачок козы и схема её широкого поля зрения"
                 position: 11
                 published-on: "2026-12-04"
                 body: |
@@ -386,6 +390,7 @@ prokhover:
                 read-time: 10 мин чтения
                 accent: amber
                 image: interesting-facts-about-squirrels-size-comparison.avif
+                image-alt: "Белка у линейки, рядом мышь и яблоко для сравнения размеров"
                 position: 12
                 published-on: "2026-12-04"
                 body: |
@@ -502,6 +507,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: blue
                 image: islands-that-are-gradually-disappearing-maldives-side-right.avif
+                image-alt: "Плотно застроенный остров среди бирюзовых отмелей"
                 position: 19
                 published-on: "2026-12-04"
                 body: |
@@ -680,6 +686,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: amber
                 image: ol-doinyo-lengai-black-lava-cover.avif
+                image-alt: "Вулкан Ол-Доиньо-Ленгаи над травянистой равниной"
                 position: 26
                 published-on: "2026-12-04"
                 body: |
@@ -755,6 +762,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: green
                 image: panda-predator-that-eats-bamboo-cover.avif
+                image-alt: "Панда ест бамбук рядом с шутливыми табличками"
                 position: 33
                 published-on: "2026-12-04"
                 body: |
@@ -1051,6 +1059,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: teal
                 image: echolocation-animals-see-with-sound-point-2.avif
+                image-alt: "Дельфин и летучая мышь со схемами звуковых волн"
                 position: 36
                 published-on: "2026-12-04"
                 body: |
@@ -1183,6 +1192,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: blue
                 image: twenty-six-hour-time-difference-cover.avif
+                image-alt: "Земля в виде циферблата между рассветом и ночью"
                 position: 37
                 published-on: "2026-12-04"
                 body: |
@@ -1292,6 +1302,7 @@ prokhover:
                 read-time: 3 мин чтения
                 accent: amber
                 image: fire-rainbow-rare-phenomenon-cover.avif
+                image-alt: "Радужная полоса в перистых облаках"
                 position: 42
                 published-on: "2026-12-04"
                 body: |
@@ -1339,6 +1350,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: green
                 image: petrichor-smell-after-rain-cover.avif
+                image-alt: "Туман над мокрой лесной тропой"
                 position: 43
                 published-on: "2026-12-04"
                 body: |
@@ -1432,6 +1444,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: coral
                 image: what-do-you-know-about-earthquakes-cover.avif
+                image-alt: "Разрез земной коры со смещением пород вдоль разлома"
                 position: 45
                 published-on: "2026-12-04"
                 body: |
@@ -1509,6 +1522,7 @@ prokhover:
                 read-time: 4 мин чтения
                 accent: amber
                 image: bear-hibernation-cover.avif
+                image-alt: "Бурый медведь свернулся в заснеженной берлоге"
                 position: 51
                 published-on: "2026-12-04"
                 body: |

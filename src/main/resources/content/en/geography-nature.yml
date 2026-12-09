@@ -24,6 +24,7 @@ prokhover:
                 read-time: 6 min read
                 accent: amber
                 image: five-extreme-nature-records-death-valley.avif
+                image-alt: "The dry floor of Death Valley beneath striped mountains"
                 position: 1
                 published-on: "2026-12-04"
                 body: |
@@ -107,6 +108,7 @@ prokhover:
                 read-time: 7 min read
                 accent: teal
                 image: five-unique-water-dwellers-basilisk.avif
+                image-alt: "A green basilisk runs across the water"
                 position: 2
                 published-on: "2026-12-04"
                 body: |
@@ -130,7 +132,7 @@ prokhover:
 
                   ## 2. Octopus - master of escapes and reincarnations
 
-                  ![A mottled octopus blends into the rocky seabed](/images/five-unique-water-dwellers-octopus.avif)
+                  ![A mottled octopus blends into the rocky seabed](/images/five-unique-water-dwellers-octopus.avif?v=f5794a4c8af7)
 
                   If there were professional illusionists among animals, the octopus would surely be among the best.
 
@@ -202,6 +204,7 @@ prokhover:
                 read-time: 7 min read
                 accent: amber
                 image: bees-small-part-of-huge-system-colony.avif
+                image-alt: "Honey bees on open honeycomb"
                 position: 6
                 published-on: "2026-12-04"
                 body: |
@@ -271,7 +274,7 @@ prokhover:
 
                   ## 5. Why without bees would our world change?
 
-                  ![A bee with golden pollen on a yellow flower](/images/bees-small-part-of-huge-system-pollination.avif)
+                  ![A bee with golden pollen on a yellow flower](/images/bees-small-part-of-huge-system-pollination.avif?v=01c9345dd782)
 
                   When a bee sits on a flower, pollen can stick to its body. Flying to the next flower, the insect carries some of this pollen.
 
@@ -305,6 +308,7 @@ prokhover:
                 read-time: 8 min read
                 accent: green
                 image: interesting-facts-about-goats-7.avif
+                image-alt: "A goat’s horizontal pupil and a diagram of its wide field of vision"
                 position: 11
                 published-on: "2026-12-04"
                 body: |
@@ -386,6 +390,7 @@ prokhover:
                 read-time: 10 min read
                 accent: amber
                 image: interesting-facts-about-squirrels-size-comparison.avif
+                image-alt: "A squirrel beside a ruler, with a mouse and an apple for scale"
                 position: 12
                 published-on: "2026-12-04"
                 body: |
@@ -501,6 +506,7 @@ prokhover:
                 read-time: 7 min read
                 accent: blue
                 image: islands-that-are-gradually-disappearing-maldives-side-right.avif
+                image-alt: "A densely built island surrounded by turquoise shallows"
                 position: 19
                 published-on: "2026-12-04"
                 body: |
@@ -678,6 +684,7 @@ prokhover:
                 read-time: 6 min read
                 accent: amber
                 image: ol-doinyo-lengai-black-lava-cover.avif
+                image-alt: "The Ol Doinyo Lengai volcano above a grassy plain"
                 position: 26
                 published-on: "2026-12-04"
                 body: |
@@ -751,6 +758,7 @@ prokhover:
                 read-time: 8 min read
                 accent: green
                 image: panda-predator-that-eats-bamboo-cover.avif
+                image-alt: "A panda eats bamboo beside humorous signs"
                 position: 33
                 published-on: "2026-12-04"
                 body: |
@@ -1044,6 +1052,7 @@ prokhover:
                 read-time: 8 min read
                 accent: teal
                 image: echolocation-animals-see-with-sound-point-2.avif
+                image-alt: "A dolphin and a bat with diagrams of sound waves"
                 position: 36
                 published-on: "2026-12-04"
                 body: |
@@ -1173,6 +1182,7 @@ prokhover:
                 read-time: 6 min read
                 accent: blue
                 image: twenty-six-hour-time-difference-cover.avif
+                image-alt: "Earth shown as a clock face between sunrise and night"
                 position: 37
                 published-on: "2026-12-04"
                 body: |
@@ -1280,6 +1290,7 @@ prokhover:
                 read-time: 3 min read
                 accent: amber
                 image: fire-rainbow-rare-phenomenon-cover.avif
+                image-alt: "A rainbow-colored band in wispy clouds"
                 position: 42
                 published-on: "2026-12-04"
                 body: |
@@ -1325,6 +1336,7 @@ prokhover:
                 read-time: 5 min read
                 accent: green
                 image: petrichor-smell-after-rain-cover.avif
+                image-alt: "Mist over a wet forest path"
                 position: 43
                 published-on: "2026-12-04"
                 body: |
@@ -1416,6 +1428,7 @@ prokhover:
                 read-time: 5 min read
                 accent: coral
                 image: what-do-you-know-about-earthquakes-cover.avif
+                image-alt: "A cross-section of the crust showing rock displacement along a fault"
                 position: 45
                 published-on: "2026-12-04"
                 body: |
@@ -1491,6 +1504,7 @@ prokhover:
                 read-time: 4 min read
                 accent: amber
                 image: bear-hibernation-cover.avif
+                image-alt: "A brown bear curled up in a snowy den"
                 position: 51
                 published-on: "2026-12-04"
                 body: |

@@ -22,6 +22,7 @@ prokhover:
                 read-time: 10 min read
                 accent: green
                 image: useful-garden-tips-soil-care.avif
+                image-alt: "A gardener spreads mulch around cabbage plants"
                 position: 4
                 published-on: "2026-12-04"
                 body: |
@@ -155,6 +156,7 @@ prokhover:
                 read-time: 7 min read
                 accent: green
                 image: top-5-garden-pests-slugs.avif
+                image-alt: "A slug on a leaf with holes chewed through it"
                 position: 8
                 published-on: "2026-12-04"
                 body: |
@@ -238,6 +240,7 @@ prokhover:
                 read-time: 6 min read
                 accent: green
                 image: potato-sweet-potato-or-jerusalem-artichoke-potato.avif
+                image-alt: "Potato tubers beside a flowering potato plant"
                 position: 16
                 published-on: "2026-12-04"
                 body: |
@@ -347,6 +350,7 @@ prokhover:
                 read-time: 6 min read
                 accent: amber
                 image: sunflower-sun-among-plants-origin.avif
+                image-alt: "A sunflower with diagrams of its flower head, seeds, and roots"
                 position: 22
                 published-on: "2026-12-04"
                 body: |
@@ -436,6 +440,7 @@ prokhover:
                 read-time: 10 min read
                 accent: green
                 image: ten-nutrient-rich-foods-point-1.avif
+                image-alt: "An avocado, nuts, oil, and vegetables drawn as cartoon characters"
                 position: 23
                 published-on: "2026-12-04"
                 body: |
@@ -710,6 +715,7 @@ prokhover:
                 read-time: 5 min read
                 accent: teal
                 image: home-cleaning-hacks-point-1.avif
+                image-alt: "A gloved hand removes pet hair from a sofa"
                 position: 24
                 published-on: "2026-12-04"
                 body: |
@@ -781,6 +787,7 @@ prokhover:
                 read-time: 7 min read
                 accent: teal
                 image: kombucha-living-tea-drink-cover.avif
+                image-alt: "Kombucha cultures in glass jars filled with amber liquid"
                 position: 29
                 published-on: "2026-12-04"
                 body: |
@@ -890,6 +897,7 @@ prokhover:
                 read-time: 5 min read
                 accent: amber
                 image: cozy-autumn-dishes-cover.avif
+                image-alt: "An armchair with a blanket and a cup by a window overlooking autumn leaves"
                 position: 31
                 published-on: "2026-12-04"
                 body: |
@@ -967,6 +975,7 @@ prokhover:
                 read-time: 6 min read
                 accent: amber
                 image: saffron-red-gold-most-expensive-spice-cover.avif
+                image-alt: "A purple saffron flower with three red stigmas"
                 position: 46
                 published-on: "2026-12-04"
                 body: |

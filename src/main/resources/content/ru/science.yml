@@ -25,6 +25,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: teal
                 image: wind-turbines-energy-created-by-wind-cover.avif
+                image-alt: "Ветряные турбины на равнине, в море и на холмах"
                 position: 13
                 published-on: "2026-12-04"
                 body: |
@@ -118,6 +119,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: blue
                 image: who-invented-the-washing-machine-cover.avif
+                image-alt: "Рисунки двух старинных стиральных машин с ручным приводом"
                 position: 17
                 published-on: "2026-12-04"
                 body: |
@@ -245,6 +247,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: violet
                 image: how-the-brain-tricks-vision-cover.avif
+                image-alt: "Оптическая иллюзия с белой вазой и двумя тёмными профилями"
                 position: 28
                 published-on: "2026-12-04"
                 body: |
@@ -388,6 +391,7 @@ prokhover:
                 read-time: 9 мин чтения
                 accent: teal
                 image: from-electric-carriages-to-modern-electric-cars-point-1.avif
+                image-alt: "Два ранних экипажа с электроприводом, рядом даты"
                 position: 32
                 published-on: "2026-12-04"
                 body: |
@@ -542,6 +546,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: amber
                 image: chemistry-of-leaves-fall-colors-cover.avif
+                image-alt: "Красные и золотистые деревья отражаются в воде"
                 position: 35
                 published-on: "2026-12-04"
                 body: |
@@ -622,6 +627,7 @@ prokhover:
                 read-time: 4 мин чтения
                 accent: blue
                 image: space-debris-scientists-warn-cover.avif
+                image-alt: "Фрагменты космического мусора над Землёй"
                 position: 40
                 published-on: "2026-12-04"
                 body: |
@@ -664,6 +670,7 @@ prokhover:
                 read-time: 10 мин чтения
                 accent: amber
                 image: sun-now-what-happens-to-our-star-cover.avif
+                image-alt: "Раскалённое Солнце с яркими дугами над поверхностью"
                 position: 44
                 published-on: "2026-12-04"
                 body: |
@@ -905,6 +912,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: teal
                 image: how-mycelium-works-cover.avif
+                image-alt: "Нити грибницы в разрезе почвы под грибом"
                 position: 49
                 published-on: "2026-12-04"
                 body: |
@@ -1072,6 +1080,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: amber
                 image: history-of-hourglasses-cover.avif
+                image-alt: "Песочные часы на фоне моря на закате"
                 position: 52
                 published-on: "2026-12-04"
                 body: |
@@ -1235,6 +1244,7 @@ prokhover:
                 read-time: 4 мин чтения
                 accent: amber
                 image: history-of-ballpoint-pens-cover.avif
+                image-alt: "Два человека пишут при свече и при дневном свете"
                 position: 54
                 published-on: "2026-12-04"
                 body: |
@@ -1316,6 +1326,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: teal
                 image: how-barcodes-work-cover.avif
+                image-alt: "Линейные штрихкоды и квадратные QR-коды"
                 position: 55
                 published-on: "2026-12-04"
                 body: |

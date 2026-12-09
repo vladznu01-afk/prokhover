@@ -26,6 +26,7 @@ prokhover:
                 read-time: 5 мин чтения
                 accent: amber
                 image: how-to-welcome-autumn-harvest-festival-britain.avif
+                image-alt: "Хлеб и осенний урожай перед алтарём церкви"
                 position: 3
                 published-on: "2026-12-04"
                 body: |
@@ -107,6 +108,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: coral
                 image: sentinelese-isolated-tribe-north-sentinel-island.avif
+                image-alt: "Лесистый остров с мелководьем и прибойной полосой"
                 position: 7
                 published-on: "2026-12-04"
                 body: |
@@ -248,6 +250,7 @@ prokhover:
                 read-time: 12 мин чтения
                 accent: violet
                 image: history-of-halloween-cover.avif
+                image-alt: "Светящаяся тыква у домов в лунном свете"
                 position: 9
                 published-on: "2026-12-04"
                 body: |
@@ -380,6 +383,7 @@ prokhover:
                 read-time: 9 мин чтения
                 accent: coral
                 image: history-of-friday-the-13th-cover.avif
+                image-alt: "Фигура в хоккейной маске рядом с календарём на пятницу, 13-е"
                 position: 10
                 published-on: "2026-12-04"
                 body: |
@@ -455,6 +459,7 @@ prokhover:
                 read-time: 7 мин чтения
                 accent: coral
                 image: bone-decorated-buildings-sedlec-ossuary.avif
+                image-alt: "Костяные украшения и сводчатый зал оссуария"
                 position: 14
                 published-on: "2026-12-04"
                 body: |
@@ -551,6 +556,7 @@ prokhover:
                 read-time: 12 мин чтения
                 accent: amber
                 image: california-gold-rush-before-it-began.avif
+                image-alt: "Старатель держит находку на иллюстрации в газетном стиле"
                 position: 15
                 published-on: "2026-12-04"
                 body: |
@@ -805,6 +811,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: teal
                 image: niesen-stairway-longer-than-a-skyscraper-niesen-mountain.avif
+                image-alt: "Рельсы фуникулёра на крутом склоне Низена"
                 position: 18
                 published-on: "2026-12-04"
                 body: |
@@ -1154,6 +1161,7 @@ prokhover:
                 read-time: 8 мин чтения
                 accent: teal
                 image: eiffel-tower-project-with-obstacles-cover.avif
+                image-alt: "Подсвеченная Эйфелева башня отражается в воде"
                 position: 41
                 published-on: "2026-12-04"
                 body: |
@@ -1306,6 +1314,7 @@ prokhover:
                 read-time: 3 мин чтения
                 accent: amber
                 image: headless-horseman-cover.avif
+                image-alt: "Силуэт всадника без головы на тёмной лесной дороге"
                 position: 48
                 published-on: "2026-12-04"
                 body: |
@@ -1351,6 +1360,7 @@ prokhover:
                 read-time: 6 мин чтения
                 accent: amber
                 image: why-conductors-use-batons-cover.avif
+                image-alt: "Дирижёр с палочкой стоит спиной к зрителю перед оркестром"
                 position: 50
                 published-on: "2026-12-04"
                 body: |

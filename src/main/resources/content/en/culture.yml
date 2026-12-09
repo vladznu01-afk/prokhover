@@ -25,6 +25,7 @@ prokhover:
                 read-time: 5 min read
                 accent: amber
                 image: how-to-welcome-autumn-harvest-festival-britain.avif
+                image-alt: "Bread and autumn produce in front of a church altar"
                 position: 3
                 published-on: "2026-12-04"
                 body: |
@@ -106,6 +107,7 @@ prokhover:
                 read-time: 7 min read
                 accent: coral
                 image: sentinelese-isolated-tribe-north-sentinel-island.avif
+                image-alt: "A forested island ringed by shallows and breaking waves"
                 position: 7
                 published-on: "2026-12-04"
                 body: |
@@ -247,6 +249,7 @@ prokhover:
                 read-time: 12 min read
                 accent: violet
                 image: history-of-halloween-cover.avif
+                image-alt: "A glowing jack-o’-lantern by houses in the moonlight"
                 position: 9
                 published-on: "2026-12-04"
                 body: |
@@ -379,6 +382,7 @@ prokhover:
                 read-time: 9 min read
                 accent: coral
                 image: history-of-friday-the-13th-cover.avif
+                image-alt: "A figure in a hockey mask beside a Friday the 13th calendar page"
                 position: 10
                 published-on: "2026-12-04"
                 body: |
@@ -454,6 +458,7 @@ prokhover:
                 read-time: 7 min read
                 accent: coral
                 image: bone-decorated-buildings-sedlec-ossuary.avif
+                image-alt: "Bone decorations and a vaulted hall in an ossuary"
                 position: 14
                 published-on: "2026-12-04"
                 body: |
@@ -550,6 +555,7 @@ prokhover:
                 read-time: 12 min read
                 accent: amber
                 image: california-gold-rush-before-it-began.avif
+                image-alt: "A prospector holds up a find in a newspaper-style illustration"
                 position: 15
                 published-on: "2026-12-04"
                 body: |
@@ -803,6 +809,7 @@ prokhover:
                 read-time: 6 min read
                 accent: teal
                 image: niesen-stairway-longer-than-a-skyscraper-niesen-mountain.avif
+                image-alt: "Funicular tracks on the steep slope of the Niesen"
                 position: 18
                 published-on: "2026-12-04"
                 body: |
@@ -1149,6 +1156,7 @@ prokhover:
                 read-time: 8 min read
                 accent: teal
                 image: eiffel-tower-project-with-obstacles-cover.avif
+                image-alt: "The illuminated Eiffel Tower reflected in water"
                 position: 41
                 published-on: "2026-12-04"
                 body: |
@@ -1299,6 +1307,7 @@ prokhover:
                 read-time: 3 min read
                 accent: amber
                 image: headless-horseman-cover.avif
+                image-alt: "The silhouette of a headless horseman on a dark forest road"
                 position: 48
                 published-on: "2026-12-04"
                 body: |
@@ -1344,6 +1353,7 @@ prokhover:
                 read-time: 6 min read
                 accent: amber
                 image: why-conductors-use-batons-cover.avif
+                image-alt: "A conductor holding a baton faces the orchestra"
                 position: 50
                 published-on: "2026-12-04"
                 body: |

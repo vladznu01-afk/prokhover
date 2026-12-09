@@ -22,6 +22,7 @@ prokhover:
                 read-time: 8 min read
                 accent: blue
                 image: how-painkillers-work-early-painkillers.avif
+                image-alt: "Pain points highlighted on a human silhouette"
                 position: 5
                 published-on: "2026-12-04"
                 body: |
@@ -174,6 +175,7 @@ prokhover:
                 read-time: 6 min read
                 accent: blue
                 image: water-in-the-body-benefits-balance-and-needs-body-water.avif
+                image-alt: "A diagram showing water content in the body and individual organs"
                 position: 20
                 published-on: "2026-12-04"
                 body: |
@@ -299,6 +301,7 @@ prokhover:
                 read-time: 8 min read
                 accent: blue
                 image: running-against-autumn-blues-point-1.avif
+                image-alt: "A human profile with a brain diagram against an autumn landscape and a room at night"
                 position: 25
                 published-on: "2026-12-04"
                 body: |
@@ -420,6 +423,7 @@ prokhover:
                 read-time: 8 min read
                 accent: blue
                 image: hydrogel-tissue-regeneration-cover.avif
+                image-alt: "A diagram of a wound treated with hydrogel and the stages of skin repair"
                 position: 27
                 published-on: "2026-12-04"
                 body: |
@@ -547,6 +551,7 @@ prokhover:
                 read-time: 7 min read
                 accent: green
                 image: types-of-football-point-1.avif
+                image-alt: "A footballer kicks the ball in a stadium"
                 position: 38
                 published-on: "2026-12-04"
                 body: |
@@ -704,6 +709,7 @@ prokhover:
                 read-time: 5 min read
                 accent: teal
                 image: seaweed-baths-cover.avif
+                image-alt: "A bather in a wooden seaweed bath by the coast"
                 position: 47
                 published-on: "2026-12-04"
                 body: |
@@ -831,6 +837,7 @@ prokhover:
                 read-time: 5 min read
                 accent: teal
                 image: how-the-body-grows-and-ages-cover.avif
+                image-alt: "Silhouettes from infancy to old age arranged along a curve"
                 position: 53
                 published-on: "2026-12-04"
                 body: |

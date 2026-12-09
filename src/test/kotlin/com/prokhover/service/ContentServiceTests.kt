@@ -45,4 +45,14 @@ class ContentServiceTests @Autowired constructor(private val content: ContentSer
             assertTrue(article.html.contains("<table>"), language.code)
         }
     }
+
+    @Test
+    fun `magazine covers have descriptions in both languages`() {
+        for (language in SiteLanguage.entries) {
+            val missing = content.site(language).categories.flatMap { it.articles }
+                .filter { it.entry.image.isNotBlank() && it.entry.imageAlt.isBlank() }
+                .map { it.entry.slug }
+            assertTrue(missing.isEmpty(), "${language.code} covers missing image-alt: $missing")
+        }
+    }
 }

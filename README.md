@@ -29,10 +29,11 @@ Describe the cover in each language's `image-alt` field. After adding or replaci
 ## Test and build
 
 ```sh
-./gradlew test bootJar
+./gradlew check bootJar
+python3 scripts/check-site.py build/libs/prokhover.jar
 ```
 
-The runnable JAR is written to `build/libs/prokhover.jar`.
+The runnable JAR is written to `build/libs/prokhover.jar`. The Gradle checks include the laboratory physics tests. The Python check starts the JAR locally and verifies published pages and their local links. GitHub Actions runs both checks for pull requests and pushes to `main`.
 
 ## Deploy to the VPS
 
@@ -42,6 +43,6 @@ Push changes to `main`, then deploy from your local terminal.
 ssh prokhover-vps ./deploy.sh
 ```
 
-The VPS keeps a Git checkout in `/opt/prokhover/source`. The script fast-forwards `main`, builds the JAR with a lower CPU scheduling weight than the live site, and restarts the systemd service. If the new version fails its HTTP check, the script restores the previous running version. On the VPS, `journalctl -u prokhover -n 30 --no-pager` shows the latest application logs.
+The VPS keeps a Git checkout in `/opt/prokhover/source`. The script fast-forwards `main`, builds the JAR with a lower CPU scheduling weight than the live site, and restarts the systemd service. It checks both homepages, the sitemap, an interactive lesson, and the main stylesheet. If the new version fails these checks, the script restores the previous running version. On the VPS, `journalctl -u prokhover -n 30 --no-pager` shows the latest application logs.
 
 The systemd and Caddy configurations are in `deploy/`. Caddy serves the public HTTPS domain and forwards requests to Spring Boot on `127.0.0.1:8080`.
