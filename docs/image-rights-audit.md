@@ -4,6 +4,13 @@
 
 ## Материалы, добавленные после проверки
 
+Иллюстрации для статей об осьминоге и пчёлах созданы встроенным ImageGen 9 декабря 2026 года без загруженных референсов. Изображения уменьшены до 1200 × 800 и переведены в AVIF. Водяных знаков и узнаваемых заимствований при просмотре не обнаружено.
+
+- [Осьминог на каменистом дне](../src/main/resources/static/images/five-unique-water-dwellers-octopus.avif), исходник `exec-fd7018d2-914a-4693-8c62-4995fa22c117.png`.
+  - Запрос: Use case: scientific-educational. Asset type: in-article illustration for Prokhover. Original landscape 3:2 natural history illustration of one common octopus underwater against a mottled rocky seabed, visually showing camouflage by closely matching warm brown and gray rock colors. The raised mantle, one eye, and the arms should make it clearly recognizable even at a small size. Restrained documentary-style lighting and natural detail. No text, graphics, brands, or watermarks. No supplied references.
+- [Пчела на жёлтом цветке](../src/main/resources/static/images/bees-small-part-of-huge-system-pollination.avif), исходник `exec-c75b0fbf-bfec-4d98-98ec-12404b01006b.png`.
+  - Запрос: Use case: scientific-educational. Asset type: in-article illustration for Prokhover. Original landscape 3:2 natural history illustration of one honey bee collecting pollen from a single open yellow flower. Show the bee touching the stamens, with a little golden pollen visible on its hairy body. Natural anatomy, gently blurred green background, soft daylight, editorial macro composition. No text, graphics, brands, or watermarks. No supplied references.
+
 - Дополнительные схемы механики выполнены вручную в коде сайта: [анкерный спуск](../laboratory-ui/src/timepieces.tsx), [привод валков](../laboratory-ui/src/rolling.tsx), [подвижный блок](../laboratory-ui/src/crane.tsx) и [переплетение нитей](../laboratory-ui/src/textile.tsx). Сторонние графические материалы не использованы.
 
 - Для статьи «Зима под микроскопом» использованы предоставленные автором сайта в задаче публикации материалы. На изображениях нет видимых водяных знаков или указаний на другого автора. Способ создания и сведения о референсах не указаны.
@@ -240,6 +247,8 @@
 ## Полный список файлов с неподтверждённым происхождением
 
 Ниже базовые каталоги указаны в заголовках. Пути внутри каждого списка отсчитываются от указанного каталога. Список включает файлы для первоочередной проверки.
+
+Повторная проверка 9 декабря 2026 года подтвердила, что все 404 файла из списка остаются в репозитории. Сопоставление доступных растровых миниатюр с локальными исходниками ImageGen не дало новых подтверждённых совпадений. Для закрытия этих записей нужны исходные файлы, записи о генерации, подтверждение автора для конкретных материалов или данные о лицензии.
 
 <details>
 <summary>explore-mode/src/main/resources/static (1)</summary>
