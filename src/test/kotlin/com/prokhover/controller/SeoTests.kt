@@ -50,6 +50,8 @@ class SeoTests {
             }
             assertTrue("$origin$prefix/learning-mode/lenses-and-refraction" !in urls)
             assertTrue("$origin$prefix/learning-mode/newtons-laws" !in urls)
+            assertTrue("$origin$prefix/category/it-tech" in urls)
+            assertTrue("$origin$prefix/category/home-garden?page=1" !in urls)
             assertTrue("$origin$prefix/laboratory" !in urls)
         }
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
@@ -136,17 +138,43 @@ class SeoTests {
             val oldCatalog = get("$base?topic=mechanics%2Floom-and-sewing-machine")
             assertEquals(301, oldCatalog.statusCode())
             val destination = URI.create(oldCatalog.headers().firstValue("location").orElseThrow())
-            assertEquals("topic-industry/loom-and-sewing-machine", destination.fragment)
-            val industryCatalog = get("${destination.path}?${destination.query}").body()
+            assertEquals(movedTopic, destination.toString())
+            val industryCatalog = get("$base?page=5").body()
                 .substringBefore("""<template id="explore-all-chapters">""")
             assertTrue("""id="topic-industry/loom-and-sewing-machine"""" in industryCatalog)
         }
     }
 
     @Test
-    fun `old catalog topic links redirect to anchors on the canonical catalog page`() {
+    fun `first page uses its clean URL in pagination and redirects duplicates`() {
+        for (prefix in listOf("", "/en")) {
+            for (route in listOf("/category/home-garden", "/category/science", "/learning-mode")) {
+                val canonical = "$prefix$route"
+                val duplicate = get("$canonical?page=1")
+                assertEquals(301, duplicate.statusCode(), canonical)
+                assertEquals(canonical, duplicate.headers().firstValue("location").orElseThrow())
+                assertEquals(200, get(canonical).statusCode())
+            }
+
+            val category = "$prefix/category/science"
+            val secondPage = get("$category?page=2")
+            assertEquals(200, secondPage.statusCode())
+            val pagination = secondPage.body().substringAfter("""<nav class="pagination"""").substringBefore("</nav>")
+            assertTrue("""href="$category"""" in pagination)
+            assertTrue("?page=1" !in pagination)
+            assertTrue("""rel="canonical" href="$origin$category?page=2"""" in secondPage.body())
+        }
+    }
+
+    @Test
+    fun `legacy topic queries lead to published lessons or catalog cards`() {
         for (prefix in listOf("", "/en")) {
             val base = "$prefix/learning-mode"
+            val published = get("$base?topic=mechanics%2Fgearbox-and-rolling-mill")
+            assertEquals(301, published.statusCode())
+            assertEquals("$base/gearbox-and-rolling-mill", published.headers().firstValue("location").orElseThrow())
+            assertEquals(404, get("$base?topic=art%2Funknown-topic").statusCode())
+
             val response = get("$base?topic=art%2Fpoetry")
             assertEquals(301, response.statusCode())
             val target = URI.create(response.headers().firstValue("location").orElseThrow())

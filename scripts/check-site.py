@@ -20,8 +20,15 @@ class Links(HTMLParser):
     def __init__(self):
         super().__init__()
         self.targets = set()
+        self.canonicals = []
+        self.robots = []
 
     def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "link" and "canonical" in (attributes.get("rel") or "").lower().split():
+            self.canonicals.append(attributes.get("href"))
+        if tag == "meta" and (attributes.get("name") or "").lower() in {"robots", "googlebot"}:
+            self.robots.append(attributes.get("content") or "")
         for name, value in attrs:
             if not value:
                 continue
@@ -41,29 +48,33 @@ def local_path(address):
     return quote(path, safe="/?&=%:+,;@!$'()*[]")
 
 
-def read_page(base, path):
-    with urlopen(base + path, timeout=10) as response:
+def read_page(base, path, *, direct=False):
+    url = base + path
+    with urlopen(url, timeout=10) as response:
         if response.status != 200:
             raise ValueError(f"expected HTTP 200, got {response.status}")
-        return response.headers.get_content_type(), response.read()
+        if direct and response.geturl() != url:
+            raise ValueError(f"redirects to {response.geturl()}")
+        return response.headers, response.read()
 
 
 def check_site(base):
     _, sitemap = read_page(base, "/sitemap.xml")
     locations = ElementTree.fromstring(sitemap).findall("{*}url/{*}loc")
-    pages = {local_path(urlsplit(entry.text)) for entry in locations}
+    canonical_by_path = {local_path(urlsplit(entry.text)): entry.text for entry in locations}
+    pages = set(canonical_by_path)
     if not pages:
         raise ValueError("The sitemap contains no pages")
     site_hosts = {urlsplit(entry.text).hostname for entry in locations}
     site_origin = urlsplit(locations[0].text)
     site_origin = f"{site_origin.scheme}://{site_origin.netloc}"
-    pages.update({"/category/it-tech", "/en/category/it-tech"})
     referrers = {}
     errors = []
 
     def check(path, collect_links=False):
         try:
-            media_type, body = read_page(base, path)
+            headers, body = read_page(base, path, direct=collect_links)
+            media_type = headers.get_content_type()
             if Path(urlsplit(path).path).suffix == ".avif" and (media_type != "image/avif" or not body):
                 raise ValueError(f"expected an AVIF image, got {media_type}")
             if collect_links:
@@ -71,6 +82,12 @@ def check_site(base):
                     raise ValueError(f"expected HTML, got {media_type}")
                 links = Links()
                 links.feed(body.decode("utf-8"))
+                expected = canonical_by_path[path]
+                if links.canonicals != [expected]:
+                    raise ValueError(f"expected canonical {expected}, got {links.canonicals}")
+                directives = links.robots + headers.get_all("X-Robots-Tag", [])
+                if any({"noindex", "none"}.intersection(re.split(r"[\s,:]+", rule.lower())) for rule in directives):
+                    raise ValueError("sitemap page has a noindex directive")
                 return path, links.targets, None
         except (URLError, OSError, ValueError) as error:
             return path, set(), str(error)

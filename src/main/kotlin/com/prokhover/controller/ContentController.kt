@@ -66,24 +66,28 @@ class ContentController(
     @GetMapping("/learning-mode")
     fun learningMode(
         @ModelAttribute("language") language: SiteLanguage,
-        @RequestParam(defaultValue = "1") page: Int,
+        @RequestParam(required = false) page: Int?,
         @RequestParam(required = false) topic: String?,
         model: Model
     ): Any {
         if (topic != null) {
             val topicSlug = topic.substringAfter('/', "")
             val chapter = catalogChapter(topic.substringBefore('/'), topicSlug)
-            if (chapter != null && chapter.topics.any { it.slug == topicSlug }) {
-                val path = catalogPath(learning.chapterPages.getValue(chapter.slug))
-                return RedirectView(language.url("$path#topic-${chapter.slug}/$topicSlug"), true).apply {
-                    setStatusCode(HttpStatus.MOVED_PERMANENTLY)
-                    setExposeModelAttributes(false)
-                }
+                ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
+            val selected = chapter.topics.firstOrNull { it.slug == topicSlug }
+                ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
+            val path = if (selected.availableLesson != null) selected.path else {
+                val catalog = catalogPath(learning.chapterPages.getValue(chapter.slug))
+                "$catalog#topic-${chapter.slug}/$topicSlug"
             }
+            return permanentRedirect(language.url(path))
         }
-        val catalogPage = learning.catalogPage(page)
+        val catalogPage = learning.catalogPage(page ?: 1)
         val labels = content.site(language).labels
         val path = catalogPath(catalogPage.number)
+        if (page != null && (page == 1 || page != catalogPage.number)) {
+            return permanentRedirect(language.url(path))
+        }
         val sections = catalogPage.chapters.joinToString(", ") { it.title.getValue(language.code) }
         val description = if (language == SiteLanguage.RU) "Разделы оглавления: $sections."
             else "Chapters in this part of the catalog: $sections."
@@ -162,6 +166,11 @@ class ContentController(
     private fun catalogChapter(chapterSlug: String, topicSlug: String) =
         learning.chapter(if (chapterSlug == "mechanics" && topicSlug == "loom-and-sewing-machine") "industry" else chapterSlug)
 
+    private fun permanentRedirect(path: String) = RedirectView(path, true).apply {
+        setStatusCode(HttpStatus.MOVED_PERMANENTLY)
+        setExposeModelAttributes(false)
+    }
+
     private fun catalogPath(page: Int): String = SiteRoutes.page(SiteRoutes.learningCatalog, page)
 
     private fun paginatedTitle(title: String, pageLabel: String, page: Int): String =
@@ -184,9 +193,9 @@ class ContentController(
         @ModelAttribute("language") language: SiteLanguage,
         @PathVariable slug: String,
         @PathVariable(required = false) subcategory: String?,
-        @RequestParam(defaultValue = "1") page: Int,
+        @RequestParam(required = false) page: Int?,
         model: Model
-    ): String {
+    ): Any {
         val former = formerCategories[slug]
         val site = content.site(language)
         val category = site.category(former?.first ?: slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
@@ -194,16 +203,18 @@ class ContentController(
         val topic = subcategory ?: former?.second
         val selected = category.subcategories.find { it.slug == topic }
         val path = if (selected == null) categoryPath else "$categoryPath/${selected.slug}"
-        if (former != null || (topic != null && selected == null)) {
-            if (former == null) throw ResponseStatusException(HttpStatus.NOT_FOUND)
-            return "redirect:${language.url(path)}"
+        if (former == null && topic != null && selected == null) {
+            throw ResponseStatusException(HttpStatus.NOT_FOUND)
         }
         val articles = selected?.articles ?: category.articles
         val pageCount = SiteRoutes.categoryPageCount(articles.size)
-        val currentPage = page.coerceIn(1, pageCount)
+        val currentPage = (page ?: 1).coerceIn(1, pageCount)
+        val pagePath = SiteRoutes.page(path, currentPage)
+        if (former != null || (page != null && (page == 1 || page != currentPage))) {
+            return permanentRedirect(language.url(pagePath))
+        }
         val articlesPerPage = SiteRoutes.articlesPerPage
         val offset = (currentPage - 1) * articlesPerPage
-        val pagePath = SiteRoutes.page(path, currentPage)
         val pageTitle = selected?.name ?: category.name
         val visibleArticles = articles.subList(offset, minOf(offset + articlesPerPage, articles.size))
         val description = if (currentPage > 1) visibleArticles.take(3).joinToString(" · ") { it.entry.title }
@@ -222,7 +233,7 @@ class ContentController(
         model.addAttribute("articleOffset", offset)
         model.addAttribute("currentPage", currentPage)
         model.addAttribute("totalPages", pageCount)
-        model.addAttribute("categoryPath", path)
+        model.addAttribute("pagePaths", (1..pageCount).associateWith { SiteRoutes.page(path, it) })
         model.addAttribute("localizedPath", pagePath)
         model.addAttribute("seo", seo.page(
             language, pagePath, paginatedTitle(pageTitle, site.labels.explorePage, currentPage), description,

@@ -51,6 +51,7 @@ class SeoService(
             }
             for (article in category.articles) add(SiteRoutes.article(article.entry.slug))
         }
+        add(SiteRoutes.it)
         for (course in itCatalog.courses) {
             add(SiteRoutes.course(course.slug))
             for (key in course.articles) add(SiteRoutes.itArticle(key))

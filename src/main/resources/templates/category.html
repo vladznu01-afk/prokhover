@@ -25,14 +25,14 @@
     </div>
     <p class="empty" th:if="${articles.empty}" th:text="${site.labels.emptyCategory}">No articles in this category yet.</p>
     <nav class="pagination" th:if="${totalPages > 1}" th:aria-label="${site.labels.pagination}">
-      <a th:if="${currentPage > 1}" th:href="@{${language.url(categoryPath)}(page=${currentPage - 1})}"
+      <a th:if="${currentPage > 1}" th:href="@{${language.url(pagePaths[currentPage - 1])}}"
          th:text="${site.labels.previous}">← Previous</a>
-      <span th:each="pageNumber : ${#numbers.sequence(1, totalPages)}">
-        <a th:href="@{${language.url(categoryPath)}(page=${pageNumber})}" th:text="${pageNumber}"
-           th:aria-current="${pageNumber == currentPage ? 'page' : null}"
-           th:classappend="${pageNumber == currentPage ? 'active' : ''}">1</a>
+      <span th:each="pageLink : ${pagePaths}">
+        <a th:href="@{${language.url(pageLink.value)}}" th:text="${pageLink.key}"
+           th:aria-current="${pageLink.key == currentPage ? 'page' : null}"
+           th:classappend="${pageLink.key == currentPage ? 'active' : ''}">1</a>
       </span>
-      <a th:if="${currentPage < totalPages}" th:href="@{${language.url(categoryPath)}(page=${currentPage + 1})}"
+      <a th:if="${currentPage < totalPages}" th:href="@{${language.url(pagePaths[currentPage + 1])}}"
          th:text="${site.labels.next}">Next →</a>
     </nav>
   </section>
