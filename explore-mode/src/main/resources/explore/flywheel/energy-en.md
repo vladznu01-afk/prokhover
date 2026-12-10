@@ -25,3 +25,9 @@ Rotational speed can be measured in radians per second. One full turn is about 6
 ## What to look for below
 
 Both diagrams use the same drive and load. Only the rim mass changes. Look at the height of the peaks on the graph. They show how much each wheel speeds up in the first half of a second. In the laboratory, first compare **4 kg** and **16 kg** with the same push strength. Then increase the push strength while keeping the mass the same. The peaks get higher.
+
+## How to read the result
+
+Run both trials with a **3 N·m** difference between motor torque and load torque. Over the first half-second, the 4 kg rim speeds up from 8 to **9.5 rad/s**, and the 16 kg rim from 8 to about **8.38 rad/s**. Both return to 8 rad/s over the next half-second. At the same speed, the heavy rim stores more energy even though its speed varies less over the cycle.
+
+Predict what happens when you raise the torque difference from 3 to 4 N·m. Compare the speed variation in two runs at the same rim mass. This isolates the effect of torque from the effect of inertia. [Open the lab](#laboratory)

@@ -71,10 +71,11 @@ class ContentController(
         model: Model
     ): Any {
         if (topic != null) {
-            val chapter = learning.chapter(topic.substringBefore('/'))
-            if (chapter != null && chapter.topics.any { "${chapter.slug}/${it.slug}" == topic }) {
+            val topicSlug = topic.substringAfter('/', "")
+            val chapter = catalogChapter(topic.substringBefore('/'), topicSlug)
+            if (chapter != null && chapter.topics.any { it.slug == topicSlug }) {
                 val path = catalogPath(learning.chapterPages.getValue(chapter.slug))
-                return RedirectView(language.url("$path#topic-$topic"), true).apply {
+                return RedirectView(language.url("$path#topic-${chapter.slug}/$topicSlug"), true).apply {
                     setStatusCode(HttpStatus.MOVED_PERMANENTLY)
                     setExposeModelAttributes(false)
                 }
@@ -144,7 +145,7 @@ class ContentController(
         @PathVariable topicSlug: String,
         @PathVariable(required = false) pageSlug: String?
     ): RedirectView {
-        val topic = learning.chapter(chapterSlug)?.topics?.firstOrNull { it.slug == topicSlug }
+        val topic = catalogChapter(chapterSlug, topicSlug)?.topics?.firstOrNull { it.slug == topicSlug }
             ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
         if (pageSlug != null && (topic.availableLesson == null || pageSlug !in topic.followUpLessons)) {
             throw ResponseStatusException(HttpStatus.NOT_FOUND)
@@ -157,6 +158,9 @@ class ContentController(
             setPropagateQueryParams(true)
         }
     }
+
+    private fun catalogChapter(chapterSlug: String, topicSlug: String) =
+        learning.chapter(if (chapterSlug == "mechanics" && topicSlug == "loom-and-sewing-machine") "industry" else chapterSlug)
 
     private fun catalogPath(page: Int): String = SiteRoutes.page(SiteRoutes.learningCatalog, page)
 

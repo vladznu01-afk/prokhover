@@ -21,7 +21,7 @@ class SeoTests {
     private var port: Int = 0
     private val http = HttpClient.newHttpClient()
     private val origin = "https://prokhover.com"
-    private val mechanicsLessons = listOf(
+    private val laboratoryLessons = listOf(
         "gearbox-and-rolling-mill", "bicycle", "timepieces", "crane",
         "loom-and-sewing-machine", "flywheel", "perpetual-motion", "lever"
     )
@@ -45,10 +45,11 @@ class SeoTests {
         assertTrue("$origin/article/static-electricity" in urls)
         assertTrue("$origin/en/article/static-electricity" in urls)
         for (prefix in listOf("", "/en")) {
-            for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap") + mechanicsLessons) {
+            for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap") + laboratoryLessons) {
                 assertTrue("$origin$prefix/learning-mode/$slug" in urls)
             }
             assertTrue("$origin$prefix/learning-mode/lenses-and-refraction" !in urls)
+            assertTrue("$origin$prefix/learning-mode/newtons-laws" !in urls)
             assertTrue("$origin$prefix/laboratory" !in urls)
         }
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
@@ -92,7 +93,7 @@ class SeoTests {
             assertTrue("""id="laboratory"""" in lesson.body())
             assertTrue("""src="/lab-assets/""" in lesson.body())
 
-            for (slug in mechanicsLessons) {
+            for (slug in laboratoryLessons) {
                 val experiment = get("$prefix/learning-mode/$slug")
                 assertEquals(200, experiment.statusCode())
                 assertTrue("""id="$slug-animation"""" in experiment.body())
@@ -104,6 +105,41 @@ class SeoTests {
             assertEquals(200, unrelatedLesson.statusCode())
             assertTrue("""id="laboratory"""" !in unrelatedLesson.body())
             assertTrue("/lab-assets/" !in unrelatedLesson.body())
+        }
+    }
+
+    @Test
+    fun `mechanics catalog orders foundations before applications and marks unpublished topics`() {
+        val expected = listOf(
+            "motion-and-acceleration", "newtons-laws", "friction", "momentum-and-collisions",
+            "work-energy-and-power", "rotation-and-torque", "center-of-mass-and-equilibrium", "lever",
+            "inclined-plane-and-screw", "pulleys", "crane", "axles-and-bearings", "gears-and-gear-ratios",
+            "belt-and-chain-drives", "bicycle", "gearbox-and-rolling-mill", "oscillations-and-pendulums",
+            "timepieces", "flywheel", "perpetual-motion"
+        )
+        val topicId = Regex("""id="topic-mechanics/([a-z-]+)"""")
+        for (prefix in listOf("", "/en")) {
+            val base = "$prefix/learning-mode"
+            val catalog = get("$base?page=4")
+            assertEquals(200, catalog.statusCode())
+            val visibleCatalog = catalog.body().substringBefore("""<template id="explore-all-chapters">""")
+            assertEquals(expected, topicId.findAll(visibleCatalog).map { it.groupValues[1] }.toList())
+            val newTopic = visibleCatalog.substringAfter("""id="topic-mechanics/newtons-laws"""").substringBefore("</li>")
+            assertTrue("""class="explore-topic-card is-locked"""" in newTopic)
+            assertTrue((if (prefix.isEmpty()) "Скоро" else "Coming soon") in newTopic)
+            assertTrue("""name="robots" content="noindex,follow"""" in get("$base/newtons-laws").body())
+
+            val movedTopic = "$base/loom-and-sewing-machine"
+            val oldLesson = get("$base/mechanics/loom-and-sewing-machine")
+            assertEquals(301, oldLesson.statusCode())
+            assertEquals(movedTopic, URI.create(oldLesson.headers().firstValue("location").orElseThrow()).path)
+            val oldCatalog = get("$base?topic=mechanics%2Floom-and-sewing-machine")
+            assertEquals(301, oldCatalog.statusCode())
+            val destination = URI.create(oldCatalog.headers().firstValue("location").orElseThrow())
+            assertEquals("topic-industry/loom-and-sewing-machine", destination.fragment)
+            val industryCatalog = get("${destination.path}?${destination.query}").body()
+                .substringBefore("""<template id="explore-all-chapters">""")
+            assertTrue("""id="topic-industry/loom-and-sewing-machine"""" in industryCatalog)
         }
     }
 

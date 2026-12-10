@@ -203,6 +203,7 @@ export function ClockExperiment({ copy }: { copy: Copy }) {
         <button type="button" onClick={() => { setInputs(standardClock); clear(); }}>{copy.reset}</button>
       </div>
       <dl className="lever-metrics">
+        <div><dt>{copy.elapsed}</dt><dd>{measure(frame?.time ?? 0, copy.second)}</dd></div>
         <div><dt>{copy.halfCycle}</dt><dd>{half ? measure(half, copy.second) : '—'}</dd></div>
         <div><dt>{copy.period}</dt><dd>{half ? measure(2 * half, copy.second) : '—'}</dd></div>
         <div><dt>{copy.ticks}</dt><dd>{frame?.ticks ?? 0}</dd></div>

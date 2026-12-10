@@ -54,7 +54,11 @@ function BicycleScene({ inputs, turns, copy }: { inputs: BicycleInputs; turns: n
         </g>
         <g transform={`translate(${chainringX} ${axleY}) rotate(${turns * 360})`} data-bike-crank-turns={turns}>
           <ToothedWheel radius={frontR} teeth={inputs.front} fill="#d0a259" />
-          <path d="M0 0 29 32h19" stroke="#3b5146" strokeWidth="5" strokeLinecap="round" fill="none" />
+          <path d="M-29-32 29 32" stroke="#3b5146" strokeWidth="5" strokeLinecap="round" />
+          {[-1, 1].map(side => (
+            <path key={side} d="M-9 0H9" transform={`translate(${side * 29} ${side * 32}) rotate(${-turns * 360})`}
+                  stroke={side === 1 ? '#3b5146' : '#697c70'} strokeWidth="5" strokeLinecap="round" />
+          ))}
         </g>
         <path d={chain} fill="none" stroke="#625945" strokeWidth="5" />
         <path d={chain} fill="none" stroke="#ead3a2" strokeWidth="2.5" strokeDasharray="4 4"

@@ -239,24 +239,60 @@ prokhover:
       - slug: mechanics
         title: { ru: "Механика", en: "Mechanics" }
         topics:
+          - slug: motion-and-acceleration
+            title: { ru: "Движение, скорость и ускорение", en: "Motion, Speed and Acceleration" }
+            locked: true
+          - slug: newtons-laws
+            title: { ru: "Силы и законы Ньютона", en: "Forces and Newton’s Laws" }
+            locked: true
+          - slug: friction
+            title: { ru: "Трение и сцепление", en: "Friction and Traction" }
+            locked: true
+          - slug: momentum-and-collisions
+            title: { ru: "Импульс и столкновения", en: "Momentum and Collisions" }
+            locked: true
+          - slug: work-energy-and-power
+            title: { ru: "Работа, энергия и мощность", en: "Work, Energy and Power" }
+            locked: true
+          - slug: rotation-and-torque
+            title: { ru: "Вращение и момент силы", en: "Rotation and Torque" }
+            locked: true
+          - slug: center-of-mass-and-equilibrium
+            title: { ru: "Центр масс и равновесие", en: "Center of Mass and Equilibrium" }
+            locked: true
           - slug: lever
             title: { ru: "Как работает рычаг", en: "How a Lever Works" }
             lesson: lever
+          - slug: inclined-plane-and-screw
+            title: { ru: "Наклонная плоскость и винт", en: "Inclined Plane and Screw" }
+            locked: true
+          - slug: pulleys
+            title: { ru: "Блоки и полиспасты", en: "Pulleys and Block and Tackle" }
+            locked: true
           - slug: crane
             title: { ru: "Подъёмный кран", en: "Tower Crane" }
             lesson: crane
+          - slug: axles-and-bearings
+            title: { ru: "Оси и подшипники", en: "Axles and Bearings" }
+            locked: true
+          - slug: gears-and-gear-ratios
+            title: { ru: "Зубчатые колёса и передаточное отношение", en: "Gears and Gear Ratios" }
+            locked: true
+          - slug: belt-and-chain-drives
+            title: { ru: "Ремённые и цепные передачи", en: "Belt and Chain Drives" }
+            locked: true
           - slug: bicycle
             title: { ru: "Велосипед", en: "Bicycle" }
             lesson: bicycle
           - slug: gearbox-and-rolling-mill
             title: { ru: "Редуктор и прокатный стан", en: "Gearbox and Rolling Mill" }
             lesson: gearbox-and-rolling-mill
+          - slug: oscillations-and-pendulums
+            title: { ru: "Колебания и маятник", en: "Oscillations and Pendulums" }
+            locked: true
           - slug: timepieces
             title: { ru: "Часы", en: "Timepieces" }
             lesson: timepieces
-          - slug: loom-and-sewing-machine
-            title: { ru: "Ткацкий станок и швейная машинка", en: "Loom and Sewing Machine" }
-            lesson: loom-and-sewing-machine
           - slug: flywheel
             title: { ru: "Маховик", en: "Flywheel" }
             lesson: flywheel
@@ -358,6 +394,9 @@ prokhover:
           - slug: printing-press
             title: { ru: "Печатный станок", en: "Printing Press" }
             locked: true
+          - slug: loom-and-sewing-machine
+            title: { ru: "Ткацкий станок и швейная машинка", en: "Loom and Sewing Machine" }
+            lesson: loom-and-sewing-machine
           - slug: hydraulic-press
             title: { ru: "Гидравлический пресс", en: "Hydraulic Press" }
             locked: true

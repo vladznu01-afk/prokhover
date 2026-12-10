@@ -19,3 +19,10 @@ When the width changes little, the metal is spread over a greater length. An **8
 In the first diagram the driven gear is fixed to the output shaft. The motor turns the driver and its teeth turn the driven gear together with its shaft. The green line in the second diagram traces the drive to both rolls. At the gap, both roll surfaces move in the direction the metal travels.
 
 The scale below shows the same piece of metal, **10 cm before rolling**. Rolling it from 8 mm to 4 mm gives about **20 cm** if the width stays the same.
+
+## Check gearing and rolling separately
+
+1. **Change the driven gear from 40 to 32 teeth.** Keep the driver at 20. One turn of the driver now produces 0.625 turns at the output instead of 0.5. The torque multiplier falls from 2 to 1.6. An ideal gearbox preserves power: the gain in torque is matched by a decrease in rotational speed. [Rotational power, OpenStax](https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion)
+2. **Keep the gears fixed and change the output thickness from 4 to 6 mm.** The same 10 cm piece now stretches to about 13.3 cm instead of 20 cm. At constant volume and width, thickness multiplied by length stays the same.
+
+Compare the readings after each run. The gears determine the turns and torque at the shaft, while the roll gap determines the strip's thickness and length in this model. [Open the lab](#laboratory)

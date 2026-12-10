@@ -219,6 +219,7 @@ prokhover:
               amplitude: Начальный угол
               halfCycle: Между щелчками
               period: Полный цикл маятника
+              elapsed: Время опыта
               ticks: Число щелчков
               metre: м
               degree: °
@@ -245,6 +246,7 @@ prokhover:
               amplitude: Starting angle
               halfCycle: Time between ticks
               period: Full swing period
+              elapsed: Elapsed simulation time
               ticks: Tick count
               metre: m
               degree: °
@@ -318,7 +320,7 @@ prokhover:
               times: ×
               assumptions: The model ignores gear losses and assumes the strip keeps its width and volume. The starting thickness is 8 mm.
       loom-and-sewing-machine:
-        chapter: mechanics
+        chapter: industry
         translations:
           ru:
             animation-title: Как станок ткёт, а машинка шьёт
@@ -489,8 +491,8 @@ prokhover:
             fallback: При выключенном двигателе трение переводит начальную энергию вращения в нагрев. Сопротивление можно поставить на ноль и сравнить результат.
             labels:
               initialEnergy: "Запас в начале"
-              totalOut: "Куда она ушла"
-              totalIn: "Энергия к этому моменту"
+              totalOut: "Запас сейчас и нагрев"
+              totalIn: "Начальный запас и работа мотора"
               diagram: Маховик с оранжевой меткой закреплён на валу, который проходит через подшипник. Двигатель отключён.
               diagramPowered: Слева мотор с кабелем. Он вращает вал, который проходит через подшипник и несёт маховик с оранжевой меткой.
               partWheel: Маховик
@@ -513,7 +515,7 @@ prokhover:
               waterPromise: Падающая вода крутит колесо.
               waterCatch: Реальное колесо отдаёт меньше энергии, чем нужно насосу для возврата воды.
               resistance: Сопротивление вращению
-              motorTorque: Усилие мотора на валу
+              motorTorque: Момент мотора на валу
               stored: Энергия вращения
               workIn: Работа двигателя
               heat: Энергия, ушедшая в нагрев
@@ -526,12 +528,12 @@ prokhover:
           en:
             animation-title: A flywheel on a test stand and three perpetual motion ideas
             animation-intro: Follow the orange mark on the flywheel. The left wheel slows down. The right wheel is turned by an externally powered motor. The three diagrams below show where each proposal needs an energy input.
-            description: "Run three trials: resistance of 0.8 with the motor off, both controls at zero, then resistance of 0.8 with motor torque of 6.4 N·m. Compare stored rotation and heating on the two bars."
+            description: "Run three trials: resistance of 0.8 with the motor off, both controls at zero, then resistance of 0.8 with motor torque of 6.4 N·m. Compare the energy still stored in rotation with the energy transferred as heat."
             fallback: With the motor switched off, friction turns the initial rotational energy into heating. Set the resistance to zero to compare.
             labels:
               initialEnergy: "Starting energy"
-              totalOut: "Where it went"
-              totalIn: "Energy supplied so far"
+              totalOut: "Current store and heating"
+              totalIn: "Starting store and motor work"
               diagram: A marked flywheel is attached to a shaft that runs through a bearing. The motor is off.
               diagramPowered: An electric motor and its cable are on the left. The motor turns a shaft held by a bearing, with a marked flywheel on the right.
               partWheel: Flywheel
@@ -554,7 +556,7 @@ prokhover:
               waterPromise: Falling water turns the wheel.
               waterCatch: A real wheel delivers less energy than the pump needs to send the water back up.
               resistance: Resistance to rotation
-              motorTorque: Motor turning force
+              motorTorque: Motor torque
               stored: Rotational energy
               workIn: Motor work
               heat: Energy dissipated as heat

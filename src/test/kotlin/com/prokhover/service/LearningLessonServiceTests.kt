@@ -21,7 +21,11 @@ class LearningLessonServiceTests @Autowired constructor(private val learning: Le
         val lever = mechanics.single { it.slug == "lever" }
 
         assertTrue(topics.all { it.availableLesson != null })
-        assertTrue(mechanics.all { it.availableLesson != null })
+        assertTrue(mechanics.filter { it.locked }.all { it.lesson == null && it.availableLesson == null })
+        assertEquals(
+            listOf("lever", "crane", "bicycle", "gearbox-and-rolling-mill", "timepieces", "flywheel", "perpetual-motion"),
+            mechanics.mapNotNull { it.availableLesson }
+        )
         assertTrue(lenses.locked)
         assertNull(lenses.availableLesson)
         assertNull(lenses.copy(locked = false).availableLesson)
@@ -43,7 +47,8 @@ class LearningLessonServiceTests @Autowired constructor(private val learning: Le
 
         for (lesson in listOf(russian, english)) {
             assertTrue(lesson.introHtml.startsWith("<p>"))
-            assertTrue(lesson.sections.single().html.startsWith("<p>"))
+            assertTrue(lesson.sections.first().html.startsWith("<p>"))
+            assertTrue(lesson.sections.last().html.contains("<ol>"))
             assertTrue(lesson.notes.all { it.section.html.startsWith("<p>") })
             assertTrue(lesson.notes.all { note -> note.point?.let { it.x in 0..100 && it.y in 0..100 } == true })
             assertFalse(lesson.notes.any { "{#" in it.section.title })

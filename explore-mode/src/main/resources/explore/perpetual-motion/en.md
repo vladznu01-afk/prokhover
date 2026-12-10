@@ -23,3 +23,9 @@ The motor receives electrical energy through its cable and turns the shaft. Once
 ## What perpetual motion actually promises
 
 There is a difference between a wheel that turns for a long time and one that turns something else for a long time. A wheel can light a lamp through a generator, for example. It then gives up energy and needs a new supply to keep its speed. A **perpetual motion machine** promises to deliver useful work over and over without a corresponding source of energy. To test that promise, see what happens at the end of one cycle and what pays for the next one.
+
+## How to test these ideas
+
+1. **Choose one complete cycle.** Note the weights' heights, the wheel's speed, the battery's charge and any other quantities that reveal whether the device returned to its starting state.
+2. **Find every energy input and output.** For the test stand, track the work done by the motor, the change in rotational energy and the energy dissipated as heat. The rotor can keep turning after power is disconnected by drawing on its initial store.
+3. **Find what pays for the next cycle.** A weighted wheel must lift the weight, a magnetic ramp must return the ball, and a waterwheel must raise the water. The following spreads trace each return. [Trace the energy budget](#lesson-perpetual-energy) · [Open the lab](#laboratory)

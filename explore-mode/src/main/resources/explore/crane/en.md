@@ -25,3 +25,10 @@ In the simplest arrangement with a moving pulley, two sections of rope support t
 ## Why the load swings
 
 When the trolley accelerates, it moves ahead and the load lags behind. When the trolley brakes, the load keeps moving forward and may pass back underneath the trolley several times after it stops. It behaves like a pendulum with a moving suspension point. [Modelling a suspended crane load, NIST](https://www.nist.gov/publications/crane-operators-tricks-and-other-shenanigans-pendulum)
+
+## Two trials: load moment and swing
+
+1. **Change only the mass.** Keep the reach at 20 m, the cable at 8 m and the same acceleration. Compare 1 and 2 tonnes. The displayed moment rises from about 196 to 392 kN·m. The peak swing angle in this model stays the same: doubling the mass doubles both the effect of gravity and the load's inertia.
+2. **Return to 2 tonnes and change only trolley acceleration.** Compare 1.2 and 2.4 m/s². The moment at the target reach stays the same, while the peak angle changes between these trials.
+
+The demonstration shows the load being lifted, carried and lowered. The lab isolates horizontal travel with a fixed cable length. Its moment reading refers to a stationary load at the target reach. Real cranes have model-specific load charts that specify the permitted load. [Open the lab](#laboratory) · [Example crane specifications from Liebherr](https://www.liebherr.com/en-int/tower-cranes/products/fast-erecting-cranes/l-series-5378406)

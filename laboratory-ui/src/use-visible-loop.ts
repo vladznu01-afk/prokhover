@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 
 export function useVisibleLoop(duration: number | null, stillFrame: number) {
   const panel = useRef<HTMLDivElement>(null);
-  const [time, setTime] = useState(0);
+  const [time, setTime] = useState(stillFrame);
 
   useEffect(() => {
     const element = panel.current;
@@ -13,7 +13,6 @@ export function useVisibleLoop(duration: number | null, stillFrame: number) {
     }
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const threshold = 0.25;
     let visible = false;
     let frame = 0;
     let elapsed = 0;
@@ -38,9 +37,9 @@ export function useVisibleLoop(duration: number | null, stillFrame: number) {
     }
 
     const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.intersectionRatio >= threshold;
+      visible = entry.isIntersecting;
       updatePlayback();
-    }, { threshold });
+    });
     observer.observe(element);
     reducedMotion.addEventListener('change', updatePlayback);
     updatePlayback();

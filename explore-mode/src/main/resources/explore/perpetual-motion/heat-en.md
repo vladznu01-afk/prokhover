@@ -16,6 +16,6 @@ The first law says **how much energy** can be transferred. The second says **whi
 
 1. **Leave the motor off and run the flywheel with resistance.** It starts out already spinning. After a few seconds the mark passes the top less often, the flywheel loses joules, and the heating counter rises.
 2. **Set resistance to zero and run again.** The flywheel keeps all **64 J**. This ideal setup has no friction, and nothing draws useful work from the shaft. Steady rotation with no load is possible.
-3. **Set resistance back to 0.8 and motor torque to 6.4.** At the starting speed of **8 rad/s**, the motor balances the braking torque. The disk keeps its speed, while motor work and energy dissipated as heat rise together. On the real stand, the wall outlet would supply that work.
+3. **Set resistance back to 0.8 N·m·s/rad and motor torque to 6.4 N·m.** At the starting speed of **8 rad/s**, the motor balances the braking torque. The disk keeps its speed, while motor work and energy dissipated as heat rise together. On the real stand, the wall outlet would supply that work.
 
 [Jump to the animations](#perpetual-motion-animation) · [Open the laboratory](#laboratory)
