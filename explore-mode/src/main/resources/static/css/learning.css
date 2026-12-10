@@ -335,7 +335,10 @@
 }
 
 .lesson-summary table:not(:has(th:nth-child(3))) :is(th, td):first-child { width: 34%; }
-.lesson-summary th { background: #f8eed5; }
+.lesson-summary th {
+  background: #f8eed5;
+  overflow-wrap: break-word;
+}
 
 .lesson-summary blockquote {
   margin: .75rem 0;
