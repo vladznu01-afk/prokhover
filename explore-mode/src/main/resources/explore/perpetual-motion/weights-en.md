@@ -4,9 +4,12 @@ Movable weights sit near the rim. The designer wants them to swing farther from 
 
 ## Follow one weight
 
-The solid arrow shows the highlighted weight moving down the right-hand side. On that descent, gravity does work and can speed the wheel up. For example, a **1 kg** weight that drops **one metre** releases about **9.8 J**.
+| Part of the turn | What happens to a 1 kg weight |
+| --- | --- |
+| Descent along the solid arrow | A 1 m fall releases about **9.8 J** |
+| Climb along the dashed arrow | Returning it to the same height takes about **9.8 J** |
 
-Find the same weight after one revolution. It is at the top again, so something has had to lift it. The dashed arrow marks that climb. Even if the weight tucks in close to the shaft on the way up, it must gain the same height. Changing the radii or number of weights changes the turning effect around the circle. Some weights may travel farther with less leverage and others a shorter distance with more. Each one still returns to its starting height.
+Moving a weight towards the axle can change its torque during part of the trip. Each weight still has to regain its starting height by the end. Count the work over the **entire** turn.
 
 ## Which law tests the idea?
 

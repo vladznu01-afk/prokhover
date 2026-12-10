@@ -1,7 +1,4 @@
-.lab-playground {
-  display: grid;
-  gap: inherit;
-}
+.lesson-spread > .lab-lesson { margin-block-start: 1rem; }
 
 .lab-lesson {
   padding: clamp(18px, 3.2vw, 44px);

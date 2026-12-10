@@ -14,21 +14,25 @@ The hoist winds the rope onto a drum to raise the hook and pays it out to lower 
 
 The counterweight sits on the other side of the tower. Its weight creates a moment in the opposite direction and offsets some of the effect of the jib and the load. The tower and foundation take the remaining forces. [Jib, hoist and counterweight in Liebherr's diagram](https://www-assets.liebherr.com/media/bu-media/lhbu-lbc/brochures/top-slewing-cranes/high-top-ec-h/liebherr-vorsprung-durch-modularitaet_en.pdf#page=9)
 
-## Why reach matters
+## Why the same load can put more strain on the crane
 
-A crane follows the same principle as a [lever](/en/learning-mode/lever). The moment of a stationary load equals its **weight times reach**. A 2-tonne load weighs about 19.6 kN. At a reach of 10 m its moment is about **196 kN·m**. At 20 m it is about **392 kN·m**. Doubling the reach doubles the moment for the same load. [Torque, OpenStax](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque)
+A crane acts like a [lever](/en/learning-mode/lever): the load pulls the jib down and the horizontal **reach** is the moment arm. The farther the load is from the tower, the greater its turning effect.
 
-### What a hook block does
+| The same 2-tonne load | Moment from the load |
+| --- | --- |
+| 10 m reach | 19.6 kN × 10 m = **196 kN·m** |
+| 20 m reach | 19.6 kN × 20 m = **392 kN·m** |
 
-In the simplest arrangement with a moving pulley, two sections of rope support the hook. Ideally, each carries half the weight. To raise the load by one metre, the hoist must take in about two metres of rope. Like a lever, the pulley trades distance for force. [Pulleys and simple machines, OpenStax](https://openstax.org/books/physics/pages/9-3-simple-machines)
+Two tonnes is the mass. About **19.6 kN** is the force with which gravity pulls the load down. Doubling the reach doubles the moment at the same weight. A real crane's permissible load depends on its model and reach. [Torque, OpenStax](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque) · [Example crane specifications from Liebherr](https://www.liebherr.com/en-int/tower-cranes/products/fast-erecting-cranes/l-series-5378406)
 
-## Why the load swings
+## How the rope reduces the force needed
 
-When the trolley accelerates, it moves ahead and the load lags behind. When the trolley brakes, the load keeps moving forward and may pass back underneath the trolley several times after it stops. It behaves like a pendulum with a moving suspension point. [Modelling a suspended crane load, NIST](https://www.nist.gov/publications/crane-operators-tricks-and-other-shenanigans-pendulum)
+In the diagram below the animation, **two sections of rope** support the moving pulley and hook. Ideally, each carries half the weight. Raising the hook by a metre shortens both sections by a metre, so the hoist winds in **two metres of rope**. [Pulleys and simple machines, OpenStax](https://openstax.org/books/physics/pages/9-3-simple-machines)
 
-## Two trials: load moment and swing
+## Why the load keeps swinging
 
-1. **Change only the mass.** Keep the reach at 20 m, the cable at 8 m and the same acceleration. Compare 1 and 2 tonnes. The displayed moment rises from about 196 to 392 kN·m. The peak swing angle in this model stays the same: doubling the mass doubles both the effect of gravity and the load's inertia.
-2. **Return to 2 tonnes and change only trolley acceleration.** Compare 1.2 and 2.4 m/s². The moment at the target reach stays the same, while the peak angle changes between these trials.
+- **At the start**, the trolley moves ahead while the load lags.
+- **During braking**, the trolley slows down while the load continues forward through inertia.
+- **After the stop**, the rope and load swing about the vertical like a pendulum.
 
-The demonstration shows the load being lifted, carried and lowered. The lab isolates horizontal travel with a fixed cable length. Its moment reading refers to a stationary load at the target reach. Real cranes have model-specific load charts that specify the permitted load. [Open the lab](#laboratory) · [Example crane specifications from Liebherr](https://www.liebherr.com/en-int/tower-cranes/products/fast-erecting-cranes/l-series-5378406)
+Reach explains the strain on the tower while the load hangs still. Changes in trolley speed explain how the swing starts during travel. [Research on crane load swing, NIST](https://www.nist.gov/publications/crane-operators-tricks-and-other-shenanigans-pendulum)

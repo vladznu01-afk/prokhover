@@ -319,6 +319,32 @@
 
 .lesson-summary li + li { margin-top: .5em; }
 
+.lesson-summary table {
+  width: 100%;
+  margin-block: .75rem 1rem;
+  border-collapse: collapse;
+  font-size: clamp(.875rem, 1.6vw, 1rem);
+  line-height: 1.45;
+}
+
+.lesson-summary :is(th, td) {
+  padding: .5rem clamp(.35rem, 1.2vw, .75rem);
+  border-bottom: 1px solid var(--lesson-line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.lesson-summary table:not(:has(th:nth-child(3))) :is(th, td):first-child { width: 34%; }
+.lesson-summary th { background: #f8eed5; }
+
+.lesson-summary blockquote {
+  margin: .75rem 0;
+  padding: .5rem .75rem;
+  background: #f8eed5;
+}
+
+.lesson-summary blockquote p { margin: 0; }
+
 :is(.lesson-lead, .lesson-note, .lesson-summary) a {
   color: var(--lesson-link);
   text-decoration: underline;

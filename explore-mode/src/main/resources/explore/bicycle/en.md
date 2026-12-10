@@ -4,24 +4,23 @@ When the pedals turn, the front chainring pulls the chain. The chain turns the r
 
 ## Chain and sprockets {#chain}
 
-The links are evenly spaced along the chain. A 48-tooth chainring advances the chain by 48 links in one turn. A 16-tooth rear sprocket needs 16 links to turn once. While the rider is pedalling and the hub is engaged, the rear wheel makes **48 ÷ 16 = 3 turns**. [Gear ratios, Shimano](https://bike.shimano.com/stories/article/a-guide-to-shimano-1x-and-2x-gearing-setups-for-gravel.html)
+One turn of a 48-tooth chainring pulls 48 links of chain past a point. The 16-tooth rear sprocket needs 16 links for a full turn, so it turns three times.
 
 ## Rear sprocket {#rear}
 
-A smaller front chainring or larger rear sprocket reduces the number of wheel turns per pedal turn. The bicycle travels less far per turn, and the same push on the pedals produces more torque at the rear wheel. On level ground, a higher gear lets you cover more distance at the same cadence.
+The rear sprocket drives the wheel through the hub while you pedal. In the example below, the rear sprocket and wheel make the same number of turns.
 
-## What the chain changed
+## What changes in one turn of the pedals?
 
-On a bicycle with its pedals fixed to the front axle, one pedal turn gave one wheel turn. A larger front wheel covered more distance per turn. Chain drive let designers get that advantage through sprocket sizes. The 1885 Rover, an early bicycle with an arrangement familiar today, already used a chain to drive the rear wheel. [1885 Rover, Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885-bicycle)
+Both sets of pedals in the animation turn once. Take a wheel with a **2.1 m** circumference. Multiply that by the number of wheel turns to get the distance.
 
-## Why a larger rear sprocket helps uphill
+| Teeth front / rear | Wheel turns | Distance |
+| --- | --- | --- |
+| 32 / 32 | 32 ÷ 32 = **1** | **2.1 m** |
+| 48 / 16 | 48 ÷ 16 = **3** | **6.3 m** |
 
-Keep the same 48-tooth chainring. With a 16-tooth rear sprocket the wheel turns three times per pedal revolution. With a 32-tooth sprocket it turns one and a half times. You travel half as far per pedal revolution. With the same push on the pedals, the ideal transmission gives the rear wheel twice as much torque. That helps you start and keep moving on a climb.
+On a climb it helps to **use a larger rear sprocket**. With 48 teeth at the front, switching from 16 to 32 at the rear halves the distance per pedal turn. At the same crank torque, the wheel gets roughly twice as much torque. It's easier to get moving, and the same distance takes more pedal turns. [Gearing for flats and climbs, Shimano](https://bike.shimano.com/stories/article/a-guide-to-shimano-1x-and-2x-gearing-setups-for-gravel.html)
 
-## Compare gears at the same cadence
+## Why bicycles needed a chain
 
-1. **Set 48 teeth at the front, 16 at the rear and 60 rpm.** The wheel makes three turns per pedal revolution. With a wheel circumference of 2.1 m, that's 6.3 m of travel.
-2. **Change only the rear sprocket to 32 teeth.** The wheel now turns 1.5 times and travels 3.15 m per pedal revolution. With the same torque at the cranks, the ideal transmission doubles the torque at the wheel relative to your first run.
-3. **Increase only your cadence.** The model's speed increases. The number of wheel turns per pedal revolution stays the same because the sprockets set that ratio.
-
-You set the cadence in the model. On a real climb, the right gear helps you hold that cadence, and your speed also depends on how much power you can sustain. [Open the lab](#laboratory)
+When the pedals are attached directly to the front axle, one pedal turn gives one wheel turn. Early riders got more distance per turn from a bigger wheel. A chain let them get more distance by changing the number of teeth. The Rover Company built its 1885 bicycle with a chain driving the rear wheel. [The 1885 Rover, Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885-bicycle)

@@ -1,6 +1,6 @@
 # How a lever works
 
-**Theory.** A lever is a rigid beam that turns around a pivot. A rock sits on the left of the pivot. Push down on the right, and the left end rises with the rock.
+A board on a pivot acts like a seesaw. A rock pushes the left side down. Your hand presses down on the right and tends to lift the rock. To know which side will go down, you need both the force and where it acts.
 
 ## Load {#load}
 
@@ -14,18 +14,22 @@ The board turns around this point. Both arms are measured from here. In this exa
 
 The distance from the pivot to the point where you push is the **effort arm**. A longer effort arm needs less force to balance the same load.
 
-## Predict the movement
+## Which side goes down?
 
-**Torque = force × arm length.** Compare how strongly the load and the push turn the board in opposite directions. Equal torques balance the board. If the torque from the push is greater, the load rises.
+Start with the board horizontal and at rest. The **moment arm** here is the horizontal distance from the pivot to the vertical line of the force. **Torque** measures how strongly that force tends to turn the board.
 
-For example, a **100 N** load sits **0.5 m** from the pivot. Its torque is **50 N·m**. If you push **1 m** from the pivot, **50 N** balances the load. A little more lifts it. The point where you push moves down twice as far as the load moves up. [Levers and mechanical advantage, OpenStax](https://openstax.org/books/physics/pages/9-3-simple-machines)
+> **Torque (N·m) = force (N) × moment arm (m).**
 
-If the board hits its stop while the rock is still moving up, the board can stop before the rock does. Watch for this in the 60 N trial. [Try it in the laboratory](#laboratory)
+The rock presses down on the left with **100 N**, **0.5 m** from the pivot. That is **100 × 0.5 = 50 N·m** pulling the left side down. Press on the right **1 m** from the pivot to compare the two sides.
 
-## Predict the outcome, then test it
+| Push | Torque | What happens to the rock |
+| --- | --- | --- |
+| 40 N | 40 × 1 = **40 N·m** | It drops: the load has more torque |
+| 50 N | 50 × 1 = **50 N·m** | It stays still: the torques are equal |
+| 60 N | 60 × 1 = **60 N·m** | It starts to rise: the push has more torque |
 
-1. **Keep the load at 100 N and its arm at 0.5 m.** Set the effort arm to 1 m and start with a push of 40 N. The effort torque is 40 N·m, so the load side drops.
-2. **Change only the pushing force.** At 50 N both torques are 50 N·m. At 60 N the effort torque is greater and the load initially rises. The lab displays torques for the board's starting position, when it is horizontal.
-3. **Extend the effort arm to 1.25 m.** What force will now balance the load? Check your answer in the simulation. A 40 N push gives the same torque of 50 N·m.
+Go back to a **40 N** push. Move your hand out to **1.25 m**, and **40 × 1.25 = 50 N·m**. The same push now balances the rock. [How leverage reduces the force needed, OpenStax](https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines)
 
-Both forces in the diagram act vertically. Their moment arms are the horizontal distances from the pivot to the lines of action. Compare balancing with lifting slowly: doubling the effort arm roughly halves the force needed, while your hand travels twice as far. [Open the lab](#laboratory)
+## What you trade for less force
+
+Both animations raise the same rock **16 cm**. Moving your hand from **0.5 to 1 m** cuts the holding force from **100 to 50 N**. For the same lift, your hand moves down **32 cm instead of 16 cm**. Compare the lengths of the green brackets in the final frame.

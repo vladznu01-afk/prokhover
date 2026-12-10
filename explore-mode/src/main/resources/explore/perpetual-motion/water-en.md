@@ -4,9 +4,12 @@ Imagine two tanks, one above the other. Water falls from the upper tank onto the
 
 ## One portion of water, two directions
 
-Let one litre of water, approximately **1 kg**, fall **one metre**. The most useful work that could come from the fall is about **9.8 J**. To raise the same litre back, even a perfect pump must deliver those same **9.8 J** to the water. With no losses, the entire gain goes back into lifting the water. There is nothing left for a lamp or millstones.
+| Path of one litre of water | Energy for a 1 m height difference |
+| --- | --- |
+| Down through the wheel | Up to **9.8 J** available |
+| Up through the pump | At least **9.8 J** must go into the water |
 
-In a real machine some water misses the blades, and the pump and wheel lose energy to friction and turbulence. They cannot return water as fast as it leaves the upper tank. The wheel turns at first because the upper tank was filled before the demonstration. Once the water is downstairs, that initial store has run out.
+Even in the ideal case, all the energy from the fall goes into returning the water. In a real machine, friction and turbulence leave less energy for the pump, and it sends back less water than flows out. The first turns are powered by water that was already in the upper tank.
 
 ## Why a real mill works
 

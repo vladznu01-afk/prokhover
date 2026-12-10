@@ -48,7 +48,10 @@ class LearningLessonServiceTests @Autowired constructor(private val learning: Le
         for (lesson in listOf(russian, english)) {
             assertTrue(lesson.introHtml.startsWith("<p>"))
             assertTrue(lesson.sections.first().html.startsWith("<p>"))
-            assertTrue(lesson.sections.last().html.contains("<ol>"))
+            val example = lesson.sections.first().html
+            assertTrue(example.contains("<blockquote>"))
+            assertTrue(example.contains("<table>"))
+            assertTrue(example.contains("1,25") || example.contains("1.25"))
             assertTrue(lesson.notes.all { it.section.html.startsWith("<p>") })
             assertTrue(lesson.notes.all { note -> note.point?.let { it.x in 0..100 && it.y in 0..100 } == true })
             assertFalse(lesson.notes.any { "{#" in it.section.title })

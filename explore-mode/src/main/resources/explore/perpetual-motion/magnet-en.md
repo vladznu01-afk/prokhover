@@ -4,9 +4,10 @@ Put a steel ball at the foot of a ramp and a magnet at the top. The ball can rol
 
 ## Where the cycle stops
 
-At the top the ball is closer to the magnet. Something has to move it away. Proposals for this machine include a hole below the magnet or a second track to let the ball roll back. A hole can change the direction of travel. The magnetic attraction still acts after the ball leaves the first track.
+1. **Climb.** The magnet pulls the steel ball up the ramp.
+2. **Return.** To start at the foot of the ramp again, the ball has to move away from the magnet. A hole or a second track can change the route, but the attraction still acts.
 
-Imagine two magnets on a table instead. They slide together and click. To hear a second click, you have to pull them apart first. Likewise, if a device moves or turns one of its magnets, include the work needed to put it back.
+Think of two magnets on a table. They slide together and click. For a second click, you have to pull them apart first. Resetting the ball requires work for the same reason.
 
 ## What pays for the first climb?
 

@@ -9,7 +9,7 @@ prokhover:
         translations:
           ru:
             animation-title: Почему дальше от опоры нажимать легче
-            animation-intro: В обоих примерах груз поднимается на 16 см. Красная стрелка показывает усилие, при котором груз остаётся на месте. Для подъёма нужно чуть больше. Зелёная скобка показывает, на сколько опускается рука за весь подъём.
+            animation-intro: Один и тот же груз поднимается на 16 см. По красной стрелке сравните силу удержания. По зелёной скобке — путь руки. При увеличении плеча стрелка становится короче, а скобка длиннее.
             description: "Оставь исходные вес и расстояния. Перед каждым запуском предскажи, что произойдёт при 40, 50 и 60 Н. Посмотри, когда камень опускается, остаётся на месте и поднимается. Полёт начинается у упора."
             fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
             labels:
@@ -19,7 +19,7 @@ prokhover:
               effort: Нажим
               pushAt: Точка нажима в {distance} от опоры
               needed: Усилие для удержания груза
-              travel: "Ход руки сейчас / за подъём"
+              travel: Ход руки за весь подъём
               loadWeight: Вес груза
               loadArm: Плечо груза
               effortArm: Плечо нажима
@@ -42,7 +42,7 @@ prokhover:
               assumptions: Доска массой 7 кг вращается до упора. Если в этот момент камень движется вверх, он сохраняет скорость и летит по инерции. До отрыва камень не скользит. Полёт рассчитан без сопротивления воздуха и заканчивается при первом касании доски или земли. Воспроизведение замедлено.
           en:
             animation-title: Why pushing farther from the pivot is easier
-            animation-intro: In both examples the load rises by 16 cm. The red arrow shows the force needed to hold it steady. Lifting takes a little more. The green bracket shows how far your hand moves down over the full lift.
+            animation-intro: The same load rises 16 cm in both scenes. Compare the holding force at the red arrows and hand travel at the green brackets. With a longer arm, the arrow is shorter and the bracket is longer.
             description: "Keep the original weight and distances. Predict what will happen at 40, 50 and 60 N before each run. See when the rock falls, stays still or rises. It can leave the board when the board hits its stop."
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:
@@ -52,7 +52,7 @@ prokhover:
               effort: Push
               pushAt: Push point {distance} from the pivot
               needed: Force to hold the load
-              travel: "Hand travel now / full lift"
+              travel: Hand travel over the full lift
               loadWeight: Load weight
               loadArm: Load arm
               effortArm: Effort arm
@@ -78,7 +78,7 @@ prokhover:
         translations:
           ru:
             animation-title: Как груз переезжает с одной площадки на другую
-            animation-intro: Проследи за тележкой на стреле и крюком под ней. Сначала лебёдка поднимает ящик. Затем тележка переносит его вправо и лебёдка опускает на новую площадку.
+            animation-intro: Следите за крюком и тележкой над ним. Пока меняется высота ящика, тележка стоит. Пока ящик едет вправо, длина троса остаётся прежней.
             description: "Сначала оставь груз 2 т и сравни момент при вылете 10 и 20 м. Затем оставь вылет 20 м и сравни угол качания при разгоне 0,6 и 2,4 м/с². Меняй по одной настройке."
             fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
             labels:
@@ -112,7 +112,7 @@ prokhover:
               assumptions: Груз на тросе движется как маятник в одной плоскости. Длина троса во время опыта постоянна. Модель учитывает затухание, работает без ветра и показывает только вклад груза в момент. Она не рассчитывает грузоподъёмность крана.
           en:
             animation-title: How the crane moves a load between two platforms
-            animation-intro: Watch the trolley on the jib and the hook below it. The hoist lifts the crate, the trolley carries it to the right, and the hoist lowers it onto the new platform.
+            animation-intro: Watch the hook and the trolley above it. The trolley stays still while the crate changes height. The rope stays the same length while the crate travels to the right.
             description: "Start with a 2 t load and compare the moment at reaches of 10 and 20 m. Then keep the reach at 20 m and compare the swing at accelerations of 0.6 and 2.4 m/s². Change one setting at a time."
             fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
             labels:
@@ -415,7 +415,7 @@ prokhover:
         translations:
           ru:
             animation-title: Как лёгкий и тяжёлый маховики держат скорость
-            animation-intro: Оба колеса начинают с одной скорости. На графике рыжая линия показывает лёгкий обод, зелёная — тяжёлый. На подъёме линии колесо запасает энергию, на спуске — отдаёт. График показывает одну секунду работы мотора. Через секунду начинается новый толчок, а колёса продолжают вращаться.
+            animation-intro: Сравните высоту двух пиков при одном толчке. Рыжая линия — скорость лёгкого колеса, зелёная — тяжёлого. График показывает один цикл, а колёса продолжают вращаться в следующем.
             description: Запусти опыт с ободом 4 кг, затем повтори с ободом 16 кг при той же силе толчков. После каждого запуска сравни перепад скорости и запас энергии.
             fallback: При одинаковых толчках скорость колеса с ободом 16 кг меняется в четыре раза меньше, чем с ободом 4 кг того же диаметра.
             labels:
@@ -449,7 +449,7 @@ prokhover:
               assumptions: Радиус обода 0,5 м. Нагрузка всегда сопротивляется вращению с моментом 4 Н·м. Каждые полсекунды момент мотора меняется с 4 плюс выбранная величина на 4 минус эта величина и обратно.
           en:
             animation-title: How light and heavy flywheels hold their speed
-            animation-intro: Both wheels start at the same speed. The orange line tracks the light rim and the green line tracks the heavy rim. A climb shows energy going into the wheel. A fall shows it going back to the load. The graph follows one second of motor action. The next push begins while the wheels keep turning.
+            animation-intro: Compare the height of the two peaks during the same push. Orange shows the speed of the lighter wheel, green the heavier one. The graph covers one cycle, and the wheels keep turning into the next.
             description: Run the experiment with a 4 kg rim, then repeat with a 16 kg rim and the same push strength. Compare how much the speed changes and how much energy the wheel stores.
             fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
             labels:

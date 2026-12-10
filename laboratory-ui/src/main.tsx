@@ -50,7 +50,7 @@ function LeverDemo({ copy }: { copy: Copy }) {
                 </span>
               </div>
               <div>
-                <dt>{copy.travel}</dt><dd>{measure(Math.round(travel), copy.centimetre)} / {measure(Math.round(fullTravel), copy.centimetre)}</dd>
+                <dt>{copy.travel}</dt><dd>{measure(Math.round(fullTravel), copy.centimetre)}</dd>
                 <span aria-hidden="true" className="lever-meter lever-meter-travel">
                   <span style={{ width: `${100 * travel / maxComparisonTravel}%` }} />
                 </span>

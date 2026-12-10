@@ -5,7 +5,11 @@
 <header th:replace="~{fragments/header :: header('')}"></header>
 <main class="lesson-page lesson-reader"
       th:classappend="${chapter.slug == 'introduction' ? 'lesson-reader-introduction' : null}">
-  <article class="lesson-book" aria-labelledby="lesson-title">
+  <article class="lesson-book" aria-labelledby="lesson-title"
+           th:data-laboratory-topic="${laboratoryExperiment != null ? topic.urlSlug : null}">
+    <th:block th:if="${laboratoryExperiment != null}">
+      <template th:replace="~{laboratory/experiment :: labels}"></template>
+    </th:block>
     <section class="lesson-spread" th:each="spread, status : ${lessonSpreads}"
              th:with="lesson=${spread.value},
                       numbered=${lesson.layout.name() == 'ANNOTATED'},
@@ -56,8 +60,14 @@
         <h3 class="lesson-subheading" th:unless="${status.first}" th:text="${section.title}">More about the topic</h3>
         <div th:utext="${section.html}"></div>
       </section>
+      <th:block th:if="${laboratoryExperiment != null && topic.urlSlug == 'perpetual-motion' && status.first}">
+        <div th:replace="~{laboratory/experiment :: demonstration}"></div>
+      </th:block>
     </section>
     <th:block th:if="${laboratoryExperiment != null}">
+      <th:block th:unless="${topic.urlSlug == 'perpetual-motion'}">
+        <div th:replace="~{laboratory/experiment :: demonstration}"></div>
+      </th:block>
       <div th:replace="~{laboratory/experiment :: experiment}"></div>
     </th:block>
   </article>
