@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 390" text-anchor="middle" font-family="Georgia, serif" font-size="32">
+  <defs>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#fff5ce"/><stop offset="1" stop-color="#edb65f"/>
+    </linearGradient>
+    <g id="window">
+      <path d="M-43 0v-42a43 43 0 0 1 86 0V0Z" fill="url(#light)" stroke="#0c333a" stroke-width="5"/>
+      <path d="M-41 -42Q-25 -45 -13 -81Q-42 -69 -41 -42M41 -42Q25 -45 13 -81Q42 -69 41 -42" fill="#c77246"/>
+      <path d="M-46 1H46" stroke="#f8e9ba" stroke-width="5"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#window" x="155"/><use xlink:href="#window" x="269"/>
+      <use xlink:href="#window" x="383"/><use xlink:href="#window" x="497"/>
+      <g fill="#fff3cd">
+        <text x="155" y="-96">1</text><text x="269" y="-96">2</text>
+        <text x="383" y="-96">3</text><text x="497" y="-96">4</text>
+        <circle cx="570" cy="-38" r="5"/><circle cx="590" cy="-38" r="5"/><circle cx="610" cy="-38" r="5"/>
+      </g>
+    </g>
+    <g id="guest">
+      <path d="M-25 -2Q-24 -28 0 -28T25 -2" fill="currentColor"/>
+      <circle cy="-40" r="14" fill="#ffca98" stroke="#422f30" stroke-width="2"/>
+      <path d="M-15 -39Q-18 -59 0 -57Q15 -56 15 -42L4 -48Q0 -41 -15 -39" fill="#422f30"/>
+      <path d="M-5 -39v2M5 -39v2" stroke="#422f30" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="arrival">
+      <use xlink:href="#guest" color="#bd4122"/>
+      <path d="M-16 -46Q-15 -64 0 -64T16 -46Z" fill="#bd4122"/>
+      <path d="M-19 -46H19" stroke="#852e21" stroke-width="6" stroke-linecap="round"/>
+      <path d="M16 -20v-6h10v6" stroke="#fff4cc" stroke-width="3" fill="none"/>
+      <rect x="7" y="-21" width="29" height="19" rx="4" fill="#663d2d"/>
+      <path d="M14 -20v17M29 -20v17" stroke="#e4a95c" stroke-width="3"/>
+    </g>
+    <g id="first">
+      <use xlink:href="#guest" color="#136368"/>
+      <path d="M-20 -47H20M-11 -48l3 -11H8l3 11" stroke="#133b40" stroke-width="5" fill="#133b40"/>
+    </g>
+    <g id="second">
+      <path d="M-21 -10V-38a21 21 0 0 1 42 0v28" fill="#422f30"/>
+      <use xlink:href="#guest" color="#734775"/>
+      <circle cx="-14" cy="-51" r="6" fill="#ed956e"/>
+    </g>
+    <g id="third">
+      <use xlink:href="#guest" color="#335288"/>
+      <path d="M-15 -46a15 15 0 0 1 30 0Z" fill="#335288"/>
+      <circle cy="-62" r="5" fill="#335288"/>
+    </g>
+    <g id="arrow" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0l86 43m-20 1 20 -1 -11 -17"/>
+    </g>
+  </defs>
+  <rect width="640" height="390" rx="18" fill="#124b50"/>
+  <path d="M0 157H640V233H0Z" fill="#f7f1df"/>
+  <path d="M42 25a21 21 0 1 0 27 26A24 24 0 0 1 42 25M69 18l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3Z" fill="#ffdf95"/>
+  <g transform="translate(0 143)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#arrival" x="41"/>
+    <use xlink:href="#first" x="155"/>
+    <use xlink:href="#second" x="269"/>
+    <use xlink:href="#third" x="383"/>
+    <use xlink:href="#guest" x="497" color="#805029"/>
+  </g>
+  <g transform="translate(55 173)" color="#16575a">
+    <use xlink:href="#arrow" color="#b53e24"/>
+    <use xlink:href="#arrow" x="114"/><use xlink:href="#arrow" x="228"/>
+    <use xlink:href="#arrow" x="342"/><use xlink:href="#arrow" x="456"/>
+  </g>
+  <g transform="translate(0 368)">
+    <use xlink:href="#row"/>
+    <use xlink:href="#arrival" x="155"/>
+    <use xlink:href="#first" x="269"/>
+    <use xlink:href="#second" x="383"/>
+    <use xlink:href="#third" x="497"/>
+  </g>
+</svg>
