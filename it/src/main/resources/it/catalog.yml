@@ -27,22 +27,23 @@ prokhover:
           - svg/structuring-grouping-reusing
           - svg/animations-interactivity
       - slug: prompt-engineering
-        title: { ru: "Промпт-инжиниринг", en: "Prompt Engineering Course" }
-        description: { ru: "Как писать эффективные запросы для языковых моделей, задавать структуру, контекст и ограничения, подбирать примеры и оценивать результат.", en: "Learn how to write effective prompts for LLMs: structure, context, constraints, examples, and evaluation." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
+        title: { ru: "Промпт-инжиниринг", en: "Prompt engineering" }
+        description: { ru: "Можно ли записать двоих на субботу? На примере гончарной мастерской вы научитесь давать языковой модели нужные данные, замечать необоснованные обещания и проверять ответы на новых задачах.", en: "Can two people join Saturday’s class? Help a pottery studio answer its customers. Learn to give a language model the facts it needs, catch promises it can’t keep and test your prompt on new requests." }
+        level: { ru: "От начального до среднего", en: "Beginner to intermediate" }
         focus: { ru: "ИИ", en: "AI" }
-        image: /it-assets/images/prompt/prompt-engineering-course-cover.avif
+        section-title: { ru: "Десять практических уроков", en: "Ten hands-on lessons" }
+        image: /it-assets/images/prompt/studio.avif
         articles:
           - prompt/prompt-engineering-introduction
+          - prompt/llm-prompt-anatomy
+          - prompt/role-context-and-constraints
           - prompt/zero-shot-vs-few-shot
           - prompt/prompt-patterns-and-templates
           - prompt/chain-of-thought-control
-          - prompt/safety-and-prompt-injection
-          - prompt/role-context-and-constraints
-          - prompt/tool-calling-and-function-prompts
           - prompt/rag-grounding-and-citations
+          - prompt/tool-calling-and-function-prompts
+          - prompt/safety-and-prompt-injection
           - prompt/evaluation-and-iteration
-          - prompt/llm-prompt-anatomy
       - slug: spring
         title: { ru: "Основы Spring и Spring Boot", en: "Spring framework || Spring boot basic" }
         description: { ru: "От Spring Framework и контейнера Core до устройства Boot, Web MVC, JPA, Security, тестирования, наблюдаемости и REST API для продакшена.", en: "A structured Spring learning path: Spring Framework first, then Core container, Boot internals, Web MVC, JPA, Security, testing, observability, and production-ready REST API practices." }

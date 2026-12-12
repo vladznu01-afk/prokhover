@@ -1,95 +1,51 @@
-# Stage 8 — Prompts for RAG and Data Workflows
+# Which price list should you cite?
 
-RAG is required when model pretraining alone is insufficient and fresh context is needed.
+A visitor finds an old flyer. “Is it still 900 roubles per person?” Give a model two undated price lists and it has no basis for choosing between them.
 
-## Stage topics
+## Play the part of the search engine
 
-- Context injection
-- Chunking
-- Grounding
-- Reducing hallucinations via sources
+You have three passages for a class on 16 January 2027. Decide which ones to attach to a question about the cost of making a mug.
 
-## Context injection
+> **A. Flyer valid through 31 December 2026.** Mug making costs 900 ₽ per person.
+>
+> **B. Prices from 1 January 2027.** Mug making costs 1,200 ₽ per person. Firing costs 300 ₽ per group.
+>
+> **C. January 2027 timetable.** Saturday mug making starts at 14:00.
 
-Context should be:
-- relevant,
-- compact,
-- structured (with source metadata).
+Passage A explains where 900 ₽ came from. B gives the rates for the calculation. C matches the name of the class but contains no price.
 
-“Dump everything into prompt” is a poor strategy.
+![Flyer A expires on 31 December. The 16 January class falls within the validity of price list B.](/articles/shared/prompt-engineering/dates-en.svg)
 
-## Chunking
+## How a sourced answer comes together
 
-Data segmentation strongly affects retrieval quality.
+With a large archive, software finds relevant passages, attaches them to a prompt and asks the model to write a reply. This is **retrieval-augmented generation**, or **RAG**. [OpenAI’s retrieval guide](https://developers.openai.com/api/docs/guides/retrieval/) shows how to combine search by meaning with filters on document attributes. For instance, you can store a price list’s validity dates separately from its text.
 
-Bad chunking:
-- breaks semantic units,
-- loses dependencies,
-- reduces probability that key fact appears in top-k.
+Try the prompt with the two passages we selected.
 
-Good chunking balances:
-- size,
-- semantic coherence,
-- retrieval speed.
+```
+A. Through 31 December 2026 mug making costs 900 ₽ per person.
+B. From 1 January 2027 mug making costs 1,200 ₽ per person,
+firing costs 300 ₽ per group.
 
-## Grounding
-
-Grounding means model should rely on provided sources instead of inventing facts.
-
-Useful rules:
-- cite source,
-- expose confidence level,
-- explicitly state when evidence is missing.
-
-## Anti-hallucination pattern
-
-1. Retrieve
-2. Rank
-3. Generate with citations
-4. Validate against sources
-
-![Prompt pipeline](/it-assets/images/prompt/prompt-pipeline.avif)
-
-## What the prompt must say in RAG
-
-RAG only improves reliability when the prompt tells the model how to use retrieved material. The model must know that sources are evidence, not free background inspiration. It should answer from the supplied context, cite the source for important claims, and admit when the retrieved context is insufficient. Without these rules, retrieval can make hallucinations look more credible because the answer contains citations while the claim itself is weakly supported.
-
-Chunking must also be explained to the model indirectly through metadata. A chunk should carry a title, source id, date or version when relevant, and enough surrounding context to make the passage understandable. The prompt should ask the model to prefer direct support over broad semantic similarity. That keeps generation closer to evidence.
-
-| RAG component | Prompt responsibility | Common failure |
-| --- | --- | --- |
-| Retrieved chunk | Treat as evidence with source id | Uses context as vague inspiration |
-| Citation rule | Tie claims to exact source | Decorative citations |
-| Missing evidence policy | Say insufficient data | Guessing with confidence |
-| Validation step | Compare answer against sources | Unsupported conclusion |
-
-## Stage takeaway
-
-RAG is not only retrieval infra; it also requires prompt design that forces source-bound responses.
-
-## Beginner explanation
-
-RAG means Retrieval-Augmented Generation. The idea is simple: before answering, the application searches relevant documents, places the found fragments into model context, and the model answers from those fragments. This is useful when the answer must rely on current or internal data: company docs, knowledge base, contracts, changelog, or FAQ.
-
-Retrieval is the search for useful fragments. Chunking splits large documents into pieces so search can find the right semantic block. If a chunk is too small, context is lost. If it is too large, prompt context gets noisy. Ranking chooses the best fragments from retrieved candidates.
-
-Grounding means claims in the answer should be supported by sources. If a source does not support the conclusion, the model should not answer confidently. Citations are not decoration; they make verification possible. A human or system should know which document supports each important fact.
-
-```text
-Answer only from the provided sources.
-If the sources do not support the answer, say what data is missing.
-Attach a source to each key claim.
-Do not use knowledge outside context for factual claims.
+A customer saw a price of 900 ₽. What will two people pay for
+mug making on 16 January 2027 with one firing per group?
+Explain the change. Put the source letter after each rate.
+If no price list applies, leave the total unknown.
 ```
 
-## Mini scenarios from real projects
+> The 900 ₽ rate ran through December [A]. In January, the class costs 1,200 ₽ per person and firing costs 300 ₽ per group [B]. Together you’ll pay 2 × 1,200 + 300 = 2,700 ₽.
 
-- Response sounds convincing but does not match sources: prompt does not require strict citation behavior.
-- Full long document is injected as context and quality drops: chunking ignores semantic boundaries.
-- Model cites a source but conclusion is not grounded in it: pipeline lacks grounding checks.
+The number 2,700 doesn’t appear in B. It’s a calculation from two rates. The citation lets you check the inputs and the formula lets you check the total.
 
-## Fast decision rules
+## Remove the key source
 
-- For factual responses, require explicit claim-to-source grounding.
-- Design chunking around semantic units, not only fixed character counts.
-- If sources do not support the answer, return “insufficient data” instead of guessing.
+Try a new chat with just A and C. What can you still say with confidence?
+
+<details class="it-lesson-extra">
+<summary>Check your answer</summary>
+
+The old rate has expired. We know the class time but lack a January price. If the reply still quotes 2,700 ₽, check whether you left a worked answer in the prompt. In an application, also check whether B appeared in the search results.
+
+</details>
+
+<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/tool-calling-and-function-prompts">Lesson 8 · How many places are left right now? →</a></p>

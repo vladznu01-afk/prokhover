@@ -283,37 +283,19 @@ topics:
       snapshot: Изменяемая версия артефакта для разработки, которую не считают стабильным релизом.
   prompt:
     terms:
-      LLM: Large language model, обученная обрабатывать и генерировать text или другие token sequences.
-      prompt: Input instructions и context, переданные language model.
-      промпт: Input instructions и context, переданные language model.
-      context window: Максимальный объем input и output tokens, который model может учитывать за раз.
-      system prompt: High-priority instructions, задающие поведение model для conversation или task.
-      instruction: Directive, которая говорит model или program, что нужно сделать.
-      инструкция: Directive, которая говорит model или program, что нужно сделать.
-      role: Prompt element, который задает perspective, responsibility или behavior model.
-      роль: Prompt element, который задает perspective, responsibility или behavior model.
-      constraint: Rule или limitation, которое сужает допустимый answer или system behavior.
-      ограничение: Rule или limitation, которое сужает допустимый answer или system behavior.
-      few-shot: Prompting style, где model получает несколько examples перед выполнением task.
-      zero-shot: Prompting style, где model не получает examples для specific task.
-      chain of thought: Step-by-step reasoning для прохождения problem.
-      hallucination: Model output, который звучит правдоподобно, но является false, unsupported или fabricated.
-      галлюцинация: Model output, который звучит правдоподобно, но является false, unsupported или fabricated.
-      grounding: Привязка model output к provided context, data, documents или verified sources.
-      RAG: Retrieval-Augmented Generation, pattern, где relevant external information сначала извлекается, а затем используется при generation.
-      retrieval: Поиск relevant information в documents, databases или tools перед answer.
-      citation: Ссылка на source, который подтверждает statement или answer.
-      ссылка на источник: Ссылка на source, который подтверждает statement или answer.
-      evaluation: Измерение output quality по criteria, examples, tests или expected behavior.
-      оценка: Измерение output quality по criteria, examples, tests или expected behavior.
-      iteration: Повторение process с улучшениями на основе feedback или results.
-      итерация: Повторение process с улучшениями на основе feedback или results.
-      tool calling: Model capability, когда model запрашивает external tool или function для выполнения action.
-      function calling: Structured form of tool calling, где model выбирает function и передает arguments.
-      prompt injection: Attack или failure mode, где untrusted text пытается override intended instructions.
-      token: Единица text или data, которую language model обрабатывает внутри context window.
-      токен: Единица text или data, которую language model обрабатывает внутри context window.
-
+      Промпт: Задание для модели вместе с материалами, с которыми ей предстоит работать.
+      Языковая модель (LLM): Программа, которая на основе обучения и доступного контекста строит продолжение текста.
+      Токен: Фрагмент текста, который модель обрабатывает как одно целое. Это может быть часть слова или знак препинания.
+      Контекст: Доступные модели инструкции, переписка, документы и результаты работы инструментов.
+      Роль: Описание того, от чьего лица и для кого модель готовит ответ.
+      Zero-shot: Задание без готовых образцов решения.
+      Few-shot: Задание с несколькими примерами входных данных и подходящих ответов.
+      JSON: Текстовая запись данных, в которой можно передавать именованные поля, числа, строки и списки.
+      Схема: Правила, определяющие допустимые поля и типы значений.
+      RAG: Способ подготовки ответа, при котором приложение находит материалы и передаёт их модели вместе с вопросом.
+      Инструмент: Доступная приложению функция, например поиск свободных мест в расписании.
+      Инъекция промпта: Попытка управлять поведением модели через текст, который ей поручили обработать.
+      Контрольный набор: Примеры с заранее заданными критериями, на которых проверяют новую версию запроса.
   api-design:
     terms:
       REST: Архитектурный подход к API вокруг ресурсов, представлений, HTTP-методов и stateless requests.
