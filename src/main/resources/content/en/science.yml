@@ -25,7 +25,7 @@ prokhover:
                 read-time: 6 min read
                 accent: teal
                 image: cell-cover.avif
-                image-alt: A cutaway view of a cell with a purple nucleus and orange mitochondria.
+                image-alt: A narrow bridge still connects the two halves of a dividing animal cell. Each half has its own nucleus.
                 position: 83
                 published-on: "2026-12-12"
                 body: |
@@ -35,7 +35,7 @@ prokhover:
 
                   ## A look beneath the membrane
 
-                  ![The membrane of an animal cell encloses the cytoplasm, nucleus, mitochondria, Golgi apparatus and vesicles.](/images/cell-inside-en.svg)
+                  ![The membrane of an animal cell encloses the cytoplasm, nucleus, mitochondria, Golgi apparatus and vesicles.](/images/cell-inside.avif)
 
                   The turquoise outline is the **cell membrane**. It separates the contents of the cell from its surroundings and controls what enters and leaves. The large purple sphere is the **nucleus**. It holds most of the cell’s DNA, the molecule that stores genetic information. The diagrams use color to help you identify the parts and exaggerate small details.
 
@@ -49,7 +49,7 @@ prokhover:
 
                   The membrane consists mainly of two layers of fat-like molecules called **lipids**. Small oxygen molecules can pass straight through both layers. As long as mitochondria consume oxygen and its concentration stays lower inside the cell, more oxygen enters than leaves over the same period.
 
-                  A charged particle such as a sodium ion has a hard time crossing the middle of the membrane. On the right you can see another route, a pore through a protein. When the right channel opens, ions can pass through it. [How substances cross membranes](https://openstax.org/books/biology-2e/pages/5-2-passive-transport)
+                  The arrows show the net direction of movement in this example. A charged particle such as a sodium ion has a hard time crossing the middle of the membrane. On the right you can see another route, a pore through a protein. When the right channel opens, ions can pass through it. [How substances cross membranes](https://openstax.org/books/biology-2e/pages/5-2-passive-transport)
 
                   ## How a cell builds a protein from DNA instructions
 
@@ -57,15 +57,15 @@ prokhover:
 
                   ![The cell copies a gene into messenger RNA. A ribosome reads the message and links amino acids into a chain that folds into a protein.](/images/cell-protein-en.svg)
 
-                  The cell copies the instructions into **messenger RNA** (mRNA). After processing, the message leaves through a pore in the nuclear envelope. A **ribosome** moves along the mRNA, reading three letters at a time. Some three-letter groups specify which amino acid to add to the chain. Others signal the end of assembly. The order of amino acids helps determine how the chain folds and what the protein can do. [How a ribosome reads mRNA](https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/)
+                  The cell copies the instructions into **messenger RNA** (mRNA). After processing, the message leaves through a pore in the nuclear envelope. The teal strand is mRNA. A **ribosome** (gold) moves along it, reading three letters at a time. Some three-letter groups specify which amino acid to add to the chain. Others signal the end of assembly. The order of amino acids helps determine how the chain folds and what the protein can do. [How a ribosome reads mRNA](https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/)
 
-                  Look back at the first diagram. The blue folds dotted with ribosomes are the **rough endoplasmic reticulum**. Our protein slips into its membrane as the ribosome builds it. A vesicle carries it to the pink stacks of the **Golgi apparatus**, where proteins undergo further changes and sorting. Another vesicle takes the protein to the cell surface. When the vesicle fuses with the cell membrane, the protein becomes part of that membrane. [A protein’s journey to the cell surface](https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins)
+                  Look back at the first diagram. The blue folds to the left of the nucleus, dotted with ribosomes, are the **rough endoplasmic reticulum**. Our protein slips into its membrane as the ribosome builds it. A vesicle carries it to the pink stacks of the **Golgi apparatus**, where proteins undergo further changes and sorting. Another vesicle takes the protein to the cell surface. When the vesicle fuses with the cell membrane, the protein becomes part of that membrane. [A protein’s journey to the cell surface](https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins)
 
                   ## Inside a green leaf
 
-                  ![A large central vacuole pushes the nucleus to one side. Green chloroplasts and orange mitochondria surround the vacuole.](/images/cell-plant-en.svg)
+                  ![A large central vacuole pushes the nucleus to one side. Green chloroplasts and orange mitochondria surround the vacuole.](/images/cell-plant.avif)
 
-                  Notice where the nucleus is now. A large compartment filled with water and dissolved substances, the **vacuole**, has pushed it to one side. As water enters the cell, its contents press against a sturdy **cell wall** outside the membrane. That pressure helps the leaf hold its shape. When the leaf loses water, the pressure drops and the leaf wilts.
+                  Notice where the nucleus is now. The large blue compartment in the middle has pushed the nucleus to the left. This **vacuole** contains water and dissolved substances. As water enters the cell, its contents press against a sturdy **cell wall**, the pale green band outside the thin turquoise membrane. That pressure helps the leaf hold its shape. When the leaf loses water, the pressure drops and the leaf wilts.
 
                   Green **chloroplasts** capture light energy that the cell uses to make sugars from carbon dioxide and water. Can you spot the mitochondria? Plants use them too, making ATP as they break down nutrients, even at night. [Inside a plant cell](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells) · [Why leaves change color in autumn](/en/article/chemistry-of-leaves-fall-colors)
 
@@ -88,7 +88,7 @@ prokhover:
                   1. **Prophase.** Chromosomes pack tightly. Thin protein tubes form a structure called the spindle. On the way to the next frame, the nuclear envelope breaks down and spindle fibers attach to specific sites on the chromatids.
                   2. **Metaphase.** Chromosomes line up across the middle of the cell. Fibers from opposite ends of the spindle hold different sisters in each pair.
                   3. **Anaphase.** The links between sisters break. One orange and one purple chromosome now travel toward each end of the cell.
-                  4. **Telophase.** A nuclear envelope forms around each set. The chromosomes begin to unpack. [Stages of mitosis](https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle)
+                  4. **Telophase.** A nuclear envelope forms around each set. The chromosomes begin to unpack. The drawing keeps them distinct so you can compare the two sets. [Stages of mitosis](https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle)
 
                   ## How one cell becomes two
 

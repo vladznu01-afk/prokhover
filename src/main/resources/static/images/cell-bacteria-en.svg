@@ -1,55 +1,40 @@
-<?xml version="1.0"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="242" viewBox="0 0 800 242" stroke-linecap="round" stroke-linejoin="round">
-  <defs>
-    <radialGradient id="sea" cx=".38" cy=".35" r=".7">
-      <stop stop-color="#236381"/>
-      <stop offset="1" stop-color="#071932"/>
-    </radialGradient>
-    <radialGradient id="cell" cx=".38" cy=".35" r=".7">
-      <stop stop-color="#f5ffff"/>
-      <stop offset="1" stop-color="#72d8d1"/>
-    </radialGradient>
-    <radialGradient id="core" cx=".38" cy=".35" r=".7">
-      <stop stop-color="#ccaaff"/>
-      <stop offset="1" stop-color="#6542af"/>
-    </radialGradient>
-    <radialGradient id="fire" cx=".38" cy=".35" r=".7">
-      <stop stop-color="#ffdb76"/>
-      <stop offset="1" stop-color="#ff785a"/>
-    </radialGradient>
-    <radialGradient id="paper" cx=".38" cy=".35" r=".7">
-      <stop stop-color="#fffef7"/>
-      <stop offset="1" stop-color="#e8f5f5"/>
-    </radialGradient>
-  </defs>
-  <rect x="0" y="0" width="800" height="242" rx="0" fill="url(#paper)" stroke="none" stroke-width="2"/>
-  <g transform="translate(205 105) rotate(0) scale(1)">
-    <path d="M0 0H46m-12 -10l12 10 -12 10" stroke="#087d80" stroke-width="5" fill="none"/>
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" stroke-linecap="round" stroke-linejoin="round">
+  <defs/>
+  <rect x="0" y="0" width="720" height="268" rx="20" fill="#f8faf8" stroke="none" stroke-width="2"/>
+  <g transform="translate(169 126) rotate(0) scale(1)">
+    <path d="M0 0H36" stroke="#14394a" stroke-width="5" fill="none"/>
+    <path d="M42 0l-15 -9v18Z" stroke="#14394a" stroke-width="2" fill="#14394a"/>
   </g>
-  <g transform="translate(530 105) rotate(0) scale(1)">
-    <path d="M0 0H45m-12 -10l12 10 -12 10" stroke="#087d80" stroke-width="5" fill="none"/>
+  <g transform="translate(498 126) rotate(0) scale(1)">
+    <path d="M0 0H26" stroke="#14394a" stroke-width="5" fill="none"/>
+    <path d="M32 0l-15 -9v18Z" stroke="#14394a" stroke-width="2" fill="#14394a"/>
   </g>
-  <rect x="27.0" y="43" width="154" height="124" rx="50" fill="#ffe7bb" stroke="#a94c27" stroke-width="5"/>
-  <g transform="translate(104 105) rotate(0) scale(1)">
-    <path d="M-28 0C-50 -43 26 -41 7 0S-4 43 -9 14S42 -42 34 6S-13 30 -28 0Z" stroke="#6431a2" stroke-width="6" fill="none"/>
+  <rect x="22.0" y="58" width="134" height="136" rx="42" fill="#ffecbc" stroke="#b67931" stroke-width="4"/>
+  <rect x="28.0" y="64" width="122" height="124" rx="37" fill="#fff6dd" stroke="#d19a50" stroke-width="2"/>
+  <g transform="translate(89 126) rotate(0) scale(1)">
+    <path d="M-32 0C-51 -19 -20 -57 -2 -32S-24 13 -25 -8S35 -35 33 -4S17 49 -6 33S13 -13 14 15S-26 35 -32 0Z" stroke="#633497" stroke-width="4" fill="none"/>
   </g>
-  <rect x="269.5" y="43" width="241" height="124" rx="50" fill="#ffe7bb" stroke="#a94c27" stroke-width="5"/>
-  <g transform="translate(338 105) rotate(0) scale(1)">
-    <path d="M-28 0C-50 -43 26 -41 7 0S-4 43 -9 14S42 -42 34 6S-13 30 -28 0Z" stroke="#6431a2" stroke-width="6" fill="none"/>
+  <rect x="227.0" y="58" width="260" height="136" rx="42" fill="#ffecbc" stroke="#b67931" stroke-width="4"/>
+  <rect x="233.0" y="64" width="248" height="124" rx="37" fill="#fff6dd" stroke="#d19a50" stroke-width="2"/>
+  <g transform="translate(293 126) rotate(0) scale(1)">
+    <path d="M-32 0C-51 -19 -20 -57 -2 -32S-24 13 -25 -8S35 -35 33 -4S17 49 -6 33S13 -13 14 15S-26 35 -32 0Z" stroke="#633497" stroke-width="4" fill="none"/>
   </g>
-  <g transform="translate(442 105) rotate(0) scale(1)">
-    <path d="M-28 0C-50 -43 26 -41 7 0S-4 43 -9 14S42 -42 34 6S-13 30 -28 0Z" stroke="#6431a2" stroke-width="6" fill="none"/>
+  <g transform="translate(421 126) rotate(0) scale(1)">
+    <path d="M-32 0C-51 -19 -20 -57 -2 -32S-24 13 -25 -8S35 -35 33 -4S17 49 -6 33S13 -13 14 15S-26 35 -32 0Z" stroke="#633497" stroke-width="4" fill="none"/>
   </g>
-  <path d="M390 44v30M390 166v-30" stroke="#a94c27" stroke-width="6" fill="none"/>
-  <rect x="591.5" y="43" width="105" height="124" rx="50" fill="#ffe7bb" stroke="#a94c27" stroke-width="5"/>
-  <g transform="translate(644 105) rotate(0) scale(1)">
-    <path d="M-28 0C-50 -43 26 -41 7 0S-4 43 -9 14S42 -42 34 6S-13 30 -28 0Z" stroke="#6431a2" stroke-width="6" fill="none"/>
+  <path d="M357 59v37M357 193v-37" stroke="#b67931" stroke-width="7" fill="none"/>
+  <rect x="537.0" y="58" width="84" height="136" rx="42" fill="#ffecbc" stroke="#b67931" stroke-width="4"/>
+  <rect x="543.0" y="64" width="72" height="124" rx="37" fill="#fff6dd" stroke="#d19a50" stroke-width="2"/>
+  <g transform="translate(579 126) rotate(0) scale(0.78)">
+    <path d="M-32 0C-51 -19 -20 -57 -2 -32S-24 13 -25 -8S35 -35 33 -4S17 49 -6 33S13 -13 14 15S-26 35 -32 0Z" stroke="#633497" stroke-width="4" fill="none"/>
   </g>
-  <rect x="703.5" y="43" width="105" height="124" rx="50" fill="#ffe7bb" stroke="#a94c27" stroke-width="5"/>
-  <g transform="translate(756 105) rotate(0) scale(1)">
-    <path d="M-28 0C-50 -43 26 -41 7 0S-4 43 -9 14S42 -42 34 6S-13 30 -28 0Z" stroke="#6431a2" stroke-width="6" fill="none"/>
+  <rect x="626.0" y="58" width="84" height="136" rx="42" fill="#ffecbc" stroke="#b67931" stroke-width="4"/>
+  <rect x="632.0" y="64" width="72" height="124" rx="37" fill="#fff6dd" stroke="#d19a50" stroke-width="2"/>
+  <g transform="translate(668 126) rotate(0) scale(0.78)">
+    <path d="M-32 0C-51 -19 -20 -57 -2 -32S-24 13 -25 -8S35 -35 33 -4S17 49 -6 33S13 -13 14 15S-26 35 -32 0Z" stroke="#633497" stroke-width="4" fill="none"/>
   </g>
-  <text x="104" y="217" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24">One cell</text>
-  <text x="390" y="217" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24">Two DNA copies</text>
-  <text x="685" y="217" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24">Two cells</text>
+  <text x="89" y="237" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">One cell</text>
+  <text x="357" y="237" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">Two DNA copies</text>
+  <text x="628" y="237" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24">Two cells</text>
 </svg>
