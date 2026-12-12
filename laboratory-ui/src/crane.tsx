@@ -1,8 +1,8 @@
-import { useState } from 'react';
 import { CraneScene } from './crane-scene';
-import { craneMoment, simulateCrane, standardCrane, startReach, type CraneFrame, type CraneInputs } from './crane-model';
-import { measure, type Copy } from './format';
-import { usePlayback } from './physics/use-playback';
+import { craneMoment, simulateCrane, standardCrane, startReach } from './crane-model';
+import type { Copy } from './format';
+import { MechanicsLab } from './mechanics-lab';
+import { challenges } from './challenge';
 import { useVisibleLoop } from './use-visible-loop';
 
 const floorLength = 152 / 14;
@@ -60,48 +60,14 @@ const controls = [
 ] as const;
 
 export function CraneExperiment({ copy }: { copy: Copy }) {
-  const [inputs, setInputs] = useState(standardCrane);
-  const { playback, play, clear } = usePlayback<CraneFrame>();
-  const frame = playback?.simulation.frames[playback.index];
-
-  function update(key: keyof CraneInputs, value: number) {
-    clear();
-    setInputs(previous => ({ ...previous, [key]: value }));
-  }
-
-  function reset() {
-    clear();
-    setInputs(standardCrane);
-  }
-
-  return (
-    <div className="crane-lab" data-react-experiment>
-      <div className="lever-lab-layout">
-        <CraneScene copy={copy} reach={frame?.reach ?? startReach} cableLength={inputs.cableLength}
-                    angle={frame?.rotation.angle ?? 0} showPlumb />
-        <div className="lever-controls">
-          {controls.map(({ key, min, max, step, unit }) => (
-            <label key={key} className="lever-control">
-              <span>{copy[key]}</span>
-              <output>{measure(inputs[key], copy[unit])}</output>
-              <input type="range" min={min} max={max} step={step} value={inputs[key]}
-                     aria-label={copy[key]} aria-valuetext={measure(inputs[key], copy[unit])}
-                     onChange={event => update(key, event.currentTarget.valueAsNumber)} />
-            </label>
-          ))}
-        </div>
-      </div>
-      <div className="lever-actions">
-        <button type="button" className="lever-primary" onClick={() => play(simulateCrane(inputs), 1.4)}>{copy.run}</button>
-        <button type="button" onClick={reset}>{copy.reset}</button>
-      </div>
-      <dl className="lever-metrics">
-        <div><dt>{copy.actualReach}</dt><dd>{measure(frame?.reach ?? startReach, copy.metre)}</dd></div>
-        <div><dt>{copy.targetMoment}</dt><dd>{measure(craneMoment(inputs.mass, inputs.targetReach), copy.torque)}</dd></div>
-        <div><dt>{copy.sway}</dt><dd>{frame ? measure(frame.peakSway, '°') : '—'}</dd></div>
-      </dl>
-      <p className="lever-result" role="status">{frame ? copy[frame.phase] : copy.ready}</p>
-      <p className="lever-assumptions">{copy.assumptions}</p>
-    </div>
-  );
+  return <MechanicsLab copy={copy} defaults={standardCrane} controls={controls} challenge={challenges.crane}
+    simulate={simulateCrane} speed={1.4}
+    scene={(inputs, frame) => <CraneScene copy={copy} reach={frame?.reach ?? startReach}
+      cableLength={inputs.cableLength} angle={frame?.rotation.angle ?? 0} showPlumb />}
+    metrics={(inputs, frame) => [
+      { key: 'actualReach', value: frame?.reach ?? startReach, unit: 'metre' },
+      { key: 'targetMoment', value: craneMoment(inputs.mass, inputs.targetReach), unit: 'torque' },
+      { key: 'sway', value: frame?.peakSway, unit: 'degree' },
+    ]}
+    details={(_, frame) => <p className="lever-result" role="status">{frame ? copy[frame.phase] : copy.ready}</p>} />;
 }

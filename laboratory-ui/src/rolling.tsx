@@ -1,3 +1,4 @@
+import { challenges } from './challenge';
 import { useId } from 'react';
 import { measure, type Copy } from './format';
 import { MechanicsLab } from './mechanics-lab';
@@ -85,7 +86,7 @@ export function RollingDemo({ copy }: { copy: Copy }) {
 }
 
 export function RollingExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab copy={copy} defaults={rollingDefaults}
+  return <MechanicsLab challenge={challenges.rolling} copy={copy} defaults={rollingDefaults}
     controls={[
       { key: 'driveTeeth', min: 16, max: 30, step: 2, unit: 'teeth' },
       { key: 'drivenTeeth', min: 32, max: 54, step: 2, unit: 'teeth' },

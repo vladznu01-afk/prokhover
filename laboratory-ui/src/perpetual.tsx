@@ -1,3 +1,4 @@
+import { challenges } from './challenge';
 import { measure, type Copy } from './format';
 import { DemoCard, MechanicsLab } from './mechanics-lab';
 import { energyDefaults, initialRotorEnergy, simulateEnergy } from './mechanics-models';
@@ -106,7 +107,7 @@ function EnergyBudget({ copy, work, stored, heat }: { copy: Copy; work: number; 
 }
 
 export function EnergyExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab copy={copy} defaults={energyDefaults}
+  return <MechanicsLab challenge={challenges.energy} copy={copy} defaults={energyDefaults}
     controls={[
       { key: 'resistance', min: 0, max: 1.4, step: 0.2, unit: 'resistanceUnit' },
       { key: 'motorTorque', min: 0, max: 10, step: 0.2, unit: 'torqueUnit' },

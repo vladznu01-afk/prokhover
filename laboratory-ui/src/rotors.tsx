@@ -1,3 +1,4 @@
+import { challenges } from './challenge';
 import { measure, type Copy } from './format';
 import { DemoCard, MechanicsLab } from './mechanics-lab';
 import {
@@ -124,7 +125,7 @@ function labPhase(frame: FlywheelFrame) {
 }
 
 export function FlywheelExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab copy={copy} defaults={flywheelDefaults}
+  return <MechanicsLab challenge={challenges.flywheel} copy={copy} defaults={flywheelDefaults}
     controls={[
       { key: 'rimMass', min: 4, max: 16, step: 2, unit: 'kg' },
       { key: 'pulse', min: 1, max: 4, step: 0.5, unit: 'torqueUnit' },

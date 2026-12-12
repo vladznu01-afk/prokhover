@@ -2,6 +2,8 @@
 
 A board on a pivot acts like a seesaw. A rock pushes the left side down. Your hand presses down on the right and tends to lift the rock. To know which side will go down, you need both the force and where it acts.
 
+A **force** is a push or a pull. It has both a size and a direction. The rock pushes down on the board. Your palm pushes up on an apple resting on it. We measure force in **newtons (N)**. Holding a 100 g apple still takes about 1 N of upward force.
+
 ## Load {#load}
 
 The rock pushes down with its weight. The distance from the pivot to the point where it presses on the board is the **load arm**.
@@ -17,6 +19,8 @@ The distance from the pivot to the point where you push is the **effort arm**. A
 ## Which side goes down?
 
 Start with the board horizontal and at rest. The **moment arm** here is the horizontal distance from the pivot to the vertical line of the force. **Torque** measures how strongly that force tends to turn the board.
+
+Torque is measured in newton metres (N·m). A 1 N push at right angles to the board, 1 m from the pivot, produces 1 N·m of torque.
 
 > **Torque (N·m) = force (N) × moment arm (m).**
 

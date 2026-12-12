@@ -3,6 +3,29 @@ prokhover:
     labels:
       ru: Лаборатория
       en: Laboratory
+    guidance:
+      ru:
+        guided: Задание
+        free: Свободный опыт
+        goal: Цель
+        previous: Прошлый опыт
+        prediction: Твой прогноз
+        checkPrediction: Проверить прогноз
+        running: Опыт идёт…
+        solved: Цель достигнута
+        aboveGoal: Выше цели
+        belowGoal: Ниже цели
+      en:
+        guided: Challenge
+        free: Free experiment
+        goal: Target
+        previous: Previous trial
+        prediction: Your prediction
+        checkPrediction: Test prediction
+        running: Experiment in progress…
+        solved: Target reached
+        aboveGoal: Above target
+        belowGoal: Below target
     experiments:
       lever:
         chapter: mechanics
@@ -10,9 +33,24 @@ prokhover:
           ru:
             animation-title: Почему дальше от опоры нажимать легче
             animation-intro: Один и тот же груз поднимается на 16 см. По красной стрелке сравните силу удержания. По зелёной скобке — путь руки. При увеличении плеча стрелка становится короче, а скобка длиннее.
-            description: "Оставь исходные вес и расстояния. Перед каждым запуском предскажи, что произойдёт при 40, 50 и 60 Н. Посмотри, когда камень опускается, остаётся на месте и поднимается. Полёт начинается у упора."
+            description: "Попробуй нажать с одной и той же силой сначала у опоры, а потом у края доски. Что изменилось? Если камень подпрыгнул, посмотри на пунктир. Доска остановилась, а камень ещё двигался вверх."
             fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
             labels:
+              context: "Сила — это толчок или тяга. Чем сильнее ты давишь на доску, тем больше сила нажима. Силу измеряют в ньютонах (Н). Чтобы удержать на ладони яблоко массой 100 г, нужна сила примерно 1 Н."
+              question: "Нужно приподнять камень, чтобы подложить под него клин. Силу нажима менять нельзя. Найди ближайшую к опоре отметку, с которой камень начнёт подниматься."
+              targetDescription: "Камень давит на доску с силой 100 Н в 0,6 м слева от опоры. Ты нажимаешь справа с силой 60 Н. Ползунок двигает красную стрелку на 0,05 м (5 см) за шаг."
+              readingGuide: "Как узнать, куда наклонится доска?"
+              readingHelp: "Умножь силу в ньютонах на расстояние до опоры в метрах. Получится момент силы в ньютон-метрах (Н·м). У камня он равен 100 × 0,6 = 60 Н·м. Вниз идёт та сторона, где момент больше. Если моменты равны, доска остаётся на месте."
+              prediction: "Где нажмёшь?"
+              effortArm: "От опоры до руки"
+              belowGoal: "Камень опустился"
+              hint: "Передвинь стрелку дальше от опоры. Сила нажима останется прежней, но повернуть доску станет легче."
+              atLimit: "Доска осталась на месте"
+              atLimitHint: "Ты нашёл точку равновесия. Чтобы камень пошёл вверх, передвинь руку на одну отметку дальше от опоры."
+              aboveGoal: "Камень поднялся, но можно ближе"
+              aboveGoalHint: "Сдвигай руку к опоре, пока камень не перестанет подниматься. Какая отметка была последней удачной?"
+              solved: "Самая близкая отметка найдена"
+              explanation: "В 1 м от опоры доска в равновесии. Ещё 5 см дают руке преимущество. Камень тянет свою сторону вниз с моментом 100 × 0,6 = 60 Н·м, а твой нажим даёт 60 × 1,05 = 63 Н·м. Поэтому камень поднимается."
               diagram: Деревянная доска на опоре. Слева лежит камень, справа отмечена точка нажима.
               load: Груз
               pivot: Опора
@@ -22,7 +60,6 @@ prokhover:
               travel: Ход руки за весь подъём
               loadWeight: Вес груза
               loadArm: Плечо груза
-              effortArm: Плечо нажима
               appliedForce: Сила нажима
               loadTorque: Момент груза
               effortTorque: Момент нажима
@@ -39,13 +76,27 @@ prokhover:
               metre: м
               centimetre: см
               torque: Н·м
-              assumptions: Доска массой 7 кг вращается до упора. Если в этот момент камень движется вверх, он сохраняет скорость и летит по инерции. До отрыва камень не скользит. Полёт рассчитан без сопротивления воздуха и заканчивается при первом касании доски или земли. Воспроизведение замедлено.
           en:
             animation-title: Why pushing farther from the pivot is easier
             animation-intro: The same load rises 16 cm in both scenes. Compare the holding force at the red arrows and hand travel at the green brackets. With a longer arm, the arrow is shorter and the bracket is longer.
-            description: "Keep the original weight and distances. Predict what will happen at 40, 50 and 60 N before each run. See when the rock falls, stays still or rises. It can leave the board when the board hits its stop."
+            description: "Try the same push near the pivot and then near the end of the board. What changed? If the rock jumps, follow the dotted line. The board stopped while the rock was still moving upward."
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:
+              context: "A force is a push or a pull. The harder you press on the board, the greater the force. We measure force in newtons (N). It takes about 1 N of upward force to hold a 100 g apple still in your palm."
+              question: "You need to lift the rock to slip a wedge underneath it. You cannot push any harder. What is the closest mark to the pivot where your push starts to lift the rock?"
+              targetDescription: "The rock pushes down with 100 N, 0.6 m left of the pivot. You push down with 60 N on the right. The slider moves the red arrow in steps of 0.05 m (5 cm)."
+              readingGuide: "What determines which way the board tips?"
+              readingHelp: "Multiply the force in newtons by the distance from the pivot in metres. This gives the turning effect, or torque, in newton metres (N·m). The rock gives 100 × 0.6 = 60 N·m. The side with greater torque moves down. Equal torques keep the board level."
+              prediction: "Where will you push?"
+              effortArm: "Distance from pivot to hand"
+              belowGoal: "The rock went down"
+              hint: "Move the arrow farther from the pivot. The same push will have a greater turning effect."
+              atLimit: "The board stayed level"
+              atLimitHint: "You found the balance point. Move your hand one mark farther out to start lifting the rock."
+              aboveGoal: "The rock rose, but you can move closer"
+              aboveGoalHint: "Move your hand toward the pivot until the rock stops rising. Which mark was the last one that worked?"
+              solved: "You found the closest mark"
+              explanation: "At 1 m the board balances. Another 5 cm gives your hand the advantage. The rock produces 100 × 0.6 = 60 N·m of torque. Your push produces 60 × 1.05 = 63 N·m, so the rock rises."
               diagram: A wooden board rests on a pivot. A rock sits on the left and the point where you push is marked on the right.
               load: Load
               pivot: Pivot
@@ -55,7 +106,6 @@ prokhover:
               travel: Hand travel over the full lift
               loadWeight: Load weight
               loadArm: Load arm
-              effortArm: Effort arm
               appliedForce: Applied force
               loadTorque: Load torque
               effortTorque: Effort torque
@@ -72,7 +122,6 @@ prokhover:
               metre: m
               centimetre: cm
               torque: N·m
-              assumptions: The 7 kg board rotates until it hits a stop. If the rock is moving upwards at that moment, it keeps its velocity and leaves the board. The rock does not slide before release. Flight ignores air resistance and ends at first contact with the board or the ground. Playback is slowed down.
       crane:
         chapter: mechanics
         translations:
@@ -82,6 +131,10 @@ prokhover:
             description: "Сначала оставь груз 2 т и сравни момент при вылете 10 и 20 м. Затем оставь вылет 20 м и сравни угол качания при разгоне 0,6 и 2,4 м/с². Меняй по одной настройке."
             fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
             labels:
+              degree: °
+              question: "Перевези груз в 2 т с вылета 5 м на 20 м. Какое ускорение удержит качание в пределах {target}?"
+              hint: "При резком разгоне груз отстаёт от тележки. Попробуй разогнать её плавнее."
+              explanation: "При меньшем ускорении трос меньше отклоняется от вертикали. Тележка проходит те же 15 м за большее время."
               pulleyDetail: "Трос огибает блок. Если лебёдка выберет 2 м троса, две ветви укоротятся на 1 м каждая и крюк поднимется на 1 м."
               pulleyDiagram: "Две ветви одного троса поддерживают блок с крюком. Конец слева закреплён, конец справа тянет лебёдка."
               pulleyTitle: "Подвижный блок крупным планом"
@@ -116,6 +169,10 @@ prokhover:
             description: "Start with a 2 t load and compare the moment at reaches of 10 and 20 m. Then keep the reach at 20 m and compare the swing at accelerations of 0.6 and 2.4 m/s². Change one setting at a time."
             fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
             labels:
+              degree: °
+              question: "Move a 2 t load from 5 m to 20 m reach. Which acceleration keeps the peak swing within {target}?"
+              hint: "The load lags behind when the trolley accelerates sharply. Try a gentler start."
+              explanation: "Gentler acceleration keeps the cable closer to vertical. The trolley covers the same 15 m in more time."
               pulleyDetail: "The rope goes around the pulley. If the winch takes in 2 m, each supporting length shortens by 1 m and the hook rises 1 m."
               pulleyDiagram: "Two lengths of one rope support a pulley and hook. The left end is fixed and the winch pulls the right end."
               pulleyTitle: "A close-up of the moving pulley"
@@ -153,6 +210,9 @@ prokhover:
             description: "Оставь переднюю звезду и темп прежними. Сравни задние звёзды на 16 и 32 зуба. Перед запуском реши, какая передача даст больший путь за оборот и на какой легче начать подъём."
             fallback: При 32 зубьях на обеих звёздах колесо делает один оборот на оборот педалей. При 48 зубьях спереди и 16 сзади оно делает три.
             labels:
+              question: "Спереди 36 зубьев. Сколько нужно сзади, чтобы проехать {target} за оборот педалей?"
+              hint: "За оборот колеса велосипед проходит 2,1 м. Чем меньше зубьев сзади, тем больше оборотов делает колесо."
+              explanation: "За оборот педалей цепь проходит 36 зубьев. Задняя звезда с 18 зубьями делает два оборота, и колесо проходит 2 × 2,1 м."
               wheelTorque: "Момент на колесе при том же нажиме"
               diagram: Велосипед сбоку. Цепь связывает переднюю звезду у педалей с задней звездой в центре колеса. Красные метки показывают вращение колёс.
               low: Передняя звезда 32, задняя 32
@@ -178,6 +238,9 @@ prokhover:
             description: "Keep the front chainring and cadence fixed. Compare rear sprockets with 16 and 32 teeth. Before running, decide which gear will travel farther per turn and which will make it easier to start climbing."
             fallback: With 32 teeth on both sprockets the wheel turns once per turn of the pedals. With 48 teeth at the front and 16 at the back it turns three times.
             labels:
+              question: "The front ring has 36 teeth. How many rear teeth give {target} per pedal turn?"
+              hint: "One wheel turn covers 2.1 m. Fewer rear teeth give more wheel turns."
+              explanation: "One pedal turn moves the chain by 36 teeth. The 18-tooth rear sprocket turns twice, so the wheel covers 2 × 2.1 m."
               wheelTorque: "Wheel torque for the same push"
               diagram: A bicycle seen from the side. The chain links the chainring at the pedals to the sprocket at the centre of the rear wheel. Red markers show wheel rotation.
               low: 32 teeth front, 32 rear
@@ -206,6 +269,9 @@ prokhover:
             description: "Оставь начальный угол 8°. Запусти маятник длиной 0,3 м, затем 1,5 м. Сравни, сколько щелчков каждый сделает за одинаковые 8 секунд."
             fallback: Длинный маятник качается медленнее. У маятника длиной около метра между соседними щелчками проходит примерно секунда.
             labels:
+              question: "Какой длины нужен маятник, чтобы полный ход туда и обратно занял около {target}? Начальный угол 8°."
+              hint: "Если цикл слишком долгий, укороти маятник. Полный цикл включает два промежутка между тиками."
+              explanation: "При малом угле период пропорционален квадратному корню из длины. При длине 0,55 м полный цикл занимает около 1,49 с."
               catchToothDetail: "Второй упор ловит зуб. Стрелка продвинулась."
               catchTooth: "Следующий захват"
               releaseToothDetail: "Маятник отводит упор. Колесо делает шаг."
@@ -233,6 +299,9 @@ prokhover:
             description: "Keep the starting angle at 8°. Run the 0.3 m pendulum, then the 1.5 m pendulum. Compare how many ticks each makes over the same eight seconds."
             fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
             labels:
+              question: "What pendulum length gives a full round trip of about {target}? Start at 8°."
+              hint: "Shorten the pendulum if the cycle takes too long. One full cycle spans two tick intervals."
+              explanation: "At small angles the period scales with the square root of length. At 0.55 m the round trip takes about 1.49 s."
               catchToothDetail: "The other pallet catches a tooth. The hand has advanced."
               catchTooth: "Catch"
               releaseToothDetail: "The pendulum moves the pallet. The wheel takes a step."
@@ -263,6 +332,9 @@ prokhover:
             description: "Сначала запусти передачу 20 → 40 зубьев и сравни метки после одного оборота входного вала. Затем оставь шестерни прежними и сравни полосы толщиной 8 и 4 мм по общей шкале."
             fallback: При 20 зубьях на ведущей шестерне и 40 на ведомой выходной вал делает пол-оборота на один оборот входного. Полоса толщиной 8 мм, прокатанная до 4 мм без изменения ширины, становится примерно вдвое длиннее.
             labels:
+              question: "До прокатки толщина полосы 8 мм. Какую толщину выбрать на выходе, чтобы длина составила 160% исходной?"
+              hint: "Ширина и объём сохраняются. Чем тоньше полоса на выходе, тем она длиннее."
+              explanation: "При постоянной ширине произведение длины и толщины сохраняется. Отношение длин равно 8 ÷ 5 = 1,6."
               centimetre: "см"
               afterRolling: "После прокатки"
               beforeRolling: "До прокатки"
@@ -294,6 +366,9 @@ prokhover:
             description: "First run the 20-tooth driver and 40-tooth driven gear. Compare the markers after one turn of the input shaft. Then keep the gears fixed and compare the strips at 8 mm and 4 mm on the same scale."
             fallback: With 20 teeth on the driver and 40 on the driven gear, one input turn gives half an output turn. An 8 mm strip rolled to 4 mm at the same width grows to about twice its length.
             labels:
+              question: "The strip starts 8 mm thick. Which final thickness gives 160% of the original length?"
+              hint: "Width and volume stay constant. A thinner strip must be longer."
+              explanation: "At constant width, length times thickness stays constant. The length ratio is 8 ÷ 5 = 1.6."
               centimetre: "cm"
               afterRolling: "After rolling"
               beforeRolling: "Before rolling"
@@ -328,6 +403,9 @@ prokhover:
             description: "Опыт со швейной машинкой. Оставь 60 стежков в минуту и сравни длину стежка 2 и 5 мм. Проверь, где шов плотнее и при какой настройке ткань движется быстрее."
             fallback: Ткацкий станок переплетает нити в полотно. Швейная машинка соединяет готовую ткань. Стежок 2 мм даёт 50 стежков на 10 см, а стежок 5 мм даёт 20.
             labels:
+              question: "Какую длину стежка выбрать, чтобы на 10 см шва пришлось ровно 25 стежков?"
+              hint: "В 10 см ровно 100 мм. Чем длиннее стежок, тем меньше стежков помещается на этом отрезке."
+              explanation: "25 стежков по 4 мм дают 100 мм шва. Частота работы иглы меняет скорость шитья, а длина стежка задаёт плотность."
               sewCloseUp: "Под тканью. Крючок подхватывает красную петлю и обводит её вокруг шпульки."
               weaveCloseUp: "Два прохода челнока крупным планом. Красная нить проходит попеременно над синими и под ними."
               weave: Ткацкий станок
@@ -372,6 +450,9 @@ prokhover:
             description: "Sewing machine experiment. Keep the rate at 60 stitches per minute and compare stitch lengths of 2 and 5 mm. Check which gives the closer stitches and which moves the fabric faster."
             fallback: A loom interlaces threads to make cloth. A sewing machine joins existing fabric. A 2 mm stitch gives 50 stitches per 10 cm, while a 5 mm stitch gives 20.
             labels:
+              question: "Which stitch length fits exactly 25 stitches into 10 cm of seam?"
+              hint: "There are 100 mm in 10 cm. Longer stitches leave room for fewer stitches."
+              explanation: "25 stitches of 4 mm span 100 mm. Needle rate controls sewing speed while stitch length sets the density."
               sewCloseUp: "Below the fabric. The hook catches the red loop and carries it around the bobbin."
               weaveCloseUp: "Two passes up close. The red thread alternates over and under the blue threads."
               weave: Loom
@@ -419,6 +500,9 @@ prokhover:
             description: Запусти опыт с ободом 4 кг, затем повтори с ободом 16 кг при той же силе толчков. После каждого запуска сравни перепад скорости и запас энергии.
             fallback: При одинаковых толчках скорость колеса с ободом 16 кг меняется в четыре раза меньше, чем с ободом 4 кг того же диаметра.
             labels:
+              question: "При тех же толчках подбери массу обода, чтобы перепад угловой скорости составил {target}."
+              hint: "У тяжёлого обода больше момент инерции. Если перепад велик, увеличь массу."
+              explanation: "При том же радиусе рост массы с 8 до 12 кг увеличивает момент инерции в 1,5 раза. Перепад падает с 0,75 до 0,5 рад/с."
               flowReleasing: "Мотор крутит слабее. Маховик замедляется и отдаёт часть запаса нагрузке."
               flowCharging: "Мотор ведёт нагрузку и ускоряет колесо. Запас энергии растёт."
               flowLoad: "Нагрузка"
@@ -453,6 +537,9 @@ prokhover:
             description: Run the experiment with a 4 kg rim, then repeat with a 16 kg rim and the same push strength. Compare how much the speed changes and how much energy the wheel stores.
             fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
             labels:
+              question: "With the same pushes, what rim mass gives a speed variation of {target}?"
+              hint: "A heavier rim has more inertia. Increase the mass if the variation is too large."
+              explanation: "At fixed radius, raising the mass from 8 to 12 kg increases inertia by a factor of 1.5. The speed variation falls from 0.75 to 0.5 rad/s."
               flowReleasing: "The motor turns less strongly. The wheel slows down and returns some of its stored energy to the load."
               flowCharging: "The motor drives the load and speeds up the wheel. The wheel stores more energy."
               flowLoad: "Load"
@@ -490,6 +577,9 @@ prokhover:
             description: "Сделай три запуска: сопротивление 0,8 при выключенном моторе, затем оба регулятора на нуле, затем сопротивление 0,8 и момент мотора 6,4 Н·м. Сравни, как меняются запас вращения и нагрев на двух полосах."
             fallback: При выключенном двигателе трение переводит начальную энергию вращения в нагрев. Сопротивление можно поставить на ноль и сравнить результат.
             labels:
+              question: "Какой момент мотора сохранит начальные {target} через 6 с при сопротивлении 0,8 и скорости 8 рад/с?"
+              hint: "Момент сопротивления равен коэффициенту сопротивления, умноженному на скорость. Мотор должен его уравновесить."
+              explanation: "Мотор даёт 0,8 × 8 = 6,4 Н·м. Энергия вращения постоянна, потому что вся работа мотора восполняет потери на нагрев."
               initialEnergy: "Запас в начале"
               totalOut: "Запас сейчас и нагрев"
               totalIn: "Начальный запас и работа мотора"
@@ -531,6 +621,9 @@ prokhover:
             description: "Run three trials: resistance of 0.8 with the motor off, both controls at zero, then resistance of 0.8 with motor torque of 6.4 N·m. Compare the energy still stored in rotation with the energy transferred as heat."
             fallback: With the motor switched off, friction turns the initial rotational energy into heating. Set the resistance to zero to compare.
             labels:
+              question: "What motor torque keeps the initial {target} after 6 s at a resistance coefficient of 0.8 and initial speed of 8 rad/s?"
+              hint: "Multiply the resistance coefficient by the speed to find the resisting torque. The motor must balance it."
+              explanation: "The motor supplies 0.8 × 8 = 6.4 N·m. Rotational energy stays constant because the motor replaces all the energy lost as heat."
               initialEnergy: "Starting energy"
               totalOut: "Current store and heating"
               totalIn: "Starting store and motor work"

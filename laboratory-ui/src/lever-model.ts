@@ -18,6 +18,9 @@ export const standardLever: LeverInputs = {
   appliedForce: 60,
 };
 
+export const liftingSetup = { ...standardLever, loadArm: 0.6, effortArm: 0.5 };
+export const handStep = 0.05;
+
 export const leverGeometry = {
   halfLength: 1.65,
   surfaceHeight: 1 / 14,
@@ -53,7 +56,7 @@ export function verticalTravelCm(arm: number, degrees: number) {
   return 100 * arm * Math.sin(Math.abs(degrees) * radiansPerDegree);
 }
 
-export function simulateLever(inputs: LeverInputs) {
+export function simulateLever(inputs: LeverInputs, observeTiltOnly = false) {
   const { halfLength, surfaceHeight, groundY, stoneRadius } = leverGeometry;
   const loadOffset = { x: -inputs.loadArm, y: surfaceHeight + stoneRadius };
   const pushOffset = { x: inputs.effortArm, y: surfaceHeight };
@@ -106,5 +109,7 @@ export function simulateLever(inputs: LeverInputs) {
     };
   }
 
-  return simulate(initial, next, frame => frame.phase !== 'moving' && frame.phase !== 'airborne');
+  return simulate(initial, next, frame =>
+    (observeTiltOnly && Math.abs(frame.rotation.angle) >= 8 * radiansPerDegree) ||
+    (frame.phase !== 'moving' && frame.phase !== 'airborne'));
 }

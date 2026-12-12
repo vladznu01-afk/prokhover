@@ -1,5 +1,5 @@
 import { useId } from 'react';
-import { leverGeometry, type LeverInputs } from './lever-model';
+import { handStep, leverGeometry, type LeverInputs } from './lever-model';
 import type { Point } from './physics/planar';
 
 import type { Copy } from './format';
@@ -81,6 +81,11 @@ export function LeverScene({ inputs, angle, copy, showTravel = false, showLegend
           <rect x="-58" y="75" width="116" height="9" rx="3" fill="#394940" />
           <g transform={`rotate(${angle})`} data-lever-angle={angle.toFixed(3)}>
             <rect x="-231" y="-10" width="462" height="21" rx="3" fill={`url(#${id}-wood)`} stroke="#70482d" strokeWidth="2" />
+            {flight && Array.from({ length: Math.round(1.5 / handStep) }, (_, index) => {
+              const x = (index + 1) * handStep * pixelsPerMetre;
+              return <line key={index} x1={x} x2={x} y1="-10" y2={(index + 1) % 5 ? -4 : 2}
+                           stroke="#654423" strokeWidth="1.5" />;
+            })}
             <path d="M-218-4q46 7 100 0t104 1 116 0 114 0M-216 6q62-6 125 0t126 0 109-1 75 0"
                   fill="none" stroke="#70482d" strokeWidth="1.2" opacity=".55" />
             <path d="M-190 1q8-5 16 0-8 5-16 0m345 1q10-5 19 0-9 4-19 0" fill="#935b39" opacity=".65" />

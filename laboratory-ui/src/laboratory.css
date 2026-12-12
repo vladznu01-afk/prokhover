@@ -68,6 +68,7 @@
 .lever-key-effort { --lever-swatch: #ad533a; }
 
 .lever-lab-layout {
+  margin-bottom: 1rem;
   display: grid;
   grid-template-columns: minmax(0, 1.65fr) minmax(12rem, 1fr);
   align-items: start;
@@ -141,6 +142,7 @@
 }
 
 .lever-metrics > div {
+  overflow-wrap: anywhere;
   padding: .55rem .65rem;
   border-inline-start: 2px solid #91a28a;
   background: #f0f2e8;
@@ -170,9 +172,9 @@
   .lever-lab-layout { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 350px) {
+@media (max-width: 510px) {
   .lever-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .lever-metrics > div:last-child { grid-column: 1 / -1; }
+  .lever-metrics > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 .lever-demo {
@@ -592,3 +594,38 @@
 [data-energy-kind="work"] { background: #42658b; }
 [data-energy-kind="stored"] { background: #53766b; }
 [data-energy-kind="heat"] { background: #b25632; }
+
+.lab-modes button[aria-pressed="true"] {
+  border-color: #31574a;
+  background: #e7ecdd;
+  box-shadow: inset 0 -3px #31574a;
+}
+
+.lever-controls .lever-actions { margin: .2rem 0 0; }
+.lever-controls, .lever-control { min-width: 0; }
+.lever-control small { display: block; color: #625545; margin-bottom: .2rem; }
+.lever-control output { align-self: end; }
+.lab-challenge { line-height: 1.5; }
+.lab-challenge p { margin: 0; }
+.lab-challenge > p { font: 1.12rem/1.4 Georgia, serif; }
+.lab-challenge dl { margin: .4rem 0; }
+.lab-challenge dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .1rem .5rem;
+  padding-block: .35rem;
+  border-bottom: 1px solid #dbcfb5;
+}
+.lab-challenge dd { margin: 0; color: #285447; font-weight: 700; }
+.lab-feedback {
+  padding: .65rem .8rem;
+  border-inline-start: 3px solid #a2542e;
+  background: #f9edd8;
+}
+.lab-feedback[data-result="solved"] { background: #e7ecdd; border-color: #31574a; }
+.lab-feedback p { margin-top: .3rem; font-weight: 400; }
+
+.lab-setup, .lab-reading { margin-top: .6rem; font-weight: 400; }
+.lab-reading summary { cursor: pointer; color: #285447; font-weight: 650; }
+.lab-reading p { margin-block: .5rem; }

@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Simulation } from './simulation';
 
+export type Playback<State> = { simulation: Simulation<State>; index: number };
+
 export function usePlayback<State>() {
-  const [playback, setPlayback] = useState<{ simulation: Simulation<State>; index: number }>();
+  const [playback, setPlayback] = useState<Playback<State>>();
   const request = useRef(0);
 
   useEffect(() => () => cancelAnimationFrame(request.current), []);

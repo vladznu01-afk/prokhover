@@ -1,8 +1,8 @@
-import { useState } from 'react';
-import { simulateClock, standardClock, type ClockInputs } from './clock-model';
-import { measure, type Copy } from './format';
+import { simulateClock, standardClock } from './clock-model';
+import type { Copy } from './format';
 import { radiansPerDegree } from './physics/planar';
-import { usePlayback } from './physics/use-playback';
+import { MechanicsLab } from './mechanics-lab';
+import { challenges } from './challenge';
 import { ToothedWheel } from './toothed-wheel';
 import { useVisibleLoop } from './use-visible-loop';
 
@@ -170,45 +170,22 @@ export function ClockDemo({ copy }: { copy: Copy }) {
 }
 
 export function ClockExperiment({ copy }: { copy: Copy }) {
-  const [inputs, setInputs] = useState<ClockInputs>(standardClock);
-  const { playback, play, clear } = usePlayback<ReturnType<typeof simulateClock>['frames'][number]>();
-  const frame = playback?.simulation.frames[playback.index];
-  const completed = playback && playback.index === playback.simulation.frames.length - 1;
   const controls = [
     { key: 'length', min: 0.3, max: 1.5, step: 0.05, unit: 'metre' },
     { key: 'amplitude', min: 4, max: 20, step: 1, unit: 'degree' },
   ] as const;
-  const half = frame?.halfCycle ?? 0;
-  return (
-    <div data-react-experiment>
-      <div className="lever-lab-layout">
-        <ClockScene copy={copy} length={inputs.length} angle={frame?.rotation.angle ?? inputs.amplitude * radiansPerDegree}
-                    ticks={frame?.ticks ?? 0} sinceTick={frame && !completed ? frame.time - frame.lastTick : 1} />
-        <div className="lever-controls">
-          {controls.map(({ key, min, max, step, unit }) => (
-            <label key={key} className="lever-control">
-              <span>{copy[key]}</span><output>{measure(inputs[key], copy[unit])}</output>
-              <input type="range" min={min} max={max} step={step} value={inputs[key]}
-                     aria-label={copy[key]} aria-valuetext={measure(inputs[key], copy[unit])}
-                     onChange={event => {
-                       setInputs({ ...inputs, [key]: event.currentTarget.valueAsNumber });
-                       clear();
-                     }} />
-            </label>
-          ))}
-        </div>
-      </div>
-      <div className="lever-actions">
-        <button type="button" className="lever-primary" onClick={() => play(simulateClock(inputs), 1.3)}>{copy.run}</button>
-        <button type="button" onClick={() => { setInputs(standardClock); clear(); }}>{copy.reset}</button>
-      </div>
-      <dl className="lever-metrics">
-        <div><dt>{copy.elapsed}</dt><dd>{measure(frame?.time ?? 0, copy.second)}</dd></div>
-        <div><dt>{copy.halfCycle}</dt><dd>{half ? measure(half, copy.second) : '—'}</dd></div>
-        <div><dt>{copy.period}</dt><dd>{half ? measure(2 * half, copy.second) : '—'}</dd></div>
-        <div><dt>{copy.ticks}</dt><dd>{frame?.ticks ?? 0}</dd></div>
-      </dl>
-      <p className="lever-assumptions">{copy.assumptions}</p>
-    </div>
-  );
+
+  return <MechanicsLab copy={copy} defaults={standardClock} controls={controls} challenge={challenges.clock}
+    simulate={simulateClock} speed={1.3}
+    scene={(inputs, frame, labels, playback) => {
+      const completed = playback && playback.index === playback.simulation.frames.length - 1;
+      return <ClockScene copy={labels} length={inputs.length} angle={frame?.rotation.angle ?? inputs.amplitude * radiansPerDegree}
+        ticks={frame?.ticks ?? 0} sinceTick={frame && !completed ? frame.time - frame.lastTick : 1} />;
+    }}
+    metrics={(_, frame) => [
+      { key: 'elapsed', value: frame?.time ?? 0, unit: 'second' },
+      { key: 'halfCycle', value: frame?.halfCycle || undefined, unit: 'second' },
+      { key: 'period', value: frame?.halfCycle ? 2 * frame.halfCycle : undefined, unit: 'second' },
+      { key: 'ticks', value: frame?.ticks ?? 0 },
+    ]} />;
 }

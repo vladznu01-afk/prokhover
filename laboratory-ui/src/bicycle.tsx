@@ -1,7 +1,7 @@
-import { useState } from 'react';
 import { bicycleTransmission, simulateBicycle, standardBicycle, type BicycleInputs } from './bicycle-model';
 import { measure, type Copy } from './format';
-import { usePlayback } from './physics/use-playback';
+import { MechanicsLab } from './mechanics-lab';
+import { challenges } from './challenge';
 import { ToothedWheel } from './toothed-wheel';
 import { useVisibleLoop } from './use-visible-loop';
 
@@ -104,44 +104,23 @@ export function BicycleDemo({ copy }: { copy: Copy }) {
 }
 
 export function BicycleExperiment({ copy }: { copy: Copy }) {
-  const [inputs, setInputs] = useState(standardBicycle);
-  const { playback, play, clear } = usePlayback<number>();
-  const turns = playback?.simulation.frames[playback.index] ?? 0;
-  const { ratio, distancePerTurn, speed, torqueMultiplier } = bicycleTransmission(inputs);
   const controls = [
     { key: 'front', min: 24, max: 52, step: 2, unit: 'teeth' },
     { key: 'rear', min: 12, max: 36, step: 2, unit: 'teeth' },
     { key: 'cadence', min: 40, max: 110, step: 5, unit: 'rpm' },
   ] as const;
-  return (
-    <div data-react-experiment>
-      <div className="lever-lab-layout">
-        <BicycleScene inputs={inputs} turns={turns} copy={copy} />
-        <div className="lever-controls">
-          {controls.map(({ key, min, max, step, unit }) => (
-            <label key={key} className="lever-control">
-              <span>{copy[key]}</span><output>{measure(inputs[key], copy[unit])}</output>
-              <input type="range" min={min} max={max} step={step} value={inputs[key]}
-                     aria-label={copy[key]} aria-valuetext={measure(inputs[key], copy[unit])}
-                     onChange={event => {
-                       setInputs({ ...inputs, [key]: event.currentTarget.valueAsNumber });
-                       clear();
-                     }} />
-            </label>
-          ))}
-        </div>
-      </div>
-      <div className="lever-actions">
-        <button type="button" className="lever-primary" onClick={() => play(simulateBicycle(inputs), 0.65)}>{copy.run}</button>
-        <button type="button" onClick={() => { setInputs(standardBicycle); clear(); }}>{copy.reset}</button>
-      </div>
-      <dl className="lever-metrics">
-        <div><dt>{copy.ratio}</dt><dd>{measure(ratio, copy.turns)}</dd></div>
-        <div><dt>{copy.distance}</dt><dd>{measure(distancePerTurn, copy.metre)}</dd></div>
-        <div><dt>{copy.speed}</dt><dd>{measure(speed, copy.speedUnit)}</dd></div>
-      </dl>
-      <p className="lever-result">{copy.torque} <strong>{measure(torqueMultiplier, '×')}</strong></p>
-      <p className="lever-assumptions">{copy.assumptions}</p>
-    </div>
-  );
+
+  return <MechanicsLab copy={copy} defaults={standardBicycle} controls={controls} challenge={challenges.bicycle}
+    simulate={simulateBicycle} speed={0.65}
+    scene={(inputs, turns) => <BicycleScene inputs={inputs} turns={turns ?? 0} copy={copy} />}
+    metrics={inputs => {
+      const { ratio, distancePerTurn, speed } = bicycleTransmission(inputs);
+      return [
+        { key: 'ratio', value: ratio, unit: 'turns' },
+        { key: 'distance', value: distancePerTurn, unit: 'metre' },
+        { key: 'speed', value: speed, unit: 'speedUnit' },
+      ];
+    }}
+    details={inputs => <p className="lever-result">{copy.torque} <strong>
+      {measure(bicycleTransmission(inputs).torqueMultiplier, '×')}</strong></p>} />;
 }

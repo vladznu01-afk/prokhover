@@ -1,3 +1,4 @@
+import { challenges } from './challenge';
 import { type Copy } from './format';
 import { LoomScene } from './loom-scene';
 import { DemoCard, MechanicsLab } from './mechanics-lab';
@@ -81,7 +82,7 @@ export function TextileDemo({ copy }: { copy: Copy }) {
 }
 
 export function TextileExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab copy={copy} defaults={sewingDefaults}
+  return <MechanicsLab challenge={challenges.sewing} copy={copy} defaults={sewingDefaults}
     controls={[
       { key: 'stitchLength', min: 2, max: 6, step: 0.5, unit: 'mm' },
       { key: 'stitchesPerMinute', min: 30, max: 120, step: 10, unit: 'perMinute' },
