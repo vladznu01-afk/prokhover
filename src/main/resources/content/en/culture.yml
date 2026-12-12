@@ -1687,8 +1687,8 @@ prokhover:
 
                   <figure class="highway-map">
                     <div class="highway-route-maps">
-                      <img src="/images/us-highways-i95-overview.avif" width="756" height="627" alt="I-95 is highlighted in green on a map of the United States from Florida to the Canadian border in Maine. A circle marks the New York City area." loading="lazy" decoding="async">
-                      <img src="/images/us-highways-i95-detail-en.avif" width="756" height="627" alt="Close-up of I-95 near New York City. I-95 North heads towards Boston and I-95 South heads towards Philadelphia." loading="lazy" decoding="async">
+                      <img src="/articles/us-highway-numbering/diagrams/i95-overview.avif" width="756" height="627" alt="I-95 is highlighted in green on a map of the United States from Florida to the Canadian border in Maine. A circle marks the New York City area." loading="lazy" decoding="async">
+                      <img src="/articles/us-highway-numbering/diagrams/i95-detail-en.avif" width="756" height="627" alt="Close-up of I-95 near New York City. I-95 North heads towards Boston and I-95 South heads towards Philadelphia." loading="lazy" decoding="async">
                     </div>
                     <figcaption>I-95 across the United States and a close-up around New York City. The green line marks the highway and the orange dot marks New York City. Map based on U.S. Census Bureau <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2025.html">TIGER/Line road data</a> and <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html">state boundaries</a>.</figcaption>
                   </figure>
@@ -1719,7 +1719,7 @@ prokhover:
                   These sketches show the basic rule. The shape of an actual road can vary. [How Interstates get their numbers — FHWA](https://www.fhwa.dot.gov/programadmin/interstate.cfm)
 
                   <figure class="highway-map">
-                    <img src="/images/us-highways-interstate-map.avif" width="1280" height="791" alt="Map of the Interstate network across the 48 contiguous states. Lines connect the Pacific and Atlantic coasts and the northern and southern states." loading="lazy" decoding="async">
+                    <img src="/articles/us-highway-numbering/diagrams/interstate-map.avif" width="1280" height="791" alt="Map of the Interstate network across the 48 contiguous states. Lines connect the Pacific and Atlantic coasts and the northern and southern states." loading="lazy" decoding="async">
                     <figcaption>The Interstate network in the contiguous states on a 2007 map. It shows how the highways connect across the country. <a href="https://commons.wikimedia.org/wiki/File:Interstate_Highways.svg">Map by David Benbennick</a>, public domain. Resized and converted to AVIF.</figcaption>
                   </figure>
 
@@ -1739,7 +1739,7 @@ prokhover:
                     </figure>
                     <figure>
                       <div class="highway-sign-layout">
-                        <img src="/images/us-highways-us-1-shield.avif" width="360" height="360" alt="White route shield with a black number 1" loading="lazy" decoding="async">
+                        <img src="/articles/us-highway-numbering/images/us-1-shield.avif" width="360" height="360" alt="White route shield with a black number 1" loading="lazy" decoding="async">
                         <div class="highway-numbering" aria-hidden="true" lang="en">
                           <span><small>West</small>U.S. 97</span><span>←</span><span><small>East</small>U.S. 1</span>
                         </div>
@@ -1763,7 +1763,7 @@ prokhover:
                   Near Dodge City, Kansas, U.S. 56 crosses open plains. You can drive along an ordinary two-lane road and turn onto local roads. West of Dodge City, the route passes through Cimarron. Nearby is a spot where wagons on the historic Santa Fe Trail crossed the Arkansas River. The two routes pass through the same area. [U.S. 56 near Dodge City — KDOT](https://www.ksdot.gov/Home/Components/News/News/6511/394?widgetId=3525) · [Cimarron river crossing — NPS](https://www.nps.gov/places/cimarron-crossing-park.htm)
 
                   <figure class="highway-photo">
-                    <img src="/images/us-highways-us-56.avif" width="1440" height="960" alt="Generated illustration of a two-lane stretch of U.S. 56 among fields in western Kansas." loading="lazy" decoding="async">
+                    <img src="/articles/us-highway-numbering/images/us-56.avif" width="1440" height="960" alt="Generated illustration of a two-lane stretch of U.S. 56 among fields in western Kansas." loading="lazy" decoding="async">
                   </figure>
 
                   ## I-95. The Atlantic coast’s main north–south highway
@@ -1771,7 +1771,7 @@ prokhover:
                   I-95 runs from the Canadian border at Houlton, Maine, to Miami, Florida. It links major East Coast urban areas and connects local roads through interchanges. When you reach a city, **95** still identifies the main highway. A separate number on a sign marked **Exit** identifies the ramp to take. [The I-95 corridor — U.S. Fish and Wildlife Service](https://www.fws.gov/story/wildlife-refuges-i-95)
 
                   <figure class="highway-photo">
-                    <img src="/images/us-highways-i-95.avif" width="1440" height="960" alt="Generated illustration of I-95 with multiple lanes, separate carriageways and an interchange." loading="lazy" decoding="async">
+                    <img src="/articles/us-highway-numbering/images/i-95.avif" width="1440" height="960" alt="Generated illustration of I-95 with multiple lanes, separate carriageways and an interchange." loading="lazy" decoding="async">
                   </figure>
 
                   The idea of explaining the network through its numbers was inspired by [“U.S. Highway Numbering and Mathematics”](https://habr.com/ru/articles/399235/) (in Russian).
