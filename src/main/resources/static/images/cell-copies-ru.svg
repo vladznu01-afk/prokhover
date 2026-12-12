@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="sea" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#236381"/>
+      <stop offset="1" stop-color="#071932"/>
+    </radialGradient>
+    <radialGradient id="cell" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#f5ffff"/>
+      <stop offset="1" stop-color="#72d8d1"/>
+    </radialGradient>
+    <radialGradient id="core" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#ccaaff"/>
+      <stop offset="1" stop-color="#6542af"/>
+    </radialGradient>
+    <radialGradient id="fire" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#ffdb76"/>
+      <stop offset="1" stop-color="#ff785a"/>
+    </radialGradient>
+    <radialGradient id="paper" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#fffef7"/>
+      <stop offset="1" stop-color="#e8f5f5"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="290" rx="0" fill="url(#paper)" stroke="none" stroke-width="2"/>
+  <g transform="translate(108 120) rotate(0) scale(2)">
+    <path d="M-12 -25Q12 0 -12 25" stroke="#6431a2" stroke-width="10" fill="none"/>
+    <ellipse cx="0" cy="0" rx="5" ry="5" fill="#ffc459" stroke="#143a53" stroke-width="1"/>
+  </g>
+  <g transform="translate(170 120) rotate(0) scale(1)">
+    <path d="M0 0H105m-12 -10l12 10 -12 10" stroke="#087d80" stroke-width="5" fill="none"/>
+  </g>
+  <g transform="translate(375 120) rotate(0) scale(2)">
+    <path d="M-12 -25Q12 0 -12 25" stroke="#6431a2" stroke-width="10" fill="none"/>
+    <path d="M12 -25Q-12 0 12 25" stroke="#6431a2" stroke-width="10" fill="none"/>
+    <ellipse cx="0" cy="0" rx="5" ry="5" fill="#ffc459" stroke="#143a53" stroke-width="1"/>
+  </g>
+  <g transform="translate(460 120) rotate(0) scale(1)">
+    <path d="M0 0H93m-12 -10l12 10 -12 10" stroke="#087d80" stroke-width="5" fill="none"/>
+  </g>
+  <g transform="translate(632 120) rotate(0) scale(2)">
+    <path d="M-12 -25Q12 0 -12 25" stroke="#6431a2" stroke-width="10" fill="none"/>
+    <ellipse cx="0" cy="0" rx="5" ry="5" fill="#ffc459" stroke="#143a53" stroke-width="1"/>
+  </g>
+  <g transform="translate(718 120) rotate(0) scale(-2)">
+    <path d="M-12 -25Q12 0 -12 25" stroke="#6431a2" stroke-width="10" fill="none"/>
+    <ellipse cx="0" cy="0" rx="5" ry="5" fill="#ffc459" stroke="#143a53" stroke-width="1"/>
+  </g>
+  <text x="108" y="40" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">До копирования</text>
+  <text x="375" y="40" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">После</text>
+  <text x="667" y="40" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">Расхождение</text>
+  <text x="108" y="222" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">1 хромосома</text>
+  <text x="375" y="222" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">1 хромосома</text>
+  <text x="667" y="222" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">2 хромосомы</text>
+  <text x="108" y="261" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">1 молекула ДНК</text>
+  <text x="375" y="261" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">2 молекулы ДНК</text>
+  <text x="667" y="261" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">по 1 молекуле</text>
+</svg>

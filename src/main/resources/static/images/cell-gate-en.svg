@@ -1,0 +1,251 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="365" viewBox="0 0 800 365" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="sea" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#236381"/>
+      <stop offset="1" stop-color="#071932"/>
+    </radialGradient>
+    <radialGradient id="cell" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#f5ffff"/>
+      <stop offset="1" stop-color="#72d8d1"/>
+    </radialGradient>
+    <radialGradient id="core" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#ccaaff"/>
+      <stop offset="1" stop-color="#6542af"/>
+    </radialGradient>
+    <radialGradient id="fire" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#ffdb76"/>
+      <stop offset="1" stop-color="#ff785a"/>
+    </radialGradient>
+    <radialGradient id="paper" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#fffef7"/>
+      <stop offset="1" stop-color="#e8f5f5"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="365" rx="0" fill="url(#paper)" stroke="none" stroke-width="2"/>
+  <g transform="translate(30 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(30 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(55 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(55 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(80 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(80 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(105 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(105 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(130 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(130 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(155 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(155 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(180 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(180 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(205 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(205 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(230 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(230 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(255 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(255 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(280 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(280 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(305 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(305 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(330 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(330 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(355 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(355 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(380 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(380 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(405 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(405 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(430 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(430 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(455 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(455 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(480 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(480 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(655 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(655 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(680 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(680 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(705 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(705 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(730 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(730 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(755 132) rotate(0) scale(1)">
+    <path d="M-5 0v43m10 0v-43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <g transform="translate(755 234) rotate(0) scale(1)">
+    <path d="M-5 0v-43m10 0v43" stroke="#d49639" stroke-width="5" fill="none"/>
+    <ellipse cx="0" cy="0" rx="11" ry="11" fill="url(#cell)" stroke="#087d80" stroke-width="2"/>
+  </g>
+  <rect x="498" y="106" width="50" height="154" rx="24" fill="url(#core)" stroke="#6431a2" stroke-width="3"/>
+  <rect x="582" y="106" width="50" height="154" rx="24" fill="url(#core)" stroke="#6431a2" stroke-width="3"/>
+  <ellipse cx="120" cy="72" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="138" cy="72" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="159" cy="89" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="177" cy="89" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="248" cy="70" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="266" cy="70" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="231" cy="285" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="249" cy="285" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="292" cy="304" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="310" cy="304" rx="12" ry="12" fill="url(#fire)" stroke="#bd3d24" stroke-width="2"/>
+  <ellipse cx="503" cy="73" rx="17" ry="17" fill="#e4d7ff" stroke="#6431a2" stroke-width="2"/>
+  <text x="503" y="81" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">+</text>
+  <ellipse cx="565" cy="70" rx="17" ry="17" fill="#e4d7ff" stroke="#6431a2" stroke-width="2"/>
+  <text x="565" y="78" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">+</text>
+  <ellipse cx="619" cy="87" rx="17" ry="17" fill="#e4d7ff" stroke="#6431a2" stroke-width="2"/>
+  <text x="619" y="95" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">+</text>
+  <ellipse cx="565" cy="294" rx="17" ry="17" fill="#e4d7ff" stroke="#6431a2" stroke-width="2"/>
+  <text x="565" y="302" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">+</text>
+  <g transform="translate(257 102) rotate(90) scale(1)">
+    <g transform="translate(0 0) rotate(0) scale(1)">
+      <path d="M0 0H155m-12 -10l12 10 -12 10" stroke="#087d80" stroke-width="5" fill="none"/>
+    </g>
+  </g>
+  <g transform="translate(565 100) rotate(90) scale(1)">
+    <g transform="translate(0 0) rotate(0) scale(1)">
+      <path d="M0 0H163m-12 -10l12 10 -12 10" stroke="#087d80" stroke-width="5" fill="none"/>
+    </g>
+  </g>
+  <text x="210" y="40" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">Oxygen</text>
+  <text x="565" y="40" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">Ions</text>
+  <text x="400" y="345" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">Inside the cell</text>
+</svg>

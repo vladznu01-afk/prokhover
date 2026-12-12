@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="sea" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#236381"/>
+      <stop offset="1" stop-color="#071932"/>
+    </radialGradient>
+    <radialGradient id="cell" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#f5ffff"/>
+      <stop offset="1" stop-color="#72d8d1"/>
+    </radialGradient>
+    <radialGradient id="core" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#ccaaff"/>
+      <stop offset="1" stop-color="#6542af"/>
+    </radialGradient>
+    <radialGradient id="fire" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#ffdb76"/>
+      <stop offset="1" stop-color="#ff785a"/>
+    </radialGradient>
+    <radialGradient id="paper" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#fffef7"/>
+      <stop offset="1" stop-color="#e8f5f5"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="280" rx="0" fill="url(#paper)" stroke="none" stroke-width="2"/>
+  <g transform="translate(114 136) rotate(0) scale(1.07)">
+    <ellipse cx="0" cy="0" rx="68" ry="68" fill="url(#core)" stroke="#6431a2" stroke-width="4"/>
+    <ellipse cx="0" cy="0" rx="62" ry="62" fill="none" stroke="#e5cdff" stroke-width="2"/>
+    <path d="M-42 20Q-60 -29 -17 -42T-22 -8T-6 34T38 -24Q55 -2 38 25" stroke="#6b40b2" stroke-width="5" fill="none"/>
+    <ellipse cx="-17" cy="-10" rx="21" ry="21" fill="url(#core)" stroke="#6431a2" stroke-width="3"/>
+    <ellipse cx="-24" cy="-17" rx="6" ry="5" fill="#e1ccff" stroke="none" stroke-width="2"/>
+  </g>
+  <g transform="translate(210 136) rotate(0) scale(1)">
+    <path d="M0 0H63m-12 -10l12 10 -12 10" stroke="#087d80" stroke-width="5" fill="none"/>
+  </g>
+  <g transform="translate(511 136) rotate(0) scale(1)">
+    <path d="M0 0H63m-12 -10l12 10 -12 10" stroke="#087d80" stroke-width="5" fill="none"/>
+  </g>
+  <ellipse cx="394" cy="119" rx="63" ry="52" fill="url(#cell)" stroke="#087d80" stroke-width="4"/>
+  <ellipse cx="394" cy="169" rx="54" ry="23" fill="url(#cell)" stroke="#087d80" stroke-width="4"/>
+  <path d="M297 150Q330 137 390 150T482 150" stroke="#6431a2" stroke-width="9" fill="none"/>
+  <ellipse cx="395" cy="103" rx="9" ry="9" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="408" cy="91" rx="9" ry="9" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="421" cy="79" rx="9" ry="9" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="434" cy="67" rx="9" ry="9" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="447" cy="55" rx="9" ry="9" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="460" cy="43" rx="9" ry="9" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="733" cy="133" rx="12" ry="12" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="730" cy="161" rx="12" ry="12" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="721" cy="176" rx="12" ry="12" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="708" cy="172" rx="12" ry="12" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="692" cy="151" rx="12" ry="12" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="674" cy="122" rx="12" ry="12" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="657" cy="98" rx="12" ry="12" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="643" cy="89" rx="12" ry="12" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="634" cy="100" rx="12" ry="12" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="629" cy="126" rx="12" ry="12" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="631" cy="155" rx="12" ry="12" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="638" cy="174" rx="12" ry="12" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="650" cy="175" rx="12" ry="12" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="666" cy="157" rx="12" ry="12" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="683" cy="129" rx="12" ry="12" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="701" cy="102" rx="12" ry="12" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="716" cy="89" rx="12" ry="12" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="727" cy="96" rx="12" ry="12" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="732" cy="119" rx="12" ry="12" fill="#ffc459" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="732" cy="148" rx="12" ry="12" fill="#f78a67" stroke="#143a53" stroke-width="2"/>
+  <ellipse cx="726" cy="171" rx="12" ry="12" fill="#ae92fc" stroke="#143a53" stroke-width="2"/>
+  <text x="115" y="249" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">Ген в ДНК</text>
+  <text x="394" y="249" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">Рибосома</text>
+  <text x="681" y="249" fill="#143a53" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">Белок</text>
+  <text x="293" y="112" fill="#6431a2" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">мРНК</text>
+</svg>

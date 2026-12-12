@@ -4,6 +4,17 @@
 
 ## Материалы, добавленные после проверки
 
+- Для статьи «Что такое клетка, что у неё внутри и как она делится» 12 декабря 2026 года схемы нарисованы программно из векторных примитивов SVG. Сторонних изображений и загруженных референсов нет. Проверены подписи и отсутствие водяных знаков. Исходники схем совпадают с опубликованными файлами.
+  - [Обложка](../src/main/resources/static/images/cell-cover.avif) отрисована из [cell-cover.svg](illustrations/cell-cover.svg) в Chromium и переведена в AVIF с помощью ImageMagick. Копии в `src/main/resources/static/images/previews/` — `cell-cover-320.avif`, `cell-cover-640.avif`, `cell-cover-960.avif` (scripts/build-cover-previews.py).
+  - Животная клетка — [cell-inside-ru.svg](../src/main/resources/static/images/cell-inside-ru.svg) и [cell-inside-en.svg](../src/main/resources/static/images/cell-inside-en.svg).
+  - Перенос через мембрану — [cell-gate-ru.svg](../src/main/resources/static/images/cell-gate-ru.svg) и [cell-gate-en.svg](../src/main/resources/static/images/cell-gate-en.svg).
+  - Синтез белка — [cell-protein-ru.svg](../src/main/resources/static/images/cell-protein-ru.svg) и [cell-protein-en.svg](../src/main/resources/static/images/cell-protein-en.svg).
+  - Клетка листа — [cell-plant-ru.svg](../src/main/resources/static/images/cell-plant-ru.svg) и [cell-plant-en.svg](../src/main/resources/static/images/cell-plant-en.svg).
+  - Копирование ДНК — [cell-copies-ru.svg](../src/main/resources/static/images/cell-copies-ru.svg) и [cell-copies-en.svg](../src/main/resources/static/images/cell-copies-en.svg).
+  - Митоз — [cell-mitosis-ru.svg](../src/main/resources/static/images/cell-mitosis-ru.svg) и [cell-mitosis-en.svg](../src/main/resources/static/images/cell-mitosis-en.svg).
+  - Цитокинез — [cell-split-ru.svg](../src/main/resources/static/images/cell-split-ru.svg) и [cell-split-en.svg](../src/main/resources/static/images/cell-split-en.svg).
+  - Деление бактерии — [cell-bacteria-ru.svg](../src/main/resources/static/images/cell-bacteria-ru.svg) и [cell-bacteria-en.svg](../src/main/resources/static/images/cell-bacteria-en.svg).
+
 Иллюстрации для статей об осьминоге и пчёлах созданы встроенным ImageGen 9 декабря 2026 года без загруженных референсов. Изображения уменьшены до 1200 × 800 и переведены в AVIF. Водяных знаков и узнаваемых заимствований при просмотре не обнаружено.
 
 - [Осьминог на каменистом дне](../src/main/resources/static/images/five-unique-water-dwellers-octopus.avif), исходник `exec-fd7018d2-914a-4693-8c62-4995fa22c117.png`.
