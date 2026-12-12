@@ -14,7 +14,7 @@ You have three passages for a class on 16 January 2027. Decide which ones to att
 
 Passage A explains where €9 came from. B gives the rates for the calculation. C matches the name of the class but contains no price.
 
-![Flyer A expires on 31 December. The 16 January class falls within the validity of price list B.](/articles/shared/prompt-engineering/dates-en.svg)
+![Flyer A expires on 31 December. The 16 January class falls within the validity of price list B.](/articles/shared/prompt-engineering/dates-en.svg?v=2)
 
 ## How a sourced answer comes together
 
