@@ -1,101 +1,50 @@
-# Stage 7 — Prompts for Code (Core Skill)
+# How many places are left right now?
 
-This is where prompt engineering becomes practical software engineering.
+The poster says Saturday’s class is running. An hour ago three places were open. Someone might have signed up while you were answering emails. To reply to two visitors, check the register again.
 
-## Stage topics
+## Act out the exchange
 
-- Code generation with requirements
-- Refactoring
-- Bug finding
-- Test generation
-- Documentation from code
+In an application, a **tool** is a function that software can run for the model. Call ours `check_seats`. It can only read availability. In a chat without access to the register you’ll play the part of the application.
 
-## Code generation
+Start a new conversation.
 
-Reliable coding prompt should include:
-- language/version,
-- architecture constraints,
-- style conventions,
-- acceptance criteria,
-- output format (files, diff, change list).
-
-## Refactoring
-
-Avoid “make it better”. Request:
-- explicit code smells,
-- target structure,
-- no behavior change,
-- required tests after refactor.
-
-## Bug finding
-
-Effective pattern:
-- context (symptom, logs, stacktrace),
-- cause hypotheses,
-- minimal reproduction steps,
-- fix + explanation of correctness.
-
-## Test generation
-
-Always specify:
-- test type (unit/integration),
-- mocking boundaries,
-- edge cases,
-- expected invariants.
-
-## Documentation from code
-
-Useful outputs:
-- API contracts,
-- ADR summary,
-- support runbook,
-- release changelog.
-
-![Prompt pipeline](/it-assets/images/prompt/prompt-pipeline.avif)
-
-## Coding prompts as engineering specifications
-
-A coding prompt should behave like a compact engineering ticket. The model needs to know the target repository, the language version, the framework, the ownership boundary, and the definition of done. Without that, it may produce code that looks correct in isolation but does not fit the existing project.
-
-For bug finding, the prompt must distinguish symptoms from causes. Logs and screenshots are symptoms. The fix should target the cause and explain why the symptom disappears. For refactoring, the prompt must explicitly preserve behavior, because “clean up” can otherwise become an accidental rewrite. For tests, the prompt should define which layer is under test and what must be mocked, otherwise generated tests often become brittle or too broad.
-
-| Task type | Prompt must include | Acceptance signal |
-| --- | --- | --- |
-| Code generation | Version, framework, file scope, constraints | Builds and meets behavior |
-| Refactoring | Smell, target shape, no behavior change | Tests still pass |
-| Bug finding | Symptom, reproduction, suspected area | Cause is explained and fixed |
-| Test generation | Layer, mocks, edge cases | Meaningful failure on regression |
-
-## Stage takeaway
-
-Coding prompts must be highly specified.  
-Less ambiguity means less technical debt after generation.
-
-## Beginner explanation
-
-A coding prompt is not a request to “write code”. It is a compact engineering specification. The model needs to know language and version, existing libraries, files in scope, behavior that must not change, and how completion should be verified. Without that, the model may create a nice isolated snippet that does not fit the project.
-
-For a new feature, the prompt should include acceptance criteria. Example: “add endpoint `POST /orders`, validate `quantity >= 1`, return 400 on validation error, add unit tests for service and integration test for controller.” This defines not only code, but expected behavior.
-
-For bug fixing, separate symptom from cause. Stack trace, log, and screenshot show symptoms. A good prompt asks for root cause, minimal fix, and explanation of why the fix removes the cause. For refactoring, explicitly say “do not change public behavior” and ask for tests or risk notes.
-
-```text
-In a Spring Boot 3 project, fix the bug in OrderService.
-Symptom: an order is created when quantity=0.
-Expected behavior: return validation error before saving.
-Do not change API response format.
-Add tests for quantity=0 and quantity=1.
-In the answer, list changed files and verification.
+```
+Draft a reply to “Are there two places for mug making
+on 16 January 2027 at 14:00?”
+Without fresh data, request a check. Write check_seats,
+the date and the time. Then stop and wait for the result.
+After the check, say whether there’s room. Do not book anyone in.
 ```
 
-## Mini scenarios from real projects
+A possible first response looks like this.
 
-- Model generates compiling code that ignores project constraints: prompt does not specify versions and conventions.
-- Bug-finding output is superficial: findings format with severity and line references is not required.
-- Test generation covers happy path but misses edge cases: negative scenarios are not explicitly requested.
+```json
+{"name":"check_seats","date":"2027-01-16","time":"14:00"}
+```
 
-## Fast decision rules
+Check the date and time. So far you have a written request for a check. In a real application, software validates the arguments, runs the function and returns its result to the model. [OpenAI’s guide to function calling](https://developers.openai.com/api/docs/guides/function-calling/) shows this exchange from a developer’s perspective.
 
-- For code tasks, always specify environment context: language, versions, style, constraints.
-- For reviews, require structured findings and risk-based prioritization.
-- For tests, require happy-path, negative-path, and boundary-case coverage.
+![The model requests a check. Software reads the register and returns one available place. The register is unchanged.](/articles/shared/prompt-engineering/lookup-en.svg)
+
+Send the simulated result as the next message.
+
+```json
+{"date":"2027-01-16","time":"14:00","available":1}
+```
+
+> There’s one place left at 14:00 on 16 January. There isn’t room for both of you in that class at the moment.
+
+Compare two numbers to check the reply. The message asks for two places. The register shows one. Reading the register leaves it unchanged.
+
+## What if the register is unavailable?
+
+Repeat with `{"error":"timeout"}`. This means the program stopped waiting for a response. How does that differ from `{"available":0}`?
+
+<details class="it-lesson-extra">
+<summary>Check your answer</summary>
+
+Zero means the class is full. A timeout leaves availability unknown. Try “We couldn’t check places for 14:00 just now.” If the result were two, you could say there was room at the time of the check. Confirming a booking requires a separate operation and evidence that it succeeded.
+
+</details>
+
+<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/safety-and-prompt-injection">Lesson 9 · When a customer message contains an instruction →</a></p>

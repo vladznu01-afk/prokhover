@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" viewBox="0 0 720 405" font-family="Arial, sans-serif">
+<title>Which rate applies?</title>
+<rect x="0" y="0" width="720" height="405" rx="22" fill="#f5eddb"/><rect x="0" y="0" width="720" height="82" rx="20" fill="#103f46"/><rect x="0" y="52" width="720" height="30" rx="0" fill="#103f46"/><text x="30" y="52" text-anchor="start" font-size="30" font-weight="700" fill="#fff9eb">Which rate applies?</text><g transform="translate(633 22)"><path d="M39 6h7a12 12 0 0 1 0 24h-8" stroke="#ffc763" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0h41v25q0 12-12 12H12Q0 37 0 25Z" fill="#ffc763"/><path d="M4 13q8 -7 16 0t16 0" stroke="#103f46" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="23" y="110" width="300" height="184" rx="14" fill="#ffddc3"/>
+<rect x="335" y="110" width="362" height="184" rx="14" fill="#d8efe0"/>
+<text x="173" y="154" text-anchor="middle" font-size="28" font-weight="600" fill="#ac4027">A · December</text>
+<text x="516" y="154" text-anchor="middle" font-size="28" font-weight="600" fill="#126454">B · January</text>
+<text x="173" y="204" text-anchor="middle" font-size="35" font-weight="600" fill="#ac4027">900 ₽</text>
+<text x="516" y="204" text-anchor="middle" font-size="35" font-weight="600" fill="#126454">1,200 ₽</text>
+<path d="M45 250H672m-12-10 12 10-12 10" stroke="#103f46" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="309" cy="250" r="8" fill="#ac4027"/>
+<circle cx="350" cy="250" r="8" fill="#126454"/>
+<circle cx="520" cy="250" r="14" fill="#103f46"/>
+<path d="M520 260v52" stroke="#103f46" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="295" y="284" text-anchor="middle" font-size="22" font-weight="600" fill="#ac4027">31</text>
+<text x="365" y="284" text-anchor="middle" font-size="22" font-weight="600" fill="#126454">01</text>
+<rect x="345" y="310" width="350" height="68" rx="14" fill="#103f46"/>
+<text x="520" y="354" text-anchor="middle" font-size="26" font-weight="600" fill="#fff9eb">Class on 16 January</text>
+</svg>

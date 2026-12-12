@@ -27,6 +27,7 @@ data class ItProperties(
         val level: LocalizedText,
         val focus: LocalizedText,
         val image: String,
-        val articles: List<String>
+        val articles: List<String>,
+        val sectionTitle: LocalizedText? = null
     )
 }

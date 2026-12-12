@@ -693,3 +693,7 @@
 - `logo.svg`
 
 </details>
+
+## Промпт-инжиниринг, 12 декабря 2026 года
+
+[Обложка, натюрморт и десять локализованных схем](prompt-engineering-images.md). Общая папка схем — `src/main/resources/static/articles/shared/prompt-engineering/`. Пути, исходники, способы создания и запросы приведены в приложении.

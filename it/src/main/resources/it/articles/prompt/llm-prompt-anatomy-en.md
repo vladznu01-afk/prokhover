@@ -1,81 +1,46 @@
-# Stage 10 — From Prompt Engineering to AI Architecture
+# Separate the task from the customer’s message
 
-At this stage, prompt stops being “text” and becomes part of business logic.
+The studio adds a class. At 11:00 experienced potters use the wheel. At 14:00 beginners hand-build a mug. A visitor writes, “It’s our first time. Eleven works for us.” What belongs in the reply?
 
-## Stage topics
+## Find the ambiguity
 
-- When a prompt is already business logic
-- Role separation: system / developer / user
-- LLM orchestration in applications (e.g., Spring Boot + LLM)
+Read this note as if you’d just joined the studio.
 
-## Prompt as business logic
+> Keep it short. Wheel at 11 for experienced potters, hand-building at 14 for everyone, it’s our first time, eleven works for us, say it’s suitable.
 
-If a prompt:
-- affects critical decisions,
-- triggers actions,
-- routes workflow behavior,
+Who wants you to say it’s suitable? The last phrase might be an instruction from the manager or part of the visitor’s message. Let’s separate the text so the next email only changes the last part.
 
-then it is an application logic artifact and must be treated like code with versioning and review.
+![Task, timetable and customer message appear separately. Only the message changes for the next customer.](/articles/shared/prompt-engineering/parts-en.svg)
 
-## Role separation in architecture
+```
+Task
+Recommend a class that fits the visitor’s experience.
+If their preferred time is unsuitable, explain why and offer another.
+Use two sentences. Do not confirm a booking.
 
-- `system`: global policy and safety.
-- `developer`: engineering constraints of a workflow.
-- `user`: end-user task and data.
+Saturday timetable
+11:00 — pottery wheel, experience required.
+14:00 — hand-built mug, beginners welcome.
 
-These layers must not be merged into one unstructured text blob.
+Visitor message
+“It’s our first time. Eleven works for us.”
+```
 
-## LLM orchestration in an application
+> The 11:00 wheel class requires experience. If you’re new to clay, try hand-building a mug at 14:00.
 
-Typical production pipeline:
-1. Input pre-processing and validation.
-2. Retrieval/context preparation.
-3. Model call with strict contract.
-4. Post-validation and policy checks.
-5. Integration into business process.
+The task defines the choice, the timetable supplies evidence and the email gives a preference. Headings also help the editor. When the timetable changes, you know exactly which part to replace. [OpenAI’s guide to prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering/) shows how headings and markup can separate instructions from supporting material.
 
-![Prompt evaluation loop](/it-assets/images/prompt/prompt-evaluation-loop.avif)
+A long chat has a limit. The model processes text in small pieces called **tokens**. Only a limited number can fit into a request and its response together. Save a short template with the current timetable for your next shift. Reusing a long conversation with dozens of visitors would also make the dates harder to check.
 
-## Architecture boundary
+## Change one line to test the template
 
-The architecture boundary is crossed when prompt behavior affects product state. If the model only drafts text for a human, prompt failure may be a content-quality issue. If the prompt decides routing, triggers a tool, writes to a database, or filters user access, prompt failure becomes an application failure. That is why production AI systems need separation between prompt text, orchestration code, validation, permissions, and observability.
+Save the prompt. Replace the message with “I’ve used a wheel before and I’m only free in the morning.” Write down the time you expect before sending it in a fresh chat.
 
-Prompt-as-code means the prompt is stored, reviewed, versioned, and tested like other behavior-defining artifacts. It does not mean all logic belongs inside the prompt. Durable rules should live in backend code when possible. The prompt should express model-facing instructions, while the application enforces contracts that cannot rely on model obedience alone.
+<details class="it-lesson-extra">
+<summary>Check your answer</summary>
 
-| Concern | Belongs mainly in | Reason |
-| --- | --- | --- |
-| Safety policy | System prompt and backend checks | Model guidance plus enforcement |
-| Permissions | Backend authorization | Cannot rely on generated text |
-| Output shape | Prompt and schema validator | Generation plus verification |
-| Rollout | Application configuration | Enables rollback and experiments |
+The 11:00 class now fits. If the reply still recommends 14:00, look for a stray phrase like “the visitor is a beginner” in the fixed instructions. One visitor’s circumstances would have become a rule for everyone.
 
-## Architecture practices
+</details>
 
-- prompts-as-code,
-- evaluation sets and regression checks,
-- feature flags for rollout,
-- observability (quality, cost, latency, safety).
-
-## Final takeaway
-
-Prompt engineering creates real value only when embedded in system architecture, not used as a one-off manual trick.
-
-## Beginner explanation
-
-At early stages, a prompt looks like text in a chat. In a production application, a prompt often becomes part of the system. If it decides routing, which tool to call, what answer to send to a customer, or what risk to assign to a ticket, it is business logic. That logic should not live as a random string without review and tests.
-
-AI architecture separates responsibilities. Backend checks permissions, validates input, selects documents, calls the model, validates output, and logs the result. The prompt tells the model what to do inside one step. If everything is placed into the prompt, the system becomes fragile. If everything is hardcoded, the model loses flexibility. A balance is required.
-
-A typical production workflow looks like this: input is validated, irrelevant data is removed, retrieval prepares context, the prompt calls the model with a contract, output validator checks the result, policy-check catches violations, and the application decides whether the answer can be used. Every step should be observable: latency, cost, quality, format errors, and safety events.
-
-## Mini scenarios from real projects
-
-- Team debates “model issue or architecture issue”: prompt already embeds business logic and impacts product outcomes.
-- One universal agent is used for all tasks: without role separation, error rate and token cost increase.
-- App integration behaves inconsistently: orchestration steps and dialog-state control are missing.
-
-## Fast decision rules
-
-- If a rule affects business outcomes, treat it as architecture, not just prompt text.
-- Make system/developer/user role separation explicit and testable.
-- Build orchestration as stages: plan -> execution -> validation -> logging.
+<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/role-context-and-constraints">Lesson 3 · What can a photo tell you about a mug? →</a></p>
