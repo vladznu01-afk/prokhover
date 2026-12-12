@@ -32,9 +32,11 @@ def resize(name):
 
 def main():
     covers = set()
-    for language in ('ru', 'en'):
-        for catalog in (RESOURCES / 'content' / language).glob('*.yml'):
-            covers.update(re.findall(r'^ {16}image: ([\w.-]+\.avif)$', catalog.read_text(), re.M))
+    for metadata in (RESOURCES / 'content/articles').glob('*/article.yml'):
+        match = re.search(r"""^  image: ['"]?([\w.-]+\.avif)['"]? *$""", metadata.read_text(), re.M)
+        if not match:
+            raise ValueError(f'Missing AVIF cover in {metadata}')
+        covers.add(match[1])
     PREVIEWS.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=4) as pool:
         manifest = list(pool.map(resize, sorted(covers)))

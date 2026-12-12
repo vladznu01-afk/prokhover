@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: innovation
+  accent: teal
+  image: how-barcodes-work-cover.avif
+  position: 55
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как работает штрихкод
+      excerpt: Что зашифровано в полосах и цифрах на упаковке и как сканер распознаёт товар.
+      read-time: 5 мин чтения
+      image-alt: Линейные штрихкоды и квадратные QR-коды
+    en:
+      title: How Barcodes Work
+      excerpt: What the stripes and numbers on a package mean and how a scanner uses them to identify a product.
+      read-time: 5 min read
+      image-alt: Linear barcodes and square QR codes

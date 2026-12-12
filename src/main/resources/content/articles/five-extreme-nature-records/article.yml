@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: weather
+  accent: amber
+  image: five-extreme-nature-records-death-valley.avif
+  position: 1
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 5 мест на Земле, где природа установила невероятные рекорды
+      excerpt: От Долины Смерти и станции Восток до Черапунджи, Атакамы и рекордного ветра на острове Бэрроу.
+      read-time: 6 мин чтения
+      image-alt: Сухая равнина Долины Смерти на фоне полосатых гор
+    en:
+      title: Five Places Where Nature Set Extraordinary Records
+      excerpt: Nature’s extremes, from Death Valley and Antarctica’s Vostok Station to Cherrapunji, the Atacama and Barrow Island.
+      read-time: 6 min read
+      image-alt: The dry floor of Death Valley beneath striped mountains

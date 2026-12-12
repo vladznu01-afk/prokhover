@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: earth-science
+  accent: blue
+  image: twenty-six-hour-time-difference-cover.avif
+  position: 37
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: День длится 26 часов?
+      excerpt: Почему на Земле возможна разница во времени в 26 часов и при чём здесь UTC+14, UTC-12 и линия перемены дат.
+      read-time: 6 мин чтения
+      image-alt: Земля в виде циферблата между рассветом и ночью
+    en:
+      title: Can Two Places Be 26 Hours Apart?
+      excerpt: How the International Date Line and the world’s easternmost and westernmost time zones can put two places 26 hours apart.
+      read-time: 6 min read
+      image-alt: Earth shown as a clock face between sunrise and night

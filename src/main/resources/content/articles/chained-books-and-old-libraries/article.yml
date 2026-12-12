@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: art-media
+  accent: amber
+  image: chained-books-and-old-libraries-cover.avif
+  position: 56
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 'Книги на цепях: старинные библиотеки'
+      excerpt: Почему книги крепили к полкам и где до сих пор можно увидеть такие библиотеки.
+      read-time: 7 мин чтения
+      image-alt: Ряды старых книг на деревянных полках, к переплётам прикреплены цепи.
+    en:
+      title: Why Old Libraries Kept Their Books on Chains
+      excerpt: Why early libraries chained books to the shelves and where you can still see those chains today.
+      read-time: 7 min read
+      image-alt: Old books with chains attached to their bindings on wooden shelves.

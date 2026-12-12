@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: wildlife
+  accent: teal
+  image: echolocation-animals-see-with-sound-point-2.avif
+  position: 36
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Эхолокация. Как животные «видят» с помощью звука
+      excerpt: Как летучие мыши, дельфины и другие животные используют звук как природный сонар для навигации и охоты.
+      read-time: 8 мин чтения
+      image-alt: Дельфин и летучая мышь со схемами звуковых волн
+    en:
+      title: How Animals Use Echolocation to See with Sound
+      excerpt: How bats, dolphins and other animals use sound as natural sonar for navigation and hunting.
+      read-time: 8 min read
+      image-alt: A dolphin and a bat with diagrams of sound waves

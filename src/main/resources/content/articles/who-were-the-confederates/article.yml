@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: confederate-prisoners-gettysburg.avif
+  position: 66
+  published-on: '2026-12-06'
+  translations:
+    ru:
+      title: Кто такие конфедераты и почему они воевали с янки?
+      excerpt: Какие штаты образовали Конфедерацию, почему они вышли из США и кого называли янки.
+      read-time: 6 мин чтения
+      image-alt: Трое пленных солдат Конфедерации у деревянной ограды под Геттисбергом.
+    en:
+      title: Who Were the Confederates and Why Did They Fight the Yankees?
+      excerpt: Which states formed the Confederacy, why they left the United States, and who was called a Yankee.
+      read-time: 6 min read
+      image-alt: Three Confederate prisoners standing by a wooden fence near Gettysburg.

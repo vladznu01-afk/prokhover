@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: garden
+  accent: green
+  image: useful-garden-tips-soil-care.avif
+  position: 4
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Полезные советы для сада
+      excerpt: Подходы к почве, поливу, борьбе с вредителями и сорняками из садовой практики разных стран.
+      read-time: 10 мин чтения
+      image-alt: Садовод раскладывает мульчу у кочанов капусты
+    en:
+      title: Practical Tips for Your Garden
+      excerpt: Practical approaches to soil, watering, weeds and pests from gardeners around the world.
+      read-time: 10 min read
+      image-alt: A gardener spreads mulch around cabbage plants

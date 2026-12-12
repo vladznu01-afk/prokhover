@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: fort-sumter-april-1861.avif
+  position: 67
+  published-on: '2026-12-06'
+  translations:
+    ru:
+      title: Причины Гражданской войны в США
+      excerpt: Как спор о рабстве на новых территориях, выборы 1860 года и отделение южных штатов привели к Гражданской войне.
+      read-time: 6 мин чтения
+      image-alt: Архивный снимок форта Самтер после капитуляции гарнизона в апреле 1861 года.
+    en:
+      title: Causes of the American Civil War
+      excerpt: How the fight over slavery in new territories, the 1860 election, and Southern secession led to the American Civil War.
+      read-time: 6 min read
+      image-alt: Archival photograph of Fort Sumter after the garrison surrendered in April 1861.

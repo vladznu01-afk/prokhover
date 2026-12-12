@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: everyday-habits
+  accent: teal
+  image: home-cleaning-hacks-point-1.avif
+  position: 24
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 6 лайфхаков для уборки дома
+      excerpt: Простые приёмы для шерсти на диване, налёта на душевой лейке, запахов, зеркала, клавиатуры и холодильника.
+      read-time: 5 мин чтения
+      image-alt: Рука в перчатке убирает шерсть с дивана
+    en:
+      title: Six Simple Ways to Clean Your Home
+      excerpt: Simple ways to lift pet hair from a sofa, remove limescale from a showerhead and freshen up the rest of the house.
+      read-time: 5 min read
+      image-alt: A gloved hand removes pet hair from a sofa

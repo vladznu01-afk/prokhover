@@ -1,0 +1,20 @@
+article:
+  category: science
+  subcategory: innovation
+  accent: teal
+  image: what-is-statistics-cover.avif
+  position: 79
+  published-on: '2026-12-07'
+  translations:
+    ru:
+      title: Что такое статистика и как читать цифры
+      excerpt: Почему доставка со средним сроком восемь дней обычно приезжает за три, кого пропускают опросы и как проверить, помогла ли новая
+        кнопка на сайте.
+      read-time: 7 мин чтения
+      image-alt: Столбчатая диаграмма из деревянных кубиков на клетчатой бумаге.
+    en:
+      title: What Is Statistics? How to Make Sense of Numbers
+      excerpt: Why delivery can average eight days when most orders arrive much sooner, whom surveys miss, and how to tell whether a new button
+        helped.
+      read-time: 7 min read
+      image-alt: Wooden cubes arranged as a bar chart on grid paper.

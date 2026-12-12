@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: history-of-christmas-cover.avif
+  position: 75
+  published-on: '2026-12-07'
+  translations:
+    ru:
+      title: Кто придумал Рождество? Как появился современный праздник
+      excerpt: От церковного календаря Рима до ёлки, открыток и Санты. Как складывались знакомые рождественские традиции.
+      read-time: 5 мин чтения
+      image-alt: Иллюстрация викторианской гостиной с небольшой ёлкой, бумажными украшениями и открыткой.
+    en:
+      title: Who Invented Christmas? The Surprising History of the Holiday
+      excerpt: From the Roman calendar to decorated trees, holiday cards and Santa Claus, follow the traditions that shaped modern Christmas.
+      read-time: 5 min read
+      image-alt: Illustration of a Victorian parlor with a small Christmas tree, paper decorations and a greeting card.

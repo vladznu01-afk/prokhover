@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: traditions
+  accent: coral
+  image: sentinelese-isolated-tribe-north-sentinel-island.avif
+  position: 7
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Сентинельцы. Отчуждённое племя
+      excerpt: Почему Северный Сентинел закрыт для внешнего мира и как изолированный народ защищает свои границы.
+      read-time: 7 мин чтения
+      image-alt: Лесистый остров с мелководьем и прибойной полосой
+    en:
+      title: The Sentinelese of North Sentinel Island
+      excerpt: Why access to North Sentinel Island is restricted and how its inhabitants have resisted outside contact.
+      read-time: 7 min read
+      image-alt: A forested island ringed by shallows and breaking waves

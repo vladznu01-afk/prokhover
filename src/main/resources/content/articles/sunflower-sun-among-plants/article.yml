@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: garden
+  accent: amber
+  image: sunflower-sun-among-plants-origin.avif
+  position: 22
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Солнце среди растений
+      excerpt: От происхождения подсолнуха и гелиотропизма до пользы семян и солнечных легенд.
+      read-time: 6 мин чтения
+      image-alt: Подсолнечник со схемами цветка, семян и корней
+    en:
+      title: What Makes Sunflowers Special
+      excerpt: Where sunflowers come from, how young plants follow the sun and why their seeds are so widely used.
+      read-time: 6 min read
+      image-alt: A sunflower with diagrams of its flower head, seeds, and roots

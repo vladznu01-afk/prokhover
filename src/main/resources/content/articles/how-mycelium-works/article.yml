@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: biology
+  accent: teal
+  image: how-mycelium-works-cover.avif
+  position: 49
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Грибница, мицелий или один большой организм
+      excerpt: Из чего состоит грибница, как она растёт и почему срезанный гриб — лишь малая часть организма.
+      read-time: 6 мин чтения
+      image-alt: Нити грибницы в разрезе почвы под грибом
+    en:
+      title: 'Mycelium: How a Fungus Grows into a Network'
+      excerpt: What mycelium is, how its network grows and why a mushroom is only a small part of a fungus.
+      read-time: 6 min read
+      image-alt: Fungal threads in a soil cross-section beneath a mushroom

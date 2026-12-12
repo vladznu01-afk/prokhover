@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: traditions
+  accent: blue
+  image: world-new-year-traditions-cover.avif
+  position: 74
+  published-on: '2026-12-07'
+  translations:
+    ru:
+      title: 'Как мир встречает Новый год: 15 необычных традиций'
+      excerpt: Виноград под бой часов, прогулка с чемоданом и Новый год в апреле. Что означают 15 обычаев разных стран.
+      read-time: 5 мин чтения
+      image-alt: Двенадцать зелёных виноградин и разрезанный гранат на праздничном столе.
+    en:
+      title: 'How the World Celebrates New Year: 15 Traditions You Won''t Believe'
+      excerpt: From twelve grapes at midnight to a New Year in April, discover what fifteen customs mean to the people who practice them.
+      read-time: 5 min read
+      image-alt: Twelve green grapes and a cut pomegranate on a festive table.

@@ -62,8 +62,7 @@ data class ContentProperties(
         val description: String,
         val position: Int,
         val shortName: String? = null,
-        val subcategories: List<Subcategory> = emptyList(),
-        val articles: List<Article> = emptyList()
+        val subcategories: List<Subcategory> = emptyList()
     )
 
     data class Subcategory(val slug: String, val name: String)
@@ -80,6 +79,8 @@ data class ContentProperties(
         val body: String,
         val lifeWheel: Boolean = false,
         val publishedOn: LocalDate? = null,
-        val imageAlt: String = ""
+        val imageAlt: String = "",
+        val script: String? = null,
+        val sharedStyle: String? = null
     )
 }

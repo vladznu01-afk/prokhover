@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: art-media
+  accent: amber
+  image: why-conductors-use-batons-cover.avif
+  position: 50
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Зачем дирижёру палочка?
+      excerpt: Как дирижёр показывает темп, вступления и характер музыки одним движением.
+      read-time: 6 мин чтения
+      image-alt: Дирижёр с палочкой стоит спиной к зрителю перед оркестром
+    en:
+      title: Why Do Conductors Use a Baton?
+      excerpt: How with a gesture a conductor can set the tempo, cue a musician and shape the sound of an orchestra.
+      read-time: 6 min read
+      image-alt: A conductor holding a baton faces the orchestra

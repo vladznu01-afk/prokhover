@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: innovation
+  accent: amber
+  image: history-of-hourglasses-cover.avif
+  position: 52
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как горсть песка изменила отсчёт времени
+      excerpt: Как песочные часы помогали морякам измерять скорость судна и делить сутки на вахты.
+      read-time: 5 мин чтения
+      image-alt: Песочные часы на фоне моря на закате
+    en:
+      title: How a Handful of Sand Changed Timekeeping
+      excerpt: How sailors used sandglasses to measure a ship’s speed and divide their day into watches.
+      read-time: 5 min read
+      image-alt: An hourglass against the sea at sunset

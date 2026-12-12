@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: energy
+  accent: teal
+  image: from-electric-carriages-to-modern-electric-cars-point-1.avif
+  position: 32
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: От первых электрических экипажей до современных электромобилей
+      excerpt: Как электромобили появились раньше бензиновых конкурентов, пережили спад и вернулись благодаря аккумуляторам.
+      read-time: 9 мин чтения
+      image-alt: Два ранних экипажа с электроприводом, рядом даты
+    en:
+      title: From Electric Carriages to Modern Electric Cars
+      excerpt: How early electric cars lost out to petrol cars, and how better batteries helped bring them back.
+      read-time: 9 min read
+      image-alt: Two early electric carriages shown with dates

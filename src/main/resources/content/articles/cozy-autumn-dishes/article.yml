@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: food
+  accent: amber
+  image: cozy-autumn-dishes-cover.avif
+  position: 31
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Осенние блюда с домашней атмосферой
+      excerpt: Тыква, густые супы, яблоки, корица, грибы и блюда, которые делают осень теплее и уютнее.
+      read-time: 5 мин чтения
+      image-alt: Кресло с пледом и чашка у окна с осенними листьями
+    en:
+      title: Comforting Dishes for Autumn
+      excerpt: Pumpkin, hearty soups, mushrooms and cinnamon apples for the first cold days of autumn.
+      read-time: 5 min read
+      image-alt: An armchair with a blanket and a cup by a window overlooking autumn leaves

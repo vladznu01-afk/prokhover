@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: art-media
+  accent: amber
+  image: headless-horseman-cover.avif
+  position: 48
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Всадник без головы
+      excerpt: Откуда взялась легенда о Сонной Лощине и как Вашингтон Ирвинг сделал её знаменитой.
+      read-time: 3 мин чтения
+      image-alt: Силуэт всадника без головы на тёмной лесной дороге
+    en:
+      title: The Legend of the Headless Horseman
+      excerpt: How a local legend from Sleepy Hollow became famous through Washington Irving’s ghost story.
+      read-time: 3 min read
+      image-alt: The silhouette of a headless horseman on a dark forest road

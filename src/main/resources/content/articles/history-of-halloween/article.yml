@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: traditions
+  accent: violet
+  image: history-of-halloween-cover.avif
+  position: 9
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: История происхождения Хеллоуина
+      excerpt: От древнего Самайна до современного праздника с тыквами, костюмами и конфетами.
+      read-time: 12 мин чтения
+      image-alt: Светящаяся тыква у домов в лунном свете
+    en:
+      title: The Origins of Halloween
+      excerpt: From ancient Samhain to a modern holiday with pumpkins, costumes and candy.
+      read-time: 12 min read
+      image-alt: A glowing jack-o’-lantern by houses in the moonlight

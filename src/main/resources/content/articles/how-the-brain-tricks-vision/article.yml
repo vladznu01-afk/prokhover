@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: biology
+  accent: violet
+  image: how-the-brain-tricks-vision-cover.avif
+  position: 28
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как мозг обманывает зрение?
+      excerpt: Почему оптические иллюзии возникают не в глазах, а в мозге, который интерпретирует размер, цвет, движение и перспективу.
+      read-time: 7 мин чтения
+      image-alt: Оптическая иллюзия с белой вазой и двумя тёмными профилями
+    en:
+      title: How the Brain Tricks Our Eyes
+      excerpt: How the brain’s interpretation of size, colour, motion and perspective creates optical illusions.
+      read-time: 7 min read
+      image-alt: An optical illusion with a white vase and two dark profiles

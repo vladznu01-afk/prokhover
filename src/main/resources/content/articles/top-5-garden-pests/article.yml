@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: garden
+  accent: green
+  image: top-5-garden-pests-slugs.avif
+  position: 8
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Топ-5 вредителей сада и огорода
+      excerpt: Как узнать слизней, тлю, колорадского жука, капустную белянку и паутинного клеща по следам на растениях.
+      read-time: 7 мин чтения
+      image-alt: Слизень на листе с прогрызенными отверстиями
+    en:
+      title: Five Common Garden Pests
+      excerpt: How to recognise the signs left by slugs, aphids, Colorado potato beetles, cabbage white butterflies and spider mites.
+      read-time: 7 min read
+      image-alt: A slug on a leaf with holes chewed through it

@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: history
+  accent: coral
+  image: who-are-yankees-harbor.avif
+  position: 30
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Кто такие янки?
+      excerpt: Как слово «янки» меняло значение от прозвища жителей Новой Англии до символа Севера и бейсбольной команды.
+      read-time: 6 мин чтения
+      image-alt: Историческая иллюстрация. Рабочий с бухтой верёвки идёт по пристани Новой Англии на рассвете.
+    en:
+      title: Who Are the Yankees?
+      excerpt: How the name Yankee came to mean a New Englander, a Northerner and a player on a New York baseball team.
+      read-time: 6 min read
+      image-alt: Historical illustration of a dockworker carrying a coil of rope on a New England wharf at dawn.

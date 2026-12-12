@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: energy
+  accent: teal
+  image: static-electricity-cover.avif
+  position: 64
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Статическое электричество. От янтаря до молнии
+      excerpt: Почему шарик держится на стене, откуда берётся искра у дверной ручки и что у неё общего с молнией.
+      read-time: 5 мин чтения
+      image-alt: Женщина гладит кошку и тянется к дверной ручке. Искры показывают статический разряд.
+    en:
+      title: Static Electricity. From Amber to Lightning
+      excerpt: Why a balloon sticks to a wall, what makes a doorknob spark, and what the spark has in common with lightning.
+      read-time: 5 min read
+      image-alt: A woman pets a cat and reaches for a doorknob, with sparks illustrating static discharge.

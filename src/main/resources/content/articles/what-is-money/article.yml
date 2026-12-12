@@ -1,0 +1,21 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: what-is-money-cover.avif
+  position: 80
+  published-on: '2026-12-07'
+  shared-style: money-diagram.css
+  translations:
+    ru:
+      title: Что такое деньги
+      excerpt: Что общего у монеты и цифры на счёте, как банки переводят деньги и почему после Второй мировой войны доллар стал главной валютой
+        международных расчётов.
+      read-time: 8 мин чтения
+      image-alt: Монеты, край банкноты и раскрытая книга учёта на столе.
+    en:
+      title: What Is Money?
+      excerpt: What cash and a bank balance have in common, how banks move money, and why the dollar became central to international payments
+        after World War II.
+      read-time: 8 min read
+      image-alt: Coins, part of a banknote, and an open ledger on a table.

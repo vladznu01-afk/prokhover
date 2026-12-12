@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: wildlife
+  accent: amber
+  image: bees-small-part-of-huge-system-colony.avif
+  position: 6
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Пчёлы — маленькая часть огромной системы
+      excerpt: Как устроена пчелиная семья, зачем пчёлы танцуют, делают мёд и почему важны для экосистем.
+      read-time: 7 мин чтения
+      image-alt: Медоносные пчёлы на открытых сотах
+    en:
+      title: Why Bees Matter to the World Around Them
+      excerpt: How bees live in colonies, communicate through dance and help keep ecosystems healthy.
+      read-time: 7 min read
+      image-alt: Honey bees on open honeycomb

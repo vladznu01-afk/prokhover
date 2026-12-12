@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: wildlife
+  accent: amber
+  image: bear-hibernation-cover.avif
+  position: 51
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как медведи зимуют и почему говорят, что они сосут лапу
+      excerpt: Что происходит с медведем в берлоге, как он обходится без еды и откуда взялась история про лапу.
+      read-time: 4 мин чтения
+      image-alt: Бурый медведь свернулся в заснеженной берлоге
+    en:
+      title: How Bears Hibernate and Where the Paw-Sucking Myth Comes From
+      excerpt: What happens inside a bear’s den, how bears go months without eating and where the paw-sucking story came from.
+      read-time: 4 min read
+      image-alt: A brown bear curled up in a snowy den

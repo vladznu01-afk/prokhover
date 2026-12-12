@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: weather
+  accent: amber
+  image: fire-rainbow-rare-phenomenon-cover.avif
+  position: 42
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Огненная радуга. Очень редкое явление
+      excerpt: Почему «огненная радуга» на самом деле не радуга, а редкое атмосферное оптическое явление.
+      read-time: 3 мин чтения
+      image-alt: Радужная полоса в перистых облаках
+    en:
+      title: What Makes a Fire Rainbow So Rare?
+      excerpt: How sunlight passing through ice crystals creates the bands of colour nicknamed a fire rainbow.
+      read-time: 3 min read
+      image-alt: A rainbow-colored band in wispy clouds

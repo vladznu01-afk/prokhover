@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: earth-science
+  accent: coral
+  image: what-do-you-know-about-earthquakes-cover.avif
+  position: 45
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Что вы знаете о землетрясениях?
+      excerpt: Факты о сильнейших землетрясениях, афтершоках, P-волнах, разжижении грунта, огнях и цунами.
+      read-time: 5 мин чтения
+      image-alt: Разрез земной коры со смещением пород вдоль разлома
+    en:
+      title: What Do You Know About Earthquakes?
+      excerpt: Facts about the strongest earthquakes, aftershocks, P-waves, soil liquefaction, fires and tsunamis.
+      read-time: 5 min read
+      image-alt: A cross-section of the crust showing rock displacement along a fault

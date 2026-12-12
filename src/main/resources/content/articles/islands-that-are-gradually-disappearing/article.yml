@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: earth-science
+  accent: blue
+  image: islands-that-are-gradually-disappearing-maldives-side-right.avif
+  position: 19
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Острова, которые постепенно исчезают
+      excerpt: Почему океан забирает сушу и как Мальдивы, Фиджи, Кирибати, Тувалу и Вануату сталкиваются с этой угрозой.
+      read-time: 7 мин чтения
+      image-alt: Плотно застроенный остров среди бирюзовых отмелей
+    en:
+      title: Islands That Are Slowly Disappearing
+      excerpt: How rising seas threaten low-lying parts of the Maldives, Fiji, Kiribati, Tuvalu and Vanuatu.
+      read-time: 7 min read
+      image-alt: A densely built island surrounded by turquoise shallows

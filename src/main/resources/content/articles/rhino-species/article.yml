@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: wildlife
+  accent: teal
+  image: rhino-species-indian.avif
+  position: 62
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 'Пять видов носорогов: кому грозит исчезновение'
+      excerpt: Чем отличаются африканские и азиатские носороги, какие виды на грани исчезновения и почему северного белого носорога считают отдельно.
+      read-time: 2 мин чтения
+      image-alt: Индийский носорог с одним рогом стоит в высокой траве.
+    en:
+      title: The Five Rhino Species and Their Risk of Extinction
+      excerpt: How African and Asian rhinos differ, which species are critically endangered, and why the northern white rhino is a special case.
+      read-time: 2 min read
+      image-alt: A greater one-horned rhino stands in tall grass.

@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: biology
+  accent: teal
+  image: uses-of-seaweed-cover.avif
+  position: 57
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Где используют морские водоросли
+      excerpt: Что общего у агара, медицинских повязок, косметики и некоторых удобрений.
+      read-time: 5 мин чтения
+      image-alt: Тарелка с разноцветными водорослями и миска с заправкой.
+    en:
+      title: The Many Uses of Seaweed
+      excerpt: What do agar, medical dressings, cosmetics and some fertilizers have in common?
+      read-time: 5 min read
+      image-alt: A plate of colourful seaweed beside a bowl of dressing.

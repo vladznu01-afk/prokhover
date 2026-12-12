@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: weather
+  accent: teal
+  image: how-clouds-and-rain-form-cover.avif
+  position: 60
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Что такое облака и откуда берётся дождь
+      excerpt: Как образуются облака, чем отличаются их основные типы и почему дождь иногда испаряется в воздухе.
+      read-time: 8 мин чтения
+      image-alt: Тёмная туча с полосами дождя над горизонтом на фоне голубого неба.
+    en:
+      title: How Clouds Form and Where Rain Comes From
+      excerpt: How clouds form, how to tell the main types apart and why some rain evaporates before it reaches the ground.
+      read-time: 8 min read
+      image-alt: A dark cloud with rain shafts on the horizon against a blue sky.
