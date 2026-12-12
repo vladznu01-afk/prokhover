@@ -1,97 +1,54 @@
-# Stage 4 — Advanced Techniques
+# How to check a convincing price quote
 
-Advanced techniques are needed when a single prompt is not stable enough.
+“Three of us are coming. What’s the total including firing?” The studio’s new price list says 1,200 roubles per person for the class and 300 roubles per group to fire the pieces in the kiln. The draft says 4,500 roubles. Find the error before reading on.
 
-## Stage topics
+## Two prices have different units
 
-- Prompt chaining
-- Self-reflection
-- ReAct (Reason + Act)
-- Tool usage / Function calling
-- RAG (as part of multi-step architecture)
+You get 4,500 by adding 300 to every ticket. The arithmetic works. Two words from the price list have disappeared, “per group”.
 
-## Why chaining beats one giant prompt
+![Three tickets at 1,200 roubles total 3,600. One firing fee of 300 brings the bill to 3,900 roubles.](/articles/shared/prompt-engineering/bill-en.svg)
 
-One long prompt is:
-- harder to test,
-- harder to debug,
-- more fragile under small edits.
+Ask for the part of the solution you can compare with the price list.
 
-A chain of short steps is:
-- more controllable,
-- easier to monitor,
-- easier to version and rollback.
+```
+Quote a total for three people.
+Prices: class 1,200 ₽ per person, firing 300 ₽ per group.
+Give one line per service.
+Show the price, the billing unit and the multiplier on each line.
+Finish with the total.
+```
 
-## Prompt chaining
+> Class — 1,200 ₽ per person × 3 = 3,600 ₽.
+>
+> Firing — 300 ₽ per group × 1 = 300 ₽.
+>
+> Total 3,900 ₽.
 
-Split workflow into stages:
-1. input normalization,
-2. classification/routing,
-3. response generation,
-4. post-validation.
+You can now point to one line, correct its multiplier and request a new total. For reasoning models, [OpenAI recommends direct instructions](https://developers.openai.com/api/docs/guides/reasoning-best-practices/). We don’t need a transcript of internal reasoning. An itemised quote lets us check the calculation independently.
 
-## Self-reflection
+## Change one condition
 
-Model drafts an answer, then checks it against explicit constraints.
+Suppose four people come instead of three. Predict how much the price should increase. Then change the headcount in the prompt.
 
-Important: self-reflection does not replace external validation, but reduces obvious failures.
+<details class="it-lesson-extra">
+<summary>Check your answer</summary>
 
-## ReAct
+Another visitor adds 1,200 ₽. There’s still just one group, so the new total is 5,100 ₽. An increase of 1,500 ₽ would reveal a repeated firing charge. You can use this test even before you know the final total.
 
-ReAct combines reasoning and action:
-- plan,
-- tool call,
-- observation,
-- correction.
+</details>
 
-Useful for agent-like workflows.
+## The same mistake in code
 
-## Tool usage and RAG
+Suppose you find this line of Python in the studio calculator. Here `people` is the group size and `total` is the bill. Give the model enough information to review the code without telling it where the bug is.
 
-Advanced prompting is strongest when model can access:
-- APIs,
-- databases,
-- files,
-- search.
+```
+Review this line of Python for a single group of one or more people.
+A ticket costs 1200 ₽. Firing costs 300 ₽ for the whole group.
+total = people * (1200 + 300)
+Find the smallest group size where the calculation is wrong.
+Show the expected bill, the actual result and a corrected line.
+```
 
-![Prompt pipeline](/it-assets/images/prompt/prompt-pipeline.avif)
+For one visitor both formulas give 1,500 ₽. For two, the code charges 3,000 ₽ instead of 2,700 ₽. The fix `total = people * 1200 + 300` moves the shared charge outside the multiplication. Testing only single tickets would have missed the bug.
 
-## What control means in advanced workflows
-
-Advanced prompting is not about making the model write longer reasoning. It is about controlling where decisions happen. A chain separates decisions into smaller stages, so each stage has a clear input, output, and validation rule. Self-reflection adds an internal review step, but it should still be checked by external code when correctness matters. ReAct adds actions, so it also adds risk: the model can call tools at the wrong time unless the prompt defines strict criteria.
-
-Before using these patterns, define the workflow state. The system should know whether it is classifying, retrieving, drafting, validating, or executing. If those states are mixed in one prompt, debugging becomes difficult because there is no single place to inspect the failure.
-
-| Technique | Best use | Required control |
-| --- | --- | --- |
-| Prompt chaining | Multi-stage tasks | Stage input/output contracts |
-| Self-reflection | Catching obvious constraint failures | External validation after review |
-| ReAct | Tasks requiring observation and action | Tool-call criteria and limits |
-| RAG | Source-bound factual work | Retrieval and citation checks |
-
-## What you must understand
-
-- Why one giant prompt is worse than a controlled chain.
-- How to connect external data/tools while preserving control.
-
-## Beginner explanation
-
-Advanced techniques do not mean “make the model think longer”. They are useful when a task contains several different decisions. For example, a support bot may first classify the request, then retrieve documents, then draft an answer, then validate format and safety. If all of this is placed into one huge prompt, it is hard to know where the failure happened.
-
-Prompt chaining splits the process into small steps. Each step has input and output. The first prompt may only classify the request. The second selects sources. The third writes a draft. The fourth checks that the answer follows rules. This workflow is easier to test: if classification is wrong, you do not need to rewrite answer generation.
-
-Self-reflection is model self-checking against a checklist. For example, after drafting, the model may receive: “Check whether the answer contains unsupported claims, excessive confidence, or format violations.” But self-reflection does not replace backend validation. The model can miss its own mistake, so critical checks must be external.
-
-ReAct is useful when the model can act: call search, an API, a calculator, or a database. You must define when tools may be called, which parameters are allowed, how many attempts are allowed, and what to do on failure. Without these rules, an agent may call tools too early, too often, or with wrong data.
-
-## Mini scenarios from real projects
-
-- One giant prompt tries to solve 5 tasks and becomes unstable: quality improves after decomposition into a chain.
-- Model makes a wrong middle-step decision: self-reflection over intermediate output reduces error.
-- Tool usage is enabled but triggers unnecessary calls: criteria for tool invocation are not defined.
-
-## Fast decision rules
-
-- If a task is multi-stage, split it into explicit steps with checkpoints.
-- If error cost is high, add a self-review step before final output.
-- Call tools only when external data or actions are explicitly required.
+<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/rag-grounding-and-citations">Lesson 7 · Which price list should you cite? →</a></p>

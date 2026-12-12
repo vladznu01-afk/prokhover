@@ -1,0 +1,45 @@
+.it-prose pre {
+  padding: clamp(14px, 3vw, 22px);
+  border: 0;
+  border-inline-start: 4px solid #26867c;
+  border-radius: 6px;
+  background: #103f46;
+  color: #fff9eb;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 1rem/1.55 ui-monospace, monospace;
+  text-align: left;
+}
+
+.it-prose pre code { color: inherit; background: transparent; padding: 0; }
+
+.prompt-copy {
+  display: block;
+  margin: 0 0 .9rem auto;
+  padding: .55rem .85rem;
+  border: 1px solid #8bc7ba;
+  border-radius: .4rem;
+  background: #164e54;
+  color: #fff9eb;
+  cursor: pointer;
+  font: 600 .9rem/1.35 system-ui, sans-serif;
+  white-space: normal;
+}
+
+.prompt-copy:hover { background: #236364; }
+.prompt-copy:focus-visible { outline: 3px solid #ffc763; outline-offset: 3px; }
+
+.it-prose .it-lesson-extra {
+  margin-block: 1rem 2rem;
+  border-radius: 6px;
+  background: #ecf4ec;
+}
+
+.it-lesson-extra summary { color: #1d5c51; }
+.it-lesson-extra > p:last-child { margin-bottom: 0; }
+.it-prose img { height: auto; margin-block: 1.6rem; }
+.it-prose .prompt-nav {
+  border-top: 1px solid #c9d6cb;
+  padding-top: 1rem;
+  font: 600 1rem/1.55 system-ui, sans-serif;
+}

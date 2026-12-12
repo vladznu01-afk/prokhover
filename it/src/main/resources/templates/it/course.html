@@ -19,7 +19,7 @@
   </div>
 
   <section class="it-section" aria-labelledby="it-theory">
-    <h2 id="it-theory" th:text="${itLabels.theory}">Theory</h2>
+    <h2 id="it-theory" th:text="${course.sectionTitle?.text(language.code) ?: itLabels.theory}">Theory</h2>
     <ol class="it-article-list">
       <li th:each="article : ${articles}">
         <a th:href="@{${language.url('/category/it-tech/articles/' + article.key)}}"

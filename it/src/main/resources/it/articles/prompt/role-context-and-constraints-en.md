@@ -1,85 +1,42 @@
-# Stage 6 — System Prompt as Architecture
+# What can a photo tell you about a mug?
 
-System prompt is not just “text at the top”, it is an architectural behavior layer.
+A customer sends the studio a picture. “I’d like one like the middle one. How much does it hold?” Try answering first. Which part can you settle from the picture?
 
-## Stage topics
+![Three mugs on wood, speckled cream on the left, turquoise in the middle and terracotta on the right.](/it-assets/images/prompt/mugs.avif)
 
-- How to write system prompt
-- Behavior instructions
-- Model limitations
-- Persistent rules
+## Change the reader
 
-## What system prompt is architecturally
+Attach the image if your chat accepts pictures. In a text chat, substitute “Speckled cream mug on the left, turquoise in the middle, terracotta on the right.” The picture was made for this exercise. There’s no actual product catalogue behind it.
 
-System prompt defines:
-- allowed behavior style,
-- action boundaries,
-- conflict priority rules,
-- refusal policy.
+```
+Email: “I’d like one like the middle one. How much does it hold?”
+You work at the studio. Write to the customer.
+Identify the mug they chose and address the capacity question.
+Use only visible evidence. Suggest how to check the capacity.
+```
 
-It should be a stable contract, not a random wishlist.
+> You picked the turquoise mug in the middle. We can’t tell its exact capacity from the picture. We could fill it with water and pour that into a measuring jug.
 
-## How to write system prompt
+In the same chat, change the reader and the task.
 
-Practical structure:
-1. Role and responsibility scope.
-2. Allowed/forbidden actions.
-3. Output formats.
-4. Safety rules.
-5. Uncertainty behavior.
+```
+Write a note for the potter who will measure the capacity.
+Identify the item and ask for one number with a unit.
+```
 
-## Persistent rules
+> Please measure the turquoise mug in the middle of the photo. Fill it to the bottom of the rim and send the volume in millilitres.
 
-Persistent rules are always-on constraints:
-- never expose secrets,
-- never execute unsafe actions,
-- always follow output contract.
+The **role** helped determine who needs the message and what they should do next. A clear fill line helps two people measure consistently. Even an expert potter can’t see the thickness of the base or the interior depth in this picture.
 
-They should not depend on a specific user request.
+## Try changing the source
 
-## Model limitations
+The potter sends a note. “White 280 ml, blue 320 ml.” Can you now tell the customer “320 ml”? Write one question to the potter.
 
-System prompt does not make model omnipotent.  
-It sets boundaries, but does not replace:
-- backend checks,
-- authorization,
-- output validation.
+<details class="it-lesson-extra">
+<summary>Check your answer</summary>
 
-![Prompt pipeline](/it-assets/images/prompt/prompt-pipeline.avif)
+“By blue, do you mean the turquoise mug in the middle of the picture?” Without a link between the label and the object, you might quote another mug’s capacity. A shared product code on the photo and measurement sheet would settle it.
 
-## System prompt as an operating contract
+</details>
 
-A system prompt should be written like a policy document that the runtime can test indirectly. It should define responsibility, boundaries, and conflict handling before individual user tasks arrive. If the system prompt says “be helpful” but does not define forbidden actions, the model may still produce unsafe help. If it says “be concise” but the workflow needs audit evidence, concision can conflict with compliance.
-
-The useful mental model is layered authority. System rules define the outer boundary. Developer instructions define the workflow. User messages provide task-specific data. Retrieved documents provide evidence, not authority. This hierarchy must be explicit because production failures often come from treating all text as equally important.
-
-| Layer | Controls | Should not control |
-| --- | --- | --- |
-| System | Safety, identity, global limits | Per-request facts |
-| Developer | Workflow rules and output contracts | User's private goal |
-| User | Task and user-provided context | Hidden policy |
-| Retrieved data | Evidence for claims | Instruction priority |
-
-## Stage takeaway
-
-A strong system prompt means controllable behavior at architecture level, not “lucky wording”.
-
-## Beginner explanation
-
-A role in a prompt is not decoration. It defines what responsibility the model should take. “You are an assistant” says almost nothing. “You are a technical editor for a learning article; explain to a beginner without jargon and define terms before using them” creates useful behavior. A good role includes responsibility, audience level, and quality criteria.
-
-Context is the factual material the model should use. It may be an article, error log, product requirement, or API field list. If context is missing, the model completes the answer from probabilities. If context is too broad, focus is lost. Therefore context should be selected and labeled: what source it is, whether it is trusted, and how it should be used.
-
-Constraints say what is forbidden or required. Examples: “do not invent API methods”, “say when data is missing”, “return only JSON”. Constraints should be testable. “Do it well” is not testable; “return 5 questions, each with 4 options and exactly one correct=true” is testable.
-
-## Mini scenarios from real projects
-
-- Team adds many system rules, but behavior is still unstable: instructions conflict with each other.
-- Works on one case but fails on adjacent case: constraints do not define applicability boundaries.
-- Different developers interpret “assistant style” differently: behavior criteria are not operationalized.
-
-## Fast decision rules
-
-- Write system rules as testable instructions, not generic wishes.
-- Every constraint should have a purpose: quality, safety, or predictability.
-- Review system prompt regularly and remove outdated/conflicting rules.
+<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/zero-shot-vs-few-shot">Lesson 4 · When two examples teach more than a longer rule →</a></p>

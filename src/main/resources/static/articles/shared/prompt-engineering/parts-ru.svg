@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ru" viewBox="0 0 720 444" font-family="Arial, sans-serif">
+<title>Что оставить в шаблоне?</title>
+<rect x="0" y="0" width="720" height="444" rx="22" fill="#f5eddb"/><rect x="0" y="0" width="720" height="82" rx="20" fill="#103f46"/><rect x="0" y="52" width="720" height="30" rx="0" fill="#103f46"/><text x="30" y="52" text-anchor="start" font-size="30" font-weight="700" fill="#fff9eb">Что оставить в шаблоне?</text><g transform="translate(633 22)"><path d="M39 6h7a12 12 0 0 1 0 24h-8" stroke="#ffc763" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0h41v25q0 12-12 12H12Q0 37 0 25Z" fill="#ffc763"/><path d="M4 13q8 -7 16 0t16 0" stroke="#103f46" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="24" y="106" width="672" height="76" rx="14" fill="#fffdf8"/>
+<rect x="24" y="106" width="182" height="76" rx="14" fill="#d8efe0"/>
+<text x="115" y="154" text-anchor="middle" font-size="27" font-weight="600" fill="#126454">Задача</text>
+<text x="226" y="154" text-anchor="start" font-size="26" font-weight="500" fill="#103f46">Подобрать занятие</text>
+<rect x="24" y="198" width="672" height="76" rx="14" fill="#fffdf8"/>
+<rect x="24" y="198" width="182" height="76" rx="14" fill="#d8efe0"/>
+<text x="115" y="246" text-anchor="middle" font-size="27" font-weight="600" fill="#126454">Афиша</text>
+<text x="226" y="246" text-anchor="start" font-size="26" font-weight="500" fill="#103f46">14:00 · можно без опыта</text>
+<rect x="24" y="290" width="672" height="76" rx="14" fill="#fffdf8"/>
+<rect x="24" y="290" width="182" height="76" rx="14" fill="#ffddc3"/>
+<text x="115" y="338" text-anchor="middle" font-size="27" font-weight="600" fill="#ac4027">Письмо</text>
+<text x="226" y="338" text-anchor="start" font-size="26" font-weight="500" fill="#103f46">«Мы впервые»</text>
+<path d="M116 371v33h66m-11-10 11 10-11 10" stroke="#ac4027" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="202" y="413" text-anchor="start" font-size="25" font-weight="600" fill="#ac4027">Меняется с каждым гостем</text>
+</svg>

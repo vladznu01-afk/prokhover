@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ru" viewBox="0 0 720 496" font-family="Arial, sans-serif">
+<title>Проверка свободных мест</title>
+<rect x="0" y="0" width="720" height="496" rx="22" fill="#f5eddb"/><rect x="0" y="0" width="720" height="82" rx="20" fill="#103f46"/><rect x="0" y="52" width="720" height="30" rx="0" fill="#103f46"/><text x="30" y="52" text-anchor="start" font-size="30" font-weight="700" fill="#fff9eb">Проверка свободных мест</text><g transform="translate(633 22)"><path d="M39 6h7a12 12 0 0 1 0 24h-8" stroke="#ffc763" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0h41v25q0 12-12 12H12Q0 37 0 25Z" fill="#ffc763"/><path d="M4 13q8 -7 16 0t16 0" stroke="#103f46" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="90" y="103" width="605" height="66" rx="14" fill="#fffdf8"/>
+<text x="110" y="146" text-anchor="start" font-size="24" font-weight="700" fill="#126454">Гости</text>
+<text x="276" y="146" text-anchor="start" font-size="25" font-weight="500" fill="#103f46">Нужны два места</text>
+<path d="M52 133v85" stroke="#126454" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="136" r="23" fill="#126454"/>
+<text x="52" y="145" text-anchor="middle" font-size="24" font-weight="600" fill="#fffdf8">1</text>
+<rect x="90" y="188" width="605" height="66" rx="14" fill="#fffdf8"/>
+<text x="110" y="231" text-anchor="start" font-size="24" font-weight="700" fill="#126454">Модель</text>
+<text x="276" y="231" text-anchor="start" font-size="25" font-weight="500" fill="#103f46">Проверить 16 января, 14:00</text>
+<path d="M52 218v85" stroke="#126454" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="221" r="23" fill="#126454"/>
+<text x="52" y="230" text-anchor="middle" font-size="24" font-weight="600" fill="#fffdf8">2</text>
+<rect x="90" y="273" width="605" height="66" rx="14" fill="#fffdf8"/>
+<text x="110" y="316" text-anchor="start" font-size="24" font-weight="700" fill="#126454">Журнал</text>
+<text x="276" y="316" text-anchor="start" font-size="25" font-weight="500" fill="#103f46">Свободно одно место</text>
+<path d="M52 303v85" stroke="#126454" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="306" r="23" fill="#126454"/>
+<text x="52" y="315" text-anchor="middle" font-size="24" font-weight="600" fill="#fffdf8">3</text>
+<rect x="90" y="358" width="605" height="66" rx="14" fill="#ffddc3"/>
+<text x="110" y="401" text-anchor="start" font-size="24" font-weight="700" fill="#ac4027">Ответ</text>
+<text x="276" y="401" text-anchor="start" font-size="25" font-weight="500" fill="#103f46">Для двоих мест не хватает</text>
+<circle cx="52" cy="391" r="23" fill="#ac4027"/>
+<text x="52" y="400" text-anchor="middle" font-size="24" font-weight="600" fill="#fffdf8">4</text>
+<text x="360" y="469" text-anchor="middle" font-size="26" font-weight="600" fill="#103f46">Записей в журнал не добавилось</text>
+</svg>

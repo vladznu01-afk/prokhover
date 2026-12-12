@@ -174,28 +174,19 @@ topics:
       snapshot: A changing development artifact version that is not treated as a stable release.
   prompt:
     terms:
-      LLM: A large language model trained to process and generate text or other token sequences.
-      prompt: The input instructions and context given to a language model.
-      context window: The maximum amount of input and output tokens a model can consider at once.
-      system prompt: High-priority instructions that define model behavior for a conversation or task.
-      instruction: A directive that tells a model or program what to do.
-      role: A prompt element that frames the model's perspective, responsibility, or behavior.
-      constraint: A rule or limitation that narrows what an answer or system is allowed to do.
-      few-shot: A prompting style that gives the model a few examples before asking it to solve a task.
-      zero-shot: A prompting style where the model receives no examples for the specific task.
-      chain of thought: Step-by-step reasoning used to work through a problem.
-      hallucination: Model output that sounds plausible but is false, unsupported, or fabricated.
-      grounding: Connecting model output to provided context, data, documents, or verified sources.
-      RAG: Retrieval-Augmented Generation, a pattern where relevant external information is retrieved before generation.
-      retrieval: Finding relevant information from documents, databases, or tools before answering.
-      citation: A reference to the source that supports a statement or answer.
-      evaluation: Measuring output quality against criteria, examples, tests, or expected behavior.
-      iteration: Repeating a process with improvements based on feedback or results.
-      tool calling: A model capability where the model requests an external tool or function to perform an action.
-      function calling: A structured form of tool calling where the model selects a function and provides arguments.
-      prompt injection: An attack or failure mode where untrusted text tries to override intended instructions.
-      token: A unit of text or data that a language model processes inside its context window.
-
+      Prompt: A task for a model together with the material it should use.
+      Large language model (LLM): A program that uses patterns learned during training and the available context to generate text.
+      Token: A unit of input or output, sometimes part of a word or a punctuation mark.
+      Context: The instructions, conversation, documents and tool results available to the model.
+      Role: A description of whose perspective to adopt and who will read the answer.
+      Zero-shot: Asking for a task without providing worked examples.
+      Few-shot: Providing several examples of inputs and suitable responses with a task.
+      JSON: A text format for exchanging data such as named fields, numbers, strings and lists.
+      Schema: Rules for which fields and value types are allowed.
+      RAG: Retrieval-augmented generation. An application finds relevant material and passes it to the model with the question.
+      Tool: A function the application can run, such as a schedule lookup.
+      Prompt injection: An attempt to steer a model through content it was asked to process.
+      Test set: Cases with predefined criteria used to check a new version of a prompt.
   api-design:
     terms:
       REST: Architectural style for designing APIs around resources, representations, HTTP methods, and stateless requests.

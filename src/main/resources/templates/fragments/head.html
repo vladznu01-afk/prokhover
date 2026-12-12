@@ -46,5 +46,9 @@
   <link rel="stylesheet" th:href="@{/css/explore-pagination.css}" th:if="${catalogPage != null}">
   <script defer th:src="@{/js/explore-pagination.js(v=2)}" th:if="${catalogPage != null}"></script>
   <link rel="stylesheet" th:href="@{/css/it.css(v=2)}" th:if="${#strings.startsWith(localizedPath, '/category/it-tech')}">
+  <th:block th:if="${#strings.startsWith(localizedPath, '/category/it-tech/articles/prompt/')}">
+    <link rel="stylesheet" th:href="@{/articles/shared/prompt-engineering/course.css}">
+    <script defer th:src="@{/articles/shared/prompt-engineering/copy.js}"></script>
+  </th:block>
 </head>
 </html>
