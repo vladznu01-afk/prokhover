@@ -25,7 +25,6 @@ prokhover:
           ru:
             animation-title: Как станок ткёт, а машинка шьёт
             animation-intro: Станок снова и снова проводит новую нить поперёк основы. В машинке игла и крючок переплетают две нити в каждом стежке.
-            description: "Опыт со швейной машинкой. Оставь 60 стежков в минуту и сравни длину стежка 2 и 5 мм. Проверь, где шов плотнее и при какой настройке ткань движется быстрее."
             fallback: Ткацкий станок переплетает нити в полотно. Швейная машинка соединяет готовую ткань. Стежок 2 мм даёт 50 стежков на 10 см, а стежок 5 мм даёт 20.
             labels:
               sewCloseUp: "Под тканью. Крючок подхватывает красную петлю и обводит её вокруг шпульки."
@@ -59,8 +58,6 @@ prokhover:
               stitchesPerMinute: Стежков в минуту
               density: Стежков на 10 см
               feed: Подача ткани
-              run: Запустить опыт
-              reset: Сбросить
               mm: мм
               perMinute: стежков/мин
               stitches: стежков
@@ -69,7 +66,6 @@ prokhover:
           en:
             animation-title: How a loom weaves and a machine sews
             animation-intro: The loom repeatedly carries a new thread across the warp. In the sewing machine, the needle and hook lock two threads together at each stitch.
-            description: "Sewing machine experiment. Keep the rate at 60 stitches per minute and compare stitch lengths of 2 and 5 mm. Check which gives the closer stitches and which moves the fabric faster."
             fallback: A loom interlaces threads to make cloth. A sewing machine joins existing fabric. A 2 mm stitch gives 50 stitches per 10 cm, while a 5 mm stitch gives 20.
             labels:
               sewCloseUp: "Below the fabric. The hook catches the red loop and carries it around the bobbin."
@@ -103,8 +99,6 @@ prokhover:
               stitchesPerMinute: Stitches per minute
               density: Stitches per 10 cm
               feed: Fabric feed
-              run: Run experiment
-              reset: Reset
               mm: mm
               perMinute: stitches/min
               stitches: stitches

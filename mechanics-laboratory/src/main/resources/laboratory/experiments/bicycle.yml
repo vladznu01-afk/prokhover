@@ -40,7 +40,6 @@ prokhover:
           ru:
             animation-title: Один оборот педалей на двух передачах
             animation-intro: Обе пары педалей делают по одному обороту. Красная метка на заднем колесе показывает, сколько оборотов успевает сделать колесо, а полоса под схемой — какой путь проехал бы велосипед.
-            description: "Оставь переднюю звезду и темп прежними. Сравни задние звёзды на 16 и 32 зуба. Перед запуском реши, какая передача даст больший путь за оборот и на какой легче начать подъём."
             fallback: При 32 зубьях на обеих звёздах колесо делает один оборот на оборот педалей. При 48 зубьях спереди и 16 сзади оно делает три.
             labels:
               wheelTorque: "Момент на колесе при том же нажиме"
@@ -54,8 +53,6 @@ prokhover:
               distance: Путь за оборот педалей
               speed: Скорость при заданном темпе
               torque: Отношение момента на колесе к моменту на педалях
-              run: Запустить опыт
-              reset: Сбросить
               teeth: зуб.
               rpm: об/мин
               turns: об.
@@ -65,7 +62,6 @@ prokhover:
           en:
             animation-title: One pedal turn in two gears
             animation-intro: Both sets of pedals turn once. The red mark on each rear wheel shows its rotation, and the bar shows how far the bicycle would travel.
-            description: "Keep the front chainring and cadence fixed. Compare rear sprockets with 16 and 32 teeth. Before running, decide which gear will travel farther per turn and which will make it easier to start climbing."
             fallback: With 32 teeth on both sprockets the wheel turns once per turn of the pedals. With 48 teeth at the front and 16 at the back it turns three times.
             labels:
               wheelTorque: "Wheel torque for the same push"
@@ -79,8 +75,6 @@ prokhover:
               distance: Distance per pedal turn
               speed: Speed at this cadence
               torque: Wheel torque relative to pedal torque
-              run: Run experiment
-              reset: Reset
               teeth: teeth
               rpm: rpm
               turns: rev

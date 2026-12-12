@@ -85,8 +85,8 @@ function LeverRun({ inputs, copy, playback }: { inputs: LeverInputs; copy: Copy;
 }
 
 export function Lab({ copy, challenges }: LabProps) {
-  return <MechanicsLab copy={copy} defaults={standardLever} guidedDefaults={liftingSetup} controls={controls} challenges={challenges}
-    simulate={(inputs, guided) => simulateLever(inputs, guided)} speed={0.65}
+  return <MechanicsLab copy={copy} defaults={liftingSetup} controls={controls} challenges={challenges}
+    simulate={inputs => simulateLever(inputs, true)} speed={0.65}
     scene={(inputs, _, labels, playback) => <LeverRun inputs={inputs} copy={labels} playback={playback} />}
     metrics={inputs => {
       const forces = leverForces(inputs);

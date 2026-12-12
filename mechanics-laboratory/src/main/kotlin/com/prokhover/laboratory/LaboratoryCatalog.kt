@@ -16,13 +16,12 @@ class LaboratoryCatalog(
             "Missing laboratory UI: ${experiments.keys - ui.topics}. Missing YAML: ${ui.topics - experiments.keys}"
         }
         require(labels.keys == locales && labels.values.none(String::isBlank)) { "Missing laboratory label" }
-        validateCopy("guidance", guidance, setOf("guided", "free", "task", "goal", "previous", "prediction",
-            "checkPrediction", "running", "solved", "aboveGoal", "belowGoal"))
+        validateCopy("guidance", guidance, setOf("restart", "measurements", "running", "solved", "aboveGoal", "belowGoal"))
         experiments.forEach { (slug, topic) ->
             val captions = topic.translations.mapValues { it.value.labels }
-            validateCopy(slug, captions, setOf("run", "reset"))
+            validateCopy(slug, captions, emptySet())
             for ((language, copy) in topic.translations) {
-                require(listOf(copy.animationTitle, copy.animationIntro, copy.description, copy.fallback).none(String::isBlank)) {
+                require(listOf(copy.animationTitle, copy.animationIntro, copy.fallback).none(String::isBlank)) {
                     "Empty laboratory copy: $slug/$language"
                 }
             }
@@ -87,7 +86,6 @@ class LaboratoryCatalog(
 data class Experiment(
     val animationTitle: String,
     val animationIntro: String,
-    val description: String,
     val fallback: String,
     val labels: Map<String, String>
 )

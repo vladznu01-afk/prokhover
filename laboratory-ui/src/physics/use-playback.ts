@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Simulation } from './simulation';
 
 export type Playback<State> = { simulation: Simulation<State>; index: number };
@@ -9,12 +9,12 @@ export function usePlayback<State>() {
 
   useEffect(() => () => cancelAnimationFrame(request.current), []);
 
-  function clear() {
+  const clear = useCallback(() => {
     cancelAnimationFrame(request.current);
     setPlayback(undefined);
-  }
+  }, []);
 
-  function play(simulation: Simulation<State>, speed = 1) {
+  const play = useCallback((simulation: Simulation<State>, speed = 1) => {
     cancelAnimationFrame(request.current);
     const last = simulation.frames.length - 1;
     if (last === 0 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -32,7 +32,7 @@ export function usePlayback<State>() {
     }
 
     request.current = requestAnimationFrame(render);
-  }
+  }, []);
 
   return { playback, play, clear };
 }

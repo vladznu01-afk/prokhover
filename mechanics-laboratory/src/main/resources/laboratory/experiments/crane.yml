@@ -26,7 +26,6 @@ prokhover:
           ru:
             animation-title: Как груз переезжает с одной площадки на другую
             animation-intro: Следите за крюком и тележкой над ним. Пока меняется высота ящика, тележка стоит. Пока ящик едет вправо, длина троса остаётся прежней.
-            description: "Сначала оставь груз 2 т и сравни момент при вылете 10 и 20 м. Затем оставь вылет 20 м и сравни угол качания при разгоне 0,6 и 2,4 м/с². Меняй по одной настройке."
             fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
             labels:
               degree: °
@@ -51,8 +50,6 @@ prokhover:
               accelerating: Тележка разгоняется
               braking: Тележка тормозит
               stationary: Тележка остановилась
-              run: Запустить опыт
-              reset: Сбросить
               tonne: т
               metre: м
               acceleration: м/с²
@@ -61,7 +58,6 @@ prokhover:
           en:
             animation-title: How the crane moves a load between two platforms
             animation-intro: Watch the hook and the trolley above it. The trolley stays still while the crate changes height. The rope stays the same length while the crate travels to the right.
-            description: "Start with a 2 t load and compare the moment at reaches of 10 and 20 m. Then keep the reach at 20 m and compare the swing at accelerations of 0.6 and 2.4 m/s². Change one setting at a time."
             fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
             labels:
               degree: °
@@ -86,8 +82,6 @@ prokhover:
               accelerating: The trolley is accelerating
               braking: The trolley is braking
               stationary: The trolley has stopped
-              run: Run experiment
-              reset: Reset
               tonne: t
               metre: m
               acceleration: m/s²
