@@ -30,10 +30,15 @@ class SeoTests {
     @Test
     fun `article assets load only on the pages that use them`() {
         for (prefix in listOf("", "/en")) {
+            val paradoxes = get("$prefix/article/mathematical-paradoxes").body()
+            assertTrue("/articles/mathematical-paradoxes/article.css" in paradoxes)
+            assertTrue("/articles/mathematical-paradoxes/intervals.js" in paradoxes)
+            assertTrue("data-root-zoom" in paradoxes && "data-steps" in paradoxes)
             val graph = get("$prefix/article/graph-theory").body()
             assertTrue("/articles/graph-theory/article.css" in graph)
             assertTrue("/articles/graph-theory/bridge-game.js" in graph)
             assertTrue("/articles/shared/" !in graph)
+            assertTrue("/articles/mathematical-paradoxes/" !in graph)
             val fees = get("$prefix/article/where-card-payment-fees-go").body()
             assertTrue("/articles/shared/money-diagram.css" in fees)
             assertTrue("/articles/where-card-payment-fees-go/article.css" in fees)

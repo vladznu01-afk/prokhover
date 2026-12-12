@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" font-family="Georgia, serif" font-size="32" fill="#103f46" text-anchor="middle">
+  <rect width="640" height="356" rx="18" fill="#f7f1df"/>
+  <path d="M66 288V48H306" fill="none" stroke="#90aaa3" stroke-width="2" stroke-dasharray="7 6"/>
+  <path d="M66 288H306V48Z" fill="#d2e7db" stroke="#16575a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M280 288V262H306" stroke="#16575a" stroke-width="3" fill="none"/>
+  <path d="M66 288 306 48" stroke="#b53e24" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#b53e24"><circle cx="66" cy="288" r="8"/><circle cx="306" cy="48" r="8"/></g>
+  <text x="186" y="329">1</text><text x="337" y="181">1</text>
+  <text x="166" y="153" fill="#a13721" transform="rotate(-45 166 153)">√2</text>
+  <text x="493" y="131">1² + 1² = 2</text>
+  <path d="M404 165H582" stroke="#cdbf9e" stroke-width="2"/>
+  <text x="493" y="223" fill="#a13721">1 &lt; √2 &lt; 2</text>
+</svg>

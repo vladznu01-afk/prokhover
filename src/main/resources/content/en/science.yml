@@ -5,10 +5,12 @@ prokhover:
         categories:
           science:
             name: Science & Technology
-            description: Living systems, space, inventions, and energy.
+            description: Mathematics, living systems, space, inventions and energy.
             short-name: Science
             position: 2
             subcategories:
+              - slug: mathematics
+                name: Mathematics
               - slug: biology
                 name: Biology
               - slug: space

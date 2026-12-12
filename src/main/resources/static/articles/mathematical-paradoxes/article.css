@@ -1,0 +1,63 @@
+.markdown-content img[src*="/mathematical-paradoxes/diagrams/"], .paradox-demo {
+  max-width: 640px;
+  margin: 1.6em auto;
+}
+
+.paradox-demo {
+  padding: clamp(14px, 3vw, 26px);
+  border-radius: 16px;
+  background: #f7f1df;
+  color: #113f45;
+  font: 1rem/1.5 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+
+.paradox-demo output, .paradox-demo strong { display: block; }
+.paradox-demo output { margin-block: .7rem; }
+.paradox-demo [hidden] { display: none; }
+.paradox-demo button {
+  min-height: 44px;
+  padding: .55rem .85rem;
+  font: 600 .95rem/1.25 system-ui, sans-serif;
+  background: #16575a;
+  color: white;
+  border: 1px solid #16575a;
+  border-radius: .5rem;
+  cursor: pointer;
+}
+.paradox-demo button:disabled { background: transparent; color: #536868; cursor: default; }
+.paradox-demo button:focus-visible { outline: 3px solid #b53e24; outline-offset: 3px; }
+.paradox-buttons { display: flex; flex-wrap: wrap; gap: .55rem; }
+.paradox-ruler {
+  position: relative;
+  margin: 3.2rem 0 .4rem;
+  height: 2rem;
+  background: repeating-linear-gradient(to right,#16575a 0 2px,transparent 2px 10%) bottom / 100% 52% no-repeat,
+              linear-gradient(to right,transparent var(--left),#ffc875 var(--left) calc(var(--left) + 10%),transparent 0);
+  border-bottom: 3px solid #16575a;
+  box-shadow: inset -2px 0 #16575a;
+}
+.paradox-ruler span {
+  position: absolute;
+  bottom: 0;
+  left: var(--point);
+  width: 3px;
+  height: 2.4rem;
+  background: #b53e24;
+}
+.paradox-ruler span::before {
+  content: "√2";
+  white-space: nowrap;
+  position: absolute;
+  bottom: 100%;
+  transform: translateX(-50%);
+  font: bold 1.25rem/1.5 Georgia, serif;
+  color: #a13721;
+}
+.paradox-ends { display: flex; justify-content: space-between; font-weight: 650; }
+.paradox-demo svg { width: min(100%, 340px); display: block; margin: .6rem auto; }
+.paradox-proof { margin: 1.5rem 0; padding: 1rem; border: 1px solid #b7cfc5; border-radius: 10px; }
+.paradox-proof summary { cursor: pointer; font-weight: bold; color: #16575a; }
+.paradox-proof[open] summary { margin-bottom: 1rem; }
+.paradox-proof p:last-child { margin-bottom: 0; }
