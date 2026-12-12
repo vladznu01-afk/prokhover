@@ -5,15 +5,14 @@ article:
   image: mathematical-paradoxes-cover.avif
   position: 85
   published-on: '2026-12-12'
-  script: intervals.js
   translations:
     ru:
       title: Математические парадоксы
       excerpt: Почему лестница длиннее диагонали, как пройти бесконечно много отрезков за секунду и куда поселить гостя, если все номера заняты?
-      read-time: 7 мин чтения
+      read-time: 6 мин чтения
       image-alt: Человек в жёлтом плаще стоит у начала красной диагонали на квадратной плите. За дальним углом в туман уходят ступени.
     en:
       title: Mathematical Paradoxes
       excerpt: Why is a staircase longer than a diagonal? How can you cross infinitely many intervals in a second or find a room in a full hotel?
-      read-time: 7 min read
+      read-time: 6 min read
       image-alt: A figure in a yellow coat stands at the start of a red diagonal across a square slab. Steps recede into mist beyond the far corner.
