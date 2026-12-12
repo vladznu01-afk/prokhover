@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: california-gold-rush-before-it-began.avif
+  position: 15
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Калифорнийская золотая лихорадка
+      excerpt: Как случайная находка золота в 1848 году изменила Калифорнию и привлекла десятки тысяч искателей удачи.
+      read-time: 12 мин чтения
+      image-alt: Старатель держит находку на иллюстрации в газетном стиле
+    en:
+      title: The California Gold Rush
+      excerpt: How an accidental discovery of gold in 1848 changed California and attracted tens of thousands of fortune seekers.
+      read-time: 12 min read
+      image-alt: A prospector holds up a find in a newspaper-style illustration

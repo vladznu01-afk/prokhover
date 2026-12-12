@@ -1,0 +1,24 @@
+// Each content module owns its imports. Spring still binds and validates the YAML.
+def folder = project.ext.contentFolder
+def resources = layout.projectDirectory.dir("src/main/resources/$folder")
+def filesToIndex = resources.asFileTree.matching { include '**/*.yml' }
+def index = layout.buildDirectory.file("generated/content-index/${folder}-imports.properties")
+
+def generateIndex = tasks.register('generateContentIndex') {
+    inputs.files(filesToIndex).withPathSensitivity(PathSensitivity.RELATIVE)
+    outputs.file(index)
+    doLast {
+        def paths = filesToIndex.files.collect {
+            def relative = resources.asFile.toPath().relativize(it.toPath()).toString().replace('\\', '/')
+            "classpath:$folder/$relative"
+        }.sort()
+        def target = index.get().asFile
+        target.parentFile.mkdirs()
+        target.setText("spring.config.import=${paths.join(',')}\n", 'UTF-8')
+    }
+}
+
+tasks.named('processResources') {
+    dependsOn generateIndex
+    from(index)
+}

@@ -1,0 +1,18 @@
+article:
+  category: medicine
+  subcategory: sport
+  accent: blue
+  image: running-against-autumn-blues-point-1.avif
+  position: 25
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Бег против осенней хандры
+      excerpt: Почему осенью меняется настроение и как спокойный бег на улице помогает телу, мозгу и режиму дня.
+      read-time: 8 мин чтения
+      image-alt: Силуэт человека со схемой мозга на фоне осеннего пейзажа и ночной комнаты
+    en:
+      title: Running Through the Autumn Blues
+      excerpt: Why shorter autumn days can affect your mood and how an easy outdoor run can fit into your routine.
+      read-time: 8 min read
+      image-alt: A human profile with a brain diagram against an autumn landscape and a room at night

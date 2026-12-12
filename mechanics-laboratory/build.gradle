@@ -21,3 +21,6 @@ tasks.named('processResources') {
     dependsOn ':laboratory-ui:packageLaboratoryUi'
     from(frontend.layout.buildDirectory.dir('web-resources'))
 }
+
+ext.contentFolder = 'laboratory'
+apply from: rootProject.file('gradle/content-index.gradle')

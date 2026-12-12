@@ -6,6 +6,9 @@ prokhover:
           ru: explore/introduction/ru.md
           en: explore/introduction/en.md
         illustration:
+          alt:
+            ru: Капли дождя под тучей, разворачивающийся лист папоротника и две шестерни в зацеплении.
+            en: Raindrops falling from a cloud, an unfurling fern frond and two meshing gears.
           src: /images/learning/introduction.webp
           width: 1296
           height: 864

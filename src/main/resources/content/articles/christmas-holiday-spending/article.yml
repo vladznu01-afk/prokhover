@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: everyday-habits
+  accent: amber
+  image: christmas-holiday-spending-dresden.avif
+  position: 69
+  published-on: '2026-12-06'
+  translations:
+    ru:
+      title: Сколько в мире тратят на Рождество и Новый год?
+      excerpt: Подарки, праздничный стол и поездки в США, Великобритании, России и Японии. Что отвечают опросы и как читать крупные суммы в новостях.
+      read-time: 6 мин чтения
+      image-alt: Посетители рождественской ярмарки в Дрездене среди торговых павильонов с красными крышами.
+    en:
+      title: How Much Does the World Spend on Christmas?
+      excerpt: What people spend on Christmas and New Year gifts, festive food, and travel in the United States, Britain, Russia, and Japan.
+      read-time: 6 min read
+      image-alt: Crowds at Dresden’s Christmas market among stalls with red roofs.

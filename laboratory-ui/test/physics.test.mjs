@@ -1,14 +1,15 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { firstContact, gravity, integrateBody, integrateRotation, rotate, tangentVelocity } from '../src/physics/planar.ts';
-import { bicycleTransmission, simulateBicycle, standardBicycle } from '../src/bicycle-model.ts';
-import { simulateClock, standardClock } from '../src/clock-model.ts';
-import { craneMoment, simulateCrane, standardCrane, startReach } from '../src/crane-model.ts';
-import {
-  energyDefaults, flywheelDefaults, initialRotorEnergy, rollingMill, simulateEnergy, simulateFlywheel, stitching,
-} from '../src/mechanics-models.ts';
+import { bicycleTransmission, simulateBicycle, standardBicycle } from '../src/experiments/mechanics/bicycle/model.ts';
+import { simulateClock, standardClock } from '../src/experiments/mechanics/timepieces/model.ts';
+import { craneMoment, simulateCrane, standardCrane, startReach } from '../src/experiments/mechanics/crane/model.ts';
+import { rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
+import { stitching } from '../src/experiments/mechanics/loom-and-sewing-machine/model.ts';
+import { flywheelDefaults, simulateFlywheel } from '../src/experiments/mechanics/flywheel/model.ts';
+import { energyDefaults, initialRotorEnergy, simulateEnergy } from '../src/experiments/mechanics/perpetual-motion/model.ts';
 import { simulate } from '../src/physics/simulation.ts';
-import { leverForces, simulateLever, standardLever } from '../src/lever-model.ts';
+import { leverForces, simulateLever, standardLever } from '../src/experiments/mechanics/lever/model.ts';
 
 test('rotation and gravity integrate position and velocity in SI units', () => {
   assert.deepEqual(integrateRotation({ angle: 0, angularVelocity: 0 }, 12, 3, 0.5),

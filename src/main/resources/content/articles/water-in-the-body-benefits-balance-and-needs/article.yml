@@ -1,0 +1,18 @@
+article:
+  category: medicine
+  subcategory: human-body
+  accent: blue
+  image: water-in-the-body-benefits-balance-and-needs-body-water.avif
+  position: 20
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 'Вода в организме: польза, баланс и потребность'
+      excerpt: Зачем организму вода, как работает водный баланс и почему важно не только количество выпитой воды.
+      read-time: 6 мин чтения
+      image-alt: Схема доли воды в теле и отдельных органах
+    en:
+      title: How the Body Uses and Balances Water
+      excerpt: What the body uses water for and how it balances what you drink with what you lose.
+      read-time: 6 min read
+      image-alt: A diagram showing water content in the body and individual organs

@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: food
+  accent: green
+  image: potato-sweet-potato-or-jerusalem-artichoke-potato.avif
+  position: 16
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 'Картофель, батат или топинамбур: что выбрать?'
+      excerpt: Чем отличаются картофель, батат и топинамбур по вкусу, составу и использованию в блюдах.
+      read-time: 6 мин чтения
+      image-alt: Картофельные клубни рядом с цветущим кустом
+    en:
+      title: Potatoes, Sweet Potatoes and Jerusalem Artichokes
+      excerpt: How these three vegetables differ in flavour, nutrition and the ways you can cook them.
+      read-time: 6 min read
+      image-alt: Potato tubers beside a flowering potato plant

@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: biology
+  accent: amber
+  image: chemistry-of-leaves-fall-colors-cover.avif
+  position: 35
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Химия листьев. Почему листва меняет цвет?
+      excerpt: 'Хлорофилл, каротиноиды, антоцианы и погода: почему осенью листья становятся жёлтыми, оранжевыми и красными.'
+      read-time: 5 мин чтения
+      image-alt: Красные и золотистые деревья отражаются в воде
+    en:
+      title: The Chemistry Behind Autumn Leaf Colours
+      excerpt: How chlorophyll, carotenoids, anthocyanins and the weather influence autumn leaf colours.
+      read-time: 5 min read
+      image-alt: Red and golden trees reflected in water

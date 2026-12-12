@@ -1,0 +1,18 @@
+article:
+  category: medicine
+  subcategory: treatment
+  accent: blue
+  image: how-painkillers-work-early-painkillers.avif
+  position: 5
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как работают обезболивающие препараты
+      excerpt: Что происходит с таблеткой в организме и почему разные обезболивающие действуют по-разному.
+      read-time: 8 мин чтения
+      image-alt: На силуэте тела выделены болезненные участки
+    en:
+      title: How Painkillers Work
+      excerpt: What happens after you swallow a painkiller and why different types work in different ways.
+      read-time: 8 min read
+      image-alt: Pain points highlighted on a human silhouette

@@ -21,4 +21,7 @@ jobs:
           java-version: '17'
           cache: gradle
       - run: ./gradlew --no-daemon check bootJar
-      - run: python3 scripts/check-site.py build/libs/prokhover.jar
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22.23.5'
+      - run: python3 scripts/check-site.py build/libs/prokhover.jar --browser

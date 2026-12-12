@@ -1,8 +1,8 @@
 # Password Security
 
-## Зачем это нужно
+## Why this matters
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
+How Spring Security uses PasswordEncoder to store password hashes and verify a password during sign-in.
 
 Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
 

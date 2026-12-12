@@ -16,13 +16,13 @@ type Controls<Settings> = readonly {
 type Metric = { key: string; value: number | undefined; unit?: string };
 
 export function MechanicsLab<Settings extends Record<string, number>, State>({
-  copy, defaults, guidedDefaults = defaults, controls, simulate, scene, metrics, challenge, speed = 1, details,
+  copy: common, defaults, guidedDefaults = defaults, controls, simulate, scene, metrics, challenges, speed = 1, details,
 }: {
   copy: Copy;
   defaults: Settings;
   guidedDefaults?: Settings;
   controls: Controls<Settings>;
-  challenge: Challenge & { control: keyof Settings };
+  challenges: Challenge[];
   simulate: (settings: Settings, guided: boolean) => Simulation<State>;
   speed?: number;
   scene: (settings: Settings, frame: State | undefined, copy: Copy, playback: Playback<State> | undefined) => ReactNode;
@@ -30,6 +30,9 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
   details?: (settings: Settings, frame: State | undefined) => ReactNode;
 }) {
   const [guided, setGuided] = useState(true);
+  const [taskIndex, setTaskIndex] = useState(0);
+  const challenge = challenges[taskIndex];
+  const copy = guided ? { ...common, ...challenge.labels } : common;
   const [previous, setPrevious] = useState<Trial>();
   const [inputs, setInputs] = useState(guidedDefaults);
   const { playback, play, clear } = usePlayback<State>();
@@ -63,7 +66,7 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
   }
 
   return (
-    <div data-react-experiment>
+    <div data-react-experiment data-task={guided ? challenge.id : undefined}>
       <div className="lever-actions lab-modes">
         {[true, false].map(mode => (
           <button type="button" key={String(mode)} aria-pressed={mode === guided}
@@ -72,6 +75,17 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
           </button>
         ))}
       </div>
+      {guided && challenges.length > 1 && <label className="lab-task-picker">
+        {common.task}
+        <select value={taskIndex} onChange={event => {
+          reset(true);
+          setTaskIndex(Number(event.currentTarget.value));
+        }}>
+          {challenges.map((task, index) => <option key={task.id} value={index}>
+            {index + 1}. {task.labels.title}
+          </option>)}
+        </select>
+      </label>}
       {!guided && <p className="lab-intro">{copy.instructions}</p>}
       {guided && copy.context && <p className="lab-intro">{copy.context}</p>}
       <div className="lever-lab-layout">

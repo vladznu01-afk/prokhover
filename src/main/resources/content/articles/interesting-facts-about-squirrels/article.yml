@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: wildlife
+  accent: amber
+  image: interesting-facts-about-squirrels-size-comparison.avif
+  position: 12
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 14 удивительных фактов о белках
+      excerpt: От ложных тайников и «парфюма» из кожи змеи до планирования между деревьями и помощи лесу.
+      read-time: 10 мин чтения
+      image-alt: Белка у линейки, рядом мышь и яблоко для сравнения размеров
+    en:
+      title: Fourteen Surprising Facts About Squirrels
+      excerpt: From fake food caches and the scent of shed snakeskin to gliding between trees and helping forests grow.
+      read-time: 10 min read
+      image-alt: A squirrel beside a ruler, with a mouse and an apple for scale

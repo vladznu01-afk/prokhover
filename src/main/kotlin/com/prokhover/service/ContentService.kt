@@ -17,6 +17,7 @@ import org.springframework.stereotype.Service
 @Service
 class ContentService(
     properties: ContentProperties,
+    catalog: ArticleCatalog,
     parser: Parser,
     renderer: HtmlRenderer
 ) {
@@ -33,9 +34,13 @@ class ContentService(
     }
     private val sites = SiteLanguage.entries.associateWith { language ->
         val source = properties.languages.getValue(language.code)
+        val byCategory = catalog.localized(language.code, source.categories.keys)
         val categories = source.categories.entries.sortedBy { it.value.position }.map { (slug, category) ->
             val subcategorySlugs = category.subcategories.map { it.slug }.toSet()
-            val articles = category.articles.map { article ->
+            val articles = byCategory[slug].orEmpty().map { article ->
+                require(article.image in covers && ClassPathResource("static/images/${article.image}").exists()) {
+                    "Missing cover or preview manifest entry for ${article.slug}: ${article.image}"
+                }
                 require(article.body.isNotBlank()) { "Empty article in ${language.code}: ${article.slug}" }
                 require(article.subcategory in subcategorySlugs ||
                     (subcategorySlugs.isEmpty() && article.subcategory.isEmpty())) {

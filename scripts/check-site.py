@@ -22,9 +22,15 @@ class Links(HTMLParser):
         self.targets = set()
         self.canonicals = []
         self.robots = []
+        self.descriptions = []
+        self.missing_alt = []
 
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
+        if tag == "meta" and attributes.get("name") == "description":
+            self.descriptions.append((attributes.get("content") or "").strip())
+        if tag == "img" and "alt" not in attributes:
+            self.missing_alt.append(attributes.get("src"))
         if tag == "link" and "canonical" in (attributes.get("rel") or "").lower().split():
             self.canonicals.append(attributes.get("href"))
         if tag == "meta" and (attributes.get("name") or "").lower() in {"robots", "googlebot"}:
@@ -70,6 +76,7 @@ def check_site(base):
     site_origin = f"{site_origin.scheme}://{site_origin.netloc}"
     referrers = {}
     errors = []
+    descriptions = {}
 
     def check(path, collect_links=False):
         try:
@@ -82,22 +89,31 @@ def check_site(base):
                     raise ValueError(f"expected HTML, got {media_type}")
                 links = Links()
                 links.feed(body.decode("utf-8"))
+                if links.missing_alt:
+                    raise ValueError(f"images without alt: {links.missing_alt}")
+                if len(links.descriptions) != 1 or not links.descriptions[0]:
+                    raise ValueError("expected one nonempty meta description")
                 expected = canonical_by_path[path]
                 if links.canonicals != [expected]:
                     raise ValueError(f"expected canonical {expected}, got {links.canonicals}")
                 directives = links.robots + headers.get_all("X-Robots-Tag", [])
                 if any({"noindex", "none"}.intersection(re.split(r"[\s,:]+", rule.lower())) for rule in directives):
                     raise ValueError("sitemap page has a noindex directive")
-                return path, links.targets, None
+                return path, links, None
         except (URLError, OSError, ValueError) as error:
             return path, set(), str(error)
         return path, set(), None
 
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for path, targets, error in pool.map(lambda path: check(path, True), sorted(pages)):
+        for path, links, error in pool.map(lambda path: check(path, True), sorted(pages)):
             if error:
                 errors.append(f"{path}: {error}")
-            for target in targets:
+                continue
+            key = " ".join(links.descriptions[0].split()).casefold()
+            previous = descriptions.setdefault(key, path)
+            if previous != path:
+                errors.append(f"{path}: same meta description as {previous}")
+            for target in links.targets:
                 address = urlsplit(urljoin(site_origin + path, target))
                 if address.scheme in {"http", "https"} and address.hostname in site_hosts:
                     referrers.setdefault(local_path(address), path)
@@ -123,6 +139,7 @@ def wait_for_port(process, log):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("jar", type=Path)
+    parser.add_argument("--browser", action="store_true", help="Exercise laboratory tasks in Chrome")
     args = parser.parse_args()
     java_home = os.environ.get("JAVA_HOME")
     java = str(Path(java_home) / "bin/java") if java_home else "java"
@@ -139,6 +156,9 @@ def main():
             errors = check_site(f"http://127.0.0.1:{port}")
             if errors:
                 raise SystemExit("\n".join(errors))
+            if args.browser:
+                script = Path(__file__).resolve().parents[1] / "laboratory-ui/verification/browser.mjs"
+                subprocess.run(["node", str(script), f"http://127.0.0.1:{port}"], check=True)
         finally:
             process.terminate()
             try:

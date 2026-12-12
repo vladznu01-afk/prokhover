@@ -19,3 +19,6 @@ kotlin {
         freeCompilerArgs.addAll '-Xjsr305=strict', '-Xannotation-default-target=param-property'
     }
 }
+
+ext.contentFolder = 'explore'
+apply from: rootProject.file('gradle/content-index.gradle')

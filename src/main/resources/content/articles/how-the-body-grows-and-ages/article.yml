@@ -1,0 +1,18 @@
+article:
+  category: medicine
+  subcategory: human-body
+  accent: teal
+  image: how-the-body-grows-and-ages-cover.avif
+  position: 53
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как организм растёт и почему стареет?
+      excerpt: Как организм обновляет клетки и почему разные органы могут стареть с разной скоростью.
+      read-time: 5 мин чтения
+      image-alt: Силуэты от младенца до пожилого человека вдоль кривой
+    en:
+      title: How Does the Body Grow and Why Does It Age?
+      excerpt: How the body renews its cells and why organs can age at different rates.
+      read-time: 5 min read
+      image-alt: Silhouettes from infancy to old age arranged along a curve

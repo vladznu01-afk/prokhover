@@ -1,0 +1,19 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: great-depression-bank-run.avif
+  position: 68
+  published-on: '2026-12-06'
+  translations:
+    ru:
+      title: Что такое Великая депрессия и почему она началась
+      excerpt: Как обвал биржи, банкротства банков и безработица изменили США. Что сделал Рузвельт и когда экономика восстановилась.
+      read-time: 6 мин чтения
+      image-alt: Вкладчики под зонтами и с плакатами у закрывшегося Bank of United States в Нью-Йорке в 1931 году.
+    en:
+      title: What Was the Great Depression and Why Did It Start?
+      excerpt: How the stock market crash, bank failures, and unemployment changed the United States, what Roosevelt did, and when the economy
+        recovered.
+      read-time: 6 min read
+      image-alt: Depositors carrying umbrellas and signs outside the failed Bank of United States in New York in 1931.

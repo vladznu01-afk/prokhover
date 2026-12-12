@@ -1,0 +1,19 @@
+article:
+  category: home-garden
+  subcategory: everyday-habits
+  accent: amber
+  image: holiday-time-perception-cover.avif
+  position: 72
+  published-on: '2026-12-06'
+  translations:
+    ru:
+      title: Почему в декабре время летит быстрее?
+      excerpt: Почему конец года подкрадывается неожиданно, как внимание и память меняют ощущение времени и что об этом говорит исследование Рождества.
+      read-time: 4 мин чтения
+      image-alt: Наручные часы, календарь и подарок с красной лентой на столе у зимнего окна.
+    en:
+      title: Why Does Time Feel Faster During the Holiday Season?
+      excerpt: How attention and memory shape the feeling that December flies by, and what researchers found when they asked about Christmas and
+        Ramadan.
+      read-time: 4 min read
+      image-alt: A wristwatch, a calendar and a red-ribboned gift sit on a table beside a winter window.

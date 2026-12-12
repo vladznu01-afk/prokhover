@@ -1,0 +1,19 @@
+article:
+  category: home-garden
+  subcategory: everyday-habits
+  accent: amber
+  image: new-years-resolutions-psychology-cover.avif
+  position: 78
+  published-on: '2026-12-07'
+  translations:
+    ru:
+      title: Почему мы даём себе новогодние обещания и почему их нарушаем?
+      excerpt: Почему 1 января легко решиться на перемены, а в будни возвращаются старые привычки. Что исследования говорят о планах, срывах и
+        возвращении к цели.
+      read-time: 5 мин чтения
+      image-alt: Книга, закрытый ноутбук и чашка на столе у зимнего окна.
+    en:
+      title: Why Do We Make New Year's Resolutions — and Why Do We Break Them?
+      excerpt: Why January 1 makes change feel possible, why old habits return, and what research says about turning a resolution into an action.
+      read-time: 5 min read
+      image-alt: A book, a closed laptop and a mug sit on a table beside a winter window.

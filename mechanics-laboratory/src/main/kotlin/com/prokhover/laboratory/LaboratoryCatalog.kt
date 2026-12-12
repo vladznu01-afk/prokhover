@@ -7,21 +7,81 @@ class LaboratoryCatalog(
     val ui: UiAssets,
     private val labels: Map<String, String>,
     private val guidance: Map<String, Map<String, String>>,
-    private val experiments: Map<String, TopicExperiment>
+    val experiments: Map<String, TopicExperiment>
 ) {
-    val chapters: Set<String> = experiments.values.map { it.chapter }.toSet()
+    val chapters = experiments.values.map { it.chapter }.toSet()
 
-    fun label(language: String): String = labels[language] ?: labels.getValue("en")
-
-    fun experiment(topic: String, language: String): Experiment? =
-        experiments[topic]?.let { topicExperiment ->
-            val locale = language.takeIf { it in topicExperiment.translations } ?: "en"
-            val experiment = topicExperiment.translations.getValue(locale)
-            experiment.copy(labels = guidance.getValue(locale) + experiment.labels)
+    init {
+        require(ui.topics == experiments.keys) {
+            "Missing laboratory UI: ${experiments.keys - ui.topics}. Missing YAML: ${ui.topics - experiments.keys}"
         }
+        require(labels.keys == locales && labels.values.none(String::isBlank)) { "Missing laboratory label" }
+        validateCopy("guidance", guidance, setOf("guided", "free", "task", "goal", "previous", "prediction",
+            "checkPrediction", "running", "solved", "aboveGoal", "belowGoal"))
+        experiments.forEach { (slug, topic) ->
+            val captions = topic.translations.mapValues { it.value.labels }
+            validateCopy(slug, captions, setOf("run", "reset"))
+            for ((language, copy) in topic.translations) {
+                require(listOf(copy.animationTitle, copy.animationIntro, copy.description, copy.fallback).none(String::isBlank)) {
+                    "Empty laboratory copy: $slug/$language"
+                }
+            }
+            require(topic.challenges.isNotEmpty() && topic.challenges.distinctBy { it.id }.size == topic.challenges.size) {
+                "Missing or duplicate challenges: $slug"
+            }
+            for (goal in topic.challenges) {
+                val key = "$slug/${goal.id}"
+                require(goal.id.matches(Regex("[a-z][a-z0-9-]*")) && goal.target.isFinite() &&
+                    goal.tolerance.isFinite() && goal.tolerance >= 0 &&
+                    (goal.firstAboveStep == null || (goal.firstAboveStep.isFinite() && goal.firstAboveStep > 0 &&
+                        !goal.maximum && goal.tolerance == 0.0))) { "Invalid challenge: $key" }
+                require(captions.values.all { goal.control in it && goal.metric in it }) {
+                    "Missing control or metric translation: $key (${goal.control}, ${goal.metric})"
+                }
+                val required = setOf("title", "question", "explanation", "hint")
+                validateCopy(key, goal.translations, if (goal.firstAboveStep == null) required else required + "atLimit")
+            }
+        }
+    }
 
-    data class UiAssets(val script: String, val stylesheet: String)
-    data class TopicExperiment(val chapter: String, val translations: Map<String, Experiment>)
+    fun label(language: String): String = labels.getValue(language)
+
+    fun experiment(topic: String, language: String): Experiment? = experiments[topic]?.let {
+        val copy = it.translations.getValue(language)
+        copy.copy(labels = guidance.getValue(language) + copy.labels)
+    }
+
+    data class UiAssets(val script: String, val stylesheet: String, val topics: Set<String>)
+    data class TopicExperiment(
+        val chapter: String,
+        val translations: Map<String, Experiment>,
+        val challenges: List<Challenge>,
+        val demoAfter: String? = null
+    )
+
+    data class Challenge(
+        val id: String,
+        val control: String,
+        val metric: String,
+        val target: Double,
+        val translations: Map<String, Map<String, String>>,
+        val tolerance: Double = 0.0,
+        val maximum: Boolean = false,
+        val firstAboveStep: Double? = null
+    )
+
+    private companion object {
+        val locales = setOf("ru", "en")
+
+        fun validateCopy(id: String, copy: Map<String, Map<String, String>>, required: Set<String>) {
+            require(copy.keys == locales) { "Expected RU and EN for $id" }
+            val keys = copy.values.flatMap { it.keys }.toSet() + required
+            for ((language, text) in copy) {
+                val missing = keys.filter { text[it].isNullOrBlank() }
+                require(missing.isEmpty()) { "Missing labels for $id/$language: $missing" }
+            }
+        }
+    }
 }
 
 data class Experiment(

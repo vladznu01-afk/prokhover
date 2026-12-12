@@ -1,0 +1,20 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: card-payment-fees-cover.avif
+  position: 81
+  published-on: '2026-12-07'
+  shared-style: money-diagram.css
+  translations:
+    ru:
+      title: Куда уходят деньги, когда вы платите картой?
+      excerpt: Покупатель платит 100 долларов, а продавец получает 98. На одной покупке разбираем, кому достаются остальные два доллара и за что.
+      read-time: 7 мин чтения
+      image-alt: Покупатель подносит карту к терминалу на прилавке.
+    en:
+      title: Where Does Your Money Go When You Pay by Card?
+      excerpt: You pay $100 and the shop gets $98. Follow a single card purchase to see who gets the other two dollars and what each fee pays
+        for.
+      read-time: 7 min read
+      image-alt: A shopper holds a card above a payment terminal on a counter.

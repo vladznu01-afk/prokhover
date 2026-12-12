@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: earth-science
+  accent: blue
+  image: three-calendar-dates-earth.avif
+  position: 70
+  published-on: '2026-12-06'
+  translations:
+    ru:
+      title: Вчера, сегодня и завтра. На Земле одновременно живут в трёх датах
+      excerpt: Как UTC и линия перемены дат объясняют, почему на Земле одновременно могут идти три календарных дня.
+      read-time: 6 мин чтения
+      image-alt: Земля из космоса со стороны Тихого океана. На диске видна граница между днём и ночью.
+    en:
+      title: Yesterday, Today, and Tomorrow. Three Dates on Earth at Once
+      excerpt: How UTC and the International Date Line explain why three calendar dates can coexist on Earth.
+      read-time: 6 min read
+      image-alt: Earth viewed from space above the Pacific Ocean, with the boundary between day and night visible.

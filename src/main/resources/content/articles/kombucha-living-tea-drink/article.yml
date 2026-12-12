@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: food
+  accent: teal
+  image: kombucha-living-tea-drink-cover.avif
+  position: 29
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 'Камбуча: как чай превращается в живой напиток'
+      excerpt: Что такое чайный гриб, какие микроорганизмы участвуют в ферментации и почему домашняя камбуча требует осторожности.
+      read-time: 7 мин чтения
+      image-alt: Чайный гриб в стеклянных банках с янтарным настоем
+    en:
+      title: 'Kombucha: How Tea Becomes a Living Drink'
+      excerpt: What kombucha is, how microbes ferment it and what to keep in mind when brewing it at home.
+      read-time: 7 min read
+      image-alt: Kombucha cultures in glass jars filled with amber liquid

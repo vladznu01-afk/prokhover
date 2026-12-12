@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: weather
+  accent: teal
+  image: winter-under-the-microscope-window.avif
+  position: 82
+  published-on: '2026-12-07'
+  translations:
+    ru:
+      title: Зима под микроскопом. Почему снег хрустит и как появляются морозные узоры
+      excerpt: Почему снег скрипит под ногами, как растут снежинки и иней и что можно увидеть в опыте со льдом и солью.
+      read-time: 5 мин чтения
+      image-alt: Разветвлённые ледяные узоры на оконном стекле на фоне уличного фонаря.
+    en:
+      title: 'Winter Under the Microscope: Why Snow Crunches and How Frost Patterns Form'
+      excerpt: Why snow crunches underfoot, how snowflakes and frost grow, and what you can see in a simple ice-and-salt experiment.
+      read-time: 5 min read
+      image-alt: Feathery ice crystals spread across a window with a streetlamp in the background.

@@ -12,7 +12,7 @@ export function ChallengePrompt({ copy, goal, unit }: Props) {
       <p>{copy.question.replace('{target}', target)}</p>
       {copy.targetDescription ? <div className="lab-setup">{copy.targetDescription}</div> : <dl>
         <div><dt>{copy.goal} · {copy[goal.metric]}</dt><dd>{goal.maximum && '≤ '}{target}
-          {goal.tolerance && <> ± {measure(goal.tolerance, unit)}</>}</dd></div>
+          {!!goal.tolerance && <> ± {measure(goal.tolerance, unit)}</>}</dd></div>
       </dl>}
     </div>
   );

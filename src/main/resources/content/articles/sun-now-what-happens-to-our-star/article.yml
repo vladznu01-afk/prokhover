@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: space
+  accent: amber
+  image: sun-now-what-happens-to-our-star-cover.avif
+  position: 44
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Солнце сейчас. Что происходит с нашей звездой
+      excerpt: Солнечный цикл, вспышки, выбросы плазмы, полярные сияния и то, как учёные отслеживают активность нашей звезды.
+      read-time: 10 мин чтения
+      image-alt: Раскалённое Солнце с яркими дугами над поверхностью
+    en:
+      title: What Is Happening on the Sun Right Now?
+      excerpt: The solar cycle, flares, plasma ejections, auroras and how scientists track the activity of our star.
+      read-time: 10 min read
+      image-alt: The glowing Sun with bright arcs above its surface

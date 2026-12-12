@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: energy
+  accent: teal
+  image: wind-turbines-energy-created-by-wind-cover.avif
+  position: 13
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 'Ветряные турбины: энергия, которую создаёт ветер'
+      excerpt: Как ветер превращается в электричество, из чего состоят турбины и почему их строят на суше и в море.
+      read-time: 8 мин чтения
+      image-alt: Ветряные турбины на равнине, в море и на холмах
+    en:
+      title: How Wind Turbines Generate Electricity
+      excerpt: How wind turns into electricity, what turbines are made of and why they are built on land and at sea.
+      read-time: 8 min read
+      image-alt: Wind turbines on a plain, offshore, and on hills

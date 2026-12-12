@@ -15,3 +15,7 @@ export function simulate<State>(
   }
   return { frames, stepSeconds };
 }
+
+export function timedRun(duration: number) {
+  return simulate(0, (time, dt) => Math.min(duration, time + dt), time => time === duration, duration + 1 / 120);
+}

@@ -1,0 +1,18 @@
+article:
+  category: science
+  subcategory: innovation
+  accent: amber
+  image: history-of-ballpoint-pens-cover.avif
+  position: 54
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как появилась шариковая ручка
+      excerpt: Почему первые шариковые ручки плохо писали и как братья Биро решили проблему с чернилами.
+      read-time: 4 мин чтения
+      image-alt: Два человека пишут при свече и при дневном свете
+    en:
+      title: How the Ballpoint Pen Was Invented
+      excerpt: Why the first ballpoint pens didn't write well and how the Biro brothers solved the ink problem.
+      read-time: 4 min read
+      image-alt: Two people write by candlelight and in daylight

@@ -1,0 +1,19 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: civil-war-witnesses-savage-station.avif
+  position: 71
+  published-on: '2026-12-06'
+  translations:
+    ru:
+      title: Янки и конфедераты. Война глазами писателей и очевидцев
+      excerpt: Как дневник Мэри Чеснат, очерки Луизы Мэй Олкотт, донесение Гранта и четыре романа показывают Гражданскую войну в США.
+      read-time: 7 мин чтения
+      image-alt: Раненые солдаты Союза у палаток полевого госпиталя возле станции Сэвидж в Виргинии в 1862 году.
+    en:
+      title: Yankees and Confederates. The Civil War Through the Eyes of Writers and Witnesses
+      excerpt: Seven views of the American Civil War, from Mary Chesnut’s diary and Louisa May Alcott’s hospital sketches to Grant’s dispatch
+        and four novels.
+      read-time: 7 min read
+      image-alt: Wounded Union soldiers gathered near field hospital tents at Savage Station, Virginia, in 1862.

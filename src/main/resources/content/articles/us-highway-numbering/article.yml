@@ -1,0 +1,19 @@
+article:
+  category: culture
+  subcategory: history
+  accent: amber
+  image: us-highways-route-66.avif
+  position: 63
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как устроены главные шоссе США
+      excerpt: Что номер шоссе говорит о его направлении, как распознать объезд и чем историческая Route 66 отличается от U.S. 56 и I-95.
+      read-time: 4 мин чтения
+      image-alt: Двухполосная Route 66 рядом со старой заправкой среди красных скал.
+    en:
+      title: How America’s Main Highways Are Numbered
+      excerpt: What a highway number tells you about its direction, how to spot a bypass and what sets historic Route 66 apart from U.S. 56 and
+        I-95.
+      read-time: 4 min read
+      image-alt: Two-lane Route 66 passes an old filling station and red sandstone cliffs.

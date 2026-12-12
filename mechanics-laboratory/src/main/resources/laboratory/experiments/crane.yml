@@ -1,0 +1,95 @@
+prokhover:
+  laboratory:
+    experiments:
+      crane:
+        chapter: mechanics
+        challenges:
+        - id: sway
+          control: trolleyAcceleration
+          metric: sway
+          target: 8
+          maximum: true
+          translations:
+            ru:
+              title: Раскачивание груза
+              question: Перевези груз в 2 т с вылета 5 м на 20 м. Какое ускорение удержит качание в пределах {target}?
+              hint: При резком разгоне груз отстаёт от тележки. Попробуй разогнать её плавнее.
+              explanation: При меньшем ускорении трос меньше отклоняется от вертикали. Тележка проходит те же 15 м за большее
+                время.
+            en:
+              title: Load swing
+              question: Move a 2 t load from 5 m to 20 m reach. Which acceleration keeps the peak swing within {target}?
+              hint: The load lags behind when the trolley accelerates sharply. Try a gentler start.
+              explanation: Gentler acceleration keeps the cable closer to vertical. The trolley covers the same 15 m in more
+                time.
+        translations:
+          ru:
+            animation-title: Как груз переезжает с одной площадки на другую
+            animation-intro: Следите за крюком и тележкой над ним. Пока меняется высота ящика, тележка стоит. Пока ящик едет вправо, длина троса остаётся прежней.
+            description: "Сначала оставь груз 2 т и сравни момент при вылете 10 и 20 м. Затем оставь вылет 20 м и сравни угол качания при разгоне 0,6 и 2,4 м/с². Меняй по одной настройке."
+            fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
+            labels:
+              degree: °
+              pulleyDetail: "Трос огибает блок. Если лебёдка выберет 2 м троса, две ветви укоротятся на 1 м каждая и крюк поднимется на 1 м."
+              pulleyDiagram: "Две ветви одного троса поддерживают блок с крюком. Конец слева закреплён, конец справа тянет лебёдка."
+              pulleyTitle: "Подвижный блок крупным планом"
+              diagram: Башенный кран с противовесом слева и горизонтальной стрелой справа. Под тележкой на тросе висит деревянный ящик.
+              lifting: Подъём
+              liftingDetail: Лебёдка укорачивает свободную часть троса.
+              carrying: Перенос
+              carryingDetail: Тележка перемещается вдоль стрелы.
+              lowering: Опускание
+              loweringDetail: Лебёдка отдаёт трос над площадкой.
+              mass: Масса груза
+              targetReach: Заданный вылет
+              cableLength: Длина троса
+              trolleyAcceleration: Ускорение тележки
+              actualReach: Расстояние тележки от башни
+              targetMoment: Момент на заданном вылете
+              sway: Наибольший угол качания
+              ready: Тележка у башни
+              accelerating: Тележка разгоняется
+              braking: Тележка тормозит
+              stationary: Тележка остановилась
+              run: Запустить опыт
+              reset: Сбросить
+              tonne: т
+              metre: м
+              acceleration: м/с²
+              torque: кН·м
+              assumptions: Груз на тросе движется как маятник в одной плоскости. Длина троса во время опыта постоянна. Модель учитывает затухание, работает без ветра и показывает только вклад груза в момент. Она не рассчитывает грузоподъёмность крана.
+          en:
+            animation-title: How the crane moves a load between two platforms
+            animation-intro: Watch the hook and the trolley above it. The trolley stays still while the crate changes height. The rope stays the same length while the crate travels to the right.
+            description: "Start with a 2 t load and compare the moment at reaches of 10 and 20 m. Then keep the reach at 20 m and compare the swing at accelerations of 0.6 and 2.4 m/s². Change one setting at a time."
+            fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
+            labels:
+              degree: °
+              pulleyDetail: "The rope goes around the pulley. If the winch takes in 2 m, each supporting length shortens by 1 m and the hook rises 1 m."
+              pulleyDiagram: "Two lengths of one rope support a pulley and hook. The left end is fixed and the winch pulls the right end."
+              pulleyTitle: "A close-up of the moving pulley"
+              diagram: A tower crane with a counterweight on the left and a horizontal jib on the right. A wooden crate hangs below the trolley.
+              lifting: Lift
+              liftingDetail: The hoist winds in the rope.
+              carrying: Carry
+              carryingDetail: The trolley travels along the jib.
+              lowering: Lower
+              loweringDetail: The hoist pays out rope over the platform.
+              mass: Load mass
+              targetReach: Target reach
+              cableLength: Rope length
+              trolleyAcceleration: Trolley acceleration
+              actualReach: Trolley distance from the tower
+              targetMoment: Moment at target reach
+              sway: Peak swing angle
+              ready: Trolley near the tower
+              accelerating: The trolley is accelerating
+              braking: The trolley is braking
+              stationary: The trolley has stopped
+              run: Run experiment
+              reset: Reset
+              tonne: t
+              metre: m
+              acceleration: m/s²
+              torque: kN·m
+              assumptions: The load swings like a pendulum in one plane. The rope length is fixed during each run. The model includes damping, ignores wind and shows only the load's contribution to the moment. It does not calculate the crane's lifting capacity.

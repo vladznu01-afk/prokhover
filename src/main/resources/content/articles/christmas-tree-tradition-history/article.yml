@@ -1,0 +1,19 @@
+article:
+  category: culture
+  subcategory: history
+  accent: green
+  image: christmas-tree-tradition-cover.avif
+  position: 76
+  published-on: '2026-12-07'
+  translations:
+    ru:
+      title: Откуда пришла традиция наряжать ёлку?
+      excerpt: Как украшенное дерево прошло путь от городов Эльзаса до британских гостиных и советских детских праздников.
+      read-time: 5 мин чтения
+      image-alt: Иллюстрация небольшой ели с яблоками и бумажными украшениями в эльзасском доме.
+    en:
+      title: Where Did the Christmas Tree Tradition Come From?
+      excerpt: From a forest guard’s payment in Alsace to British living rooms and Soviet New Year parties, trace the history of the decorated
+        tree.
+      read-time: 5 min read
+      image-alt: Illustration of a small fir decorated with apples and paper ornaments in an Alsatian home.

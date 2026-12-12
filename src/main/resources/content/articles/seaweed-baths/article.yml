@@ -1,0 +1,18 @@
+article:
+  category: medicine
+  subcategory: human-body
+  accent: teal
+  image: seaweed-baths-cover.avif
+  position: 47
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Зачем принимают ванны с морскими водорослями
+      excerpt: Как появилась ирландская традиция ванн с водорослями и чего ждать от такой процедуры.
+      read-time: 5 мин чтения
+      image-alt: Купальщица в деревянной ванне с водорослями у моря
+    en:
+      title: Why Do People Take Seaweed Baths?
+      excerpt: Where the Irish tradition of seaweed bathing began and what a bath is like today.
+      read-time: 5 min read
+      image-alt: A bather in a wooden seaweed bath by the coast

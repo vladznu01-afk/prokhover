@@ -28,9 +28,16 @@ tasks.register('packageLaboratoryUi', Sync) {
 
     doLast {
         def manifest = viteOutput.get().file('.vite/manifest.json').asFile
-        def entry = new JsonSlurper().parse(manifest)['src/main.tsx']
+        def chunks = new JsonSlurper().parse(manifest)
+        def entry = chunks['src/main.tsx']
+        def topics = chunks.findAll { path, chunk ->
+            chunk.isDynamicEntry && path ==~ 'src/experiments/[^/]+/[^/]+/index[.]tsx'
+        }.keySet().collect { it.split('/')[3] }.sort()
+        if (!topics || topics.toSet().size() != topics.size()) {
+            throw new GradleException("Expected unique laboratory topic names: $topics")
+        }
         def properties = webResources.get().file('laboratory-ui.properties').asFile
-        properties.text = "prokhover.laboratory.ui.script=/lab-assets/${entry.file}\nprokhover.laboratory.ui.stylesheet=/lab-assets/${entry.css.first()}\n"
+        properties.text = "prokhover.laboratory.ui.topics=${topics.join(',')}\nprokhover.laboratory.ui.script=/lab-assets/${entry.file}\nprokhover.laboratory.ui.stylesheet=/lab-assets/${entry.css.first()}\n"
     }
 }
 
@@ -39,9 +46,12 @@ tasks.named('assemble') {
 }
 
 def testPhysics = tasks.register('testPhysics', com.github.gradle.node.npm.task.NpmTask) {
+    dependsOn tasks.named('npmInstall')
     args = ['test']
+    inputs.dir('verification')
+    inputs.dir('../mechanics-laboratory/src/main/resources/laboratory/experiments')
     inputs.files('package.json')
-    inputs.files(fileTree('src') { include '**/*.ts' })
+    inputs.files(fileTree('src') { include '**/*.ts', '**/scenario.mjs', '**/index.tsx' })
     inputs.dir('test')
 }
 

@@ -1,0 +1,19 @@
+article:
+  category: geography-nature
+  subcategory: earth-science
+  accent: blue
+  image: new-year-time-zones-cover.avif
+  position: 73
+  published-on: '2026-12-06'
+  translations:
+    ru:
+      title: Как Новый год проходит по планете за 26 часов
+      excerpt: От полуночи на Киритимати до самого позднего часового пояса. Сравниваем местные полуночи по UTC и объясняем, почему для населённых
+        мест разница составляет 25 часов.
+      read-time: 5 мин чтения
+      image-alt: Сгенерированная иллюстрация новогоднего салюта над гаванью Окленда и башней Скай-Тауэр.
+    en:
+      title: How Different Time Zones Welcome the New Year
+      excerpt: Follow midnight from Kiritimati to the last time zone and see where the 26-hour span comes from.
+      read-time: 5 min read
+      image-alt: Generated illustration of New Year’s fireworks over Auckland’s harbor and Sky Tower.

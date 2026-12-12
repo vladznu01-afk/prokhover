@@ -1,0 +1,18 @@
+article:
+  category: home-garden
+  subcategory: food
+  accent: amber
+  image: saffron-red-gold-most-expensive-spice-cover.avif
+  position: 46
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Шафран — «красное золото». Самая дорогая специя
+      excerpt: Почему шафран стоит так дорого, как его собирают, сколько цветов нужно для грамма и почему специю подделывают.
+      read-time: 6 мин чтения
+      image-alt: Фиолетовый цветок шафрана с тремя красными рыльцами
+    en:
+      title: Why Saffron Is the World’s Most Expensive Spice
+      excerpt: How saffron is harvested, how many flowers go into a gram and why the spice is so often imitated.
+      read-time: 6 min read
+      image-alt: A purple saffron flower with three red stigmas

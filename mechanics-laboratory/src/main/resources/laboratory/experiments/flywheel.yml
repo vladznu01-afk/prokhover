@@ -1,0 +1,92 @@
+prokhover:
+  laboratory:
+    experiments:
+      flywheel:
+        chapter: mechanics
+        challenges:
+        - id: variation
+          control: rimMass
+          metric: variation
+          target: 0.5
+          translations:
+            ru:
+              title: Перепад скорости
+              question: При тех же толчках подбери массу обода, чтобы перепад угловой скорости составил {target}.
+              hint: У тяжёлого обода больше момент инерции. Если перепад велик, увеличь массу.
+              explanation: При том же радиусе рост массы с 8 до 12 кг увеличивает момент инерции в 1,5 раза. Перепад падает
+                с 0,75 до 0,5 рад/с.
+            en:
+              title: Speed variation
+              question: With the same pushes, what rim mass gives a speed variation of {target}?
+              hint: A heavier rim has more inertia. Increase the mass if the variation is too large.
+              explanation: At fixed radius, raising the mass from 8 to 12 kg increases inertia by a factor of 1.5. The speed
+                variation falls from 0.75 to 0.5 rad/s.
+        translations:
+          ru:
+            animation-title: Как лёгкий и тяжёлый маховики держат скорость
+            animation-intro: Сравните высоту двух пиков при одном толчке. Рыжая линия — скорость лёгкого колеса, зелёная — тяжёлого. График показывает один цикл, а колёса продолжают вращаться в следующем.
+            description: Запусти опыт с ободом 4 кг, затем повтори с ободом 16 кг при той же силе толчков. После каждого запуска сравни перепад скорости и запас энергии.
+            fallback: При одинаковых толчках скорость колеса с ободом 16 кг меняется в четыре раза меньше, чем с ободом 4 кг того же диаметра.
+            labels:
+              flowReleasing: "Мотор крутит слабее. Маховик замедляется и отдаёт часть запаса нагрузке."
+              flowCharging: "Мотор ведёт нагрузку и ускоряет колесо. Запас энергии растёт."
+              flowLoad: "Нагрузка"
+              flowWheel: "Маховик"
+              flowMotor: "Мотор"
+              diagram: Вид маховика спереди. На ободе яркая метка, центр колеса совпадает с осью вала.
+              graph: Скорость вращения по секундам. Вершина каждого пика приходится на смену сильного толчка слабым.
+              light: Лёгкий обод
+              heavy: Тяжёлый обод
+              rimMass: Масса обода
+              pulse: Сила толчков мотора
+              speed: Скорость вращения
+              currentSpeed: Скорость сейчас
+              oneCycle: один цикл мотора
+              variation: Перепад скорости
+              stored: Запас энергии
+              ready: Скорость перед запуском
+              charging: Мотор разгоняет маховик
+              releasing: Маховик отдаёт энергию нагрузке
+              complete: Сравни перепад скорости за опыт
+              run: Запустить опыт
+              reset: Сбросить
+              kg: кг
+              torqueUnit: Н·м
+              angularUnit: рад/с
+              secondUnit: с
+              joule: Дж
+              assumptions: Радиус обода 0,5 м. Нагрузка всегда сопротивляется вращению с моментом 4 Н·м. Каждые полсекунды момент мотора меняется с 4 плюс выбранная величина на 4 минус эта величина и обратно.
+          en:
+            animation-title: How light and heavy flywheels hold their speed
+            animation-intro: Compare the height of the two peaks during the same push. Orange shows the speed of the lighter wheel, green the heavier one. The graph covers one cycle, and the wheels keep turning into the next.
+            description: Run the experiment with a 4 kg rim, then repeat with a 16 kg rim and the same push strength. Compare how much the speed changes and how much energy the wheel stores.
+            fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
+            labels:
+              flowReleasing: "The motor turns less strongly. The wheel slows down and returns some of its stored energy to the load."
+              flowCharging: "The motor drives the load and speeds up the wheel. The wheel stores more energy."
+              flowLoad: "Load"
+              flowWheel: "Flywheel"
+              flowMotor: "Motor"
+              diagram: Front view of a flywheel. A bright mark shows the rim moving around the central shaft.
+              graph: Rotational speed over time. Each peak marks the switch from a strong push to a weak one.
+              light: Light rim
+              heavy: Heavy rim
+              rimMass: Rim mass
+              pulse: Motor push strength
+              speed: Rotational speed
+              currentSpeed: Current speed
+              oneCycle: one motor cycle
+              variation: Speed change
+              stored: Stored energy
+              ready: Speed before starting
+              charging: The motor speeds up the flywheel
+              releasing: The flywheel gives energy to the load
+              complete: Compare the speed change over the run
+              run: Run experiment
+              reset: Reset
+              kg: kg
+              torqueUnit: N·m
+              angularUnit: rad/s
+              secondUnit: s
+              joule: J
+              assumptions: The rim has a radius of 0.5 m. The load always resists rotation with 4 N·m of torque. Each half-second, motor torque alternates between 4 plus and 4 minus the selected value.

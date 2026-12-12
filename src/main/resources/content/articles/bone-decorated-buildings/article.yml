@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: architecture
+  accent: coral
+  image: bone-decorated-buildings-sedlec-ossuary.avif
+  position: 14
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Здания, которые выложены костьми
+      excerpt: Костницы, часовни и катакомбы Европы, где человеческие останки стали частью архитектуры.
+      read-time: 7 мин чтения
+      image-alt: Костяные украшения и сводчатый зал оссуария
+    en:
+      title: Buildings Decorated with Human Bones
+      excerpt: The ossuaries, chapels and catacombs of Europe where human bones became part of the architecture.
+      read-time: 7 min read
+      image-alt: Bone decorations and a vaulted hall in an ossuary

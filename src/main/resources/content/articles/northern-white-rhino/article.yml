@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: wildlife
+  accent: teal
+  image: northern-white-rhino-cover.avif
+  position: 59
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Как северный белый носорог оказался на грани исчезновения
+      excerpt: Что привело северных белых носорогов к исчезновению и как учёные пытаются восстановить популяцию.
+      read-time: 8 мин чтения
+      image-alt: Два белых носорога идут по травянистой равнине.
+    en:
+      title: How the Northern White Rhino Came to the Brink of Extinction
+      excerpt: What drove the northern white rhino to the brink of extinction and how scientists hope to bring the subspecies back.
+      read-time: 8 min read
+      image-alt: Two white rhinos walk across grassland.

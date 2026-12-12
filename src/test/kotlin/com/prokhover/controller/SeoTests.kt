@@ -1,5 +1,7 @@
 package com.prokhover.controller
 
+import com.prokhover.laboratory.LaboratoryCatalog
+import org.springframework.beans.factory.annotation.Autowired
 import com.prokhover.model.SiteLanguage
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest
@@ -21,10 +23,9 @@ class SeoTests {
     private var port: Int = 0
     private val http = HttpClient.newHttpClient()
     private val origin = "https://prokhover.com"
-    private val laboratoryLessons = listOf(
-        "gearbox-and-rolling-mill", "bicycle", "timepieces", "crane",
-        "loom-and-sewing-machine", "flywheel", "perpetual-motion", "lever"
-    )
+    @Autowired
+    private lateinit var laboratory: LaboratoryCatalog
+    private val laboratoryLessons get() = laboratory.experiments.keys
 
     @Test
     fun `article assets load only on the pages that use them`() {

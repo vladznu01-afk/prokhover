@@ -1,0 +1,18 @@
+article:
+  category: geography-nature
+  subcategory: pets
+  accent: green
+  image: interesting-facts-about-goats-7.avif
+  position: 11
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 9 удивительных фактов о козах
+      excerpt: Козы умеют просить о помощи, различать эмоции и находить пищу там, где другие животные не выживают.
+      read-time: 8 мин чтения
+      image-alt: Горизонтальный зрачок козы и схема её широкого поля зрения
+    en:
+      title: Nine Surprising Facts About Goats
+      excerpt: Goats can ask for help, distinguish emotions and find food where other animals do not survive.
+      read-time: 8 min read
+      image-alt: A goat’s horizontal pupil and a diagram of its wide field of vision

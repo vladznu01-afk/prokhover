@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: art-media
+  accent: violet
+  image: voynich-manuscript-unreadable-book-cover.avif
+  position: 39
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: Почему рукопись Войнича до сих пор не расшифровали
+      excerpt: 'История Войничевской рукописи: неизвестный алфавит, загадочные растения, странные схемы и попытки расшифровки.'
+      read-time: 7 мин чтения
+      image-alt: Открытая рукопись с рисунками растений и рукописными строками.
+    en:
+      title: 'The Voynich Manuscript: The Book No One Can Read'
+      excerpt: An unreadable script, mysterious plants and puzzling diagrams have kept researchers guessing for more than a century.
+      read-time: 7 min read
+      image-alt: An open manuscript with botanical drawings and handwritten lines.

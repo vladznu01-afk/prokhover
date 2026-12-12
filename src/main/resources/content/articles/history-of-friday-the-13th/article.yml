@@ -1,0 +1,18 @@
+article:
+  category: culture
+  subcategory: traditions
+  accent: coral
+  image: history-of-friday-the-13th-cover.avif
+  position: 10
+  published-on: '2026-12-04'
+  translations:
+    ru:
+      title: 'Пятница 13-е: кто придумал этот страх — и при чём здесь Джейсон?'
+      excerpt: Как древние суеверия, тамплиеры и Голливуд превратили обычную дату в символ ужаса.
+      read-time: 9 мин чтения
+      image-alt: Фигура в хоккейной маске рядом с календарём на пятницу, 13-е
+    en:
+      title: Why Is Friday the 13th Considered Unlucky?
+      excerpt: How ancient superstitions, the Templars and Hollywood turned an ordinary date into a symbol of horror.
+      read-time: 9 min read
+      image-alt: A figure in a hockey mask beside a Friday the 13th calendar page
