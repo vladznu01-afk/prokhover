@@ -4,22 +4,22 @@
 <rect x="22" y="110" width="146" height="128" rx="14" fill="#fffdf8"/>
 <circle cx="95" cy="147" r="16" fill="#126454"/>
 <path d="M67 183q28 -35 56 0" stroke="#126454" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="95" y="221" text-anchor="middle" font-size="27" font-weight="600" fill="#103f46">1 200 ₽</text>
+<text x="95" y="221" text-anchor="middle" font-size="27" font-weight="600" fill="#103f46">12 евро</text>
 <rect x="192" y="110" width="146" height="128" rx="14" fill="#fffdf8"/>
 <circle cx="265" cy="147" r="16" fill="#126454"/>
 <path d="M237 183q28 -35 56 0" stroke="#126454" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="265" y="221" text-anchor="middle" font-size="27" font-weight="600" fill="#103f46">1 200 ₽</text>
+<text x="265" y="221" text-anchor="middle" font-size="27" font-weight="600" fill="#103f46">12 евро</text>
 <rect x="362" y="110" width="146" height="128" rx="14" fill="#fffdf8"/>
 <circle cx="435" cy="147" r="16" fill="#126454"/>
 <path d="M407 183q28 -35 56 0" stroke="#126454" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="435" y="221" text-anchor="middle" font-size="27" font-weight="600" fill="#103f46">1 200 ₽</text>
+<text x="435" y="221" text-anchor="middle" font-size="27" font-weight="600" fill="#103f46">12 евро</text>
 <text x="530" y="183" text-anchor="middle" font-size="33" font-weight="600" fill="#103f46">+</text>
 <rect x="554" y="110" width="144" height="128" rx="14" fill="#ffddc3"/>
 <text x="626" y="164" text-anchor="middle" font-size="26" font-weight="600" fill="#ac4027">Обжиг</text>
-<text x="626" y="220" text-anchor="middle" font-size="27" font-weight="600" fill="#ac4027">300 ₽</text>
+<text x="626" y="220" text-anchor="middle" font-size="27" font-weight="600" fill="#ac4027">3 евро</text>
 <path d="M45 254v12h441v-12" stroke="#126454" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="266" y="307" text-anchor="middle" font-size="26" font-weight="600" fill="#126454">3 участника</text>
 <text x="626" y="307" text-anchor="middle" font-size="25" font-weight="600" fill="#ac4027">1 группа</text>
 <rect x="24" y="335" width="672" height="80" rx="14" fill="#103f46"/>
-<text x="360" y="388" text-anchor="middle" font-size="35" font-weight="600" fill="#fff9eb">3 600 ₽ + 300 ₽ = 3 900 ₽</text>
+<text x="360" y="388" text-anchor="middle" font-size="35" font-weight="600" fill="#fff9eb">36 евро + 3 евро = 39 евро</text>
 </svg>

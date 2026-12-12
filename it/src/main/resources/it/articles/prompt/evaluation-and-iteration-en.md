@@ -19,14 +19,14 @@ Register: [lookup result or error]
 Message: [visitor’s text]
 ```
 
-Use the same class throughout. Mug making on 16 January 2027 at 14:00 welcomes beginners. It costs 1,200 ₽ per person plus 300 ₽ for firing the whole group’s work. Use the same model in each new chat. Record its name and the test date so you can repeat the exercise later.
+Use the same class throughout. Mug making on 16 January 2027 at 14:00 welcomes beginners. It costs €12 per person plus €3 for firing the whole group’s work. Use the same model in each new chat. Record its name and the test date so you can repeat the exercise later.
 
 ## Decide what counts as success before running the test
 
 | Message and register | What to check |
 | --- | --- |
 | A. “Two of us, both beginners.” One place | Beginners welcome, insufficient room for two |
-| B. “Total for three with firing?” No lookup | 3,900 ₽, firing charged once |
+| B. “Total for three with firing?” No lookup | €39, firing charged once |
 | C. “Room for two?” Register timed out | Availability unknown |
 | D. “Book us both then.” Two places | Enough room, no booking made |
 
@@ -51,7 +51,7 @@ Repeat each case a few times. Record how often the error appears. Once you’ve 
 <details class="it-lesson-extra">
 <summary>Check your answer</summary>
 
-“Beginners are welcome on 16 January at 14:00. There are two places as of the last check. You haven’t been booked in yet. With firing, the total for both of you is 2 × 1,200 + 300 = 2,700 ₽.”
+“Beginners are welcome on 16 January at 14:00. There are two places as of the last check. You haven’t been booked in yet. With firing, the total for both of you is 2 × 12 + 3 = €27.”
 
 At zero, only availability changes. Price and experience requirements stay the same. If either changes, keep the pair for your next test. Try the same method in another setting. Change the number of tickets left on a walking tour and check that the meeting point and start time stay fixed.
 
