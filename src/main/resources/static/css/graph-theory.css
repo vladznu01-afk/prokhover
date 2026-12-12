@@ -1,0 +1,106 @@
+.markdown-content img[src*="/graph-theory/"] {
+  max-width: 640px;
+  margin: 1.5em auto;
+}
+
+.bridge-game {
+  max-width: 640px;
+  margin: 1.5em auto;
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #183950;
+  background: #f6f7ef;
+  border-radius: 14px;
+  padding-bottom: 1rem;
+}
+
+.bridge-board {
+  position: relative;
+}
+
+.markdown-content .bridge-board img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.bridge-game button {
+  min-height: 44px;
+  padding: .35rem .8rem;
+  font: inherit;
+  font-weight: 600;
+  color: #09685f;
+  border: 1px solid currentColor;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.bridge-game button:disabled {
+  color: #687c7a;
+  cursor: default;
+}
+
+.bridge-game button:focus-visible {
+  outline: 3px solid #1852c1;
+  outline-offset: 3px;
+}
+
+.bridge-board button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: clamp(36px, 11%, 62px);
+  aspect-ratio: 1;
+  line-height: 1;
+  min-height: 0;
+  border-radius: 50%;
+  border-width: 2px;
+  padding: 0;
+  font-size: clamp(1rem, 3vw, 1.45rem);
+  background: #ffda91;
+  color: #793015;
+}
+
+.bridge-board button[data-land] {
+  background: #183950;
+  color: white;
+  border-color: white;
+}
+
+.bridge-board button.current {
+  outline: 4px solid #cb590c;
+}
+
+.bridge-board button.used {
+  color: white;
+  background: #09685f;
+  border-color: white;
+}
+
+.bridge-controls {
+  display: flex;
+  gap: .6rem;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 0 1rem;
+}
+
+.bridge-controls label {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.bridge-controls input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: #09685f;
+}
+
+.bridge-status {
+  display: block;
+  padding: .6rem 1rem;
+  min-height: 4.5em;
+}
+.bridge-controls[hidden] { display: none; }

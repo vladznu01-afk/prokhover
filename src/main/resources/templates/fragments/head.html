@@ -37,6 +37,10 @@
   </th:block>
   <link rel="stylesheet" th:href="@{/css/highways.css}"
         th:if="${article != null and article.entry.slug == 'us-highway-numbering'}">
+  <th:block th:if="${article != null and article.entry.slug == 'graph-theory'}">
+    <link rel="stylesheet" th:href="@{/css/graph-theory.css}">
+    <script defer th:src="@{/js/graph-theory.js}"></script>
+  </th:block>
   <link rel="stylesheet" th:href="@{/css/statistics.css(v=3)}"
         th:if="${article != null and article.entry.slug == 'what-is-statistics'}">
   <link rel="stylesheet" th:href="@{/css/money.css(v=2)}"
