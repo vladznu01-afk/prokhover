@@ -16,23 +16,25 @@ The board turns around this point. Both arms are measured from here. In this exa
 
 The distance from the pivot to the point where you push is the **effort arm**. A longer effort arm needs less force to balance the same load.
 
-## Which side goes down?
+## How can you lift the rock if you can’t push any harder?
 
-Start with the board horizontal and at rest. The **moment arm** here is the horizontal distance from the pivot to the vertical line of the force. **Torque** measures how strongly that force tends to turn the board.
+Picture a seesaw. A rock sits half a metre to the left of the pivot and pushes down with **100 N**. On the right, you can push down with only **40 N**. Where should you put your hand?
 
-Torque is measured in newton metres (N·m). A 1 N push at right angles to the board, 1 m from the pivot, produces 1 N·m of torque.
+Start with your hand as far from the pivot as the rock. When the distances are equal, the side with the greater force goes down. The rock drops.
 
-> **Torque (N·m) = force (N) × moment arm (m).**
+Now move your hand toward the right end. The same push makes it easier to turn the board. We call the turning effect of a force **torque**.
 
-The rock presses down on the left with **100 N**, **0.5 m** from the pivot. That is **100 × 0.5 = 50 N·m** pulling the left side down. Press on the right **1 m** from the pivot to compare the two sides.
+> **Torque = force × moment arm.** When the board is level and you push straight down, the moment arm is the distance from the pivot to your hand.
 
-| Push | Torque | What happens to the rock |
+The rock’s moment arm is 0.5 m. Multiply 100 N by 0.5 m and you get **50 N·m**. The unit N·m stands for newton metre. To start lifting the rock, your push must produce more than **50 N·m** of torque.
+
+| Hand to pivot | Torque on the right | What the rock does |
 | --- | --- | --- |
-| 40 N | 40 × 1 = **40 N·m** | It drops: the load has more torque |
-| 50 N | 50 × 1 = **50 N·m** | It stays still: the torques are equal |
-| 60 N | 60 × 1 = **60 N·m** | It starts to rise: the push has more torque |
+| 1 m | 40 × 1 = **40 N·m** | Drops |
+| 1.25 m | 40 × 1.25 = **50 N·m** | Stays still |
+| 1.5 m | 40 × 1.5 = **60 N·m** | Rises |
 
-Go back to a **40 N** push. Move your hand out to **1.25 m**, and **40 × 1.25 = 50 N·m**. The same push now balances the rock. [How leverage reduces the force needed, OpenStax](https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines)
+At **1.25 m** the board balances. Move your hand another **25 cm** toward the end and the same **40 N** push lifts the rock. [How leverage reduces the force needed, OpenStax](https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines)
 
 ## What you trade for less force
 
