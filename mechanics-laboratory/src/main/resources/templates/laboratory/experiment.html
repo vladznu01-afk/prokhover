@@ -1,6 +1,5 @@
 <th:block xmlns:th="http://www.thymeleaf.org">
   <template th:fragment="labels" data-laboratory-copy>
-    <span data-label="instructions" th:text="${laboratoryExperiment.description}"></span>
     <span th:each="label : ${laboratoryExperiment.labels}" th:data-label="${label.key}" th:text="${label.value}"></span>
   </template>
   <template th:fragment="challenges" data-laboratory-challenges>
@@ -19,7 +18,6 @@
   <section th:fragment="experiment" id="laboratory" class="lab-lesson" aria-labelledby="laboratory-heading">
     <h2 id="laboratory-heading" th:text="${laboratoryLabel}">Laboratory</h2>
     <div id="mechanics-lab" data-laboratory-mount>
-      <p class="lab-intro" th:text="${laboratoryExperiment.description}"></p>
       <p th:text="${laboratoryExperiment.fallback}"></p>
     </div>
   </section>

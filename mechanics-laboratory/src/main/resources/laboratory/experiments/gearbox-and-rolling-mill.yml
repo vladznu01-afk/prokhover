@@ -23,7 +23,6 @@ prokhover:
           ru:
             animation-title: От вращения шестерён до выхода полосы
             animation-intro: Слева малая шестерня вращает большую медленнее. Справа валки вращаются навстречу друг другу и протягивают металл через узкий зазор.
-            description: "Сначала запусти передачу 20 → 40 зубьев и сравни метки после одного оборота входного вала. Затем оставь шестерни прежними и сравни полосы толщиной 8 и 4 мм по общей шкале."
             fallback: При 20 зубьях на ведущей шестерне и 40 на ведомой выходной вал делает пол-оборота на один оборот входного. Полоса толщиной 8 мм, прокатанная до 4 мм без изменения ширины, становится примерно вдвое длиннее.
             labels:
               centimetre: "см"
@@ -44,8 +43,6 @@ prokhover:
               turns: Выходных оборотов на один входной
               torqueRatio: Выигрыш в моменте
               lengthRatio: Длина полосы относительно исходной
-              run: Запустить опыт
-              reset: Сбросить
               teeth: зуб.
               mm: мм
               revolutions: об.
@@ -54,7 +51,6 @@ prokhover:
           en:
             animation-title: From turning gears to a rolled strip
             animation-intro: On the left, the small gear turns the large gear more slowly. On the right, two rolls turn in opposite directions and pull metal through a narrow gap.
-            description: "First run the 20-tooth driver and 40-tooth driven gear. Compare the markers after one turn of the input shaft. Then keep the gears fixed and compare the strips at 8 mm and 4 mm on the same scale."
             fallback: With 20 teeth on the driver and 40 on the driven gear, one input turn gives half an output turn. An 8 mm strip rolled to 4 mm at the same width grows to about twice its length.
             labels:
               centimetre: "cm"
@@ -75,8 +71,6 @@ prokhover:
               turns: Output turns per input turn
               torqueRatio: Torque multiplication
               lengthRatio: Strip length relative to start
-              run: Run experiment
-              reset: Reset
               teeth: teeth
               mm: mm
               revolutions: rev

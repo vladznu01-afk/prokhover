@@ -25,7 +25,6 @@ prokhover:
           ru:
             animation-title: Как лёгкий и тяжёлый маховики держат скорость
             animation-intro: Сравните высоту двух пиков при одном толчке. Рыжая линия — скорость лёгкого колеса, зелёная — тяжёлого. График показывает один цикл, а колёса продолжают вращаться в следующем.
-            description: Запусти опыт с ободом 4 кг, затем повтори с ободом 16 кг при той же силе толчков. После каждого запуска сравни перепад скорости и запас энергии.
             fallback: При одинаковых толчках скорость колеса с ободом 16 кг меняется в четыре раза меньше, чем с ободом 4 кг того же диаметра.
             labels:
               flowReleasing: "Мотор крутит слабее. Маховик замедляется и отдаёт часть запаса нагрузке."
@@ -48,8 +47,6 @@ prokhover:
               charging: Мотор разгоняет маховик
               releasing: Маховик отдаёт энергию нагрузке
               complete: Сравни перепад скорости за опыт
-              run: Запустить опыт
-              reset: Сбросить
               kg: кг
               torqueUnit: Н·м
               angularUnit: рад/с
@@ -59,7 +56,6 @@ prokhover:
           en:
             animation-title: How light and heavy flywheels hold their speed
             animation-intro: Compare the height of the two peaks during the same push. Orange shows the speed of the lighter wheel, green the heavier one. The graph covers one cycle, and the wheels keep turning into the next.
-            description: Run the experiment with a 4 kg rim, then repeat with a 16 kg rim and the same push strength. Compare how much the speed changes and how much energy the wheel stores.
             fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
             labels:
               flowReleasing: "The motor turns less strongly. The wheel slows down and returns some of its stored energy to the load."
@@ -82,8 +78,6 @@ prokhover:
               charging: The motor speeds up the flywheel
               releasing: The flywheel gives energy to the load
               complete: Compare the speed change over the run
-              run: Run experiment
-              reset: Reset
               kg: kg
               torqueUnit: N·m
               angularUnit: rad/s

@@ -26,7 +26,6 @@ prokhover:
           ru:
             animation-title: Как качание превращается в тиканье
             animation-intro: Следите за двумя концами зелёного анкера. Они по очереди удерживают колесо. При каждом шаге колеса секундная стрелка смещается на одно деление.
-            description: "Оставь начальный угол 8°. Запусти маятник длиной 0,3 м, затем 1,5 м. Сравни, сколько щелчков каждый сделает за одинаковые 8 секунд."
             fallback: Длинный маятник качается медленнее. У маятника длиной около метра между соседними щелчками проходит примерно секунда.
             labels:
               catchToothDetail: "Второй упор ловит зуб. Стрелка продвинулась."
@@ -47,13 +46,10 @@ prokhover:
               metre: м
               degree: °
               second: с
-              run: Запустить опыт
-              reset: Сбросить
               assumptions: Модель рассчитывает свободное качание без трения. Шаг колеса и стрелки привязан к проходу через середину. Сцепление показано схематически. Небольшой толчок маятнику приходит от колеса и в расчёте не учитывается.
           en:
             animation-title: How a swing becomes a tick
             animation-intro: Watch the two ends of the green anchor. They take turns holding the wheel. Each step of the wheel moves the seconds hand by one mark.
-            description: "Keep the starting angle at 8°. Run the 0.3 m pendulum, then the 1.5 m pendulum. Compare how many ticks each makes over the same eight seconds."
             fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
             labels:
               catchToothDetail: "The other pallet catches a tooth. The hand has advanced."
@@ -74,6 +70,4 @@ prokhover:
               metre: m
               degree: °
               second: s
-              run: Run experiment
-              reset: Reset
               assumptions: The model calculates a free swing without friction. The wheel and hand advance when the pendulum passes through the middle. The contacts are schematic. The calculation omits the small impulse that the wheel gives the pendulum.

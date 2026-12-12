@@ -95,14 +95,6 @@
 
 .lever-actions button:hover { background: #e7ecdd; }
 
-.lever-actions .lever-primary {
-  border-color: #31574a;
-  background: #31574a;
-  color: #fffdf6;
-}
-
-.lever-actions .lever-primary:hover { background: #244338; }
-
 .lever-actions button:focus-visible, .lever-control input:focus-visible {
   outline: 2px solid #245c4e;
   outline-offset: 3px;
@@ -595,19 +587,30 @@
 [data-energy-kind="stored"] { background: #53766b; }
 [data-energy-kind="heat"] { background: #b25632; }
 
-.lab-modes button[aria-pressed="true"] {
-  border-color: #31574a;
-  background: #e7ecdd;
-  box-shadow: inset 0 -3px #31574a;
+.lab-progress {
+  color: #31574a;
+  font: 650 .9rem/1.4 system-ui, sans-serif;
+  margin-top: .8rem;
+}
+
+#lab-question {
+  max-width: 68ch;
+  margin: .4rem 0 1rem;
+  font: 1.2rem/1.4 Georgia, serif;
+}
+
+.lab-context {
+  max-width: 75ch;
+  margin: -.5rem 0 1rem;
+  color: #625545;
+  font: 1rem/1.45 Georgia, serif;
 }
 
 .lever-controls .lever-actions { margin: .2rem 0 0; }
 .lever-controls, .lever-control { min-width: 0; }
-.lever-control small { display: block; color: #625545; margin-bottom: .2rem; }
 .lever-control output { align-self: end; }
 .lab-challenge { line-height: 1.5; }
-.lab-challenge p { margin: 0; }
-.lab-challenge > p { font: 1.12rem/1.4 Georgia, serif; }
+.lab-feedback p { margin: 0; }
 .lab-challenge dl { margin: .4rem 0; }
 .lab-challenge dl > div {
   display: flex;
@@ -626,26 +629,6 @@
 .lab-feedback[data-result="solved"] { background: #e7ecdd; border-color: #31574a; }
 .lab-feedback p { margin-top: .3rem; font-weight: 400; }
 
-.lab-setup, .lab-reading { margin-top: .6rem; font-weight: 400; }
+.lab-reading { margin-top: .6rem; font-weight: 400; }
 .lab-reading summary { cursor: pointer; color: #285447; font-weight: 650; }
 .lab-reading p { margin-block: .5rem; }
-
-.lab-task-picker {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: .5rem 1rem;
-  margin: 1rem 0;
-  font-weight: 600;
-}
-
-.lab-task-picker select {
-  max-width: 100%;
-  min-height: 44px;
-  padding: .45rem .7rem;
-  color: inherit;
-  background: #fffdf6;
-  border: 1px solid #887956;
-  border-radius: .4rem;
-  font: inherit;
-}

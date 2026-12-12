@@ -32,8 +32,9 @@ class SeoTests {
         for (prefix in listOf("", "/en")) {
             val paradoxes = get("$prefix/article/mathematical-paradoxes").body()
             assertTrue("/articles/mathematical-paradoxes/article.css" in paradoxes)
-            assertTrue("/articles/mathematical-paradoxes/intervals.js" in paradoxes)
-            assertTrue("data-root-zoom" in paradoxes && "data-steps" in paradoxes)
+            assertTrue("/articles/mathematical-paradoxes/intervals.js" !in paradoxes)
+            assertTrue("data-root-zoom" !in paradoxes && "data-steps" !in paradoxes)
+            assertTrue("paradox-proof" !in paradoxes && "diagonal.svg" in paradoxes)
             val graph = get("$prefix/article/graph-theory").body()
             assertTrue("/articles/graph-theory/article.css" in graph)
             assertTrue("/articles/graph-theory/bridge-game.js" in graph)

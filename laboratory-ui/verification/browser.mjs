@@ -12,36 +12,39 @@ async function verify(page, slug, tasks, language) {
   const lab = page.locator('[data-laboratory-mount]');
   await page.locator('[data-laboratory-demo] svg').first().waitFor();
   const inputs = lab.locator('input[type=range]');
-  const check = lab.locator('button.lever-primary');
   const feedback = lab.locator('[data-result]');
-  await inputs.first().waitFor();
-  for (const [index, task] of tasks.entries()) {
-    const id = slug + '/' + task.id;
-    if (index) await lab.locator('.lab-task-picker select').selectOption(String(index));
-    await lab.locator('[data-task="' + task.id + '"]').waitFor();
-    assert.equal(await inputs.count(), 1, id);
-    assert.equal(await feedback.count(), 0, id);
-    assert.ok((await lab.innerText()).includes(task.translations[language].question.split('{target}')[0].trim()), id);
-    await check.click();
-    assert.notEqual(await feedback.getAttribute('data-result'), 'solved', id);
+  async function setValue(value) {
     await inputs.evaluate((element, value) => {
       Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(element, value);
       element.dispatchEvent(new Event('input', { bubbles: true }));
-    }, task.prediction);
-    await feedback.waitFor({ state: 'detached' });
-    await check.click();
-    assert.equal(await feedback.getAttribute('data-result'), 'solved', id);
-    assert.ok((await feedback.innerText()).includes(task.translations[language].explanation), id);
+    }, value);
   }
-  await lab.locator('.lever-controls .lever-actions button').last().click();
-  assert.equal(await feedback.count(), 0);
-  const modes = lab.locator('.lab-modes button');
-  await modes.last().click();
-  await check.click();
+  await inputs.waitFor();
+  assert.equal(await lab.locator('select, button').count(), 0, slug);
+  for (const [index, task] of tasks.entries()) {
+    const id = slug + '/' + task.id;
+    await lab.locator('[data-task="' + task.id + '"]').waitFor();
+    assert.equal(await inputs.count(), 1, id);
+    if (index) {
+      assert.ok((await feedback.innerText()).includes(tasks[index - 1].translations[language].explanation), id);
+    }
+    assert.ok((await lab.innerText()).includes(task.translations[language].question.split('{target}')[0].trim()), id);
+    await inputs.press('Home');
+    await inputs.press('End');
+    await setValue(task.scenario.defaults[task.control]);
+    await lab.locator('[data-result]:not([data-result="solved"])').waitFor();
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), id);
+    await setValue(task.prediction);
+    await lab.locator('[data-result="solved"]').waitFor();
+    assert.ok((await feedback.innerText()).includes(task.translations[language].explanation), id);
+    assert.doesNotMatch(await lab.innerText(), /undefined|NaN/);
+  }
+  await lab.locator('summary').click();
   assert.ok((await lab.locator('.lever-metrics dd').allInnerTexts()).some(value => /[0-9]/.test(value)), slug);
-  assert.doesNotMatch(await lab.innerText(), /undefined|NaN/);
-  await modes.first().click();
+  await lab.locator('button').click();
+  await lab.locator('[data-task="' + tasks[0].id + '"]').waitFor();
   assert.equal(await feedback.count(), 0);
+  assert.equal(Number(await inputs.inputValue()), tasks[0].scenario.defaults[tasks[0].control]);
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), slug);
 }
 

@@ -5,25 +5,15 @@ prokhover:
       en: Laboratory
     guidance:
       ru:
-        task: Выберите задание
-        guided: Задание
-        free: Свободный режим
-        goal: Цель
-        previous: Прошлый опыт
-        prediction: Твой прогноз
-        checkPrediction: Проверить прогноз
+        restart: Начать заново
+        measurements: Показания приборов
         running: Опыт идёт…
         solved: Цель достигнута
         aboveGoal: Выше цели
         belowGoal: Ниже цели
       en:
-        task: Choose a challenge
-        guided: Challenge
-        free: Free mode
-        goal: Target
-        previous: Previous trial
-        prediction: Your prediction
-        checkPrediction: Test prediction
+        restart: Start over
+        measurements: Measurements
         running: Experiment in progress…
         solved: Target reached
         aboveGoal: Above target

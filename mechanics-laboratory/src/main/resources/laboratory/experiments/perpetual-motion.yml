@@ -28,7 +28,6 @@ prokhover:
           ru:
             animation-title: Маховик на стенде и три идеи вечного двигателя
             animation-intro: Оранжевая метка показывает вращение маховика. Слева он замедляется, справа его крутит двигатель с внешним питанием. Ниже три схемы показывают, где каждой идее нужен источник энергии.
-            description: "Сделай три запуска: сопротивление 0,8 при выключенном моторе, затем оба регулятора на нуле, затем сопротивление 0,8 и момент мотора 6,4 Н·м. Сравни, как меняются запас вращения и нагрев на двух полосах."
             fallback: При выключенном двигателе трение переводит начальную энергию вращения в нагрев. Сопротивление можно поставить на ноль и сравнить результат.
             labels:
               initialEnergy: "Запас в начале"
@@ -60,8 +59,6 @@ prokhover:
               stored: Энергия вращения
               workIn: Работа двигателя
               heat: Энергия, ушедшая в нагрев
-              run: Запустить опыт
-              reset: Сбросить
               resistanceUnit: Н·м·с/рад
               torqueUnit: Н·м
               joule: Дж
@@ -69,7 +66,6 @@ prokhover:
           en:
             animation-title: A flywheel on a test stand and three perpetual motion ideas
             animation-intro: Follow the orange mark on the flywheel. The left wheel slows down. The right wheel is turned by an externally powered motor. The three diagrams below show where each proposal needs an energy input.
-            description: "Run three trials: resistance of 0.8 with the motor off, both controls at zero, then resistance of 0.8 with motor torque of 6.4 N·m. Compare the energy still stored in rotation with the energy transferred as heat."
             fallback: With the motor switched off, friction turns the initial rotational energy into heating. Set the resistance to zero to compare.
             labels:
               initialEnergy: "Starting energy"
@@ -101,8 +97,6 @@ prokhover:
               stored: Rotational energy
               workIn: Motor work
               heat: Energy dissipated as heat
-              run: Run experiment
-              reset: Reset
               resistanceUnit: N·m·s/rad
               torqueUnit: N·m
               joule: J

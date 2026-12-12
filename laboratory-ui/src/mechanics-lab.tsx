@@ -1,9 +1,9 @@
-import { useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { measure, type Copy } from './format';
 import type { Simulation } from './physics/simulation';
 import { usePlayback, type Playback } from './physics/use-playback';
-import type { Challenge } from './challenge';
-import { ChallengePrompt, ChallengeFeedback, type Trial } from './challenge-panel';
+import { assess, type Challenge } from './challenge';
+import { ChallengeFeedback, type Trial } from './challenge-panel';
 
 type Controls<Settings> = readonly {
   key: keyof Settings & string;
@@ -16,25 +16,26 @@ type Controls<Settings> = readonly {
 type Metric = { key: string; value: number | undefined; unit?: string };
 
 export function MechanicsLab<Settings extends Record<string, number>, State>({
-  copy: common, defaults, guidedDefaults = defaults, controls, simulate, scene, metrics, challenges, speed = 1, details,
+  copy: common, defaults, controls, simulate, scene, metrics, challenges, speed = 1, details,
 }: {
   copy: Copy;
   defaults: Settings;
-  guidedDefaults?: Settings;
   controls: Controls<Settings>;
   challenges: Challenge[];
-  simulate: (settings: Settings, guided: boolean) => Simulation<State>;
+  simulate: (settings: Settings) => Simulation<State>;
   speed?: number;
   scene: (settings: Settings, frame: State | undefined, copy: Copy, playback: Playback<State> | undefined) => ReactNode;
   metrics: (settings: Settings, frame: State | undefined) => Metric[];
   details?: (settings: Settings, frame: State | undefined) => ReactNode;
 }) {
-  const [guided, setGuided] = useState(true);
   const [taskIndex, setTaskIndex] = useState(0);
   const challenge = challenges[taskIndex];
-  const copy = guided ? { ...common, ...challenge.labels } : common;
+  const copy = { ...common, ...challenge.labels };
+  const [completed, setCompleted] = useState<Challenge>();
+  const [pending, setPending] = useState(false);
+  const [dragging, setDragging] = useState(false);
   const [previous, setPrevious] = useState<Trial>();
-  const [inputs, setInputs] = useState(guidedDefaults);
+  const [inputs, setInputs] = useState(defaults);
   const { playback, play, clear } = usePlayback<State>();
   const frame = playback?.simulation.frames[playback.index];
   const finished = playback && playback.index === playback.simulation.frames.length - 1;
@@ -43,83 +44,97 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
   const control = controls.find(item => item.key === challenge.control);
   if (!goal || !control) throw new Error(`Invalid challenge: ${challenge.control} → ${challenge.metric}`);
   const goalUnit = goal.unit ? copy[goal.unit] : '';
-  const trial = guided && finished && goal.value !== undefined
+  const trial = finished && goal.value !== undefined
     ? { prediction: measure(inputs[control.key], copy[control.unit]), value: goal.value }
     : undefined;
 
-  function setValue(key: keyof Settings, value: number) {
+  const solved = trial && assess(challenge, trial.value) === 'solved';
+  const next = challenges[taskIndex + 1];
+
+  // Wait for pointer release or a pause in keyboard input before testing an answer.
+  useEffect(() => {
+    if (!pending || dragging) return;
+    const timer = window.setTimeout(() => {
+      setPending(false);
+      play(simulate(inputs), speed);
+    }, 350);
+    return () => window.clearTimeout(timer);
+  }, [pending, dragging, inputs, simulate, speed, play]);
+
+  useEffect(() => {
+    if (!solved || !next || dragging) return;
+    const timer = window.setTimeout(() => {
+      clear();
+      setCompleted(challenge);
+      setPrevious(undefined);
+      if (next.control !== challenge.control) setInputs(defaults);
+      setTaskIndex(taskIndex + 1);
+    }, 1800);
+    return () => window.clearTimeout(timer);
+  }, [solved, next, dragging, clear, challenge, defaults, taskIndex]);
+
+  function setValue(value: number) {
     if (trial) setPrevious(trial);
     clear();
-    setInputs(previous => ({ ...previous, [key]: value }));
+    setCompleted(undefined);
+    setInputs({ ...inputs, [challenge.control]: value });
+    setPending(true);
   }
 
-  function reset(mode: boolean) {
+  function restart() {
     clear();
-    setInputs(mode ? guidedDefaults : defaults);
+    setInputs(defaults);
     setPrevious(undefined);
+    setTaskIndex(0);
   }
 
-  function switchMode(mode: boolean) {
-    if (mode === guided) return;
-    reset(mode);
-    setGuided(mode);
-  }
-
+  const value = measure(inputs[control.key], copy[control.unit]);
+  const question = copy.question.replace('{target}', measure(challenge.target, goalUnit));
   return (
-    <div data-react-experiment data-task={guided ? challenge.id : undefined}>
-      <div className="lever-actions lab-modes">
-        {[true, false].map(mode => (
-          <button type="button" key={String(mode)} aria-pressed={mode === guided}
-                  onClick={() => switchMode(mode)}>
-            {mode ? copy.guided : copy.free}
-          </button>
-        ))}
+    <div data-react-experiment data-task={challenge.id}>
+      <div aria-live="polite" aria-atomic="true">
+        {challenges.length > 1 && <div className="lab-progress">
+          {taskIndex + 1} / {challenges.length} · {copy.title}
+        </div>}
+        <p id="lab-question">{question}</p>
       </div>
-      {guided && challenges.length > 1 && <label className="lab-task-picker">
-        {common.task}
-        <select value={taskIndex} onChange={event => {
-          reset(true);
-          setTaskIndex(Number(event.currentTarget.value));
-        }}>
-          {challenges.map((task, index) => <option key={task.id} value={index}>
-            {index + 1}. {task.labels.title}
-          </option>)}
-        </select>
-      </label>}
-      {!guided && <p className="lab-intro">{copy.instructions}</p>}
-      {guided && copy.context && <p className="lab-intro">{copy.context}</p>}
+      {copy.context && <p className="lab-context">{copy.context}</p>}
       <div className="lever-lab-layout">
         {scene(inputs, frame, copy, playback)}
         <div className="lever-controls">
-          {guided && <ChallengePrompt copy={copy} goal={challenge} unit={goalUnit} />}
-          {(guided ? [control] : controls).map(({ key, min, max, step, unit }) => (
-            <label key={key} className="lever-control">
-              <span>{guided && <small>{copy.prediction}</small>}{copy[key]}</span>
-              <output>{measure(inputs[key], copy[unit])}</output>
-              <input type="range" min={min} max={max} step={step} value={inputs[key]}
-                     aria-label={copy[key]} aria-valuetext={measure(inputs[key], copy[unit])}
-                     onChange={event => setValue(key, event.currentTarget.valueAsNumber)} />
-            </label>
-          ))}
-          <div className="lever-actions">
-            <button type="button" className="lever-primary" onClick={() => play(simulate(inputs, guided), speed)}>
-              {guided ? copy.checkPrediction : copy.run}
-            </button>
-            <button type="button" onClick={() => reset(guided)}>{copy.reset}</button>
-          </div>
-          {guided && <ChallengeFeedback copy={copy} goal={challenge} unit={goalUnit}
-                                       trial={trial} previous={previous} running={!!playback && !finished} />}
+          <label className="lever-control">
+            <span>{copy[control.key]}</span>
+            <output>{value}</output>
+            <input type="range" min={control.min} max={control.max} step={control.step} value={inputs[control.key]}
+                   aria-label={copy[control.key]} aria-valuetext={value} aria-describedby="lab-question"
+                   onPointerDown={event => {
+                     event.currentTarget.setPointerCapture(event.pointerId);
+                     setDragging(true);
+                   }}
+                   onLostPointerCapture={() => setDragging(false)}
+                   onChange={event => setValue(event.currentTarget.valueAsNumber)} />
+          </label>
+          {completed && <div className="lab-feedback" data-result="solved">
+            <strong>✓ {completed.labels.title}</strong>
+            <p>{completed.labels.explanation}</p>
+          </div>}
+          <ChallengeFeedback copy={copy} goal={challenge} unit={goalUnit}
+                             trial={trial} previous={previous} running={!!playback && !finished} />
+          {solved && !next && <div className="lever-actions">
+            <button type="button" onClick={restart}>{copy.restart}</button>
+          </div>}
         </div>
       </div>
-      {(!guided || finished) && <>
+      {finished && <details className="lab-reading">
+        <summary>{copy.measurements}</summary>
         <dl className="lever-metrics">
           {readings.map(({ key, value, unit }) => (
             <div key={key}><dt>{copy[key]}</dt><dd>{value === undefined ? '—' : unit ? measure(value, copy[unit]) : value}</dd></div>
           ))}
         </dl>
         {details?.(inputs, frame)}
-      </>}
-      {copy.assumptions && <p className="lever-assumptions">{copy.assumptions}</p>}
+        {copy.assumptions && <p className="lever-assumptions">{copy.assumptions}</p>}
+      </details>}
     </div>
   );
 }

@@ -4,55 +4,6 @@ prokhover:
       lever:
         chapter: mechanics
         challenges:
-        - id: lift
-          control: effortArm
-          metric: effortTorque
-          target: 60
-          firstAboveStep: 3
-          translations:
-            ru:
-              title: Поднять камень
-              question: Нужно приподнять камень, чтобы подложить под него клин. Силу нажима менять нельзя. Найди ближайшую
-                к опоре отметку, с которой камень начнёт подниматься.
-              hint: Передвинь стрелку дальше от опоры. Сила нажима останется прежней, но повернуть доску станет легче.
-              explanation: В 1 м от опоры доска в равновесии. Ещё 5 см дают руке преимущество. Камень тянет свою сторону вниз
-                с моментом 100 × 0,6 = 60 Н·м, а твой нажим даёт 60 × 1,05 = 63 Н·м. Поэтому камень поднимается.
-              context: Сила — это толчок или тяга. Чем сильнее ты давишь на доску, тем больше сила нажима. Силу измеряют в
-                ньютонах (Н). Чтобы удержать на ладони яблоко массой 100 г, нужна сила примерно 1 Н.
-              targetDescription: Камень давит на доску с силой 100 Н в 0,6 м слева от опоры. Ты нажимаешь справа с силой 60
-                Н. Ползунок двигает красную стрелку на 0,05 м (5 см) за шаг.
-              readingHelp: Умножь силу в ньютонах на расстояние до опоры в метрах. Получится момент силы в ньютон-метрах (Н·м).
-                У камня он равен 100 × 0,6 = 60 Н·м. Вниз идёт та сторона, где момент больше. Если моменты равны, доска остаётся
-                на месте.
-              readingGuide: Как узнать, куда наклонится доска?
-              belowGoal: Камень опустился
-              atLimit: Доска осталась на месте
-              atLimitHint: Ты нашёл точку равновесия. Чтобы камень пошёл вверх, передвинь руку на одну отметку дальше от опоры.
-              aboveGoal: Камень поднялся, но можно ближе
-              aboveGoalHint: Сдвигай руку к опоре, пока камень не перестанет подниматься. Какая отметка была последней удачной?
-              solved: Самая близкая отметка найдена
-            en:
-              title: Lift the rock
-              question: You need to lift the rock to slip a wedge underneath it. You cannot push any harder. What is the closest
-                mark to the pivot where your push starts to lift the rock?
-              hint: Move the arrow farther from the pivot. The same push will have a greater turning effect.
-              explanation: At 1 m the board balances. Another 5 cm gives your hand the advantage. The rock produces 100 ×
-                0.6 = 60 N·m of torque. Your push produces 60 × 1.05 = 63 N·m, so the rock rises.
-              context: A force is a push or a pull. The harder you press on the board, the greater the force. We measure force
-                in newtons (N). It takes about 1 N of upward force to hold a 100 g apple still in your palm.
-              targetDescription: The rock pushes down with 100 N, 0.6 m left of the pivot. You push down with 60 N on the
-                right. The slider moves the red arrow in steps of 0.05 m (5 cm).
-              readingHelp: Multiply the force in newtons by the distance from the pivot in metres. This gives the turning
-                effect, or torque, in newton metres (N·m). The rock gives 100 × 0.6 = 60 N·m. The side with greater torque
-                moves down. Equal torques keep the board level.
-              readingGuide: What determines which way the board tips?
-              belowGoal: The rock went down
-              atLimit: The board stayed level
-              atLimitHint: You found the balance point. Move your hand one mark farther out to start lifting the rock.
-              aboveGoal: The rock rose, but you can move closer
-              aboveGoalHint: Move your hand toward the pivot until the rock stops rising. Which mark was the last one that
-                worked?
-              solved: You found the closest mark
         - id: balance
           control: effortArm
           metric: effortTorque
@@ -61,18 +12,50 @@ prokhover:
             ru:
               title: Равновесие
               question: Камень давит с силой 100 Н в 0,6 м от опоры. Где нажать с силой 60 Н, чтобы доска осталась в равновесии?
-              hint: Умножь силу нажима на расстояние до опоры и сравни с моментом груза.
+              context: Сила — это толчок или тяга. Её измеряют в ньютонах (Н). Чтобы удержать яблоко массой 100 г, нужна сила около 1 Н.
+              hint: Момент силы — это сила, умноженная на плечо. У камня он равен 100 × 0,6 = 60 Н·м. Подбери расстояние, чтобы у руки момент был таким же.
               explanation: На расстоянии 1 м оба момента равны 60 Н·м. Доска не поворачивается.
             en:
               title: Balance
               question: A rock exerts 100 N at 0.6 m from the pivot. Where should you apply 60 N to keep the board balanced?
-              hint: Multiply the push by its distance from the pivot and compare the result with the load torque.
+              context: A force is a push or pull measured in newtons (N). Holding up a 100 g apple takes about 1 N.
+              hint: Torque is force times lever arm. The rock produces 100 × 0.6 = 60 N·m. Match it by changing how far from the pivot you push.
               explanation: At 1 m both torques equal 60 N·m. The board stays still.
+        - id: lift
+          control: effortArm
+          metric: effortTorque
+          target: 60
+          firstAboveStep: 3
+          translations:
+            ru:
+              title: Поднять камень
+              question: Где нажать ближе всего к опоре, чтобы камень начал подниматься? Сила та же, 60 Н. Шаг ползунка 5 см.
+              hint: Передвинь стрелку дальше от опоры. Сила нажима останется прежней, но повернуть доску станет легче.
+              explanation: В 1 м от опоры доска в равновесии. Ещё 5 см дают руке преимущество. Камень тянет свою сторону вниз
+                с моментом 100 × 0,6 = 60 Н·м, а твой нажим даёт 60 × 1,05 = 63 Н·м. Поэтому камень поднимается.
+              belowGoal: Камень опустился
+              atLimit: Доска осталась на месте
+              atLimitHint: Ты нашёл точку равновесия. Чтобы камень пошёл вверх, передвинь руку на одну отметку дальше от опоры.
+              aboveGoal: Камень поднялся, но можно ближе
+              aboveGoalHint: Сдвигай руку к опоре, пока камень не перестанет подниматься. Какая отметка была последней удачной?
+              solved: Самая близкая отметка найдена
+            en:
+              title: Lift the rock
+              question: How close to the pivot can you push and still lift the rock? Keep the same 60 N push. Each step is 5 cm.
+              hint: Move the arrow farther from the pivot. The same push will have a greater turning effect.
+              explanation: At 1 m the board balances. Another 5 cm gives your hand the advantage. The rock produces 100 ×
+                0.6 = 60 N·m of torque. Your push produces 60 × 1.05 = 63 N·m, so the rock rises.
+              belowGoal: The rock went down
+              atLimit: The board stayed level
+              atLimitHint: You found the balance point. Move your hand one mark farther out to start lifting the rock.
+              aboveGoal: The rock rose, but you can move closer
+              aboveGoalHint: Move your hand toward the pivot until the rock stops rising. Which mark was the last one that
+                worked?
+              solved: You found the closest mark
         translations:
           ru:
             animation-title: Почему дальше от опоры нажимать легче
             animation-intro: Один и тот же груз поднимается на 16 см. По красной стрелке сравните силу удержания. По зелёной скобке — путь руки. При увеличении плеча стрелка становится короче, а скобка длиннее.
-            description: "Попробуй нажать с одной и той же силой сначала у опоры, а потом у края доски. Что изменилось? Если камень подпрыгнул, посмотри на пунктир. Доска остановилась, а камень ещё двигался вверх."
             fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
             labels:
               prediction: "Где нажмёшь?"
@@ -96,8 +79,6 @@ prokhover:
               launchSpeed: Скорость при отрыве
               speedUnit: м/с
               balance: Рычаг в равновесии
-              run: Запустить опыт
-              reset: Сбросить
               newton: Н
               metre: м
               centimetre: см
@@ -105,7 +86,6 @@ prokhover:
           en:
             animation-title: Why pushing farther from the pivot is easier
             animation-intro: The same load rises 16 cm in both scenes. Compare the holding force at the red arrows and hand travel at the green brackets. With a longer arm, the arrow is shorter and the bracket is longer.
-            description: "Try the same push near the pivot and then near the end of the board. What changed? If the rock jumps, follow the dotted line. The board stopped while the rock was still moving upward."
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:
               prediction: "Where will you push?"
@@ -129,8 +109,6 @@ prokhover:
               launchSpeed: Speed at release
               speedUnit: m/s
               balance: The lever balances
-              run: Run experiment
-              reset: Reset
               newton: N
               metre: m
               centimetre: cm
