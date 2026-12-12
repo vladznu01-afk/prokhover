@@ -1,9 +1,9 @@
 import { CraneScene } from './crane-scene';
-import { craneMoment, simulateCrane, standardCrane, startReach } from './crane-model';
-import type { Copy } from './format';
-import { MechanicsLab } from './mechanics-lab';
-import { challenges } from './challenge';
-import { useVisibleLoop } from './use-visible-loop';
+import { craneMoment, simulateCrane, standardCrane, startReach } from './model';
+import type { Copy } from '../../../format';
+import { MechanicsLab } from '../../../mechanics-lab';
+import type { LabProps } from '../../../challenge';
+import { useVisibleLoop } from '../../../use-visible-loop';
 
 const floorLength = 152 / 14;
 const raisedLength = 5.2;
@@ -15,7 +15,7 @@ function transition(time: number, start: number, end: number) {
   return part * part * (3 - 2 * part);
 }
 
-export function CraneDemo({ copy }: { copy: Copy }) {
+export function Demo({ copy }: { copy: Copy }) {
   const { panel, time } = useVisibleLoop(demoDuration, 3450);
   const reach = startReach + (destination - startReach) * transition(time, 2000, 4350);
   const lift = transition(time, 450, 1800) - transition(time, 4550, 6100);
@@ -59,8 +59,8 @@ const controls = [
   { key: 'trolleyAcceleration', min: 0.6, max: 2.4, step: 0.2, unit: 'acceleration' },
 ] as const;
 
-export function CraneExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab copy={copy} defaults={standardCrane} controls={controls} challenge={challenges.crane}
+export function Lab({ copy, challenges }: LabProps) {
+  return <MechanicsLab copy={copy} defaults={standardCrane} controls={controls} challenges={challenges}
     simulate={simulateCrane} speed={1.4}
     scene={(inputs, frame) => <CraneScene copy={copy} reach={frame?.reach ?? startReach}
       cableLength={inputs.cableLength} angle={frame?.rotation.angle ?? 0} showPlumb />}

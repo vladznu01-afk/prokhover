@@ -1,10 +1,11 @@
-import { challenges } from './challenge';
+import { timedRun } from '../../../physics/simulation';
+import type { LabProps } from '../../../challenge';
 import { useId } from 'react';
-import { measure, type Copy } from './format';
-import { MechanicsLab } from './mechanics-lab';
-import { rollingDefaults, rollingMill, timedRun } from './mechanics-models';
-import { ToothedWheel } from './toothed-wheel';
-import { useVisibleLoop } from './use-visible-loop';
+import { measure, type Copy } from '../../../format';
+import { MechanicsLab } from '../../../mechanics-lab';
+import { rollingDefaults, rollingMill } from './model';
+import { ToothedWheel } from '../../../toothed-wheel';
+import { useVisibleLoop } from '../../../use-visible-loop';
 
 function RollingScene({ copy, settings, time }: { copy: Copy; settings: typeof rollingDefaults; time: number }) {
   const { turns, lengthRatio } = rollingMill(settings);
@@ -80,13 +81,13 @@ function RollingScene({ copy, settings, time }: { copy: Copy; settings: typeof r
   </div>;
 }
 
-export function RollingDemo({ copy }: { copy: Copy }) {
+export function Demo({ copy }: { copy: Copy }) {
   const { panel, time } = useVisibleLoop(5000, 3300);
   return <div ref={panel}><RollingScene copy={copy} settings={rollingDefaults} time={time / 1000} /></div>;
 }
 
-export function RollingExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab challenge={challenges.rolling} copy={copy} defaults={rollingDefaults}
+export function Lab({ copy, challenges }: LabProps) {
+  return <MechanicsLab challenges={challenges} copy={copy} defaults={rollingDefaults}
     controls={[
       { key: 'driveTeeth', min: 16, max: 30, step: 2, unit: 'teeth' },
       { key: 'drivenTeeth', min: 32, max: 54, step: 2, unit: 'teeth' },

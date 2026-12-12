@@ -1,0 +1,79 @@
+prokhover:
+  laboratory:
+    experiments:
+      timepieces:
+        chapter: mechanics
+        challenges:
+        - id: period
+          control: length
+          metric: period
+          target: 1.5
+          tolerance: 0.03
+          translations:
+            ru:
+              title: Период маятника
+              question: Какой длины нужен маятник, чтобы полный ход туда и обратно занял около {target}? Начальный угол 8°.
+              hint: Если цикл слишком долгий, укороти маятник. Полный цикл включает два промежутка между тиками.
+              explanation: При малом угле период пропорционален квадратному корню из длины. При длине 0,55 м полный цикл занимает
+                около 1,49 с.
+            en:
+              title: Pendulum period
+              question: What pendulum length gives a full round trip of about {target}? Start at 8°.
+              hint: Shorten the pendulum if the cycle takes too long. One full cycle spans two tick intervals.
+              explanation: At small angles the period scales with the square root of length. At 0.55 m the round trip takes
+                about 1.49 s.
+        translations:
+          ru:
+            animation-title: Как качание превращается в тиканье
+            animation-intro: Следите за двумя концами зелёного анкера. Они по очереди удерживают колесо. При каждом шаге колеса секундная стрелка смещается на одно деление.
+            description: "Оставь начальный угол 8°. Запусти маятник длиной 0,3 м, затем 1,5 м. Сравни, сколько щелчков каждый сделает за одинаковые 8 секунд."
+            fallback: Длинный маятник качается медленнее. У маятника длиной около метра между соседними щелчками проходит примерно секунда.
+            labels:
+              catchToothDetail: "Второй упор ловит зуб. Стрелка продвинулась."
+              catchTooth: "Следующий захват"
+              releaseToothDetail: "Маятник отводит упор. Колесо делает шаг."
+              releaseTooth: "Зуб свободен"
+              lockToothDetail: "Анкер упирается в зуб. Колесо ждёт."
+              lockTooth: "Удержание"
+              diagram: Слева часовой механизм с гирей, зубчатым колесом, анкером и маятником. Справа циферблат с красной секундной стрелкой.
+              movement: Пунктир между колёсами показывает общий вал
+              dial: Справа — циферблат
+              length: Длина маятника
+              amplitude: Начальный угол
+              halfCycle: Между щелчками
+              period: Полный цикл маятника
+              elapsed: Время опыта
+              ticks: Число щелчков
+              metre: м
+              degree: °
+              second: с
+              run: Запустить опыт
+              reset: Сбросить
+              assumptions: Модель рассчитывает свободное качание без трения. Шаг колеса и стрелки привязан к проходу через середину. Сцепление показано схематически. Небольшой толчок маятнику приходит от колеса и в расчёте не учитывается.
+          en:
+            animation-title: How a swing becomes a tick
+            animation-intro: Watch the two ends of the green anchor. They take turns holding the wheel. Each step of the wheel moves the seconds hand by one mark.
+            description: "Keep the starting angle at 8°. Run the 0.3 m pendulum, then the 1.5 m pendulum. Compare how many ticks each makes over the same eight seconds."
+            fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
+            labels:
+              catchToothDetail: "The other pallet catches a tooth. The hand has advanced."
+              catchTooth: "Catch"
+              releaseToothDetail: "The pendulum moves the pallet. The wheel takes a step."
+              releaseTooth: "Release"
+              lockToothDetail: "The anchor holds a tooth. The wheel waits."
+              lockTooth: "Lock"
+              diagram: The clock movement is on the left, with a weight, escape wheel, anchor and pendulum. The dial on the right has a red seconds hand.
+              movement: The dashed link between the wheels shows a shared shaft
+              dial: Right — dial
+              length: Pendulum length
+              amplitude: Starting angle
+              halfCycle: Time between ticks
+              period: Full swing period
+              elapsed: Elapsed simulation time
+              ticks: Tick count
+              metre: m
+              degree: °
+              second: s
+              run: Run experiment
+              reset: Reset
+              assumptions: The model calculates a free swing without friction. The wheel and hand advance when the pendulum passes through the middle. The contacts are schematic. The calculation omits the small impulse that the wheel gives the pendulum.

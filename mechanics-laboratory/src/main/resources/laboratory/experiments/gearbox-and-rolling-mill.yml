@@ -1,0 +1,84 @@
+prokhover:
+  laboratory:
+    experiments:
+      gearbox-and-rolling-mill:
+        chapter: mechanics
+        challenges:
+        - id: length
+          control: thickness
+          metric: lengthRatio
+          target: 1.6
+          translations:
+            ru:
+              title: Длина полосы
+              question: Исходная толщина полосы 8 мм. Какую толщину выбрать, чтобы получить коэффициент удлинения {target}?
+              hint: Ширина и объём сохраняются. Чем тоньше полоса на выходе, тем она длиннее.
+              explanation: При постоянной ширине произведение длины и толщины сохраняется. Отношение длин равно 8 ÷ 5 = 1,6.
+            en:
+              title: Strip length
+              question: The strip starts 8 mm thick. Which final thickness gives a length ratio of {target}?
+              hint: Width and volume stay constant. A thinner strip must be longer.
+              explanation: At constant width, length times thickness stays constant. The length ratio is 8 ÷ 5 = 1.6.
+        translations:
+          ru:
+            animation-title: От вращения шестерён до выхода полосы
+            animation-intro: Слева малая шестерня вращает большую медленнее. Справа валки вращаются навстречу друг другу и протягивают металл через узкий зазор.
+            description: "Сначала запусти передачу 20 → 40 зубьев и сравни метки после одного оборота входного вала. Затем оставь шестерни прежними и сравни полосы толщиной 8 и 4 мм по общей шкале."
+            fallback: При 20 зубьях на ведущей шестерне и 40 на ведомой выходной вал делает пол-оборота на один оборот входного. Полоса толщиной 8 мм, прокатанная до 4 мм без изменения ширины, становится примерно вдвое длиннее.
+            labels:
+              centimetre: "см"
+              afterRolling: "После прокатки"
+              beforeRolling: "До прокатки"
+              samePiece: "Один отрезок металла на общей шкале"
+              rollDrive: "Зелёная линия показывает путь вращения к обоим валкам. Верхний и нижний крутятся в разные стороны."
+              outputShaft: "Выход"
+              inputShaft: "Вход"
+              rollDiagram: "Разводка привода показана зелёной линией. Два валка крутятся в разные стороны и подают металл вправо."
+              gearDiagram: "Малая шестерня делает один оборот, большая поворачивает выходной вал в противоположную сторону."
+              diagram: Слева пара шестерён. Справа металлическая полоса проходит между двумя вращающимися валками.
+              left: "Шестерни и выходной вал"
+              right: "Вращение обоих валков"
+              driveTeeth: Зубья ведущей шестерни
+              drivenTeeth: Зубья ведомой шестерни
+              thickness: Толщина полосы после прокатки
+              turns: Выходных оборотов на один входной
+              torqueRatio: Выигрыш в моменте
+              lengthRatio: Длина полосы относительно исходной
+              run: Запустить опыт
+              reset: Сбросить
+              teeth: зуб.
+              mm: мм
+              revolutions: об.
+              times: ×
+              assumptions: Модель считает передачу без потерь и прокатку без изменения ширины и объёма. Начальная толщина полосы 8 мм.
+          en:
+            animation-title: From turning gears to a rolled strip
+            animation-intro: On the left, the small gear turns the large gear more slowly. On the right, two rolls turn in opposite directions and pull metal through a narrow gap.
+            description: "First run the 20-tooth driver and 40-tooth driven gear. Compare the markers after one turn of the input shaft. Then keep the gears fixed and compare the strips at 8 mm and 4 mm on the same scale."
+            fallback: With 20 teeth on the driver and 40 on the driven gear, one input turn gives half an output turn. An 8 mm strip rolled to 4 mm at the same width grows to about twice its length.
+            labels:
+              centimetre: "cm"
+              afterRolling: "After rolling"
+              beforeRolling: "Before rolling"
+              samePiece: "The same strip on one scale"
+              rollDrive: "The green line traces the drive to both rolls. The upper and lower rolls turn in opposite directions."
+              outputShaft: "Output"
+              inputShaft: "Input"
+              rollDiagram: "The green line shows the drive going to both rolls. The rolls rotate in opposite directions and feed the metal to the right."
+              gearDiagram: "The small gear makes one turn while the larger gear turns the output shaft in the opposite direction."
+              diagram: A pair of gears on the left. On the right, a metal strip passes between two rotating rolls.
+              left: "Gears and output shaft"
+              right: "Both rolls turning"
+              driveTeeth: Driver teeth
+              drivenTeeth: Driven gear teeth
+              thickness: Strip thickness after rolling
+              turns: Output turns per input turn
+              torqueRatio: Torque multiplication
+              lengthRatio: Strip length relative to start
+              run: Run experiment
+              reset: Reset
+              teeth: teeth
+              mm: mm
+              revolutions: rev
+              times: ×
+              assumptions: The model ignores gear losses and assumes the strip keeps its width and volume. The starting thickness is 8 mm.

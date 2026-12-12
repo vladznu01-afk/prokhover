@@ -1,9 +1,9 @@
-import { bicycleTransmission, simulateBicycle, standardBicycle, type BicycleInputs } from './bicycle-model';
-import { measure, type Copy } from './format';
-import { MechanicsLab } from './mechanics-lab';
-import { challenges } from './challenge';
-import { ToothedWheel } from './toothed-wheel';
-import { useVisibleLoop } from './use-visible-loop';
+import { bicycleTransmission, simulateBicycle, standardBicycle, type BicycleInputs } from './model';
+import { measure, type Copy } from '../../../format';
+import { MechanicsLab } from '../../../mechanics-lab';
+import type { LabProps } from '../../../challenge';
+import { ToothedWheel } from '../../../toothed-wheel';
+import { useVisibleLoop } from '../../../use-visible-loop';
 
 const rearX = 129;
 const chainringX = 301;
@@ -75,7 +75,7 @@ const presets = [
   { front: 48, rear: 16, cadence: 60 },
 ];
 
-export function BicycleDemo({ copy }: { copy: Copy }) {
+export function Demo({ copy }: { copy: Copy }) {
   const { panel, time } = useVisibleLoop(3400, 2200);
   const turns = Math.max(0, Math.min(1, (time - 300) / 1700));
   return (
@@ -103,14 +103,14 @@ export function BicycleDemo({ copy }: { copy: Copy }) {
   );
 }
 
-export function BicycleExperiment({ copy }: { copy: Copy }) {
+export function Lab({ copy, challenges }: LabProps) {
   const controls = [
     { key: 'front', min: 24, max: 52, step: 2, unit: 'teeth' },
     { key: 'rear', min: 12, max: 36, step: 2, unit: 'teeth' },
     { key: 'cadence', min: 40, max: 110, step: 5, unit: 'rpm' },
   ] as const;
 
-  return <MechanicsLab copy={copy} defaults={standardBicycle} controls={controls} challenge={challenges.bicycle}
+  return <MechanicsLab copy={copy} defaults={standardBicycle} controls={controls} challenges={challenges}
     simulate={simulateBicycle} speed={0.65}
     scene={(inputs, turns) => <BicycleScene inputs={inputs} turns={turns ?? 0} copy={copy} />}
     metrics={inputs => {

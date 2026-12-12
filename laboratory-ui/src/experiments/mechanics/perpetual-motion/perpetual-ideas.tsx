@@ -1,7 +1,7 @@
 import { type ReactNode } from 'react';
-import { type Copy } from './format';
-import { DemoCard } from './mechanics-lab';
-import { useVisibleLoop } from './use-visible-loop';
+import { type Copy } from '../../../format';
+import { DemoCard } from '../../../mechanics-lab';
+import { useVisibleLoop } from '../../../use-visible-loop';
 
 function Idea({ title, diagram, promise, catchText, draw }: {
   title: string; diagram: string; promise: string; catchText: string;

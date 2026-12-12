@@ -1,6 +1,6 @@
 import { useId } from 'react';
-import { rotate } from './physics/planar';
-import { type Copy } from './format';
+import { rotate } from '../../../physics/planar';
+import { type Copy } from '../../../format';
 
 const mastX = 211;
 const trolleyY = 87;

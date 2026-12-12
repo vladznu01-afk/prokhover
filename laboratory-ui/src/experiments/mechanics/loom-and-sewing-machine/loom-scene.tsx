@@ -1,4 +1,4 @@
-import { type Copy } from './format';
+import { type Copy } from '../../../format';
 
 const warpPositions = Array.from({ length: 12 }, (_, index) => 77 + index * 19);
 const left = 54;

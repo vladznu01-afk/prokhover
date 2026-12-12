@@ -1,8 +1,8 @@
 import {
   firstContact, gravity, integrateBody, integrateRotation, radiansPerDegree, rotate, tangentVelocity,
-} from './physics/planar.ts';
-import type { Body, Point, Rotation, Surface } from './physics/planar.ts';
-import { simulate } from './physics/simulation.ts';
+} from '../../../physics/planar.ts';
+import type { Body, Point, Rotation, Surface } from '../../../physics/planar.ts';
+import { simulate } from '../../../physics/simulation.ts';
 
 export type LeverInputs = {
   loadWeight: number;

@@ -1,5 +1,5 @@
 import { useId } from 'react';
-import { type Copy } from './format';
+import { type Copy } from '../../../format';
 
 const needleX = 142;
 const fabricTop = 103;

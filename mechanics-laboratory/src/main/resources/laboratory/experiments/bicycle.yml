@@ -1,0 +1,89 @@
+prokhover:
+  laboratory:
+    experiments:
+      bicycle:
+        chapter: mechanics
+        challenges:
+        - id: distance
+          control: rear
+          metric: distance
+          target: 4.2
+          translations:
+            ru:
+              title: Путь за оборот
+              question: Спереди 36 зубьев. Сколько нужно сзади, чтобы проехать {target} за оборот педалей?
+              hint: За оборот колеса велосипед проходит 2,1 м. Чем меньше зубьев сзади, тем больше оборотов делает колесо.
+              explanation: За оборот педалей цепь проходит 36 зубьев. Задняя звезда с 18 зубьями делает два оборота, и колесо
+                проходит 2 × 2,1 м.
+            en:
+              title: Distance per turn
+              question: The front ring has 36 teeth. How many rear teeth give {target} per pedal turn?
+              hint: One wheel turn covers 2.1 m. Fewer rear teeth give more wheel turns.
+              explanation: One pedal turn moves the chain by 36 teeth. The 18-tooth rear sprocket turns twice, so the wheel
+                covers 2 × 2.1 m.
+        - id: speed
+          control: cadence
+          metric: speed
+          target: 18.9
+          translations:
+            ru:
+              title: Скорость велосипеда
+              question: Спереди 36 зубьев, сзади 24. Как часто нужно крутить педали, чтобы ехать со скоростью {target}?
+              hint: За один оборот педалей велосипед проезжает 3,15 м. Найди расстояние за минуту, а затем за час.
+              explanation: При 100 оборотах в минуту велосипед проезжает 315 м за минуту. За час это 18,9 км.
+            en:
+              title: Bicycle speed
+              question: With 36 teeth in front and 24 at the rear, how fast should you pedal to travel at {target}?
+              hint: One pedal turn moves the bicycle 3.15 m. Work out the distance per minute, then per hour.
+              explanation: At 100 turns per minute the bicycle covers 315 m each minute, or 18.9 km in an hour.
+        translations:
+          ru:
+            animation-title: Один оборот педалей на двух передачах
+            animation-intro: Обе пары педалей делают по одному обороту. Красная метка на заднем колесе показывает, сколько оборотов успевает сделать колесо, а полоса под схемой — какой путь проехал бы велосипед.
+            description: "Оставь переднюю звезду и темп прежними. Сравни задние звёзды на 16 и 32 зуба. Перед запуском реши, какая передача даст больший путь за оборот и на какой легче начать подъём."
+            fallback: При 32 зубьях на обеих звёздах колесо делает один оборот на оборот педалей. При 48 зубьях спереди и 16 сзади оно делает три.
+            labels:
+              wheelTorque: "Момент на колесе при том же нажиме"
+              diagram: Велосипед сбоку. Цепь связывает переднюю звезду у педалей с задней звездой в центре колеса. Красные метки показывают вращение колёс.
+              low: Передняя звезда 32, задняя 32
+              high: Передняя звезда 48, задняя 16
+              front: Зубья передней звезды
+              rear: Зубья задней звезды
+              cadence: Частота педалирования
+              ratio: Обороты колеса на оборот педалей
+              distance: Путь за оборот педалей
+              speed: Скорость при заданном темпе
+              torque: Отношение момента на колесе к моменту на педалях
+              run: Запустить опыт
+              reset: Сбросить
+              teeth: зуб.
+              rpm: об/мин
+              turns: об.
+              metre: м
+              speedUnit: км/ч
+              assumptions: Модель считает передачу при постоянном темпе. Окружность колеса 2,1 м, колёса катятся без проскальзывания. Сопротивление дороги и потери в цепи не учитываются.
+          en:
+            animation-title: One pedal turn in two gears
+            animation-intro: Both sets of pedals turn once. The red mark on each rear wheel shows its rotation, and the bar shows how far the bicycle would travel.
+            description: "Keep the front chainring and cadence fixed. Compare rear sprockets with 16 and 32 teeth. Before running, decide which gear will travel farther per turn and which will make it easier to start climbing."
+            fallback: With 32 teeth on both sprockets the wheel turns once per turn of the pedals. With 48 teeth at the front and 16 at the back it turns three times.
+            labels:
+              wheelTorque: "Wheel torque for the same push"
+              diagram: A bicycle seen from the side. The chain links the chainring at the pedals to the sprocket at the centre of the rear wheel. Red markers show wheel rotation.
+              low: 32 teeth front, 32 rear
+              high: 48 teeth front, 16 rear
+              front: Front chainring teeth
+              rear: Rear sprocket teeth
+              cadence: Pedalling cadence
+              ratio: Wheel turns per pedal turn
+              distance: Distance per pedal turn
+              speed: Speed at this cadence
+              torque: Wheel torque relative to pedal torque
+              run: Run experiment
+              reset: Reset
+              teeth: teeth
+              rpm: rpm
+              turns: rev
+              metre: m
+              speedUnit: km/h
+              assumptions: The model holds cadence constant. Wheel circumference is 2.1 m and the tyres roll without slipping. Road resistance and drivetrain losses are ignored.

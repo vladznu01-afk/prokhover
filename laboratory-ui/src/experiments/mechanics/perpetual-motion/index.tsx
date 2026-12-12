@@ -1,10 +1,10 @@
-import { challenges } from './challenge';
-import { measure, type Copy } from './format';
-import { DemoCard, MechanicsLab } from './mechanics-lab';
-import { energyDefaults, initialRotorEnergy, simulateEnergy } from './mechanics-models';
+import type { LabProps } from '../../../challenge';
+import { measure, type Copy } from '../../../format';
+import { DemoCard, MechanicsLab } from '../../../mechanics-lab';
+import { energyDefaults, initialRotorEnergy, simulateEnergy } from './model';
 import { PerpetualIdeas } from './perpetual-ideas';
-import { radiansPerDegree } from './physics/planar';
-import { useVisibleLoop } from './use-visible-loop';
+import { radiansPerDegree } from '../../../physics/planar';
+import { useVisibleLoop } from '../../../use-visible-loop';
 
 function Bench({ copy, angle, powered, heat }: {
   copy: Copy; angle: number; powered: boolean; heat: number;
@@ -77,7 +77,7 @@ function BenchComparison({ copy }: { copy: Copy }) {
   );
 }
 
-export function EnergyDemo({ copy }: { copy: Copy }) {
+export function Demo({ copy }: { copy: Copy }) {
   return <>
     <BenchComparison copy={copy} />
     <PerpetualIdeas copy={copy} />
@@ -106,8 +106,8 @@ function EnergyBudget({ copy, work, stored, heat }: { copy: Copy; work: number; 
   </div>;
 }
 
-export function EnergyExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab challenge={challenges.energy} copy={copy} defaults={energyDefaults}
+export function Lab({ copy, challenges }: LabProps) {
+  return <MechanicsLab challenges={challenges} copy={copy} defaults={energyDefaults}
     controls={[
       { key: 'resistance', min: 0, max: 1.4, step: 0.2, unit: 'resistanceUnit' },
       { key: 'motorTorque', min: 0, max: 10, step: 0.2, unit: 'torqueUnit' },

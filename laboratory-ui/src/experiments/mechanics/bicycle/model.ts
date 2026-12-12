@@ -1,4 +1,4 @@
-import { simulate } from './physics/simulation.ts';
+import { simulate } from '../../../physics/simulation.ts';
 
 export type BicycleInputs = { front: number; rear: number; cadence: number };
 export const standardBicycle = { front: 36, rear: 24, cadence: 60 };

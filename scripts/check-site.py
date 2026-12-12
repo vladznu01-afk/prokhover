@@ -109,12 +109,10 @@ def check_site(base):
             if error:
                 errors.append(f"{path}: {error}")
                 continue
-            route = re.match(r"^(/en)?/(article|category/it-tech/articles|learning-mode)/", path)
-            if route:
-                key = (*route.groups(), links.descriptions[0])
-                previous = descriptions.setdefault(key, path)
-                if previous != path:
-                    errors.append(f"{path}: same meta description as {previous}")
+            key = " ".join(links.descriptions[0].split()).casefold()
+            previous = descriptions.setdefault(key, path)
+            if previous != path:
+                errors.append(f"{path}: same meta description as {previous}")
             for target in links.targets:
                 address = urlsplit(urljoin(site_origin + path, target))
                 if address.scheme in {"http", "https"} and address.hostname in site_hosts:
@@ -141,6 +139,7 @@ def wait_for_port(process, log):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("jar", type=Path)
+    parser.add_argument("--browser", action="store_true", help="Exercise laboratory tasks in Chrome")
     args = parser.parse_args()
     java_home = os.environ.get("JAVA_HOME")
     java = str(Path(java_home) / "bin/java") if java_home else "java"
@@ -157,6 +156,9 @@ def main():
             errors = check_site(f"http://127.0.0.1:{port}")
             if errors:
                 raise SystemExit("\n".join(errors))
+            if args.browser:
+                script = Path(__file__).resolve().parents[1] / "laboratory-ui/verification/browser.mjs"
+                subprocess.run(["node", str(script), f"http://127.0.0.1:{port}"], check=True)
         finally:
             process.terminate()
             try:

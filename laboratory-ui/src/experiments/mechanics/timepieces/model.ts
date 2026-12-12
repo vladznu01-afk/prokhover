@@ -1,5 +1,5 @@
-import { gravity, integrateRotation, radiansPerDegree, type Rotation } from './physics/planar.ts';
-import { simulate } from './physics/simulation.ts';
+import { gravity, integrateRotation, radiansPerDegree, type Rotation } from '../../../physics/planar.ts';
+import { simulate } from '../../../physics/simulation.ts';
 
 export type ClockInputs = { length: number; amplitude: number };
 export const standardClock = { length: 1, amplitude: 8 };

@@ -1,10 +1,10 @@
-import { simulateClock, standardClock } from './clock-model';
-import type { Copy } from './format';
-import { radiansPerDegree } from './physics/planar';
-import { MechanicsLab } from './mechanics-lab';
-import { challenges } from './challenge';
-import { ToothedWheel } from './toothed-wheel';
-import { useVisibleLoop } from './use-visible-loop';
+import { simulateClock, standardClock } from './model';
+import type { Copy } from '../../../format';
+import { radiansPerDegree } from '../../../physics/planar';
+import { MechanicsLab } from '../../../mechanics-lab';
+import type { LabProps } from '../../../challenge';
+import { ToothedWheel } from '../../../toothed-wheel';
+import { useVisibleLoop } from '../../../use-visible-loop';
 
 const driveTeeth = 28;
 const pinionTeeth = 12;
@@ -149,7 +149,7 @@ function EscapementSteps({ copy, active }: { copy: Copy; active: number }) {
   </ol>;
 }
 
-export function ClockDemo({ copy }: { copy: Copy }) {
+export function Demo({ copy }: { copy: Copy }) {
   const { panel, time } = useVisibleLoop(6000, 2625);
   const angle = 0.18 * Math.cos(time / 1000 * Math.PI);
   const ticks = Math.floor((time + 500) / 1000);
@@ -169,13 +169,13 @@ export function ClockDemo({ copy }: { copy: Copy }) {
   );
 }
 
-export function ClockExperiment({ copy }: { copy: Copy }) {
+export function Lab({ copy, challenges }: LabProps) {
   const controls = [
     { key: 'length', min: 0.3, max: 1.5, step: 0.05, unit: 'metre' },
     { key: 'amplitude', min: 4, max: 20, step: 1, unit: 'degree' },
   ] as const;
 
-  return <MechanicsLab copy={copy} defaults={standardClock} controls={controls} challenge={challenges.clock}
+  return <MechanicsLab copy={copy} defaults={standardClock} controls={controls} challenges={challenges}
     simulate={simulateClock} speed={1.3}
     scene={(inputs, frame, labels, playback) => {
       const completed = playback && playback.index === playback.simulation.frames.length - 1;

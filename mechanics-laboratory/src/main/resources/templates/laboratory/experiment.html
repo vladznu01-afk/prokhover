@@ -3,6 +3,13 @@
     <span data-label="instructions" th:text="${laboratoryExperiment.description}"></span>
     <span th:each="label : ${laboratoryExperiment.labels}" th:data-label="${label.key}" th:text="${label.value}"></span>
   </template>
+  <template th:fragment="challenges" data-laboratory-challenges>
+    <div th:each="task : ${laboratoryChallenges}" th:data-id="${task.id}" th:data-control="${task.control}"
+         th:data-metric="${task.metric}" th:data-target="${task.target}" th:data-tolerance="${task.tolerance}"
+         th:data-maximum="${task.maximum}" th:data-first-above-step="${task.firstAboveStep}">
+      <span th:each="field : ${task.translations[language.code]}" th:data-label="${field.key}" th:text="${field.value}"></span>
+    </div>
+  </template>
   <section th:fragment="demonstration" class="lab-lesson" th:id="|${topic.urlSlug}-animation|"
            th:aria-labelledby="|${topic.urlSlug}-animation-heading|">
     <h2 th:id="|${topic.urlSlug}-animation-heading|" th:text="${laboratoryExperiment.animationTitle}">Mechanism demonstration</h2>

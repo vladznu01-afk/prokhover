@@ -1,10 +1,11 @@
-import { challenges } from './challenge';
-import { type Copy } from './format';
+import { timedRun } from '../../../physics/simulation';
+import type { LabProps } from '../../../challenge';
+import { type Copy } from '../../../format';
 import { LoomScene } from './loom-scene';
-import { DemoCard, MechanicsLab } from './mechanics-lab';
-import { sewingDefaults, stitching, timedRun } from './mechanics-models';
+import { DemoCard, MechanicsLab } from '../../../mechanics-lab';
+import { sewingDefaults, stitching } from './model';
 import { SewingScene } from './sewing-scene';
-import { useVisibleLoop } from './use-visible-loop';
+import { useVisibleLoop } from '../../../use-visible-loop';
 
 const loomStages = ['loomOpen', 'loomPass', 'loomPack', 'loomSwap'];
 const sewingStages = ['sewPierce', 'sewCatch', 'sewTighten', 'sewFeed'];
@@ -74,15 +75,15 @@ function StitchingDemo({ copy }: { copy: Copy }) {
   </DemoCard>;
 }
 
-export function TextileDemo({ copy }: { copy: Copy }) {
+export function Demo({ copy }: { copy: Copy }) {
   return <div className="textile-demo">
     <WeavingDemo copy={copy} />
     <StitchingDemo copy={copy} />
   </div>;
 }
 
-export function TextileExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab challenge={challenges.sewing} copy={copy} defaults={sewingDefaults}
+export function Lab({ copy, challenges }: LabProps) {
+  return <MechanicsLab challenges={challenges} copy={copy} defaults={sewingDefaults}
     controls={[
       { key: 'stitchLength', min: 2, max: 6, step: 0.5, unit: 'mm' },
       { key: 'stitchesPerMinute', min: 30, max: 120, step: 10, unit: 'perMinute' },

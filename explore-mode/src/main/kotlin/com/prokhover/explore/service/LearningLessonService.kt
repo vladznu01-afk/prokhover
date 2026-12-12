@@ -32,19 +32,30 @@ class LearningLessonService(
     private val chaptersBySlug = chapters.associateBy { it.slug }
     private val topicsByUrlSlug = chapters.flatMap { chapter -> chapter.topics.map { chapter to it } }
         .associateBy { (_, topic) -> topic.urlSlug }
-    private val lessons = properties.lessons.mapValues { (_, lesson) ->
+    private val locales = setOf("ru", "en")
+    private val lessons = properties.lessons.mapValues { (id, lesson) ->
+        require(lesson.markdown.keys == locales && locales.all { !lesson.illustration.alt[it].isNullOrBlank() }) {
+            "Missing RU/EN Markdown or illustration alt for $id"
+        }
         lesson.markdown.mapValues { (language, path) -> loadLesson(lesson, language, path, parser, renderer) }
     }
 
     init {
+        for ((id, translations) in lessons) {
+            require(translations.values.map { lesson -> lesson.notes.map { it.id } }.distinct().size == 1) {
+                "Mismatched RU/EN note order for $id"
+            }
+        }
         require(chaptersBySlug.size == chapters.size) { "Explore chapter slugs must be unique" }
         require(topicsByUrlSlug.size == chapters.sumOf { it.topics.size }) { "Explore topic URL slugs must be globally unique" }
         for (chapter in chapters) {
+            require(locales.all { !chapter.title[it].isNullOrBlank() }) { "Missing chapter title: ${chapter.slug}" }
             require(chapter.topics.isNotEmpty()) { "Explore chapter ${chapter.slug} must have topics" }
             require(chapter.topics.distinctBy { it.slug }.size == chapter.topics.size) {
                 "Explore topic slugs must be unique in ${chapter.slug}"
             }
             for (topic in chapter.topics) {
+                require(locales.all { !topic.title[it].isNullOrBlank() }) { "Missing topic title: ${topic.slug}" }
                 val lessonIds = listOfNotNull(topic.lesson) + topic.followUpLessons
                 require(topic.followUpLessons.isEmpty() || topic.lesson != null) {
                     "Explore topic ${topic.slug} needs a first lesson"

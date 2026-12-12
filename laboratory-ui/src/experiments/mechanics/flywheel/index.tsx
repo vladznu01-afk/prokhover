@@ -1,11 +1,11 @@
-import { challenges } from './challenge';
-import { measure, type Copy } from './format';
-import { DemoCard, MechanicsLab } from './mechanics-lab';
+import type { LabProps } from '../../../challenge';
+import { measure, type Copy } from '../../../format';
+import { DemoCard, MechanicsLab } from '../../../mechanics-lab';
 import {
   flywheelDefaults, flywheelMaxSpeed, flywheelRunTime, flywheelStartSpeed, flywheelState, simulateFlywheel,
-} from './mechanics-models';
-import { radiansPerDegree } from './physics/planar';
-import { useVisibleLoop } from './use-visible-loop';
+} from './model';
+import { radiansPerDegree } from '../../../physics/planar';
+import { useVisibleLoop } from '../../../use-visible-loop';
 
 type FlywheelSettings = typeof flywheelDefaults;
 type FlywheelFrame = ReturnType<typeof flywheelState>;
@@ -85,7 +85,7 @@ function EnergyFlow({ copy, charging }: { copy: Copy; charging: boolean }) {
   </div>;
 }
 
-export function FlywheelDemo({ copy }: { copy: Copy }) {
+export function Demo({ copy }: { copy: Copy }) {
   const { panel, time } = useVisibleLoop(null, 2600);
   // Only the graph cursor wraps. The wheels preserve their angle between motor cycles.
   const seconds = time / demoCycleMilliseconds;
@@ -124,8 +124,8 @@ function labPhase(frame: FlywheelFrame) {
   return frame.charging ? 'charging' : 'releasing';
 }
 
-export function FlywheelExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab challenge={challenges.flywheel} copy={copy} defaults={flywheelDefaults}
+export function Lab({ copy, challenges }: LabProps) {
+  return <MechanicsLab challenges={challenges} copy={copy} defaults={flywheelDefaults}
     controls={[
       { key: 'rimMass', min: 4, max: 16, step: 2, unit: 'kg' },
       { key: 'pulse', min: 1, max: 4, step: 0.5, unit: 'torqueUnit' },

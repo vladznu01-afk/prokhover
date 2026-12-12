@@ -1,12 +1,12 @@
-import type { Playback } from './physics/use-playback';
+import type { Playback } from '../../../physics/use-playback';
 import { useMemo } from 'react';
 import { LeverScene } from './lever-scene';
-import { measure, type Copy } from './format';
-import { useVisibleLoop } from './use-visible-loop';
-import { handStep, liftingSetup, leverForces, simulateLever, standardLever, verticalTravelCm, type LeverFrame, type LeverInputs } from './lever-model';
-import { radiansPerDegree } from './physics/planar';
-import { MechanicsLab } from './mechanics-lab';
-import { challenges } from './challenge';
+import { measure, type Copy } from '../../../format';
+import { useVisibleLoop } from '../../../use-visible-loop';
+import { handStep, liftingSetup, leverForces, simulateLever, standardLever, verticalTravelCm, type LeverFrame, type LeverInputs } from './model';
+import { radiansPerDegree } from '../../../physics/planar';
+import { MechanicsLab } from '../../../mechanics-lab';
+import type { LabProps } from '../../../challenge';
 
 const comparisonArms = [0.5, 1];
 const maxComparisonForce = leverForces({ ...standardLever, effortArm: comparisonArms[0] }).balanceForce;
@@ -14,7 +14,7 @@ const comparisonLiftCm = 16;
 const comparisonAngle = Math.asin(comparisonLiftCm / (100 * standardLever.loadArm)) * 180 / Math.PI;
 const maxComparisonTravel = verticalTravelCm(comparisonArms[1], comparisonAngle);
 
-export function LeverDemo({ copy }: { copy: Copy }) {
+export function Demo({ copy }: { copy: Copy }) {
   const { panel, time } = useVisibleLoop(4400, 1200);
   // Rise, hold for comparison, return, then briefly rest at horizontal.
   const progress = Math.max(0, Math.min(1, time / 950, (3950 - time) / 950));
@@ -84,8 +84,8 @@ function LeverRun({ inputs, copy, playback }: { inputs: LeverInputs; copy: Copy;
                      flight={{ extent, stone: detached ? frame.stone.position : undefined, trail }} />;
 }
 
-export function LeverExperiment({ copy }: { copy: Copy }) {
-  return <MechanicsLab copy={copy} defaults={standardLever} guidedDefaults={liftingSetup} controls={controls} challenge={challenges.lever}
+export function Lab({ copy, challenges }: LabProps) {
+  return <MechanicsLab copy={copy} defaults={standardLever} guidedDefaults={liftingSetup} controls={controls} challenges={challenges}
     simulate={(inputs, guided) => simulateLever(inputs, guided)} speed={0.65}
     scene={(inputs, _, labels, playback) => <LeverRun inputs={inputs} copy={labels} playback={playback} />}
     metrics={inputs => {

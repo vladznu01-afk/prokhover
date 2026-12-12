@@ -1,8 +1,8 @@
 import { useId } from 'react';
-import { handStep, leverGeometry, type LeverInputs } from './lever-model';
-import type { Point } from './physics/planar';
+import { handStep, leverGeometry, type LeverInputs } from './model';
+import type { Point } from '../../../physics/planar';
 
-import type { Copy } from './format';
+import type { Copy } from '../../../format';
 
 const pivotX = 310;
 const pivotY = 143;

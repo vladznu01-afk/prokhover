@@ -15,7 +15,8 @@ import java.time.LocalDate
 class ArticleCatalog {
     private val languages = SiteLanguage.entries.map { it.code }.toSet()
     private val loader = YamlPropertySourceLoader()
-    private val entries = PathMatchingResourcePatternResolver()
+    private val resolver = PathMatchingResourcePatternResolver()
+    private val entries = resolver
         .getResources("classpath*:content/articles/*/article.yml")
         .map { resource ->
             val slug = resource.url.path.substringBeforeLast('/').substringAfterLast('/')
@@ -26,11 +27,18 @@ class ArticleCatalog {
             require(metadata.translations.keys == languages) { "Expected $languages for $slug" }
             require(metadata.position > 0) { "Invalid position: $slug" }
             slug to metadata
-        }
+        }.sortedBy { it.second.position }
 
     init {
         require(entries.isNotEmpty()) { "No article directories found" }
         require(entries.distinctBy { it.first }.size == entries.size) { "Duplicate article slug" }
+        val slugs = entries.map { it.first }.toSet()
+        for (markdown in resolver.getResources("classpath*:content/articles/*/*.md")) {
+            val slug = markdown.url.path.substringBeforeLast('/').substringAfterLast('/')
+            require(slug in slugs && markdown.filename?.removeSuffix(".md") in languages) {
+                "Unexpected article file or missing article.yml: $markdown"
+            }
+        }
         entries.groupBy { it.second.position }.forEach { (position, group) ->
             require(group.size == 1) { "Duplicate position $position: ${group.map { it.first }}" }
         }

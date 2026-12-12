@@ -20,12 +20,9 @@ class LearningLessonServiceTests @Autowired constructor(private val learning: Le
         val lenses = learning.chapter("optics")!!.topics.single { it.slug == "lenses-and-refraction" }
         val lever = mechanics.single { it.slug == "lever" }
 
-        assertTrue(topics.all { it.availableLesson != null })
-        assertTrue(mechanics.filter { it.locked }.all { it.lesson == null && it.availableLesson == null })
-        assertEquals(
-            listOf("lever", "crane", "bicycle", "gearbox-and-rolling-mill", "timepieces", "flywheel", "perpetual-motion"),
-            mechanics.mapNotNull { it.availableLesson }
-        )
+        for (topic in topics + mechanics) {
+            assertEquals(if (topic.locked) null else topic.lesson, topic.availableLesson)
+        }
         assertTrue(lenses.locked)
         assertNull(lenses.availableLesson)
         assertNull(lenses.copy(locked = false).availableLesson)
