@@ -1,4 +1,4 @@
-.markdown-content img[src*="/graph-theory/"] {
+.markdown-content img[src^="/articles/graph-theory/diagrams/"] {
   max-width: 640px;
   margin: 1.5em auto;
 }

@@ -38,8 +38,8 @@
   <link rel="stylesheet" th:href="@{/css/highways.css}"
         th:if="${article != null and article.entry.slug == 'us-highway-numbering'}">
   <th:block th:if="${article != null and article.entry.slug == 'graph-theory'}">
-    <link rel="stylesheet" th:href="@{/css/graph-theory.css}">
-    <script defer th:src="@{/js/graph-theory.js}"></script>
+    <link rel="stylesheet" th:href="@{/articles/graph-theory/article.css}">
+    <script defer th:src="@{/articles/graph-theory/bridge-game.js}"></script>
   </th:block>
   <link rel="stylesheet" th:href="@{/css/statistics.css(v=3)}"
         th:if="${article != null and article.entry.slug == 'what-is-statistics'}">
