@@ -5,10 +5,12 @@ prokhover:
         categories:
           science:
             name: Наука и технологии
-            description: Живые системы, космос, изобретения и энергия.
+            description: Математика, живые системы, космос, изобретения и энергия.
             short-name: Наука
             position: 2
             subcategories:
+              - slug: mathematics
+                name: Математика
               - slug: biology
                 name: Биология
               - slug: space
