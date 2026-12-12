@@ -6,7 +6,7 @@
 
 You get €45 by adding €3 to every ticket. The arithmetic works. Two words from the price list have disappeared, “per group”.
 
-![Three tickets at €12 total €36. One firing fee of €3 brings the bill to €39.](/articles/shared/prompt-engineering/bill-en.svg)
+![Three tickets at €12 total €36. One firing fee of €3 brings the bill to €39.](/articles/shared/prompt-engineering/bill-en.svg?v=2)
 
 Ask for the part of the solution you can compare with the price list.
 
