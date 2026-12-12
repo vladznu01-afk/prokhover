@@ -6,7 +6,7 @@ prokhover:
     guidance:
       ru:
         guided: Задание
-        free: Свободный опыт
+        free: Свободный режим
         goal: Цель
         previous: Прошлый опыт
         prediction: Твой прогноз
@@ -17,7 +17,7 @@ prokhover:
         belowGoal: Ниже цели
       en:
         guided: Challenge
-        free: Free experiment
+        free: Free mode
         goal: Target
         previous: Previous trial
         prediction: Your prediction
