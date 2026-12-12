@@ -6,6 +6,9 @@ prokhover:
           ru: explore/lever/ru.md
           en: explore/lever/en.md
         illustration:
+          alt:
+            ru: Камень лежит на коротком левом плече доски. Треугольная опора разделяет короткое плечо и длинный правый конец.
+            en: A rock rests on the short left arm of a board. A triangular support separates it from the longer right arm.
           src: /images/learning/lever.webp
           width: 1536
           height: 1024

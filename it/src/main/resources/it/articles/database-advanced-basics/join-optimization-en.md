@@ -1,8 +1,8 @@
 # JOIN Optimization Basics
 
-## Зачем это нужно
+## Why this matters
 
-This article explains a practical backend concept from first principles. We do not start with framework magic: first define the problem, then place the tool in the application flow, and only then write code. This makes it easier for a beginner to read an existing project and understand why an annotation or command belongs at a particular layer.
+Use keys, indexes and the execution plan to investigate why a JOIN processes more rows than expected.
 
 Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
 

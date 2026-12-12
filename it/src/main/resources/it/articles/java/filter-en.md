@@ -1,8 +1,8 @@
 # filter()
 
-## Зачем это нужно
+## Why this matters
 
-Modern Java code often processes collections of objects such as users, orders, products, and query results. Lambdas and the Stream API describe what should happen to data without mixing business rules with manual indexes and temporary variables. This makes code compact, but requires a clear understanding of types, operation order, and evaluation timing.
+How filter() tests each element of a Java stream and determines which objects reach the next stage.
 
 This article moves from the basic term to a practical pipeline. A lambda is not a standalone data type; it becomes a value of a specific functional interface. A Stream does not store elements and does not replace a Collection: it is a computation pipeline that reads a source and builds a result.
 
