@@ -96,7 +96,26 @@ Suppose you walk steadily at one metre per second. The first half metre takes ha
 
 Every finite sum falls short of one. Yet the gap can be made smaller than any positive amount you choose. We call one the **limit** of these sums. At one second you reach the door. We’ve divided one second into infinitely many parts in our minds. You didn’t have to stop at a single boundary.
 
-## Can a paradox produce a real contradiction?
+## Hilbert’s hotel paradox. Every room is taken, yet there’s room for one more
+
+So far we’ve divided a finite line into smaller and smaller pieces. Now imagine infinitely many objects, all the same size.
+
+In a thought experiment by German mathematician **David Hilbert**, a hotel has rooms numbered 1, 2, 3 and so on forever. Each room has one occupant. Another guest arrives at midnight. How can the hotel offer them a private room without sending anyone away?
+
+The manager asks everyone to move to the next room at the same time. The guest in room 1 moves to 2, the guest in 2 moves to 3, the guest in 100 moves to 101. In an ordinary hotel someone would be left in the corridor. Here there is no last room, so everyone has somewhere to go. Room 1 is now free.
+
+A bus arrives at the full hotel. Its passengers are also numbered from one to infinity. Can you free up all the odd-numbered rooms for them at once?
+
+<details class="paradox-proof">
+<summary>Where should the guest in room 17 go?</summary>
+
+To room 34. Each resident doubles their room number. The first three residents take rooms 2, 4 and 6. Passengers take 1, 3, 5 and so on. Passenger 17 gets room 33, next door to the former occupant of room 17.
+
+</details>
+
+The odd thing is that the even rooms are only part of the hotel, yet there are enough of them for every resident. Mathematicians compare the sizes of infinite sets by pairing their members. Each room number **n** has exactly one even partner **2n**, and every even number has a partner. [The infinite hotel in the Encyclopedia of Mathematics](https://encyclopediaofmath.org/wiki/Hilbert_infinite_hotel)
+
+## The liar paradox. Can a paradox produce a real contradiction?
 
 Read this sentence.
 
