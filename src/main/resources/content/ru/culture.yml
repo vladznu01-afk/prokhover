@@ -1694,8 +1694,8 @@ prokhover:
 
                   <figure class="highway-map">
                     <div class="highway-route-maps">
-                      <img src="/images/us-highways-i95-overview.avif" width="756" height="627" alt="I-95 выделена зелёным на карте США от Флориды до канадской границы в штате Мэн. Круг отмечает район Нью-Йорка." loading="lazy" decoding="async">
-                      <img src="/images/us-highways-i95-detail-en.avif" width="756" height="627" alt="Участок I-95 крупным планом. От Нью-Йорка в сторону Бостона — I-95 North, в сторону Филадельфии — I-95 South." loading="lazy" decoding="async">
+                      <img src="/articles/us-highway-numbering/diagrams/i95-overview.avif" width="756" height="627" alt="I-95 выделена зелёным на карте США от Флориды до канадской границы в штате Мэн. Круг отмечает район Нью-Йорка." loading="lazy" decoding="async">
+                      <img src="/articles/us-highway-numbering/diagrams/i95-detail-en.avif" width="756" height="627" alt="Участок I-95 крупным планом. От Нью-Йорка в сторону Бостона — I-95 North, в сторону Филадельфии — I-95 South." loading="lazy" decoding="async">
                     </div>
                     <figcaption>I-95 на карте США и участок вокруг Нью-Йорка крупным планом. Зелёная линия показывает трассу, оранжевая точка — Нью-Йорк. Карта составлена по <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2025.html">дорожным данным TIGER/Line</a> и <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html">границам штатов Бюро переписи США</a>.</figcaption>
                   </figure>
@@ -1726,7 +1726,7 @@ prokhover:
                   Это схемы, по которым легко запомнить правило. У конкретной дороги форма может отличаться. [Как присваивают номера Interstate — FHWA](https://www.fhwa.dot.gov/programadmin/interstate.cfm)
 
                   <figure class="highway-map">
-                    <img src="/images/us-highways-interstate-map.avif" width="1280" height="791" alt="Карта сети Interstate в 48 смежных штатах США. Линии соединяют западное и восточное побережья, южные и северные штаты." loading="lazy" decoding="async">
+                    <img src="/articles/us-highway-numbering/diagrams/interstate-map.avif" width="1280" height="791" alt="Карта сети Interstate в 48 смежных штатах США. Линии соединяют западное и восточное побережья, южные и северные штаты." loading="lazy" decoding="async">
                     <figcaption>Сеть Interstate в смежных штатах на карте 2007 года. Карта показывает, как магистрали образуют общую сеть. <a href="https://commons.wikimedia.org/wiki/File:Interstate_Highways.svg">Карта Дэвида Бенбенника</a>, общественное достояние. Уменьшена и переведена в AVIF.</figcaption>
                   </figure>
 
@@ -1746,7 +1746,7 @@ prokhover:
                     </figure>
                     <figure>
                       <div class="highway-sign-layout">
-                        <img src="/images/us-highways-us-1-shield.avif" width="360" height="360" alt="Белый щит с чёрной цифрой 1" loading="lazy" decoding="async">
+                        <img src="/articles/us-highway-numbering/images/us-1-shield.avif" width="360" height="360" alt="Белый щит с чёрной цифрой 1" loading="lazy" decoding="async">
                         <div class="highway-numbering" aria-hidden="true" lang="en">
                           <span><small>West</small>U.S. 97</span><span>←</span><span><small>East</small>U.S. 1</span>
                         </div>
@@ -1770,7 +1770,7 @@ prokhover:
                   У Додж-Сити в Канзасе U.S. 56 проходит по открытой равнине. Здесь можно ехать по обычному двухполосному шоссе и сворачивать на местные дороги. Западнее города маршрут проходит через Симаррон. Неподалёку сохранилось место, где обозы исторического Санта-Фе-трейла переправлялись через реку Арканзас. Это два разных маршрута, проходящих по одному району. [U.S. 56 у Додж-Сити — KDOT](https://www.ksdot.gov/Home/Components/News/News/6511/394?widgetId=3525) · [История переправы у Симаррона — NPS](https://www.nps.gov/places/cimarron-crossing-park.htm)
 
                   <figure class="highway-photo">
-                    <img src="/images/us-highways-us-56.avif" width="1440" height="960" alt="Сгенерированная иллюстрация двухполосного участка U.S. 56 среди полей западного Канзаса." loading="lazy" decoding="async">
+                    <img src="/articles/us-highway-numbering/images/us-56.avif" width="1440" height="960" alt="Сгенерированная иллюстрация двухполосного участка U.S. 56 среди полей западного Канзаса." loading="lazy" decoding="async">
                   </figure>
 
                   ## I-95. Скоростная ось Атлантического побережья
@@ -1778,7 +1778,7 @@ prokhover:
                   I-95 тянется от границы с Канадой у Холтона в штате Мэн до Майами во Флориде. Магистраль связывает крупные городские районы Восточного побережья и принимает поток с местных дорог через развязки. На участке у города номер **95** по-прежнему обозначает всю магистраль, а отдельный номер на табличке **Exit** — конкретный съезд. [Маршрут I-95 — Служба охраны рыбных ресурсов и диких животных США](https://www.fws.gov/story/wildlife-refuges-i-95)
 
                   <figure class="highway-photo">
-                    <img src="/images/us-highways-i-95.avif" width="1440" height="960" alt="Сгенерированная иллюстрация многополосной I-95 с разделёнными проезжими частями и развязкой." loading="lazy" decoding="async">
+                    <img src="/articles/us-highway-numbering/images/i-95.avif" width="1440" height="960" alt="Сгенерированная иллюстрация многополосной I-95 с разделёнными проезжими частями и развязкой." loading="lazy" decoding="async">
                   </figure>
 
                   Идея объяснить нумерацию на примерах навеяна статьёй [«Нумерация дорог США и математика»](https://habr.com/ru/articles/399235/).

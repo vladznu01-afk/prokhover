@@ -1,0 +1,47 @@
+.card-fees-total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .35rem .7rem;
+  font-size: 1.1rem;
+}
+
+.card-fees .card-fees-label { margin-top: .8rem; }
+
+.card-fees-bar {
+  display: grid;
+  grid-template-columns: 12fr 3fr 3fr 2fr;
+  height: 1.125rem;
+  overflow: hidden;
+  border-radius: .25rem;
+}
+
+.card-fees-bar span:first-child,
+.card-fees dl > div:first-child { --fee-color: #297461; }
+.card-fees-bar span:nth-child(2),
+.card-fees dl > div:nth-child(2) { --fee-color: #316390; }
+.card-fees-bar span:nth-child(3),
+.card-fees dl > div:nth-child(3) { --fee-color: #a36125; }
+.card-fees-bar span:nth-child(4),
+.card-fees dl > div:nth-child(4) { --fee-color: #785387; }
+.card-fees-bar span { background: var(--fee-color); }
+
+.card-fees dl {
+  display: grid;
+  gap: .45rem;
+  margin: .85rem 0 0;
+}
+
+.card-fees dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: .65rem;
+  padding-inline-start: .55rem;
+  border-inline-start: .25rem solid var(--fee-color);
+}
+
+.card-fees dd {
+  margin: 0;
+  font-weight: 650;
+  white-space: nowrap;
+}

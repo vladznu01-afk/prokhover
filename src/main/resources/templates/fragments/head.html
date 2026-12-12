@@ -35,25 +35,16 @@
     <link rel="stylesheet" th:href="@{${laboratoryUi.stylesheet}}">
     <script type="module" th:src="@{${laboratoryUi.script}}"></script>
   </th:block>
-  <link rel="stylesheet" th:href="@{/css/highways.css}"
-        th:if="${article != null and article.entry.slug == 'us-highway-numbering'}">
-  <th:block th:if="${article != null and article.entry.slug == 'graph-theory'}">
-    <link rel="stylesheet" th:href="@{/articles/graph-theory/article.css}">
-    <script defer th:src="@{/articles/graph-theory/bridge-game.js}"></script>
+  <th:block th:if="${article != null}">
+    <link rel="stylesheet" th:href="@{/articles/shared/money-diagram.css}"
+          th:if="${article.entry.slug == 'what-is-money' or article.entry.slug == 'where-card-payment-fees-go'}">
+    <link rel="stylesheet" th:if="${article.stylesheet != null}" th:href="@{${article.stylesheet}}">
+    <script defer th:if="${article.entry.slug == 'graph-theory'}" th:src="@{/articles/graph-theory/bridge-game.js}"></script>
+    <script defer th:if="${article.entry.lifeWheel}" th:src="@{/articles/time-management-wheel-of-life/life-wheel.js}"></script>
   </th:block>
-  <link rel="stylesheet" th:href="@{/css/statistics.css(v=3)}"
-        th:if="${article != null and article.entry.slug == 'what-is-statistics'}">
-  <link rel="stylesheet" th:href="@{/css/money.css(v=2)}"
-        th:if="${article != null and (article.entry.slug == 'what-is-money' or article.entry.slug == 'where-card-payment-fees-go')}">
-  <link rel="stylesheet" th:href="@{/css/resolutions.css}"
-        th:if="${article != null and article.entry.slug == 'why-we-make-and-break-new-years-resolutions'}">
   <link rel="stylesheet" th:href="@{/css/learning.css(v=10)}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
   <link rel="stylesheet" th:href="@{/css/explore-pagination.css}" th:if="${catalogPage != null}">
   <script defer th:src="@{/js/explore-pagination.js(v=2)}" th:if="${catalogPage != null}"></script>
   <link rel="stylesheet" th:href="@{/css/it.css(v=2)}" th:if="${#strings.startsWith(localizedPath, '/category/it-tech')}">
-  <th:block th:if="${article != null and article.entry.lifeWheel}">
-    <link rel="stylesheet" th:href="@{/css/life-wheel.css}">
-    <script defer th:src="@{/js/life-wheel.js}"></script>
-  </th:block>
 </head>
 </html>

@@ -1,0 +1,1 @@
+.money-diagram .money-ledger li + li::before { content: none; }

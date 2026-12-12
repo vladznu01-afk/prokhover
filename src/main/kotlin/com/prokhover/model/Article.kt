@@ -7,7 +7,8 @@ data class Article(
     val category: String,
     val categoryName: String,
     val html: String,
-    val cover: Cover? = null
+    val cover: Cover? = null,
+    val stylesheet: String? = null
 ) {
     val coverAlt: String get() = entry.imageAlt.ifBlank { entry.title }
 

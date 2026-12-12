@@ -44,7 +44,10 @@ class ContentService(
                 val document = parser.parse(article.body)
                 // The article template provides the page title.
                 (document.firstChild as? Heading)?.takeIf { it.level == 1 }?.unlink()
-                Article(article, slug, category.name, renderer.render(document), covers[article.image])
+                val stylesheet = "/articles/${article.slug}/article.css".takeIf {
+                    ClassPathResource("static$it").exists()
+                }
+                Article(article, slug, category.name, renderer.render(document), covers[article.image], stylesheet)
             }.sortedBy { it.entry.position }
             val articlesByTopic = articles.groupBy { it.entry.subcategory }
             val subcategories = category.subcategories.map { topic ->

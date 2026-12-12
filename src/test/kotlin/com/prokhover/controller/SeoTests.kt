@@ -27,6 +27,22 @@ class SeoTests {
     )
 
     @Test
+    fun `article assets load only on the pages that use them`() {
+        for (prefix in listOf("", "/en")) {
+            val graph = get("$prefix/article/graph-theory").body()
+            assertTrue("/articles/graph-theory/article.css" in graph)
+            assertTrue("/articles/graph-theory/bridge-game.js" in graph)
+            assertTrue("/articles/shared/" !in graph)
+            val fees = get("$prefix/article/where-card-payment-fees-go").body()
+            assertTrue("/articles/shared/money-diagram.css" in fees)
+            assertTrue("/articles/where-card-payment-fees-go/article.css" in fees)
+            assertTrue("/articles/graph-theory/" !in fees)
+            val plain = get("$prefix/article/static-electricity").body()
+            assertTrue("/articles/" !in plain)
+        }
+    }
+
+    @Test
     fun `sitemap lists canonical translations and omits locked topics`() {
         val sitemap = get("/sitemap.xml")
         assertEquals(200, sitemap.statusCode())
