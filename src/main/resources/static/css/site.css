@@ -166,11 +166,11 @@ a { color: inherit; text-decoration: none; }
   color: #fff;
 }
 
-.article-page { padding-block: 70px 120px; }
+.article-page { padding-block: 32px 120px; }
 .back-link { color: #6d8589; font-size: 12px; }
 
 .article-label {
-  margin-top: 70px;
+  margin-top: 24px;
   color: #f47868;
   font-size: 10px;
   font-weight: 700;
@@ -377,7 +377,7 @@ a { color: inherit; text-decoration: none; }
   .category-intro { padding-block: 30px 16px; }
   .card-body { padding: 18px; }
   .article-page { padding-block: 24px 60px; }
-  .article-label { margin-top: 32px; }
+  .article-label { margin-top: 16px; }
   .article-lead,
   .markdown-content { font-size: 17px; }
   .article-cover { margin-block: 28px 32px; }
