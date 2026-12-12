@@ -1,0 +1,95 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="448" viewBox="0 0 720 448" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="violet" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#f6e8ff"/>
+      <stop offset="1" stop-color="#b68cd9"/>
+    </radialGradient>
+    <radialGradient id="gold" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#fff6bf"/>
+      <stop offset="1" stop-color="#e39a32"/>
+    </radialGradient>
+    <radialGradient id="coral" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#fff3c3"/>
+      <stop offset="1" stop-color="#f07c36"/>
+    </radialGradient>
+    <radialGradient id="blue" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#e5fcff"/>
+      <stop offset="1" stop-color="#61b9cf"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="720" height="448" rx="20" fill="#f8faf8" stroke="none" stroke-width="2"/>
+  <text x="156" y="49" fill="#633497" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="28">Nucleus</text>
+  <text x="492" y="49" fill="#107578" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="28">Cytoplasm</text>
+  <path d="M0 79H212 Q309 84 310 198 V232 H299V294H310V332 Q308 407 198 411H0Z" stroke="none" stroke-width="0" fill="#eee5fa"/>
+  <path d="M25 90 H213 Q299 90 299 192V231 M299 295V330Q299 400 209 400H25" stroke="#936abc" stroke-width="4" fill="none"/>
+  <path d="M25 79 H213 Q310 79 310 192V231 M310 295V330Q310 411 209 411H25" stroke="#936abc" stroke-width="4" fill="none"/>
+  <path d="M55 181V181" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M71 211V151" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M87 211V151" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M103 181V181" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M119 151V211" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M135 151V211" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M151 181V181" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M167 211V151" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M183 211V151" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M199 181V181" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M215 151V211" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M231 151V211" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M247 181V181" stroke="#bba0d6" stroke-width="5" fill="none"/>
+  <path d="M55 181C87 280 119 82 151 181S215 82 247 181" stroke="#633497" stroke-width="7" fill="none"/>
+  <path d="M55 181C87 82 119 280 151 181S215 280 247 181" stroke="#aa72cd" stroke-width="7" fill="none"/>
+  <text x="150" y="129" fill="#633497" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">DNA</text>
+  <path d="M148 224Q170 264 224 264H650Q671 264 682 249" stroke="#107578" stroke-width="6" fill="none"/>
+  <path d="M228 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M242 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M256 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M270 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M284 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M298 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M312 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M326 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M340 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M354 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M368 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M382 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M396 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M410 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M424 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M438 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M452 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M466 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M480 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M494 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M508 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M522 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M536 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M550 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M564 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M578 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M592 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M606 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M620 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M634 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <path d="M648 264v-11" stroke="#107578" stroke-width="4" fill="none"/>
+  <g transform="translate(327 227) rotate(0) scale(1)">
+    <path d="M0 0H65" stroke="#14394a" stroke-width="5" fill="none"/>
+    <path d="M71 0l-15 -9v18Z" stroke="#14394a" stroke-width="2" fill="#14394a"/>
+  </g>
+  <text x="183" y="312" fill="#107578" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27">mRNA</text>
+  <path d="M421 251C397 208 439 157 478 177C526 128 594 193 566 251Z" stroke="#b7772c" stroke-width="3" fill="url(#gold)"/>
+  <path d="M421 271Q405 332 494 332T568 271Z" stroke="#b7772c" stroke-width="3" fill="url(#gold)"/>
+  <text x="497" y="373" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="28">Ribosome</text>
+  <ellipse cx="495" cy="211" rx="12" ry="12" fill="url(#coral)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="495" cy="188" rx="12" ry="12" fill="url(#violet)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="499" cy="165" rx="12" ry="12" fill="url(#blue)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="514" cy="148" rx="12" ry="12" fill="url(#coral)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="535" cy="138" rx="12" ry="12" fill="url(#violet)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="559" cy="138" rx="12" ry="12" fill="url(#blue)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="581" cy="130" rx="12" ry="12" fill="url(#coral)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="595" cy="110" rx="12" ry="12" fill="url(#violet)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="617" cy="102" rx="12" ry="12" fill="url(#blue)" stroke="#14394a" stroke-width="1.6"/>
+  <ellipse cx="641" cy="106" rx="12" ry="12" fill="url(#coral)" stroke="#14394a" stroke-width="1.6"/>
+  <text x="486" y="94" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">Amino acid</text>
+  <text x="462" y="120" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="23">chain</text>
+</svg>

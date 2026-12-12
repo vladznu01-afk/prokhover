@@ -1,0 +1,216 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="415" viewBox="0 0 720 415" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="violet" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#f6e8ff"/>
+      <stop offset="1" stop-color="#b68cd9"/>
+    </radialGradient>
+    <radialGradient id="coral" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#fff3c3"/>
+      <stop offset="1" stop-color="#f07c36"/>
+    </radialGradient>
+    <radialGradient id="blue" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#e5fcff"/>
+      <stop offset="1" stop-color="#61b9cf"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="720" height="415" rx="20" fill="#f8faf8" stroke="none" stroke-width="2"/>
+  <rect x="0" y="262" width="720" height="153" rx="16" fill="#e1f4f3" stroke="none" stroke-width="2"/>
+  <text x="360" y="40" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27">Outside the cell</text>
+  <text x="360" y="392" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27">Inside the cell</text>
+  <g transform="translate(18 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(18 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(46 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(46 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(74 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(74 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(102 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(102 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(130 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(130 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(158 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(158 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(186 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(186 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(214 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(214 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(242 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(242 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(270 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(270 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(298 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(298 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(326 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(326 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(354 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(354 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(382 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(382 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(410 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(410 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(578 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(578 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(606 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(606 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(634 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(634 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(662 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(662 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(690 150) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(690 268) rotate(180) scale(1)">
+    <ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#blue)" stroke="#107578" stroke-width="1.8"/>
+    <path d="M-5 12V34L-10 42V53 M5 12V53" stroke="#bc8432" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(447 209) rotate(0) scale(1)">
+    <path d="M-25 -50C-39 -91 16 -106 26 -68C33 -34 11 -22 22 17C46 92 -22 110 -26 64C-28 34 -15 -19 -25 -50Z" stroke="#633497" stroke-width="3" fill="url(#violet)"/>
+  </g>
+  <g transform="translate(549 209) rotate(180) scale(1)">
+    <path d="M-25 -50C-39 -91 16 -106 26 -68C33 -34 11 -22 22 17C46 92 -22 110 -26 64C-28 34 -15 -19 -25 -50Z" stroke="#633497" stroke-width="3" fill="url(#violet)"/>
+  </g>
+  <ellipse cx="76" cy="101" rx="13" ry="13" fill="url(#coral)" stroke="#b54814" stroke-width="2"/>
+  <ellipse cx="96" cy="101" rx="13" ry="13" fill="url(#coral)" stroke="#b54814" stroke-width="2"/>
+  <ellipse cx="138" cy="80" rx="13" ry="13" fill="url(#coral)" stroke="#b54814" stroke-width="2"/>
+  <ellipse cx="158" cy="80" rx="13" ry="13" fill="url(#coral)" stroke="#b54814" stroke-width="2"/>
+  <ellipse cx="190" cy="108" rx="13" ry="13" fill="url(#coral)" stroke="#b54814" stroke-width="2"/>
+  <ellipse cx="210" cy="108" rx="13" ry="13" fill="url(#coral)" stroke="#b54814" stroke-width="2"/>
+  <ellipse cx="122" cy="328" rx="13" ry="13" fill="url(#coral)" stroke="#b54814" stroke-width="2"/>
+  <ellipse cx="142" cy="328" rx="13" ry="13" fill="url(#coral)" stroke="#b54814" stroke-width="2"/>
+  <ellipse cx="463" cy="88" rx="18" ry="18" fill="url(#violet)" stroke="#633497" stroke-width="2"/>
+  <text x="463" y="97" fill="#633497" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27">+</text>
+  <ellipse cx="523" cy="73" rx="18" ry="18" fill="url(#violet)" stroke="#633497" stroke-width="2"/>
+  <text x="523" y="82" fill="#633497" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27">+</text>
+  <ellipse cx="573" cy="105" rx="18" ry="18" fill="url(#violet)" stroke="#633497" stroke-width="2"/>
+  <text x="573" y="114" fill="#633497" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27">+</text>
+  <ellipse cx="496" cy="331" rx="18" ry="18" fill="url(#violet)" stroke="#633497" stroke-width="2"/>
+  <text x="496" y="340" fill="#633497" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27">+</text>
+  <path d="M200 134V289" stroke="white" stroke-width="11" fill="none"/>
+  <g transform="translate(200 133) rotate(90) scale(1)">
+    <path d="M0 0H158" stroke="#14394a" stroke-width="5" fill="none"/>
+    <path d="M164 0l-15 -9v18Z" stroke="#14394a" stroke-width="2" fill="#14394a"/>
+  </g>
+  <g transform="translate(497 115) rotate(90) scale(1)">
+    <path d="M0 0H176" stroke="#14394a" stroke-width="5" fill="none"/>
+    <path d="M182 0l-15 -9v18Z" stroke="#14394a" stroke-width="2" fill="#14394a"/>
+  </g>
+  <text x="313" y="98" fill="#b54814" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">Oxygen</text>
+  <text x="635" y="85" fill="#633497" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">Ions</text>
+  <text x="604" y="343" fill="#633497" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">Channel</text>
+  <path d="M570 315L554 275" stroke="#633497" stroke-width="2" fill="none"/>
+</svg>

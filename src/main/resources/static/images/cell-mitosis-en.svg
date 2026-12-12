@@ -1,0 +1,134 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="600" viewBox="0 0 720 600" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="aqua" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#98dfdb"/>
+    </radialGradient>
+    <radialGradient id="gold" cx=".42" cy=".35" r=".7">
+      <stop stop-color="#fff6bf"/>
+      <stop offset="1" stop-color="#e39a32"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="720" height="600" rx="20" fill="#f8faf8" stroke="none" stroke-width="2"/>
+  <g transform="translate(180 133) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="153" ry="104" fill="url(#aqua)" stroke="#107578" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="148" ry="99" fill="none" stroke="white" stroke-width="2"/>
+    <ellipse cx="0" cy="0" rx="79" ry="76" fill="#f1e4fa" stroke="#9a72bd" stroke-width="3"/>
+    <g transform="translate(-31 -11) rotate(-25) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#633497" stroke-width="14" fill="none"/>
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#633497" stroke-width="14" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(34 12) rotate(30) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.75)">
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#b54814" stroke-width="14" fill="none"/>
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#ffab53" stroke-width="7" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#b54814" stroke-width="14" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#ffab53" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <path d="M-119 0q14 -59.2 86 -86.95" stroke="#107578" stroke-width="2" fill="none"/>
+    <path d="M-119 0q14 59.2 86 86.95" stroke="#107578" stroke-width="2" fill="none"/>
+    <ellipse cx="-119" cy="0" rx="8" ry="8" fill="url(#gold)" stroke="#b54814" stroke-width="2"/>
+    <path d="M119 0q-14 -59.2 -86 -86.95" stroke="#107578" stroke-width="2" fill="none"/>
+    <path d="M119 0q-14 59.2 -86 86.95" stroke="#107578" stroke-width="2" fill="none"/>
+    <ellipse cx="119" cy="0" rx="8" ry="8" fill="url(#gold)" stroke="#b54814" stroke-width="2"/>
+  </g>
+  <text x="180" y="279" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="29">1   Prophase</text>
+  <g transform="translate(540 133) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="153" ry="104" fill="url(#aqua)" stroke="#107578" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="148" ry="99" fill="none" stroke="white" stroke-width="2"/>
+    <path d="M-127 0Q-111 -59.2 0 -37M-127 0L0 -37" stroke="#107578" stroke-width="2.4" fill="none"/>
+    <path d="M-127 0Q-111 59.2 0 37M-127 0L0 37" stroke="#107578" stroke-width="2.4" fill="none"/>
+    <ellipse cx="-127" cy="0" rx="8" ry="8" fill="url(#gold)" stroke="#b54814" stroke-width="2"/>
+    <path d="M127 0Q111 -59.2 0 -37M127 0L0 -37" stroke="#107578" stroke-width="2.4" fill="none"/>
+    <path d="M127 0Q111 59.2 0 37M127 0L0 37" stroke="#107578" stroke-width="2.4" fill="none"/>
+    <ellipse cx="127" cy="0" rx="8" ry="8" fill="url(#gold)" stroke="#b54814" stroke-width="2"/>
+    <g transform="translate(0 -37) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.92)">
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#633497" stroke-width="14" fill="none"/>
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#633497" stroke-width="14" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(0 37) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.69)">
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#b54814" stroke-width="14" fill="none"/>
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#ffab53" stroke-width="7" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#b54814" stroke-width="14" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#ffab53" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+  </g>
+  <text x="540" y="279" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="29">2   Metaphase</text>
+  <g transform="translate(180 420) rotate(0) scale(1)">
+    <ellipse cx="0" cy="0" rx="153" ry="104" fill="url(#aqua)" stroke="#107578" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="148" ry="99" fill="none" stroke="white" stroke-width="2"/>
+    <path d="M-127 0Q-111 -59.2 -77 -37M-127 0L-77 -37" stroke="#107578" stroke-width="2.4" fill="none"/>
+    <path d="M-127 0Q-111 59.2 -77 37M-127 0L-77 37" stroke="#107578" stroke-width="2.4" fill="none"/>
+    <g transform="translate(-77 -37) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.92)">
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#633497" stroke-width="14" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(-77 37) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.69)">
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#b54814" stroke-width="14" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#ffab53" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <ellipse cx="-127" cy="0" rx="8" ry="8" fill="url(#gold)" stroke="#b54814" stroke-width="2"/>
+    <path d="M127 0Q111 -59.2 77 -37M127 0L77 -37" stroke="#107578" stroke-width="2.4" fill="none"/>
+    <path d="M127 0Q111 59.2 77 37M127 0L77 37" stroke="#107578" stroke-width="2.4" fill="none"/>
+    <g transform="translate(77 -37) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.92)">
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#633497" stroke-width="14" fill="none"/>
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(77 37) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.69)">
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#b54814" stroke-width="14" fill="none"/>
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#ffab53" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <ellipse cx="127" cy="0" rx="8" ry="8" fill="url(#gold)" stroke="#b54814" stroke-width="2"/>
+  </g>
+  <text x="180" y="566" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="29">3   Anaphase</text>
+  <g transform="translate(540 420) rotate(0) scale(1)">
+    <path d="M0 -25 C-28 -25 -32 -87 -89 -87 C-194 -87 -194 87 -89 87 C-32 87 -28 25 0 25 C28 25 32 87 89 87 C194 87 194 -87 89 -87 C32 -87 28 -25 0 -25Z" stroke="#107578" stroke-width="3" fill="url(#aqua)"/>
+    <ellipse cx="-83" cy="0" rx="48" ry="50" fill="#f1e4fa" stroke="#9a72bd" stroke-width="3"/>
+    <g transform="translate(-94 0) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.92)">
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#633497" stroke-width="14" fill="none"/>
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(-72 0) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.69)">
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#b54814" stroke-width="14" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#ffab53" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <ellipse cx="83" cy="0" rx="48" ry="50" fill="#f1e4fa" stroke="#9a72bd" stroke-width="3"/>
+    <g transform="translate(72 0) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.92)">
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#633497" stroke-width="14" fill="none"/>
+        <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(94 0) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(0.69)">
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#b54814" stroke-width="14" fill="none"/>
+        <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#ffab53" stroke-width="7" fill="none"/>
+      </g>
+    </g>
+  </g>
+  <text x="540" y="566" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="29">4   Telophase</text>
+</svg>

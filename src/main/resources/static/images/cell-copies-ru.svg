@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" stroke-linecap="round" stroke-linejoin="round">
+  <defs/>
+  <rect x="0" y="0" width="720" height="360" rx="20" fill="#f8faf8" stroke="none" stroke-width="2"/>
+  <text x="122" y="46" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">До удвоения</text>
+  <text x="359" y="46" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">После</text>
+  <text x="593" y="46" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="25">Расхождение</text>
+  <g transform="translate(137 160) rotate(0) scale(1)">
+    <g transform="translate(0 0) rotate(0) scale(2)">
+      <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#633497" stroke-width="14" fill="none"/>
+      <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+    </g>
+  </g>
+  <g transform="translate(195 160) rotate(0) scale(1)">
+    <path d="M0 0H57" stroke="#14394a" stroke-width="5" fill="none"/>
+    <path d="M63 0l-15 -9v18Z" stroke="#14394a" stroke-width="2" fill="#14394a"/>
+  </g>
+  <g transform="translate(359 160) rotate(0) scale(1)">
+    <g transform="translate(0 0) rotate(0) scale(2)">
+      <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#633497" stroke-width="14" fill="none"/>
+      <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+      <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#633497" stroke-width="14" fill="none"/>
+      <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+    </g>
+  </g>
+  <g transform="translate(456 160) rotate(0) scale(1)">
+    <path d="M0 0H53" stroke="#14394a" stroke-width="5" fill="none"/>
+    <path d="M59 0l-15 -9v18Z" stroke="#14394a" stroke-width="2" fill="#14394a"/>
+  </g>
+  <g transform="translate(565 160) rotate(0) scale(1)">
+    <g transform="translate(0 0) rotate(0) scale(2)">
+      <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#633497" stroke-width="14" fill="none"/>
+      <path d="M-15 -31 Q-4 -19 -4 0 T-17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+    </g>
+  </g>
+  <g transform="translate(623 160) rotate(0) scale(1)">
+    <g transform="translate(0 0) rotate(0) scale(2)">
+      <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#633497" stroke-width="14" fill="none"/>
+      <path d="M15 -31 Q4 -19 4 0 T17 36" stroke="#aa7bdf" stroke-width="7" fill="none"/>
+    </g>
+  </g>
+  <text x="122" y="290" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">1 хромосома</text>
+  <text x="122" y="328" fill="#107578" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24">1 молекула ДНК</text>
+  <text x="359" y="290" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">1 хромосома</text>
+  <text x="359" y="328" fill="#107578" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24">2 молекулы ДНК</text>
+  <text x="593" y="290" fill="#14394a" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="26">2 хромосомы</text>
+  <text x="593" y="328" fill="#107578" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24">по 1 молекуле</text>
+</svg>
