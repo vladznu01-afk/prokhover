@@ -66,6 +66,8 @@ In a thought experiment by German mathematician **David Hilbert**, a hotel has r
 
 The manager asks everyone to move to the next room at the same time. The guest in room 1 moves to 2, the guest in 2 moves to 3, the guest in 100 moves to 101. In an ordinary hotel someone would be left in the corridor. Here there is no last room, so everyone has somewhere to go. Room 1 is now free.
 
+![The top row shows the full hotel. Below, the guest with a suitcase takes room 1 as the residents move from room 1 to 2, from 2 to 3, and so on.](/articles/mathematical-paradoxes/diagrams/hilbert-hotel.svg)
+
 Even a bus with infinitely many passengers can be accommodated. Each resident moves to the room with twice their old number. The first three residents take rooms 2, 4 and 6. That leaves all the odd rooms for the passengers. The resident of room 17 moves to room 34, and passenger 17 gets room 33 next door.
 The odd thing is that the even rooms are only part of the hotel, yet there are enough of them for every resident. Mathematicians compare the sizes of infinite sets by pairing their members. Each room number **n** has exactly one even partner **2n**, and every even number has a partner. [The infinite hotel in the Encyclopedia of Mathematics](https://encyclopediaofmath.org/wiki/Hilbert_infinite_hotel)
 
