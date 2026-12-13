@@ -41,7 +41,13 @@ async function verify(page, slug, tasks, language) {
     assert.doesNotMatch(await lab.innerText(), /undefined|NaN/);
   }
   assert.ok(await lab.locator('.lever-metrics dd').first().isVisible(), slug);
-  assert.ok((await lab.locator('.lever-metrics dd').allInnerTexts()).some(value => /[0-9]/.test(value)), slug);
+  const readings = await lab.locator('.lever-metrics dd').allInnerTexts();
+  if (tasks[0].scenario.wordReadings) {
+    assert.ok(readings.every(value => value.trim() && !/\d/.test(value)), slug);
+    assert.doesNotMatch(await lab.innerText(), /Дж|joule|\d+\s*J\b/i);
+  } else {
+    assert.ok(readings.some(value => /[0-9]/.test(value)), slug);
+  }
   await lab.locator('button').click();
   await lab.locator('[data-task="' + tasks[0].id + '"]').waitFor();
   assert.equal(await feedback.count(), 0);

@@ -4,62 +4,82 @@ prokhover:
       perpetual-motion:
         chapter: mechanics
         challenges:
-        - id: share
+        - id: lamp
           control: lamp
-          metric: available
-          target: 60
+          metric: upper
+          target: 80
           translations:
             ru:
-              title: Сколько можно отдать лампе?
-              question: "Вода отдаёт 100 Дж, на нагрев уходит 20 Дж. Сколько отдать лампе, чтобы на подъём воды осталось {target}?"
-              hint: Сначала вычтите нагрев. Оставшуюся энергию делят лампа и насос.
-              explanation: "Из 80 Дж лампа получает 20 Дж, а на подъём остаётся 60 Дж. Вернуть всю воду не получится."
+              title: Свет или вода?
+              question: "Меняйте яркость лампы. При каком положении ползунка насос вернёт наверх больше всего воды?"
+              hint: Сделайте свет тусклее и посмотрите, к какой отметке поднимется вода.
+              explanation: Когда лампа погасла, насосу досталось больше энергии. Но из-за трения немного воды всё равно осталось внизу.
             en:
-              title: How much can the lamp take?
-              question: "The water releases 100 J and heating takes 20 J. How much can the lamp take to leave {target} for lifting water?"
-              hint: Subtract heating first. Divide the rest between the lamp and the pump.
-              explanation: "Of the remaining 80 J, the lamp takes 20 J and lifting gets 60 J. That cannot return all the water."
+              title: Light or water?
+              question: "Change the brightness of the lamp. Which setting lets the pump return the most water?"
+              hint: Dim the lamp and watch how high the water rises.
+              explanation: Switching off the lamp leaves more energy for the pump. Friction still keeps some water from returning.
         - id: refill
-          control: supply
-          metric: available
+          control: battery
+          metric: upper
           target: 100
           translations:
             ru:
-              title: Верните всю воду
-              question: "Теперь лампа забирает 10 Дж, нагрев по-прежнему отнимает 20 Дж. Сколько энергии нужно добавить извне, чтобы на подъём осталось ровно {target}?"
-              hint: Сложите обе статьи расхода, которые не помогают поднять воду.
-              explanation: Для повторения цикла каждый раз нужны ещё 30 Дж. Если отключить питание, запаса воды наверху хватит лишь на время.
+              title: А если помочь насосу?
+              question: "Лампа снова горит. Подключите батарею к насосу и верните воду к пунктиру. Как понять, что это уже не вечный двигатель?"
+              hint: Внизу ещё есть вода. Попробуйте увеличить помощь батареи.
+              explanation: Бак снова полон, но батарея потратила часть заряда. Чтобы всё повторить, ей придётся снова отдавать энергию.
             en:
-              title: Return all the water
-              question: "The lamp now takes 10 J and heating still takes 20 J. How much energy must come from outside to leave exactly {target} for lifting?"
-              hint: Add the two amounts that do not lift water.
-              explanation: Each cycle needs another 30 J from outside. Disconnect the supply and the upper tank will eventually run dry.
+              title: What if we help the pump?
+              question: "The lamp is back on. Use the battery to bring the water up to the dashed line. What tells you this is not perpetual motion?"
+              hint: Some water is still in the lower tank. Try giving the pump more help.
+              explanation: The tank is full again, but the battery has used some of its charge. It must supply energy again on every pass.
         translations:
           ru:
-            fallback: Из 100 Дж вода отдаёт 20 Дж на нагрев механизма и 10 Дж лампе. На подъём остаётся 70 Дж.
+            fallback: Чем ярче лампа, тем меньше воды насос возвращает наверх.
             labels:
-              lamp: Лампа
-              supply: Внешнее питание
-              available: На подъём воды
-              shortfall: Не хватает
-              surplus: Сверх нужного
-              drop: Падение воды
-              losses: Нагрев
-              sources: Откуда энергия
-              distribution: Куда она идёт
-              joule: Дж
-              assumptions: "Одна порция воды, одна и та же высота. Для подъёма нужно 100 Дж. В этом примере нагрев механизмов всегда забирает 20 Дж за цикл."
+              context: В начале вся вода была в верхнем баке. Рисунок показывает, где она окажется после одного прохода через колесо.
+              lamp: Яркость лампы
+              battery: Помощь батареи
+              off: Не горит
+              dim: Тускло
+              bright: Ярко
+              disconnected: Отключена
+              weak: Слабая
+              strong: Сильная
+              start: В начале
+              after: После работы насоса
+              top: Верхний бак
+              bottom: Нижний бак
+              upper: Верхний бак
+              lower: Нижний бак
+              full: Полный
+              almost: Почти полный
+              partial: Больше половины
+              low: Меньше половины
+              left: Осталась вода
+              empty: Пустой
           en:
-            fallback: Falling water releases 100 J. Heating takes 20 J and the lamp takes 10 J, leaving 70 J to lift water.
+            fallback: The brighter the lamp, the less water the pump returns.
             labels:
-              lamp: Lamp
-              supply: External supply
-              available: Available to lift water
-              shortfall: Shortfall
-              surplus: Surplus
-              drop: Falling water
-              losses: Heating
-              sources: Energy sources
-              distribution: Where it goes
-              joule: J
-              assumptions: "One batch of water at a fixed height. Lifting it takes 100 J. In this example the machinery always dissipates 20 J per cycle."
+              context: All the water starts in the upper tank. The picture shows where it ends up after one pass through the wheel.
+              lamp: Lamp brightness
+              battery: Battery assistance
+              off: "Off"
+              dim: Dim
+              bright: Bright
+              disconnected: Disconnected
+              weak: Low
+              strong: High
+              start: At the start
+              after: After pumping
+              top: Upper tank
+              bottom: Lower tank
+              upper: Upper tank
+              lower: Lower tank
+              full: Full
+              almost: Almost full
+              partial: Over half full
+              low: Under half full
+              left: Water remains
+              empty: Empty

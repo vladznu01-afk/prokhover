@@ -10,10 +10,11 @@ type Controls<Settings> = readonly {
   min: number;
   max: number;
   step: number;
-  unit: string;
+  unit?: string;
+  choices?: readonly string[];
 }[];
 
-type Metric = { key: string; value: number | undefined; unit?: string };
+type Metric = { key: string; value: number | undefined; unit?: string; text?: string };
 
 export function MechanicsLab<Settings extends Record<string, number>, State>({
   copy: common, defaults, controls, simulate, scene, metrics, challenges, speed = 1, details,
@@ -44,8 +45,11 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
   const control = controls.find(item => item.key === challenge.control);
   if (!goal || !control) throw new Error(`Invalid challenge: ${challenge.control} → ${challenge.metric}`);
   const goalUnit = goal.unit ? copy[goal.unit] : '';
+  const value = control.choices
+    ? copy[control.choices[Math.round((inputs[control.key] - control.min) / control.step)]]
+    : measure(inputs[control.key], control.unit ? copy[control.unit] : '');
   const trial = finished && goal.value !== undefined
-    ? { prediction: measure(inputs[control.key], copy[control.unit]), value: goal.value }
+    ? { prediction: value, value: goal.value, text: goal.text }
     : undefined;
 
   const solved = trial && assess(challenge, trial.value) === 'solved';
@@ -88,7 +92,6 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
     setTaskIndex(0);
   }
 
-  const value = measure(inputs[control.key], copy[control.unit]);
   const question = copy.question.replace('{target}', measure(challenge.target, goalUnit));
   return (
     <div data-react-experiment data-task={challenge.id}>
@@ -127,8 +130,8 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
       </div>
       <section className="lab-reading" aria-label={copy.measurements}>
         <dl className="lever-metrics">
-          {readings.map(({ key, value, unit }) => (
-            <div key={key}><dt>{copy[key]}</dt><dd>{value === undefined ? '—' : unit ? measure(value, copy[unit]) : value}</dd></div>
+          {readings.map(({ key, value, unit, text }) => (
+            <div key={key}><dt>{copy[key]}</dt><dd>{text ?? (value === undefined ? '—' : unit ? measure(value, copy[unit]) : value)}</dd></div>
           ))}
         </dl>
         {details?.(inputs, frame)}

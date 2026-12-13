@@ -1,41 +1,35 @@
 # Can a waterwheel become a perpetual motion machine?
 
-Water falls from a tank and turns a wheel. The wheel could drive a pump to lift the water back up. **Could the wheel return all the water and power a lamp without any outside help?** That would make it a perpetual motion machine.
+Picture a house beside a stream. The stream turns a wheel, and a lamp lights up inside. One day the stream runs dry. **What if we caught the water below the wheel and pumped it back up?** The wheel itself could drive the pump.
 
-## Upper tank {#top}
+## Where it starts {#top}
 
-Someone had to lift the water to fill this tank. Now the water can do work as it falls. This store of energy due to height is called **gravitational potential energy**.
+We filled the upper tank. Lifting the water took work. Now all we have to do is open the tap and the water will rush down.
 
-## Wheel {#wheel}
+## What lights the lamp {#wheel}
 
-The stream pushes against the blades and turns the wheel. Connect a generator and it can turn some of that rotational energy into electricity for a lamp.
+The stream pushes the blades. The wheel spins a generator, a device that turns motion into electricity. The lamp lights up.
 
-## Lower tank {#pump}
+## Why we need a pump {#pump}
 
-All the water is still here, but now it is at the bottom. The cross on the right marks where a pump is needed. How much energy would it take to lift the same water back to the same height?
+Water collects in the lower tank. Before it can fall on the wheel again, it has to go back up. The cross on the right marks where the pipe needs a pump.
 
-## How much is left for the lamp?
+## What changes when we switch on the lamp?
 
-Take a batch of water that releases **100 joules** as it falls. A joule (J) is a unit of energy. Lifting that batch back requires at least **100 J** because the amount of water and the height are unchanged.
+Imagine everything works perfectly. Nothing rubs or splashes. The falling water gives the wheel exactly enough energy to lift it back up.
 
 <figure class="lesson-steps pair">
-<figcaption>First imagine machinery with no friction or other losses</figcaption>
-<div><strong>Lamp off</strong><span>All 100 J go into lifting. The tank is full again, but nothing is left for lighting.</span></div>
-<div><strong>Lamp takes 10 J</strong><span>Only 90 J remain for lifting. Just nine tenths of the water can return to the original height.</span></div>
+<figcaption>Same tank, two outcomes</figcaption>
+<div><strong>Lamp off</strong><span>The wheel drives only the pump. All the water returns to the top. We can start over, but the house is dark.</span></div>
+<div><strong>Lamp on</strong><span>Some of the wheel’s energy goes into lighting the house. The pump lifts less water. Next time, less water falls on the wheel.</span></div>
 </figure>
 
-To send the entire batch through the wheel again, we must first lift it back. Lighting the lamp as well would require 110 J from just 100 J. **Conservation of energy** means energy can change form, but those extra 10 J cannot appear by themselves.
+We can reuse the water. But the energy spent on light and on warming the lamp cannot also lift water. This is **conservation of energy** in action.
 
-## Where does the energy go in a real wheel?
+## What if we leave the light off?
 
-Water swirls and moving parts rub together. The water and machinery warm up slightly. Suppose this takes 20 J in one pass. Follow the full 100 J with the lamp on.
+Rub your palms together. Friction warms them up. Parts rub together inside a real pump too, and the swirling water warms up slightly. Even with the lamp off, some water stays in the lower tank.
 
-| Where the energy went | Amount |
-| --- | --- |
-| Warming the water and machinery | 20 J |
-| Powering the lamp | 10 J |
-| Lifting the water | **100 − 20 − 10 = 70 J** |
+> **How can a mill on a river run for years?** Fresh water keeps arriving from higher ground. Our pump would have to lift the same water over and over.
 
-We are **30 J short**. Could we recover the 20 J that went into heating? A heat engine needs a temperature difference. Once the wheel, water and surrounding air are all at the same temperature, that heat alone cannot keep the pump running. This illustrates the **second law of thermodynamics**.
-
-> **Why can a mill on a river run all day?** The river keeps bringing fresh water from higher ground. Stop the flow and the store runs out. A perpetual motion machine would have to keep doing useful work without an energy supply like that.
+A perpetual motion machine would keep doing useful work forever without energy coming in from outside. Try lighting the lamp and returning all the water to the top. What will you need to connect?

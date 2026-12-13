@@ -464,8 +464,7 @@
 .mechanics-detail figcaption { font-weight: 700; }
 .mechanics-detail p { color: #594b38; }
 
-.mechanics-lengths,
-.energy-budget {
+.mechanics-lengths {
   display: grid;
   gap: .6rem;
   padding: .65rem .8rem;
@@ -543,23 +542,6 @@
 .textile-closeup { max-width: 15rem; margin: .75rem auto 0; }
 .textile-closeup svg { max-height: 13rem; }
 
-.energy-budget p { margin: 0; }
-.energy-budget-bar {
-  display: flex;
-  height: .65rem;
-  background: #e6dac1;
-  margin: .25rem 0;
-  border-radius: .2rem;
-  overflow: hidden;
-}
-
-.energy-budget-key { display: flex; flex-wrap: wrap; gap: .25rem .6rem; }
-.energy-budget-key i { display: inline-block; width: .55rem; height: .55rem; margin-inline-end: .25rem; }
-[data-energy-kind="initial"] { background: #53766b; }
-[data-energy-kind="work"] { background: #42658b; }
-[data-energy-kind="stored"] { background: #53766b; }
-[data-energy-kind="heat"] { background: #b25632; }
-
 .lab-progress {
   color: #31574a;
   font: 650 .9rem/1.4 system-ui, sans-serif;
@@ -616,4 +598,3 @@
 .mill-figure figcaption strong { display: block; color: #205749; margin-bottom: .3rem; }
 @media (max-width: 580px) {
 }
-[data-energy-kind="lamp"] { background: #d29a32; }

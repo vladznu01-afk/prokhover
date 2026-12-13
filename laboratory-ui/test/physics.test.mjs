@@ -7,7 +7,7 @@ import { craneMoment, travelTime, simulateCrane, standardCrane, startReach } fro
 import { millMotion, rollingDefaults, rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
 import { stitching } from '../src/experiments/mechanics/loom-and-sewing-machine/model.ts';
 import { flywheelDefaults, simulateFlywheel } from '../src/experiments/mechanics/flywheel/model.ts';
-import { budget, drop, losses, simulateEnergy } from '../src/experiments/mechanics/perpetual-motion/model.ts';
+import { waterLevels, simulateWater } from '../src/experiments/mechanics/perpetual-motion/model.ts';
 import { simulate } from '../src/physics/simulation.ts';
 import { leverForces, simulateLever, standardLever } from '../src/experiments/mechanics/lever/model.ts';
 
@@ -153,21 +153,19 @@ test('a flywheel gains energy on the strong push and returns it over the weak pu
   assert.equal(frames.at(-1).rotation.angle, 35);
 });
 
-test('a waterwheel cannot return the whole batch without outside energy', () => {
-  for (let lamp = 0; lamp <= 60; lamp += 5) {
-    const { available, shortfall } = budget({ lamp, supply: 0 });
-    assert.equal(available + lamp + losses, drop);
-    assert.equal(shortfall, lamp + losses);
-  }
+test('a brighter lamp leaves less water upstairs, even an unlit lamp cannot refill the tank', () => {
+  const upper = [0, 1, 2].map(lamp => waterLevels({ lamp, battery: 0 }).upper);
+  assert.ok(100 > upper[0] && upper[0] > upper[1] && upper[1] > upper[2]);
 });
 
-test('one static balance accounts for both shortfall and surplus', () => {
-  for (let supply = 0; supply <= 60; supply += 5) {
-    const { frames } = simulateEnergy({ lamp: 10, supply });
+test('one pass conserves water and the battery can restore the starting level', () => {
+  for (const lamp of [0, 1, 2]) for (const battery of [0, 1, 2]) {
+    const { frames } = simulateWater({ lamp, battery });
     assert.equal(frames.length, 1);
-    const { available, shortfall, surplus } = frames[0];
-    assert.equal(available + shortfall - surplus, drop);
-    assert.equal(surplus - shortfall, supply - 30);
+    const { upper, lower } = frames[0];
+    assert.equal(upper + lower, 100);
+    assert.ok(lower >= 0 && upper >= 0);
+    if (lamp === 1) assert.equal(upper === 100, battery === 2);
   }
 });
 
