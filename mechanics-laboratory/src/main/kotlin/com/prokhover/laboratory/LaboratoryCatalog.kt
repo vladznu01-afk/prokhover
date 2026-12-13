@@ -18,13 +18,12 @@ class LaboratoryCatalog(
         require(labels.keys == locales && labels.values.none(String::isBlank)) { "Missing laboratory label" }
         validateCopy("guidance", guidance, setOf(
             "restart", "measurements", "running", "solved", "aboveGoal", "belowGoal",
-            "pauseDemo", "resumeDemo", "slowDemo", "replayDemo"
         ))
         experiments.forEach { (slug, topic) ->
             val captions = topic.translations.mapValues { it.value.labels }
             validateCopy(slug, captions, emptySet())
             for ((language, copy) in topic.translations) {
-                require(listOf(copy.animationTitle, copy.animationIntro, copy.fallback).none(String::isBlank)) {
+                require(copy.fallback.isNotBlank()) {
                     "Empty laboratory copy: $slug/$language"
                 }
             }
@@ -58,8 +57,6 @@ class LaboratoryCatalog(
         val chapter: String,
         val translations: Map<String, Experiment>,
         val challenges: List<Challenge>,
-        val demoAfter: String? = null,
-        val demoBeforeSections: Boolean = false
     )
 
     data class Challenge(
@@ -88,8 +85,6 @@ class LaboratoryCatalog(
 }
 
 data class Experiment(
-    val animationTitle: String,
-    val animationIntro: String,
     val fallback: String,
     val labels: Map<String, String>
 )

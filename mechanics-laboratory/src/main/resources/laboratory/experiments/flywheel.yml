@@ -3,7 +3,6 @@ prokhover:
     experiments:
       flywheel:
         chapter: mechanics
-        demo-before-sections: true
         challenges:
         - id: variation
           control: rimMass
@@ -37,8 +36,6 @@ prokhover:
               explanation: "At a deviation of 2 N·m the motor alternates between 6 and 2 N·m instead of 7 and 1 N·m. Smoother input matched the heavier rim."
         translations:
           ru:
-            animation-title: Как лёгкий и тяжёлый маховики держат скорость
-            animation-intro: Один цикл мотора растянут до восьми секунд. Точки на графике показывают текущую скорость, а под колёсами указаны максимум и перепад за весь цикл.
             fallback: При одинаковых толчках скорость колеса с ободом 16 кг меняется в четыре раза меньше, чем с ободом 4 кг того же диаметра.
             labels:
               flowReleasing: "Мотор крутит слабее. Маховик замедляется и отдаёт часть запаса нагрузке."
@@ -68,8 +65,6 @@ prokhover:
               joule: Дж
               assumptions: Радиус обода 0,5 м. Нагрузка всегда сопротивляется вращению с моментом 4 Н·м. Каждые полсекунды момент мотора меняется с 4 плюс выбранная величина на 4 минус эта величина и обратно.
           en:
-            animation-title: How light and heavy flywheels hold their speed
-            animation-intro: One motor cycle takes eight seconds on screen. The dots track current speed. The values below each wheel show the peak and the range for a whole cycle.
             fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
             labels:
               flowReleasing: "The motor turns less strongly. The wheel slows down and returns some of its stored energy to the load."

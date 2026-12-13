@@ -3,7 +3,6 @@ prokhover:
     experiments:
       bicycle:
         chapter: mechanics
-        demo-before-sections: true
         challenges:
         - id: distance
           control: rear
@@ -52,8 +51,6 @@ prokhover:
               explanation: "At 100 turns per minute the bike covers 315 m each minute, or 315 × 60 = 18,900 m in an hour. On this fixed gear the rider has to pedal faster."
         translations:
           ru:
-            animation-title: Один подъём, две передачи
-            animation-intro: У обоих велосипедов спереди 32 зуба. Крутим педали в одном темпе до отметки 4,2 м. Зелёная полоса показывает путь, рыжая — какой нажим нужен на этом склоне. За 100 % принят нажим на малой задней звезде.
             fallback: На задней звезде с 16 зубьями для подъёма на 4,2 м нужен один оборот педалей. На звезде с 32 зубьями — два оборота при вдвое меньшем нажиме.
             labels:
               times: ×
@@ -77,8 +74,6 @@ prokhover:
               speedUnit: км/ч
               assumptions: Модель считает передачу при постоянном темпе. Окружность колеса 2,1 м, колёса катятся без проскальзывания. Сопротивление дороги и потери в цепи не учитываются.
           en:
-            animation-title: One hill, two gears
-            animation-intro: Both bikes have 32 teeth at the front. Pedal at the same rhythm until each bike reaches 4.2 m. Green shows the distance travelled. Orange shows the pedal force needed on this slope, relative to 100% on the smaller rear sprocket.
             fallback: Climbing 4.2 m takes one pedal turn with 16 rear teeth or two turns at half the pedal force with 32 rear teeth.
             labels:
               times: ×

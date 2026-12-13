@@ -54,8 +54,6 @@ prokhover:
               solved: You found the closest mark
         translations:
           ru:
-            animation-title: Почему дальше от опоры нажимать легче
-            animation-intro: Один и тот же груз поднимается на 16 см. По красной стрелке сравните силу удержания. По зелёной скобке — путь руки. При увеличении плеча стрелка становится короче, а скобка длиннее.
             fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
             labels:
               prediction: "Где нажмёшь?"
@@ -84,8 +82,6 @@ prokhover:
               centimetre: см
               torque: Н·м
           en:
-            animation-title: Why pushing farther from the pivot is easier
-            animation-intro: The same load rises 16 cm in both scenes. Compare the holding force at the red arrows and hand travel at the green brackets. With a longer arm, the arrow is shorter and the bracket is longer.
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:
               prediction: "Where will you push?"

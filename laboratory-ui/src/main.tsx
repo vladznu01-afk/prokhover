@@ -4,7 +4,7 @@ import type { Challenge, LabProps } from './challenge';
 import type { Copy } from './format';
 import './laboratory.css';
 
-type Experiment = { Demo: ComponentType<{ copy: Copy }>; Lab: ComponentType<LabProps> };
+type Experiment = { Lab: ComponentType<LabProps> };
 
 // One asynchronous entry per experiment, grouped by discipline.
 const modules = import.meta.glob<Experiment>('./experiments/*/*/index.tsx');
@@ -30,14 +30,12 @@ async function mount(playground: HTMLElement) {
   const entry = Object.keys(modules).find(path => path.endsWith('/' + topic + '/index.tsx'));
   const template = playground.querySelector<HTMLTemplateElement>('[data-laboratory-copy]');
   const tasks = playground.querySelector<HTMLTemplateElement>('[data-laboratory-challenges]');
-  const demo = playground.querySelector('[data-laboratory-demo]');
   const lab = playground.querySelector('[data-laboratory-mount]');
-  if (!entry || !template || !tasks || !demo || !lab) throw new Error('Incomplete laboratory: ' + topic);
+  if (!entry || !template || !tasks || !lab) throw new Error('Incomplete laboratory: ' + topic);
 
   const copy = labels(template.content);
   const challenges = Array.from(tasks.content.querySelectorAll<HTMLElement>('[data-id]'), readChallenge);
-  const { Demo, Lab } = await modules[entry]();
-  createRoot(demo).render(<Demo copy={copy} />);
+  const { Lab } = await modules[entry]();
   createRoot(lab).render(<Lab copy={copy} challenges={challenges} />);
 }
 

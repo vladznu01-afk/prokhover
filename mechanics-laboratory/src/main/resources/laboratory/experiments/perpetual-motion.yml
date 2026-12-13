@@ -3,118 +3,63 @@ prokhover:
     experiments:
       perpetual-motion:
         chapter: mechanics
-        demo-after: perpetual-motion
         challenges:
-        - id: loss
-          control: resistance
-          metric: heat
-          target: 0
+        - id: share
+          control: lamp
+          metric: available
+          target: 60
           translations:
             ru:
-              title: "Вращение без питания"
-              question: "Мотор отключён, в колесе 64 Дж. При каком сопротивлении за 6 с на нагрев уйдёт {target}? Сравни начальный и конечный запасы."
-              hint: "Всё, что теряет колесо при отключённом моторе, в модели переходит в нагрев. Может ли трение отнять энергию без нагрева?"
-              explanation: "При нулевом сопротивлении сохраняются исходные 64 Дж. Колесо продолжает вращаться, но лишней энергии для лампы нет. Подключение нагрузки замедлило бы его."
+              title: Сколько можно отдать лампе?
+              question: "Вода отдаёт 100 Дж, на нагрев уходит 20 Дж. Сколько отдать лампе, чтобы на подъём воды осталось {target}?"
+              hint: Сначала вычтите нагрев. Оставшуюся энергию делят лампа и насос.
+              explanation: "Из 80 Дж лампа получает 20 Дж, а на подъём остаётся 60 Дж. Вернуть всю воду не получится."
             en:
-              title: "Coasting without power"
-              question: "The motor is off and the wheel starts with 64 J. Which resistance gives {target} of heating in 6 s? Compare the initial and final stores."
-              hint: "In this model all the energy lost by the unpowered wheel becomes heat. Can friction take energy without heating anything?"
-              explanation: "At zero resistance the initial 64 J remain. The wheel coasts with no extra energy to light a lamp. Drawing power would slow it down."
-        - id: energy
-          control: motorTorque
-          metric: stored
-          target: 64
+              title: How much can the lamp take?
+              question: "The water releases 100 J and heating takes 20 J. How much can the lamp take to leave {target} for lifting water?"
+              hint: Subtract heating first. Divide the rest between the lamp and the pump.
+              explanation: "Of the remaining 80 J, the lamp takes 20 J and lifting gets 60 J. That cannot return all the water."
+        - id: refill
+          control: supply
+          metric: available
+          target: 100
           translations:
             ru:
-              title: "Найти источник энергии"
-              question: "Сопротивление вернулось. Скорость в начале 8 рад/с. На каждый рад/с приходится 0,8 Н·м тормозящего момента. Какой момент мотора сохранит {target} через 6 с?"
-              hint: "Чтобы скорость не менялась, мотор должен уравновесить торможение. Сравни работу мотора и нагрев."
-              explanation: "Мотор даёт 0,8 × 8 = 6,4 Н·м. За 6 с он передал 307,2 Дж, и ровно столько ушло на нагрев. Прежние 64 Дж сохранились за счёт внешнего питания."
+              title: Верните всю воду
+              question: "Теперь лампа забирает 10 Дж, нагрев по-прежнему отнимает 20 Дж. Сколько энергии нужно добавить извне, чтобы на подъём осталось ровно {target}?"
+              hint: Сложите обе статьи расхода, которые не помогают поднять воду.
+              explanation: Для повторения цикла каждый раз нужны ещё 30 Дж. Если отключить питание, запаса воды наверху хватит лишь на время.
             en:
-              title: "Trace the energy source"
-              question: "Resistance is back. Each rad/s adds 0.8 N·m of braking torque. Starting at 8 rad/s, what motor torque keeps {target} after 6 s?"
-              hint: "Balance the braking torque to hold speed steady. Compare motor work with heating."
-              explanation: "The motor supplies 0.8 × 8 = 6.4 N·m. It delivered 307.2 J in 6 s and just as much became heat. External power kept the original 64 J intact."
+              title: Return all the water
+              question: "The lamp now takes 10 J and heating still takes 20 J. How much energy must come from outside to leave exactly {target} for lifting?"
+              hint: Add the two amounts that do not lift water.
+              explanation: Each cycle needs another 30 J from outside. Disconnect the supply and the upper tank will eventually run dry.
         translations:
           ru:
-            animation-title: Маховик на стенде и три идеи вечного двигателя
-            animation-intro: Оба диска начинают с 64 Дж. Слева мотор отключён, справа он поддерживает скорость. Движение замедлено вдвое. Под каждым диском показан итог за шесть секунд опыта.
-            fallback: При выключенном двигателе трение переводит начальную энергию вращения в нагрев. Сопротивление можно поставить на ноль и сравнить результат.
+            fallback: Из 100 Дж вода отдаёт 20 Дж на нагрев механизма и 10 Дж лампе. На подъём остаётся 70 Дж.
             labels:
-              endStore: Осталось через 6 с
-              motorWork: От мотора за 6 с
-              totalHeat: На нагрев за 6 с
-              initialEnergy: "Запас в начале"
-              totalOut: "Запас сейчас и нагрев"
-              totalIn: "Начальный запас и работа мотора"
-              diagram: Маховик с оранжевой меткой закреплён на валу, который проходит через подшипник. Двигатель отключён.
-              diagramPowered: Слева мотор с кабелем. Он вращает вал, который проходит через подшипник и несёт маховик с оранжевой меткой.
-              partWheel: Маховик
-              partBearing: Подшипник
-              partShaft: Вал
-              partMotor: Электромотор
-              unpowered: Без двигателя
-              powered: Двигатель подключён
-              ideasTitle: На каком шаге ломается каждая идея
-              weightTitle: Колесо с грузами
-              weightDiagram: Один груз опускается с колесом. Пунктирная стрелка слева показывает путь обратного подъёма.
-              weightPromise: На спуске груз толкает колесо вперёд.
-              weightCatch: Каждый оборот требует поднять тот же груз на прежнюю высоту.
-              magnetTitle: Магнит и шарик
-              magnetDiagram: Шарик поднимается по наклонной дорожке к магниту. Пунктирная стрелка показывает направление возврата.
-              magnetPromise: Магнит притягивает шарик даже вверх по склону.
-              magnetCatch: Чтобы повторить цикл, шарик надо отвести от магнита.
-              waterTitle: Водяное колесо с насосом
-              waterDiagram: Верхний бак опустошается, вода скапливается в нижнем. Пунктирная труба показывает путь, для которого нужен насос.
-              waterPromise: Падающая вода крутит колесо.
-              waterCatch: Реальное колесо отдаёт меньше энергии, чем нужно насосу для возврата воды.
-              resistance: Коэффициент сопротивления
-              motorTorque: Момент мотора на валу
-              stored: Энергия вращения
-              workIn: Работа двигателя
-              heat: Энергия, ушедшая в нагрев
-              resistanceUnit: Н·м·с/рад
-              torqueUnit: Н·м
+              lamp: Лампа
+              supply: Внешнее питание
+              available: На подъём воды
+              shortfall: Не хватает
+              surplus: Сверх нужного
+              drop: Падение воды
+              losses: Нагрев
+              sources: Откуда энергия
+              distribution: Куда она идёт
               joule: Дж
-              assumptions: Модель считает сопротивление пропорциональным скорости вращения. Оранжевый цвет отмечает нагрев условно. Начальная энергия плюс работа двигателя равны энергии вращения и энергии, ушедшей в нагрев.
+              assumptions: "Одна порция воды, одна и та же высота. Для подъёма нужно 100 Дж. В этом примере нагрев механизмов всегда забирает 20 Дж за цикл."
           en:
-            animation-title: A flywheel on a test stand and three perpetual motion ideas
-            animation-intro: Both discs start with 64 J. The motor is off on the left and holds the speed steady on the right. Playback runs at half speed. Each panel shows the totals after six seconds.
-            fallback: With the motor switched off, friction turns the initial rotational energy into heating. Set the resistance to zero to compare.
+            fallback: Falling water releases 100 J. Heating takes 20 J and the lamp takes 10 J, leaving 70 J to lift water.
             labels:
-              endStore: Stored after 6 s
-              motorWork: From motor in 6 s
-              totalHeat: Heating in 6 s
-              initialEnergy: "Starting energy"
-              totalOut: "Current store and heating"
-              totalIn: "Starting store and motor work"
-              diagram: A marked flywheel is attached to a shaft that runs through a bearing. The motor is off.
-              diagramPowered: An electric motor and its cable are on the left. The motor turns a shaft held by a bearing, with a marked flywheel on the right.
-              partWheel: Flywheel
-              partBearing: Bearing
-              partShaft: Shaft
-              partMotor: Electric motor
-              unpowered: Without a motor
-              powered: Powered motor
-              ideasTitle: Where each idea runs out of energy
-              weightTitle: Wheel with weights
-              weightDiagram: A weight descends as the wheel turns. A dashed arrow on the left traces the climb it must make to return.
-              weightPromise: As the weight falls, it turns the wheel.
-              weightCatch: Every full turn must lift that same weight back to its original height.
-              magnetTitle: Magnet and steel ball
-              magnetDiagram: A ball rises up a ramp towards a magnet. A dashed arrow shows the return direction.
-              magnetPromise: A magnet can pull the ball uphill.
-              magnetCatch: To repeat the cycle, the ball has to be pulled away from the magnet.
-              waterTitle: Waterwheel with a pump
-              waterDiagram: The upper tank drains and water collects in the lower one. A dashed pipe shows the path that requires a pump.
-              waterPromise: Falling water turns the wheel.
-              waterCatch: A real wheel delivers less energy than the pump needs to send the water back up.
-              resistance: Resistance coefficient
-              motorTorque: Motor torque
-              stored: Rotational energy
-              workIn: Motor work
-              heat: Energy dissipated as heat
-              resistanceUnit: N·m·s/rad
-              torqueUnit: N·m
+              lamp: Lamp
+              supply: External supply
+              available: Available to lift water
+              shortfall: Shortfall
+              surplus: Surplus
+              drop: Falling water
+              losses: Heating
+              sources: Energy sources
+              distribution: Where it goes
               joule: J
-              assumptions: The model makes resistance proportional to angular speed. Orange marks heating schematically. Initial rotational energy plus motor work equals the current rotational energy plus the energy dissipated as heat.
+              assumptions: "One batch of water at a fixed height. Lifting it takes 100 J. In this example the machinery always dissipates 20 J per cycle."

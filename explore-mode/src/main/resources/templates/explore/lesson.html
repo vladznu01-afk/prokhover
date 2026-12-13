@@ -56,17 +56,11 @@
         </ul>
       </div>
 
-      <th:block th:if="${laboratoryExperiment != null && spread.key == demoAfter && demoBeforeSections}">
-        <div th:replace="~{laboratory/experiment :: demonstration}"></div>
-      </th:block>
       <section class="lesson-summary" th:each="section : ${lesson.sections}">
         <h2 class="lesson-subheading" th:if="${status.first}" th:text="${section.title}">More about the topic</h2>
         <h3 class="lesson-subheading" th:unless="${status.first}" th:text="${section.title}">More about the topic</h3>
         <div th:utext="${section.html}"></div>
       </section>
-      <th:block th:if="${laboratoryExperiment != null && spread.key == demoAfter && !demoBeforeSections}">
-        <div th:replace="~{laboratory/experiment :: demonstration}"></div>
-      </th:block>
     </section>
     <th:block th:if="${laboratoryExperiment != null}">
       <div th:replace="~{laboratory/experiment :: experiment}"></div>

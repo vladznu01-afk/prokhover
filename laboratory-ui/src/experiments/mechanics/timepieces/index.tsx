@@ -4,8 +4,6 @@ import { radiansPerDegree } from '../../../physics/planar';
 import { MechanicsLab } from '../../../mechanics-lab';
 import type { LabProps } from '../../../challenge';
 import { ToothedWheel } from '../../../toothed-wheel';
-import { DemoControls } from '../../../demo-controls';
-import { useVisibleLoop } from '../../../use-visible-loop';
 
 const driveTeeth = 28;
 const pinionTeeth = 12;
@@ -126,47 +124,6 @@ function ClockScene({ length, angle, ticks, sinceTick, copy }: {
         </g>
       </svg>
     </figure>
-  );
-}
-
-const escapeStages = ['lockTooth', 'releaseTooth', 'catchTooth'] as const;
-
-function EscapementSteps({ copy, active }: { copy: Copy; active: number }) {
-  return <ol className="mechanics-steps">
-    {escapeStages.map((stage, index) => (
-      <li key={stage} aria-current={index === active ? 'step' : undefined}>
-        <svg viewBox="0 0 100 66" aria-hidden="true">
-          <path d={`M10 58 16 42 27 35 33 51 44 38 55 31 62 47 73 32 84 25 91 45V62H10Z`}
-                fill="#d9b167" stroke="#79603b" strokeWidth="2" />
-          {index === 0 && <path d="M52 11v19h-9" fill="none" stroke="#3b5f51" strokeWidth="7" strokeLinecap="round" />}
-          {index === 1 && <path d="m53 7 11 13-7 6M44 21l17-4m-5-4 5 4-4 5" fill="none" stroke="#3b5f51" strokeWidth="4" strokeLinecap="round" />}
-          {index === 2 && <path d="M82 7v17h-9" fill="none" stroke="#3b5f51" strokeWidth="7" strokeLinecap="round" />}
-          <circle cx={index === 2 ? 84 : 55} cy={index === 2 ? 25 : 31} r="3.5" fill="#a53c24" />
-        </svg>
-        <strong>{copy[stage]}</strong>
-        <span>{copy[stage + 'Detail']}</span>
-      </li>
-    ))}
-  </ol>;
-}
-
-export function Demo({ copy }: { copy: Copy }) {
-  const player = useVisibleLoop(16000, 16000, true);
-  const time = player.time / 4;
-  const angle = 0.18 * Math.cos(time / 1000 * Math.PI);
-  const ticks = Math.floor((time + 500) / 1000);
-  const sinceTick = (time + 500) / 1000 - ticks;
-  const stage = sinceTick < .13 ? 1 : sinceTick < .48 && ticks > 0 ? 2 : 0;
-  return (
-    <div ref={player.panel}>
-      <DemoControls player={player} copy={copy} />
-      <EscapementSteps copy={copy} active={stage} />
-      <ClockScene copy={copy} length={1} angle={angle} ticks={ticks} sinceTick={sinceTick} />
-      <ul className="mechanism-key" role="list">
-        <li>{copy.movement}</li>
-        <li>{copy.dial}</li>
-      </ul>
-    </div>
   );
 }
 

@@ -2,59 +2,10 @@ import type { Playback } from '../../../physics/use-playback';
 import { useMemo } from 'react';
 import { LeverScene } from './lever-scene';
 import { measure, type Copy } from '../../../format';
-import { useVisibleLoop } from '../../../use-visible-loop';
-import { handStep, liftingSetup, leverForces, simulateLever, standardLever, verticalTravelCm, type LeverFrame, type LeverInputs } from './model';
+import { handStep, liftingSetup, leverForces, simulateLever, type LeverFrame, type LeverInputs } from './model';
 import { radiansPerDegree } from '../../../physics/planar';
 import { MechanicsLab } from '../../../mechanics-lab';
 import type { LabProps } from '../../../challenge';
-
-const comparisonArms = [0.5, 1];
-const maxComparisonForce = leverForces({ ...standardLever, effortArm: comparisonArms[0] }).balanceForce;
-const comparisonLiftCm = 16;
-const comparisonAngle = Math.asin(comparisonLiftCm / (100 * standardLever.loadArm)) * 180 / Math.PI;
-const maxComparisonTravel = verticalTravelCm(comparisonArms[1], comparisonAngle);
-
-export function Demo({ copy }: { copy: Copy }) {
-  const { panel, time } = useVisibleLoop(4400, 1200);
-  // Rise, hold for comparison, return, then briefly rest at horizontal.
-  const progress = Math.max(0, Math.min(1, time / 950, (3950 - time) / 950));
-  const angle = comparisonAngle * progress ** 2 * (3 - 2 * progress);
-
-  return (
-    <div className="lever-demo" ref={panel}>
-      {comparisonArms.map(effortArm => {
-        const inputs = { ...standardLever, effortArm };
-        const { balanceForce } = leverForces(inputs);
-        const travel = verticalTravelCm(effortArm, angle);
-        const fullTravel = verticalTravelCm(effortArm, comparisonAngle);
-        const distance = measure(effortArm, copy.metre);
-        const title = copy.pushAt.replace('{distance}', distance);
-
-        return (
-          <section className="lever-comparison" key={effortArm}>
-            <h3>{title}</h3>
-            <LeverScene inputs={{ ...inputs, appliedForce: balanceForce }} angle={angle} copy={copy}
-                        showTravel showLegend={false} />
-            <dl className="lever-comparison-metrics">
-              <div>
-                <dt>{copy.needed}</dt><dd>{measure(balanceForce, copy.newton)}</dd>
-                <span aria-hidden="true" className="lever-meter">
-                  <span style={{ width: `${100 * balanceForce / maxComparisonForce}%` }} />
-                </span>
-              </div>
-              <div>
-                <dt>{copy.travel}</dt><dd>{measure(Math.round(fullTravel), copy.centimetre)}</dd>
-                <span aria-hidden="true" className="lever-meter lever-meter-travel">
-                  <span style={{ width: `${100 * travel / maxComparisonTravel}%` }} />
-                </span>
-              </div>
-            </dl>
-          </section>
-        );
-      })}
-    </div>
-  );
-}
 
 const controls = [
   { key: 'loadWeight', min: 20, max: 200, step: 5, unit: 'newton' },

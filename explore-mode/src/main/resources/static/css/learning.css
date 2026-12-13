@@ -213,14 +213,6 @@
 #lesson-crane .lesson-summary + .lesson-summary { border-top: 1px solid var(--lesson-line); }
 #lesson-crane .lesson-summary .lesson-subheading { margin-bottom: 10px; text-wrap: balance; }
 #lesson-crane .lesson-summary > div { max-width: none; }
-#lesson-crane .lab-lesson { margin: 0 0 1rem; padding: 1rem 0; border: 0; background: transparent; }
-#lesson-crane .lab-intro { max-width: 76ch; }
-#lesson-crane .crane-demo { display: grid; align-items: center; gap: 1rem; }
-#lesson-crane .crane-phases { margin: 0; }
-@media (min-width: 920px) {
-  #lesson-crane .crane-demo { grid-template-columns: 2fr 1fr; }
-  #lesson-crane .crane-phases { grid-template-columns: 1fr; }
-}
 
 .crane-distance, .crane-moments, .crane-swing {
   margin: 1.2rem 0;
@@ -382,8 +374,7 @@
   #lesson-simple-housing, #lesson-housing-tarp, #lesson-housing-bed, #lesson-housing-check,
   #lesson-tools-spear, #lesson-tools-axe, #lesson-tools-drill,
   #lesson-soap, #lesson-soap-molecule, #lesson-soap-history, #lesson-soap-making,
-  #lesson-perpetual-energy, #lesson-perpetual-weights, #lesson-perpetual-magnet,
-  #lesson-perpetual-water, #lesson-perpetual-heat
+  #lesson-perpetual-motion
 ) .lesson-figure img { aspect-ratio: auto; }
 
 #lesson-soap-molecule .lesson-figure { width: min(100%, 520px); }
@@ -925,10 +916,7 @@
   .explore-chapter-nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-:is(
-  #lesson-perpetual-motion, #lesson-perpetual-bearing, #lesson-perpetual-energy,
-  #lesson-perpetual-weights, #lesson-perpetual-magnet, #lesson-perpetual-water, #lesson-perpetual-heat
-) .lesson-summary > div { max-inline-size: 72ch; }
+
 /* Illustrated field guides */
 :is(#lesson-finding-water, #lesson-soap, #lesson-soap-molecule, #lesson-soap-history,
     #lesson-soap-making, #lesson-simple-housing, #lesson-housing-tarp, #lesson-housing-bed, #lesson-housing-check) {
@@ -986,21 +974,6 @@
   .lesson-subheading { font-size: 1.2rem; }
 }
 #lesson-flywheel .lesson-figure { max-width: 420px; }
-#lesson-perpetual-bearing .lesson-figure { container-type: inline-size; }
-#lesson-perpetual-bearing .lesson-pin-number { width: 23px; height: 23px; }
-#lesson-perpetual-bearing .lesson-pin[href$="-inner"] {
-  --leader: 25cqw;
-  transform: translate(calc(-50% - var(--leader)), -50%);
-}
-#lesson-perpetual-bearing .lesson-pin[href$="-inner"]::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: calc(50% + 12px);
-  width: calc(var(--leader) - 12px);
-  border-top: 1px solid var(--lesson-accent);
-  box-shadow: 0 1px #fff8e8;
-}
 :is(#lesson-bicycle, #lesson-timepieces, #lesson-gearbox-and-rolling-mill, #lesson-flywheel-energy, #lesson-perpetual-motion) .lesson-pin {
   --leader: 36px;
   transform: translate(-50%, calc(-50% - var(--leader)));
@@ -1013,7 +986,7 @@
   border-left: 1px solid var(--lesson-accent);
   box-shadow: 1px 0 #fff8e8;
 }
-:is(#lesson-flywheel-energy, #lesson-perpetual-motion) .lesson-figure { margin-top: 20px; }
+#lesson-flywheel-energy .lesson-figure { margin-top: 20px; }
 #lesson-bicycle .lesson-pin[href$="-chain"] { --leader: 50px; }
 #lesson-timepieces .lesson-pin {
   transform: translate(calc(-50% + 46px), -50%);

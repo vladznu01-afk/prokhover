@@ -137,7 +137,3 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
     </div>
   );
 }
-
-export function DemoCard({ title, children }: { title: string; children: ReactNode }) {
-  return <section className="lever-comparison"><h3>{title}</h3>{children}</section>;
-}

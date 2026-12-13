@@ -121,7 +121,7 @@ class SeoTests {
             for (slug in laboratoryLessons) {
                 val experiment = get("$prefix/learning-mode/$slug")
                 assertEquals(200, experiment.statusCode())
-                assertTrue("""id="$slug-animation"""" in experiment.body())
+                assertTrue("""id="$slug-animation"""" !in experiment.body())
                 assertTrue("""data-laboratory-topic="$slug"""" in experiment.body())
                 assertTrue("""id="laboratory"""" in experiment.body())
             }

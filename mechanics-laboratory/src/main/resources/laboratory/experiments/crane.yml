@@ -3,7 +3,6 @@ prokhover:
     experiments:
       crane:
         chapter: mechanics
-        demo-before-sections: true
         challenges:
         - id: sway
           control: trolleyAcceleration
@@ -25,8 +24,6 @@ prokhover:
                 time.
         translations:
           ru:
-            animation-title: Как перенести ящик через забор
-            animation-intro: Лебёдка поднимает и опускает крюк. Её двигатель вращает рыжий барабан слева от башни. На него наматывается трос, как нитка на катушку.
             fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
             labels:
               degree: °
@@ -58,8 +55,6 @@ prokhover:
               torque: кН·м
               assumptions: Зелёная линия показывает расстояние от оси башни до тележки. При качании ящик может отклоняться от этой отметки. Время пути отсчитывается до остановки тележки. Момент рассчитан для неподвижного ящика в конце пути. В модели трос длиной 8 м качается в одной плоскости без ветра, а колебания постепенно затухают.
           en:
-            animation-title: How to lift the crate over the fence
-            animation-intro: The hoist winch raises and lowers the hook. Its motor turns the orange drum to the left of the tower, winding in rope like thread on a spool.
             fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
             labels:
               degree: °

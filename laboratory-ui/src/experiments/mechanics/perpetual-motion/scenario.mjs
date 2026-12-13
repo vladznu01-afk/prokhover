@@ -1,8 +1,5 @@
-import { energyDefaults, simulateEnergy } from './model.ts';
+import { energyDefaults, budget } from './model.ts';
 
-export const predictions = { loss: 0, energy: 6.4 };
+export const predictions = { share: 20, refill: 30 };
 export const defaults = energyDefaults;
-export const read = (inputs, metric) => {
-  const frame = simulateEnergy(inputs).frames.at(-1);
-  return metric === 'stored' ? frame.energy : frame[metric];
-};
+export const read = (inputs, metric) => budget(inputs)[metric];

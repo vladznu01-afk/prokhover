@@ -1,17 +1,16 @@
-# How liquid oil becomes a bar
+# Why oil cooked with an alkali can wash away grease
 
-Picture a fat molecule as a comb with three teeth. Glycerol forms the backbone, and the teeth are fatty acid chains. Each already contains the long tail you saw in the droplet drawing.
+Pour olive oil into a mould and it stays oil. The important change takes place in the cooking pot. An alkali reacts with the fat to produce particles that can sit at the boundary between oil and water.
 
-## What changes during soapmaking
+## Where the head and tail come from
 
-<figure class="lesson-steps path">
-<figcaption>How one fat molecule yields three soap particles</figcaption>
-<div><strong>One fat molecule</strong><span>Three bonds attach the fatty acid chains to the backbone.</span></div>
-<div><strong>Action of the alkali</strong><span>Sodium hydroxide is a strong alkali. The reaction breaks all three bonds.</span></div>
-<div><strong>Two products</strong><span>Glycerol is released. Each of the three chains gains a negatively charged head and forms a salt with a positively charged sodium ion. That salt is soap.</span></div>
+<figure class="lesson-steps pair">
+<figcaption>Saponification is the reaction of fat with an alkali</figcaption>
+<div><strong>Before the reaction</strong><span>Three long chains attach to a common backbone in a fat molecule. They have no free charged heads to face the water around an oil droplet.</span></div>
+<div><strong>After the reaction</strong><span>The chains separate from the backbone. Each gains a charged head that attracts water. Its long tail still mixes readily with oil.</span></div>
 </figure>
 
-This reaction is called **saponification**. Melting a ready-made soap base and pouring it into a mould simply reshapes it. The soap is already there. [Saponification, OpenStax](https://openstax.org/books/organic-chemistry/pages/27-2-soap)
+One fat molecule yields three cleaning particles. The backbone becomes **glycerol**, a substance that mixes easily with water. [How saponification works, OpenStax](https://openstax.org/books/organic-chemistry/pages/27-2-soap)
 
 ## How soap makers in Aleppo dry their bars
 

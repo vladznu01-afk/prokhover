@@ -10,7 +10,7 @@ const browser = await chromium.launch({ channel: 'chrome' });
 
 async function verify(page, slug, tasks, language) {
   const lab = page.locator('[data-laboratory-mount]');
-  await page.locator('[data-laboratory-demo] svg').first().waitFor();
+  assert.equal(await page.locator('[data-laboratory-demo], .demo-controls').count(), 0, slug);
   const inputs = lab.locator('input[type=range]');
   const feedback = lab.locator('[data-result]');
   async function setValue(value) {

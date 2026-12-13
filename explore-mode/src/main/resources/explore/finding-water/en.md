@@ -16,7 +16,7 @@ Where the saturated layer meets the hillside, groundwater flows out. This is a *
 
 ## What to look for on the map and on the ground
 
-For drinking water, first look for a working drinking fountain or a public supply point. Check local advisories for any contamination warnings.
+Trees can hide a stream from view. Find the blue line of a stream on your map and look for a crossing along your trail. Listen for running water as you approach. If the channel is dry, look for another accessible source on the map. Avoid descending a steep ravine to follow the sound.
 
 | Clue | What to check on site |
 | --- | --- |

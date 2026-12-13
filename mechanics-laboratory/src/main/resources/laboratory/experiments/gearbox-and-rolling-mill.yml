@@ -3,7 +3,6 @@ prokhover:
     experiments:
       gearbox-and-rolling-mill:
         chapter: mechanics
-        demo-before-sections: true
         challenges:
         - id: turns
           control: drivenTeeth
@@ -52,8 +51,6 @@ prokhover:
               explanation: "10 × 8 = 16 × 5. The strip ends up 5 mm thick. The change in shape sets the length while the gears drive the rolls."
         translations:
           ru:
-            animation-title: Как мотор вращает оба валка
-            animation-intro: Начните с рыжей шестерни мотора. У неё 20 зубьев. Она вращает большую шестерню с 40 зубьями. Проследите за её валом до верхнего валка. Числа под шестернями показывают количество зубьев.
             fallback: При 20 зубьях на ведущей шестерне и 40 на ведомой выходной вал делает пол-оборота на один оборот входного. Полоса толщиной 8 мм, прокатанная до 4 мм без изменения ширины, становится примерно вдвое длиннее.
             labels:
               finalLength: Длина после прокатки
@@ -80,8 +77,6 @@ prokhover:
               times: ×
               assumptions: Модель считает передачу без потерь и прокатку без изменения ширины и объёма. Начальная толщина полосы 8 мм.
           en:
-            animation-title: How one motor drives both rolls
-            animation-intro: Start with the orange motor gear. Its 20 teeth drive the larger gear with 40 teeth. Trace the shaft from the large gear to the upper roll. The numbers below the gears count their teeth.
             fallback: With 20 teeth on the driver and 40 on the driven gear, one input turn gives half an output turn. An 8 mm strip rolled to 4 mm at the same width grows to about twice its length.
             labels:
               finalLength: Final length

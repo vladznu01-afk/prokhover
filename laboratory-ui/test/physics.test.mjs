@@ -7,7 +7,7 @@ import { craneMoment, travelTime, simulateCrane, standardCrane, startReach } fro
 import { millMotion, rollingDefaults, rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
 import { stitching } from '../src/experiments/mechanics/loom-and-sewing-machine/model.ts';
 import { flywheelDefaults, simulateFlywheel } from '../src/experiments/mechanics/flywheel/model.ts';
-import { energyDefaults, initialRotorEnergy, simulateEnergy } from '../src/experiments/mechanics/perpetual-motion/model.ts';
+import { budget, drop, losses, simulateEnergy } from '../src/experiments/mechanics/perpetual-motion/model.ts';
 import { simulate } from '../src/physics/simulation.ts';
 import { leverForces, simulateLever, standardLever } from '../src/experiments/mechanics/lever/model.ts';
 
@@ -153,27 +153,21 @@ test('a flywheel gains energy on the strong push and returns it over the weak pu
   assert.equal(frames.at(-1).rotation.angle, 35);
 });
 
-test('an ideal flywheel keeps its energy without torque and gains only supplied work', () => {
-  const coasting = simulateEnergy({ resistance: 0, motorTorque: 0 }).frames.at(-1);
-  assert.equal(coasting.rotation.angularVelocity, 8);
-  assert.equal(coasting.energy, initialRotorEnergy);
-  assert.equal(coasting.workIn, 0);
-  assert.equal(coasting.heat, 0);
-
-  const driven = simulateEnergy({ resistance: 0, motorTorque: 6 }).frames.at(-1);
-  assert.ok(driven.rotation.angularVelocity > 8);
-  assert.ok(Math.abs(driven.energy - initialRotorEnergy - driven.workIn) < 1e-8);
-  assert.ok(driven.heat < 1e-8);
+test('a waterwheel cannot return the whole batch without outside energy', () => {
+  for (let lamp = 0; lamp <= 60; lamp += 5) {
+    const { available, shortfall } = budget({ lamp, supply: 0 });
+    assert.equal(available + lamp + losses, drop);
+    assert.equal(shortfall, lamp + losses);
+  }
 });
 
-test('rotor energy accounting balances with or without a motor', () => {
-  const passive = simulateEnergy(energyDefaults).frames.at(-1);
-  const powered = simulateEnergy({ ...energyDefaults, motorTorque: 6.4 }).frames.at(-1);
-  assert.ok(passive.energy < initialRotorEnergy);
-  assert.ok(Math.abs(powered.energy - initialRotorEnergy) < 1e-8);
-  assert.ok(powered.workIn > 0);
-  for (const result of [passive, powered]) {
-    assert.ok(Math.abs(initialRotorEnergy + result.workIn - result.energy - result.heat) < 1e-8);
+test('one static balance accounts for both shortfall and surplus', () => {
+  for (let supply = 0; supply <= 60; supply += 5) {
+    const { frames } = simulateEnergy({ lamp: 10, supply });
+    assert.equal(frames.length, 1);
+    const { available, shortfall, surplus } = frames[0];
+    assert.equal(available + shortfall - surplus, drop);
+    assert.equal(surplus - shortfall, supply - 30);
   }
 });
 

@@ -14,9 +14,8 @@ class LaboratoryCatalogTests {
     private fun labels(vararg keys: String) = keys.associateWith { it }
     private val guidance = translated(labels(
         "restart", "measurements", "running", "solved", "aboveGoal", "belowGoal",
-        "pauseDemo", "resumeDemo", "slowDemo", "replayDemo"
     ))
-    private val copy = Experiment("title", "intro", "fallback", labels("force", "speed"))
+    private val copy = Experiment("fallback", labels("force", "speed"))
     private val goal = Challenge("accelerate", "force", "speed", 10.0,
         translated(labels("title", "question", "explanation", "hint")))
     private val topic = TopicExperiment("mechanics", translated(copy), listOf(goal))

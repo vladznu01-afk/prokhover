@@ -300,7 +300,6 @@ prokhover:
           - slug: perpetual-motion
             title: { ru: "Вечное движение", en: "Perpetual Motion" }
             lesson: perpetual-motion
-            follow-up-lessons: [perpetual-bearing, perpetual-energy, perpetual-weights, perpetual-magnet, perpetual-water, perpetual-heat]
       - slug: optics
         title: { ru: "Оптика", en: "Optics" }
         topics:

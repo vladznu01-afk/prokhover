@@ -5,8 +5,6 @@ import { measure, type Copy } from '../../../format';
 import { MechanicsLab } from '../../../mechanics-lab';
 import { initialStrip, rollingDefaults, rollingMill, millMotion } from './model';
 import { ToothedWheel } from '../../../toothed-wheel';
-import { useVisibleLoop } from '../../../use-visible-loop';
-import { DemoControls } from '../../../demo-controls';
 
 function Gear({ x, y, teeth, pitch, angle, fill }: {
   x: number; y: number; teeth: number; pitch: number; angle: number; fill: string;
@@ -109,14 +107,6 @@ function RollingScene({ copy, settings, inputTurns, demo = false }: {
         </span>
       </div>)}
     </div>
-  </div>;
-}
-
-export function Demo({ copy }: { copy: Copy }) {
-  const player = useVisibleLoop(null, 6000);
-  return <div ref={player.panel}>
-    <DemoControls player={player} copy={copy} />
-    <RollingScene copy={copy} settings={rollingDefaults} demo inputTurns={player.time / 6000} />
   </div>;
 }
 

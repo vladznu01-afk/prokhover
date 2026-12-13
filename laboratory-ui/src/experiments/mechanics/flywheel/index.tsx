@@ -1,23 +1,12 @@
 import type { LabProps } from '../../../challenge';
 import { measure, type Copy } from '../../../format';
-import { DemoCard, MechanicsLab } from '../../../mechanics-lab';
-import {
-  flywheelDefaults, flywheelMaxSpeed, flywheelRunTime, flywheelStartSpeed, flywheelState, simulateFlywheel,
-} from './model';
+import { MechanicsLab } from '../../../mechanics-lab';
+import { flywheelDefaults, flywheelMaxSpeed, flywheelRunTime, flywheelStartSpeed, flywheelState, simulateFlywheel } from './model';
 import { radiansPerDegree } from '../../../physics/planar';
-import { DemoControls } from '../../../demo-controls';
-import { useVisibleLoop } from '../../../use-visible-loop';
 
 type FlywheelSettings = typeof flywheelDefaults;
 type FlywheelFrame = ReturnType<typeof flywheelState>;
-
-const light = { rimMass: 4, pulse: 3 };
-const heavy = { rimMass: 16, pulse: 3 };
-const lightColor = '#a64b20';
 const heavyColor = '#276b5b';
-const demoCycleDuration = 1;
-const demoNumber = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 3 });
-const demoCycleMilliseconds = 8000;
 
 function Rotor({ copy, settings, frame, color }: {
   copy: Copy; settings: FlywheelSettings; frame: FlywheelFrame; color: string;
@@ -72,54 +61,6 @@ function SpeedPlot({ copy, duration, time, series, repeat = false }: {
 
 function Phase({ copy, state }: { copy: Copy; state: 'ready' | 'charging' | 'releasing' | 'complete' }) {
   return <p className="flywheel-phase" data-flywheel-phase={state}>{copy[state]}</p>;
-}
-
-function EnergyFlow({ copy, charging }: { copy: Copy; charging: boolean }) {
-  return <div className="flywheel-flow" data-energy-phase={charging ? 'charging' : 'releasing'}>
-    <div className="flywheel-flow-route">
-      <span>{copy.flowMotor}</span><b aria-hidden="true">→</b><span>{copy.flowLoad}</span>
-    </div>
-    <div className="flywheel-flow-route flywheel-flow-extra">
-      <span>{charging ? copy.flowMotor : copy.flowWheel}</span><b aria-hidden="true">→</b>
-      <span>{charging ? copy.flowWheel : copy.flowLoad}</span>
-    </div>
-    <p>{charging ? copy.flowCharging : copy.flowReleasing}</p>
-  </div>;
-}
-
-export function Demo({ copy }: { copy: Copy }) {
-  const player = useVisibleLoop(null, 4000);
-  const { panel, time } = player;
-  // Only the graph cursor wraps. The wheels preserve their angle between motor cycles.
-  const seconds = time / demoCycleMilliseconds;
-  const wheels = [
-    { settings: light, label: copy.light, color: lightColor, frame: flywheelState(light, seconds) },
-    { settings: heavy, label: copy.heavy, color: heavyColor, frame: flywheelState(heavy, seconds) },
-  ];
-  const { charging, cycleTime } = wheels[0].frame;
-
-  return <div ref={panel} className="flywheel-demo">
-    <DemoControls player={player} copy={copy} />
-    <EnergyFlow copy={copy} charging={charging} />
-    <div className="lever-demo">
-      {wheels.map(({ settings, label, color, frame }) => (
-        <DemoCard key={settings.rimMass} title={`${label} · ${measure(settings.rimMass, copy.kg)}`}>
-          <Rotor copy={copy} settings={settings} frame={frame} color={color} />
-          <dl className="lever-comparison-metrics">
-            <div><dt>{copy.peakSpeed}</dt>
-              <dd data-peak-speed={flywheelState(settings, 0.5).maxSpeed}>
-                {demoNumber.format(flywheelState(settings, 0.5).maxSpeed)} {copy.angularUnit}
-              </dd>
-            </div>
-            <div><dt>{copy.variation}</dt>
-              <dd>{demoNumber.format(flywheelState(settings, 0.5).maxSpeed - flywheelStartSpeed)} {copy.angularUnit}</dd>
-            </div>
-          </dl>
-        </DemoCard>
-      ))}
-    </div>
-    <SpeedPlot copy={copy} duration={demoCycleDuration} time={cycleTime} series={wheels} repeat />
-  </div>;
 }
 
 function labPhase(frame: FlywheelFrame) {

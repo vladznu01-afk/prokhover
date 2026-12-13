@@ -38,4 +38,4 @@ At **1.25 m** the board balances. Move your hand another **25 cm** toward the en
 
 ## What you trade for less force
 
-Both animations raise the same rock **16 cm**. Moving your hand from **0.5 to 1 m** cuts the holding force from **100 to 50 N**. For the same lift, your hand moves down **32 cm instead of 16 cm**. Compare the lengths of the green brackets in the final frame.
+Suppose you need to lift the rock **16 cm**. Moving your hand from **0.5 to 1 m** cuts the holding force from **100 to 50 N**. For the same lift, your hand moves down **32 cm instead of 16 cm**.

@@ -1,9 +1,8 @@
-import { hillGears, hillDistance, bicycleTransmission, simulateBicycle, standardBicycle, type BicycleInputs } from './model';
-import { measure, type Copy } from '../../../format';
+import { bicycleTransmission, simulateBicycle, standardBicycle, type BicycleInputs } from './model';
+import { type Copy } from '../../../format';
 import { MechanicsLab } from '../../../mechanics-lab';
 import type { LabProps } from '../../../challenge';
 import { ToothedWheel } from '../../../toothed-wheel';
-import { useVisibleLoop } from '../../../use-visible-loop';
 
 const rearX = 129;
 const chainringX = 301;
@@ -67,41 +66,6 @@ function BicycleScene({ inputs, turns, copy }: { inputs: BicycleInputs; turns: n
               pathLength="1" strokeDasharray=".001 .999" strokeDashoffset={-linkProgress} />
       </svg>
     </figure>
-  );
-}
-
-export function Demo({ copy }: { copy: Copy }) {
-  const { panel, time } = useVisibleLoop(6000, 4800);
-  const pedalTurns = Math.max(0, (time - 400) / 1900);
-  return (
-    <div className="lever-demo" ref={panel}>
-      {hillGears.map(({ inputs, distancePerTurn, torqueMultiplier }, index) => {
-        const turns = Math.min(pedalTurns, hillDistance / distancePerTurn);
-        const effort = 100 * hillGears[0].torqueMultiplier / torqueMultiplier;
-        const travelled = turns * distancePerTurn;
-        return (
-          <section className="lever-comparison" key={inputs.rear}>
-            <h3>{index === 0 ? copy.high : copy.low}</h3>
-            <BicycleScene copy={copy} inputs={inputs} turns={turns} />
-            <dl className="lever-comparison-metrics">
-              <div><dt>{copy.pedalTurns}</dt><dd>{measure(turns, copy.turns)}</dd></div>
-              <div>
-                <dt>{copy.travelled}</dt><dd>{measure(travelled, copy.metre)}</dd>
-                <span className="lever-meter lever-meter-travel" aria-hidden="true">
-                  <span style={{ width: `${100 * travelled / hillDistance}%` }} />
-                </span>
-              </div>
-              <div>
-                <dt>{copy.pedalEffort}</dt><dd>{measure(effort, '%')}</dd>
-                <span className="lever-meter" aria-hidden="true">
-                  <span style={{ width: `${effort}%` }} />
-                </span>
-              </div>
-            </dl>
-          </section>
-        );
-      })}
-    </div>
   );
 }
 

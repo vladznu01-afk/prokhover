@@ -22,6 +22,15 @@ The rope runs over a wheel in the trolley and down to the hook. Strong loops cal
 
 Heavy slabs pull down on the short beam on the left. They help balance the jib and crate on the right.
 
+## How the crate clears the fence
+
+<figure class="lesson-steps path">
+<figcaption>Both platforms are under the same jib</figcaption>
+<div><strong>Lift</strong><span>Find the winch to the left of the tower in the lab. Its motor turns a drum that winds in rope, lifting the crate above the fence.</span></div>
+<div><strong>Carry</strong><span>The trolley moves the crate across the fence while the hook stays at the same height.</span></div>
+<div><strong>Lower</strong><span>The trolley stops above the platform. The drum pays out rope and the crate descends.</span></div>
+</figure>
+
 ## The trolley travelled 15 m. Why does the scale read 20 m?
 
 The jib turns around a vertical line through the centre of the tower. This is the **axis of rotation**. With the crate hanging still, the horizontal distance from this axis to the hook is the **working radius**.

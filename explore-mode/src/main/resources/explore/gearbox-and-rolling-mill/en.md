@@ -8,7 +8,7 @@ The motor spins the small gear. Its teeth push the larger gear. This pair forms 
 
 ## Rolls {#rolls}
 
-Look at the bottom of the upper roll and the top of the lower one. Both touch the metal. To pull it to the right, the upper roll has to turn anticlockwise and the lower one clockwise. Follow their connection below.
+Look at the bottom of the upper roll and the top of the lower one. Both touch the metal. To pull it to the right, the upper roll has to turn anticlockwise and the lower one clockwise. In the lab, trace the shaft from the large gear to the upper roll.
 
 ## Why does the big gear turn more slowly?
 

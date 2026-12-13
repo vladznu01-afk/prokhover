@@ -3,7 +3,6 @@ prokhover:
     experiments:
       timepieces:
         chapter: mechanics
-        demo-before-sections: true
         challenges:
         - id: period
           control: length
@@ -39,8 +38,6 @@ prokhover:
               explanation: "At 0.8 m the full cycle takes about 1.8 s. Half of that is 0.9 s. Lengthening the pendulum slowed the hand."
         translations:
           ru:
-            animation-title: Как качание превращается в тиканье
-            animation-intro: Один щелчок показан вчетверо медленнее. Зелёный анкер отпускает зуб, колесо делает шаг, красная стрелка сдвигается на одно деление. За два полных колебания она пройдёт четыре деления.
             fallback: Длинный маятник качается медленнее. У маятника длиной около метра между соседними щелчками проходит примерно секунда.
             labels:
               catchToothDetail: "Второй упор ловит зуб. Стрелка продвинулась."
@@ -63,8 +60,6 @@ prokhover:
               second: с
               assumptions: Модель рассчитывает свободное качание без трения. Шаг колеса и стрелки привязан к проходу через середину. Сцепление показано схематически. Небольшой толчок маятнику приходит от колеса и в расчёте не учитывается.
           en:
-            animation-title: How a swing becomes a tick
-            animation-intro: The action is slowed fourfold. The green anchor releases a tooth, the wheel steps forward and the red hand moves one mark. Two full swings advance the hand by four marks.
             fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
             labels:
               catchToothDetail: "The other pallet catches a tooth. The hand has advanced."

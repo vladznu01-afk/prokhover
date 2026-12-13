@@ -33,8 +33,6 @@ class ContentController(
             require(chapter.slug == experiment.chapter && topic.availableLesson != null) {
                 "Laboratory $slug must belong to a published topic in ${experiment.chapter}"
             }
-            require(experiment.demoAfter == null || experiment.demoAfter == topic.lesson ||
-                experiment.demoAfter in topic.followUpLessons) { "Unknown demonstration spread for $slug" }
         }
     }
 
@@ -144,8 +142,6 @@ class ContentController(
         laboratory.experiment(topic.urlSlug, language.code)?.let { experiment ->
             val config = laboratory.experiments.getValue(topic.urlSlug)
             model.addAttribute("laboratoryChallenges", config.challenges)
-            model.addAttribute("demoBeforeSections", config.demoBeforeSections)
-            model.addAttribute("demoAfter", config.demoAfter ?: spreads.keys.last())
             model.addAttribute("laboratoryExperiment", experiment)
             model.addAttribute("laboratoryLabel", laboratory.label(language.code))
             model.addAttribute("laboratoryUi", laboratory.ui)
