@@ -3,14 +3,14 @@ prokhover:
     lessons:
       finding-water:
         markdown: { ru: explore/finding-water/ru.md, en: explore/finding-water/en.md }
-        layout: sequence
+        layout: feature
         illustration:
           src: /images/learning/finding-water.avif
           width: 1164
           height: 796
           alt:
-            ru: Разрез склона. Вода просачивается через песок, движется вдоль более плотного слоя и выходит в ручей.
-            en: A hillside cross-section. Water seeps through sand, follows a denser layer, and emerges into a stream.
+            ru: Разрез склона. Вода просачивается через песок, движется вдоль слоя, который хуже пропускает воду, и выходит в ручей.
+            en: A hillside cross-section. Water seeps through sand, follows a less permeable layer, and emerges into a stream.
       simple-tools:
         markdown: { ru: explore/simple-tools/ru.md, en: explore/simple-tools/en.md }
         layout: sequence
@@ -103,7 +103,7 @@ prokhover:
             en: On the left, hands rub in lather. On the right, running water rinses the lather away.
       soap-molecule:
         markdown: { ru: explore/soap/molecule-ru.md, en: explore/soap/molecule-en.md }
-        layout: sequence
+        layout: feature
         illustration:
           src: /images/learning/soap.avif
           width: 1176

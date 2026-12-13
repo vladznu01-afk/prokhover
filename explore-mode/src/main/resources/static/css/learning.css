@@ -929,6 +929,30 @@
   #lesson-perpetual-motion, #lesson-perpetual-bearing, #lesson-perpetual-energy,
   #lesson-perpetual-weights, #lesson-perpetual-magnet, #lesson-perpetual-water, #lesson-perpetual-heat
 ) .lesson-summary > div { max-inline-size: 72ch; }
+/* Illustrated field guides */
+:is(#lesson-finding-water, #lesson-soap, #lesson-soap-molecule, #lesson-soap-history,
+    #lesson-soap-making, #lesson-simple-housing, #lesson-housing-tarp, #lesson-housing-bed, #lesson-housing-check) {
+  .lesson-body { align-items: center; }
+  .lesson-notes { align-items: start; }
+  .lesson-summary {
+    background: transparent;
+    border: 0;
+    max-width: 88ch;
+    margin-inline: auto;
+    padding: .8rem 0 0;
+  }
+  .lesson-summary > div { max-width: none; }
+  .lesson-summary .lesson-subheading { margin-bottom: .65rem; }
+  .lesson-summary blockquote { margin-inline: 0; border-left: 3px solid var(--lesson-link); }
+  .lesson-summary td { background: #fffaf0; }
+  .lesson-steps { margin-block: .8rem; }
+  .lesson-note a, .lesson-summary a { font: .86rem/1.5 system-ui, sans-serif; }
+  @media (max-width: 540px) {
+    .lesson-heading { font-size: 1.8rem; }
+    .lesson-summary table { table-layout: fixed; }
+  }
+}
+
 /* Illustrated mechanics lessons */
 :is([data-laboratory-topic="bicycle"], [data-laboratory-topic="timepieces"],
     [data-laboratory-topic="gearbox-and-rolling-mill"], [data-laboratory-topic="flywheel"],

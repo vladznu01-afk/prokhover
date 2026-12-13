@@ -1,13 +1,15 @@
-# What to check before dark
+# Where did the droplets under the tarp come from?
 
-Look at the shelter from outside, then from inside. Outside you can see where rain will run and whether the stakes are holding. Inside you can spot a sleeping bag touching wet fabric or drips from the tarp landing close to the pad.
+In the drawing, rain drips off the edge beyond the bed. If your sleeping bag still feels damp, look at **where the water appeared**.
 
-## Step 4. Check the roof, the ground and the airflow
+## Three clues after a night outside
 
-1. **Follow the rain.** Look for sagging fabric and see where water drips from each slope. If it lands on the groundsheet, tuck in the exposed edge and move the pad inward. If runoff is flowing under the entire shelter, move the shelter.
-2. **Check the tension.** If a corner flaps or a stake wobbles, adjust the guyline and reset the stake in firmer soil. If the wind picks up and the site is no longer sheltered, move to more dependable cover.
-3. **Keep air moving.** Moisture from your breath can condense on cold fabric. Keep the tarp ends or the tent vents open. Use stoves and other fuel-burning equipment outdoors, away from the fabric. Carbon monoxide can build up inside a shelter. [Tent ventilation and guylines, Parks Canada](https://www.parks.canada.ca/voyage-travel/hebergement-accommodation/initiation-camping-learn/monter-setup) · [Carbon monoxide and camping equipment, CPSC](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment)
+| What you see | What might have happened |
+| --- | --- |
+| Water under the pad | Runoff crossed the ground or landed on an exposed edge of the groundsheet. Check the slope. |
+| Only the foot of the bag is wet | Wind blew rain under the edge or the bag touched wet fabric. Check the clearance. |
+| Fine drops all over the underside | Water vapour in the air may have condensed on the cold fabric. These drops are **condensation**. |
 
-### When the first drops fall
+Think of a cold glass misting over on the outside. At night, air next to the cool tarp loses heat too. If it cools enough, some water vapour turns to droplets. Even your breath adds moisture. Leave room for air to circulate and carry moisture away.
 
-Water drips off the tarp onto a corner of the groundsheet that sticks out. Tuck that corner under the roof and move the pad inward. If water still runs in along the ground, the site is the issue. Further roof adjustments won't fix it. Move the bed somewhere the runoff will pass by.
+> **Keep stoves outside.** Cook in the open away from the tarp. Burning fuel in a tent or enclosed shelter can cause a build-up of poisonous carbon monoxide. It has no colour or smell. [CPSC camping safety](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment)

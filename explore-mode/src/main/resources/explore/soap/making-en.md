@@ -1,11 +1,20 @@
-# How soap is made
+# How liquid oil becomes a bar
 
-To make solid soap from scratch, soapmakers combine fat or oil with sodium hydroxide dissolved in water. Sodium hydroxide is a strong alkali. It breaks apart fat molecules, producing **soap and glycerol**. The reaction is called **saponification**. Different oils need different amounts of alkali. Using too much can leave caustic lye in the finished bar. [The saponification reaction, OpenStax](https://openstax.org/books/organic-chemistry/pages/27-2-soap)
+Picture a fat molecule as a comb with three teeth. Glycerol forms the backbone, and the teeth are fatty acid chains. Each already contains the long tail you saw in the droplet drawing.
 
-## How the mixture becomes a bar
+## What changes during soapmaking
 
-The thickened mixture goes into moulds. Once it is firm, it can be removed and cut into bars. In cold-process soapmaking, the bars are left to cure for several weeks. Some of the water evaporates during that time, and the soap hardens. [Soapmaking at the Smithsonian](https://www.americanhistory.si.edu/explore/stories/suds-how-make-soap-19th-century-style)
+<figure class="lesson-steps path">
+<figcaption>How one fat molecule yields three soap particles</figcaption>
+<div><strong>One fat molecule</strong><span>Three bonds attach the fatty acid chains to the backbone.</span></div>
+<div><strong>Action of the alkali</strong><span>Sodium hydroxide is a strong alkali. The reaction breaks all three bonds.</span></div>
+<div><strong>Two products</strong><span>Glycerol is released. Each of the three chains gains a negatively charged head and forms a salt with a positively charged sodium ion. That salt is soap.</span></div>
+</figure>
 
-## How to mould a bar at home from a prepared base
+This reaction is called **saponification**. Melting a ready-made soap base and pouring it into a mould simply reshapes it. The soap is already there. [Saponification, OpenStax](https://openstax.org/books/organic-chemistry/pages/27-2-soap)
 
-Get a base labelled **melt and pour** and a mould. Cut the base into cubes, melt it according to the package directions, pour it into the mould and let it cool completely. The base already contains soap, so there is no need to handle caustic lye. [Step-by-step activity, New Mexico Historic Sites](https://dcaeducates.nmculture.org/wp-content/uploads/2022/06/Activity_Melt-and-Pour-Soap-Making.pdf)
+## How soap makers in Aleppo dry their bars
+
+In the Syrian city of Aleppo, craftspeople cook olive and laurel oils with lye. They pour the mixture onto the workshop floor. While the slab is still easy to cut, they divide it into cubes and stamp each with the family name.
+
+The makers stack the cubes with gaps between them. Air circulates, water evaporates and the soap hardens. In **2024**, UNESCO inscribed the craft on its Representative List of the Intangible Cultural Heritage of Humanity. [Aleppo soap, UNESCO](https://ich.unesco.org/en/RL/craftsmanship-of-aleppo-ghar-soap-02132)

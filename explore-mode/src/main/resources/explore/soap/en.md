@@ -1,7 +1,19 @@
-# Soap: how water washes away grease
+# Why soap washes grease away
 
-Soap is a cleaner that helps water wash away grease and the dirt that clings to it. Traditional soap starts with vegetable oil or animal fat. Its cleaning ingredients are **fatty acid salts**, substances that form when oil or fat reacts with an alkali. [What soap is made of, OpenStax](https://openstax.org/books/organic-chemistry/pages/27-2-soap)
+After cleaning a bicycle, you find a greasy streak on your fingers. Water beads up on it and rolls off. **How can soap help water carry oil away when oil and water barely mix?**
 
-## Why soap helps
+## What water can do {#water}
 
-If your hands are greasy, water can run off your skin while the greasy film stays behind. Rub soap over wet hands and some of that film breaks away into tiny droplets. Soap helps keep those droplets dispersed in water until the rinse carries them away. The reason lies in the structure of soap itself.
+Water easily washes sugar off your fingers. Sugar molecules separate and spread through the water. Oil barely dissolves, leaving a film on your skin.
+
+## Why rubbing helps {#rub}
+
+As you rub your wet hands together with soap, the oily film breaks into tiny droplets. Soap coats them and helps keep them apart.
+
+## Why rinsing matters {#rinse}
+
+Running water carries away the droplets and the dirt caught in them. Washing also removes many germs from your hands.
+
+## Which spots are easy to miss?
+
+Wet your hands with clean running water and lather with soap. **Scrub for at least 20 seconds**, including the backs of your hands, between your fingers and under your nails. Rinse and dry. [Handwashing guidance, CDC](https://www.cdc.gov/clean-hands/about/index.html)

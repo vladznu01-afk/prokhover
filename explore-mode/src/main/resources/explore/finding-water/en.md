@@ -1,27 +1,39 @@
-# How to find water and make it safe to drink
+# How to read the landscape and choose a water source
 
-You've run out of drinking water at camp. The map shows a tap at a lodge, a spring on a hillside and a creek below. Where do you start? Try a confirmed source of drinking water first. If one is unavailable, find where water is flowing, assess the source and treat the water before drinking. Here's how each decision works.
+It rained yesterday. Today the hillside looks dry, yet water still trickles out from under a rock. **How did it get halfway up the slope?** Follow the water across the cutaway from left to right.
 
-## 1. Look for an established drinking-water source
+## Where the rain went {#rain}
 
-Where you know the area, check for a working drinking-water tap, a supply point or a site local authorities identify as safe. Use sealed bottled water when available. A spring symbol on a trail map tells you where water comes out of the ground. A sign marked “non-potable” tells you the water at that tap is unsuitable for drinking.
+Tiny gaps called pores separate the grains of sand. These gaps connect, letting some rainwater seep into the hill.
 
-If it starts raining at camp, set out a clean container in the open. Drops that run off a roof or tarp can pick up dust and other contaminants from the surface. Keep collected rainwater separate from your drinking-water supply. [What to consider when collecting rainwater, CDC](https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html)
+## Why water moves sideways {#layer}
 
-## 2. Read the terrain when looking for a natural source
+Water passes more slowly through the brown layer below. The sand just above it fills with water. Some of that water flows through the sand towards the valley.
 
-In the illustration, rain soaks into sand on a hillside. Beneath the sand is a denser layer that water passes through less easily. Some water follows the top of that layer and emerges where the slope cuts across it. This is one way springs form. Elsewhere, water can emerge from cracks in rock. [How springs form, U.S. Geological Survey](https://www.usgs.gov/water-science-school/science/springs-and-water-cycle)
+## Where a spring forms {#spring}
 
-Compare the map with the ground in front of you. Water runs down both sides of a dip, which is why a channel often forms at the bottom. A strip of wet ground beginning partway up a hillside can show where water emerges. A dry channel tells you where runoff travels after rain, and a spring can run dry too. Approach water only where the bank is stable and you can reach it without going down a steep slope.
+Where the saturated layer meets the hillside, groundwater flows out. This is a **spring**. Water drains from the pores gradually, so the spring can keep flowing after the rain stops. [How springs form, USGS](https://www.usgs.gov/water-science-school/science/springs-and-water-cycle)
 
-## 3. Check what could enter the water upstream
+## What to look for on the map and on the ground
 
-Before collecting water, look at where it comes from. Road runoff, signs of fuel or discharge from a pipe are reasons to find a different source. Boiling kills germs, but it does not remove fuel or many other hazardous contaminants. Even a clear spring with no visible signs of pollution can carry germs. [When boiling cannot make water safe, CDC](https://www.cdc.gov/water-emergency/about/index.html)
+For drinking water, first look for a working drinking fountain or a public supply point. Check local advisories for any contamination warnings.
 
-## 4. Treat the water and store it in a clean container
+| Clue | What to check on site |
+| --- | --- |
+| Spring on a map | Look uphill. If a narrow strip of wet soil starts at some rocks, check whether water is seeping out there. A spring can dry up during a drought. |
+| Hollow between slopes | Rain runs in from both sides. A dry channel tells you where water **sometimes** flows after a storm. |
 
-If there is no safer source and you can boil the water safely, let cloudy water settle or strain it through a clean cloth first. Bring the clear water to a rolling boil and keep it there for one minute. Above about 2,000 metres (6,500 feet), the CDC recommends three minutes. Let it cool and store it in a clean, sanitised container with a tight-fitting lid. Wash and sanitise the container you used to collect raw water before reusing it. [Water treatment steps, CDC](https://www.cdc.gov/water-emergency/about/index.html)
+> **What if the stream looks clear?** Clear water can carry germs and dissolved contaminants. If you see a discharge pipe emptying upstream or suspect fuel or chemical pollution, find another source. Boiling cannot make that water safe. [Limits of boiling, CDC](https://www.cdc.gov/water-emergency/about/index.html)
 
-### Try the decision yourself
+## How to kill germs by boiling
 
-The lodge tap is labelled for drinking water and is running. Use it. If the tap is shut, the accessible spring is worth checking before the creek that receives road runoff. Treat water from any unverified natural source before drinking it.
+If you have to collect water outdoors, choose a source with a stable bank and no suspected chemical pollution. Treat even spring water before drinking.
+
+<figure class="lesson-steps path">
+<figcaption>From stream to clean bottle</figcaption>
+<div><strong>1. Remove sediment</strong><span>Let particles settle and pour off the clear water, or filter through a clean cloth. Germs can pass through the fabric.</span></div>
+<div><strong>2. Boil</strong><span>Start timing at a rolling boil. Keep it boiling for 1 minute or for 3 minutes above 6,500 feet (about 1,980 m).</span></div>
+<div><strong>3. Keep it clean</strong><span>Let the water cool under a lid. Pour it into a clean, sanitised bottle and close it.</span></div>
+</figure>
+
+Air pressure falls with altitude, so water boils at a lower temperature in the mountains. That explains the longer boiling time. [CDC emergency water guidance](https://www.cdc.gov/water-emergency/about/index.html)
