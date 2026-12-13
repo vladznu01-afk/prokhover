@@ -28,10 +28,14 @@ export function craneMoment(massTonnes: number, reach: number) {
   return massTonnes * gravity * reach;
 }
 
+export function travelTime({ targetReach, trolleyAcceleration }: CraneInputs) {
+  return 2 * Math.sqrt((targetReach - startReach) / trolleyAcceleration);
+}
+
 export function simulateCrane(inputs: CraneInputs) {
   const { mass, targetReach, cableLength, trolleyAcceleration } = inputs;
-  const halfTime = Math.sqrt((targetReach - startReach) / trolleyAcceleration);
-  const stopTime = 2 * halfTime;
+  const stopTime = travelTime(inputs);
+  const halfTime = stopTime / 2;
   const duration = stopTime + 5;
   const inertia = mass * 1000 * cableLength ** 2;
   const damping = 0.32;

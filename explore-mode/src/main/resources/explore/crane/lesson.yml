@@ -5,7 +5,7 @@ prokhover:
         markdown:
           ru: explore/crane/ru.md
           en: explore/crane/en.md
-        layout: diagram
+        layout: annotated
         illustration:
           src: /images/learning/tower-crane.avif
           width: 1258
@@ -14,6 +14,8 @@ prokhover:
             ru: Башенный кран с короткой консолью и противовесом слева, длинной стрелой и тележкой справа. Под тележкой на крюке висит ящик.
             en: A tower crane with a counterweight on the short counter-jib and a trolley on the long jib. A crate hangs from the hook below.
         points:
+          tower: { x: 24, y: 62 }
+          jib: { x: 49, y: 13 }
           trolley: { x: 71, y: 13 }
           hoist: { x: 71, y: 49 }
-          counterweight: { x: 6, y: 17 }
+          counterweight: { x: 7, y: 20 }

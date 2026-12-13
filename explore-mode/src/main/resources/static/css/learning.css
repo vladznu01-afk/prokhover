@@ -174,6 +174,91 @@
 
 .lesson-spread--feature .lesson-figure { width: min(100%, 620px); }
 
+#lesson-crane .lesson-body {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+#lesson-crane .lesson-figure { width: min(100%, 980px); margin-top: 40px; }
+#lesson-crane .lesson-notes {
+  display: grid;
+  border-top: 1px solid var(--lesson-line);
+}
+#lesson-crane .lesson-note { padding-block: 12px; }
+#lesson-crane .lesson-note-number,
+#lesson-crane .lesson-pin-number {
+  background: var(--lesson-link);
+  color: #fffaf0;
+  border-color: var(--lesson-link);
+}
+#lesson-crane .lesson-note .lesson-subheading { font-size: 1.17rem; }
+#lesson-crane .lesson-note p { line-height: 1.42; }
+@media (min-width: 720px) {
+  #lesson-crane .lesson-notes { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0 20px; }
+  #lesson-crane .lesson-note { grid-column: span 2; display: block; }
+  #lesson-crane .lesson-note:nth-child(n+4) { grid-column: span 3; }
+  #lesson-crane .lesson-note-number { float: left; margin-right: 8px; }
+  #lesson-crane .lesson-note .lesson-subheading { line-height: 28px; margin-bottom: 7px; }
+}
+@media (min-width: 1100px) {
+  #lesson-crane .lesson-notes { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  #lesson-crane .lesson-notes .lesson-note { grid-column: auto; }
+}
+#lesson-crane .lesson-summary {
+  max-width: 80ch;
+  margin-inline: auto;
+  padding: 18px 0 0;
+  background: transparent;
+  border: 0;
+}
+#lesson-crane .lesson-summary + .lesson-summary { border-top: 1px solid var(--lesson-line); }
+#lesson-crane .lesson-summary .lesson-subheading { margin-bottom: 10px; text-wrap: balance; }
+#lesson-crane .lesson-summary > div { max-width: none; }
+#lesson-crane .lesson-summary :is(ul, ol) { padding-inline-start: 1.4em; line-height: 1.5; }
+#lesson-crane .lesson-summary li::marker { color: var(--lesson-link); font-weight: bold; }
+
+/* Offset markers so the wheels, hook and counterweight remain visible. */
+#lesson-crane .lesson-pin {
+  --offset: clamp(40px, 5vw, 56px);
+  transform: translate(-50%, calc(-50% - var(--offset)));
+}
+#lesson-crane .lesson-pin::before {
+  content: "";
+  position: absolute;
+  top: calc(50% + 14px);
+  height: calc(var(--offset) - 14px);
+  border-left: 1px solid var(--lesson-accent);
+}
+#lesson-crane .lesson-pin[href$="-counterweight"] {
+  transform: translate(-50%, calc(-50% + var(--offset)));
+}
+#lesson-crane .lesson-pin[href$="-counterweight"]::before { top: calc(50% - var(--offset)); }
+#lesson-crane .lesson-pin[href$="-counterweight"] .lesson-pin-label {
+  inset: calc(100% + 2px) auto auto 0;
+  transform: none;
+}
+#lesson-crane .lesson-pin:is([href$="-tower"], [href$="-hoist"]) {
+  transform: translate(calc(-50% + var(--offset)), -50%);
+}
+#lesson-crane .lesson-pin:is([href$="-tower"], [href$="-hoist"])::before {
+  top: 50%;
+  right: calc(50% + 14px);
+  width: calc(var(--offset) - 14px);
+  height: 0;
+  border-top: 1px solid var(--lesson-accent);
+}
+
+#lesson-crane .lesson-pin-label {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--lesson-link);
+  font-size: .95rem;
+}
+#lesson-crane .lesson-pin[href$="-hoist"] .lesson-pin-label { margin-left: 12px; }
+@media (max-width: 960px) {
+  #lesson-crane .lesson-pin-label { display: none; }
+}
+
 #lesson-timepieces .lesson-figure { max-width: 290px; }
 
 #lesson-lever .lesson-summary > div { max-width: 76ch; }

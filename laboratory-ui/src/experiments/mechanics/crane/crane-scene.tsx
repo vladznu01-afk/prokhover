@@ -1,6 +1,6 @@
 import { useId } from 'react';
 import { rotate } from '../../../physics/planar';
-import { type Copy } from '../../../format';
+import { measure, type Copy } from '../../../format';
 
 const mastX = 211;
 const trolleyY = 87;
@@ -18,13 +18,15 @@ type SceneProps = {
 export function CraneScene({ copy, reach, cableLength, angle, showPlumb, showPads }: SceneProps) {
   const id = useId();
   const trolleyX = mastX + reach * pxPerMetre;
+  // In this simplified single-line sketch the drum also pays out the horizontal run.
+  const drumAngle = -(reach + cableLength) * pxPerMetre / 15 * 180 / Math.PI;
   const offset = rotate({ x: 0, y: -cableLength * pxPerMetre }, angle);
   const hookX = trolleyX + offset.x;
   const hookY = trolleyY - offset.y;
 
   return (
     <figure className="crane-figure">
-      <svg viewBox="0 0 690 337" role="img" aria-labelledby={id + '-title'}>
+      <svg viewBox="0 -50 690 387" role="img" aria-labelledby={id + '-title'}>
         <title id={id + '-title'}>{copy.diagram}</title>
         <defs>
           <linearGradient id={id + '-steel'} x2="0" y2="100%">
@@ -44,8 +46,24 @@ export function CraneScene({ copy, reach, cableLength, angle, showPlumb, showPad
         </defs>
 
         <path d="M31 307H669 M72 320h106m130 0h195" stroke="#c1bba4" strokeWidth="2" fill="none" />
+        <g fill="#205749" fontFamily="system-ui, sans-serif" fontSize="26" fontWeight="650">
+          <text x="146" y="-13" textAnchor="middle">{copy.winch}</text>
+          <path d="M146 -5V19" stroke="#205749" strokeWidth="3" />
+          <text x="392" y="-13" textAnchor="middle">
+            {showPlumb ? copy.trolleyPosition : copy.radius} {measure(Math.round(reach * 10) / 10, copy.metre)}
+          </text>
+          <path d={`M${mastX} 6V48 M${mastX} 16H${trolleyX} M${trolleyX} 6V48`}
+                stroke="#205749" strokeWidth="3" fill="none" />
+          <circle cx={mastX} cy="16" r="5" />
+          <circle cx={trolleyX} cy="16" r="5" />
+        </g>
         {showPads && (
-          <path d="M241 302h75v5h-75zM482 302h79v5h-79z" fill="#879589" />
+          <g>
+            <path d="M250 302h62v5h-62zM454 302h74v5h-74z" fill="#879589" />
+            <path d="M362 307v-49l6-6 6 6v49m5 0v-49l6-6 6 6v49m5 0v-49l6-6 6 6v49"
+                  fill="#92a395" stroke="#506657" strokeWidth="2" />
+            <path d="M358 270h54m-54 22h54" stroke="#506657" strokeWidth="5" />
+          </g>
         )}
         <rect x="174" y="295" width="74" height="12" rx="1" fill="#737e74" stroke="#4d5a50" strokeWidth="2" />
         <path d="M194 103h34v192h-34z" fill={`url(#${id}-mast)`} stroke="#815622" strokeWidth="3" />
@@ -56,8 +74,12 @@ export function CraneScene({ copy, reach, cableLength, angle, showPlumb, showPad
         <path d="M94 55h512M94 79h512" stroke={`url(#${id}-steel)`} strokeWidth="5" strokeLinecap="round" />
         <path d="M93 78h34v21H93z M98 99h25v11H98z" fill="#6a736b" stroke="#40504a" strokeWidth="2" />
         <path d="M95 86h30m-30 6h30m-23 13h18" stroke="#b8bdb0" opacity=".65" />
-        <path d="M173 51h31v13h-31z" fill="#58695f" stroke="#42564b" strokeWidth="2" />
-        <circle cx="180" cy="57" r="3" fill="#bcc5ad" />
+        <path d="M126 54l20-23 20 23Z" fill="#506259" />
+        <circle cx="146" cy="36" r="15" fill="#b85c32" stroke="#703d22" strokeWidth="3" />
+        <path d="M135 36h22m-11-11v22" stroke="#ffe0a2" strokeWidth="4"
+              transform={`rotate(${drumAngle} 146 36)`} />
+        <path d={`M146 51H${trolleyX - 10}q10 0 10 10V78`}
+              fill="none" stroke="#394a42" strokeWidth="3" />
         <path d="M194 77h34v25h-34z" fill="#bd8835" stroke="#815622" strokeWidth="2" />
         <path d="M224 80h28l-4 18h-24z" fill="#576f70" stroke="#425855" strokeWidth="2" />
         <path d="M231 83h15l-3 10h-12z" fill="#d3e2d5" />
