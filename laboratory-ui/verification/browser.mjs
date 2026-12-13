@@ -25,6 +25,7 @@ async function verify(page, slug, tasks, language) {
     const id = slug + '/' + task.id;
     await lab.locator('[data-task="' + task.id + '"]').waitFor();
     assert.equal(await inputs.count(), 1, id);
+    assert.ok(await lab.locator('.lever-metrics dd').first().isVisible(), id);
     if (index) {
       assert.ok((await feedback.innerText()).includes(tasks[index - 1].translations[language].explanation), id);
     }
@@ -39,7 +40,7 @@ async function verify(page, slug, tasks, language) {
     assert.ok((await feedback.innerText()).includes(task.translations[language].explanation), id);
     assert.doesNotMatch(await lab.innerText(), /undefined|NaN/);
   }
-  await lab.locator('summary').click();
+  assert.ok(await lab.locator('.lever-metrics dd').first().isVisible(), slug);
   assert.ok((await lab.locator('.lever-metrics dd').allInnerTexts()).some(value => /[0-9]/.test(value)), slug);
   await lab.locator('button').click();
   await lab.locator('[data-task="' + tasks[0].id + '"]').waitFor();

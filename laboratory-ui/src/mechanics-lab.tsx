@@ -125,8 +125,7 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
           </div>}
         </div>
       </div>
-      {finished && <details className="lab-reading">
-        <summary>{copy.measurements}</summary>
+      <section className="lab-reading" aria-label={copy.measurements}>
         <dl className="lever-metrics">
           {readings.map(({ key, value, unit }) => (
             <div key={key}><dt>{copy[key]}</dt><dd>{value === undefined ? '—' : unit ? measure(value, copy[unit]) : value}</dd></div>
@@ -134,7 +133,7 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
         </dl>
         {details?.(inputs, frame)}
         {copy.assumptions && <p className="lever-assumptions">{copy.assumptions}</p>}
-      </details>}
+      </section>
     </div>
   );
 }
