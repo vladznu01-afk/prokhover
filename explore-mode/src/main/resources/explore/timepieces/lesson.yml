@@ -5,7 +5,7 @@ prokhover:
         markdown:
           ru: explore/timepieces/ru.md
           en: explore/timepieces/en.md
-        layout: diagram
+        layout: annotated
         illustration:
           src: /images/learning/pendulum-theory.avif
           width: 568

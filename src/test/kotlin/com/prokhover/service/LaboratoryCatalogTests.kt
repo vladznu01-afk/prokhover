@@ -12,7 +12,10 @@ import org.junit.jupiter.api.Test
 class LaboratoryCatalogTests {
     private fun <T> translated(value: T) = mapOf("ru" to value, "en" to value)
     private fun labels(vararg keys: String) = keys.associateWith { it }
-    private val guidance = translated(labels("restart", "measurements", "running", "solved", "aboveGoal", "belowGoal"))
+    private val guidance = translated(labels(
+        "restart", "measurements", "running", "solved", "aboveGoal", "belowGoal",
+        "pauseDemo", "resumeDemo", "slowDemo", "replayDemo"
+    ))
     private val copy = Experiment("title", "intro", "fallback", labels("force", "speed"))
     private val goal = Challenge("accelerate", "force", "speed", 10.0,
         translated(labels("title", "question", "explanation", "hint")))

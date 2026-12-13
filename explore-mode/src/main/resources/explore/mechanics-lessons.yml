@@ -3,7 +3,7 @@ prokhover:
     lessons:
       gearbox-and-rolling-mill:
         markdown: { ru: explore/gearbox-and-rolling-mill/ru.md, en: explore/gearbox-and-rolling-mill/en.md }
-        layout: diagram
+        layout: annotated
         illustration:
           src: /images/learning/rolling-theory.avif
           width: 1144
@@ -54,7 +54,7 @@ prokhover:
         points:
           shaft: { x: 48, y: 47 }
           bearing: { x: 63, y: 36 }
-          rim: { x: 91, y: 33 }
+          rim: { x: 89, y: 14 }
       perpetual-motion:
         markdown: { ru: explore/perpetual-motion/ru.md, en: explore/perpetual-motion/en.md }
         layout: annotated
@@ -82,7 +82,7 @@ prokhover:
             en: End view along the shaft. Its circular end is surrounded by a blue inner ring, light balls and a green outer ring in a housing.
         points:
           shaft: { x: 50, y: 50 }
-          inner: { x: 40, y: 59 }
+          inner: { x: 40, y: 56 }
           balls: { x: 55, y: 20 }
           outer: { x: 30, y: 20 }
       perpetual-energy:

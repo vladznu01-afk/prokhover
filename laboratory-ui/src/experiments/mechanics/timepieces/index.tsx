@@ -4,6 +4,7 @@ import { radiansPerDegree } from '../../../physics/planar';
 import { MechanicsLab } from '../../../mechanics-lab';
 import type { LabProps } from '../../../challenge';
 import { ToothedWheel } from '../../../toothed-wheel';
+import { DemoControls } from '../../../demo-controls';
 import { useVisibleLoop } from '../../../use-visible-loop';
 
 const driveTeeth = 28;
@@ -58,7 +59,7 @@ function ClockScene({ length, angle, ticks, sinceTick, copy }: {
   // The pinion and escape wheel share a shaft; the offset in the drawing exposes both.
   const driveRotation = -(wheelRotation * pinionTeeth + 360 * .375) / driveTeeth;
   const pinionRotation = wheelRotation + 360 * .125 / pinionTeeth;
-  const weightY = 179 + step * 2;
+  const weightY = 179 - driveRotation * radiansPerDegree * 18;
   const palletEngaged = sinceTick >= .13 && Math.abs(anchorRotation) > maxAnchorAngle - .05;
   return (
     <figure className="crane-figure timepiece-figure">
@@ -150,17 +151,17 @@ function EscapementSteps({ copy, active }: { copy: Copy; active: number }) {
 }
 
 export function Demo({ copy }: { copy: Copy }) {
-  const { panel, time } = useVisibleLoop(6000, 2625);
+  const player = useVisibleLoop(16000, 16000, true);
+  const time = player.time / 4;
   const angle = 0.18 * Math.cos(time / 1000 * Math.PI);
   const ticks = Math.floor((time + 500) / 1000);
   const sinceTick = (time + 500) / 1000 - ticks;
   const stage = sinceTick < .13 ? 1 : sinceTick < .48 && ticks > 0 ? 2 : 0;
   return (
-    <div ref={panel}>
+    <div ref={player.panel}>
+      <DemoControls player={player} copy={copy} />
       <EscapementSteps copy={copy} active={stage} />
-      <div style={{ opacity: Math.min(1, time / 250, (6000 - time) / 250) }}>
-        <ClockScene copy={copy} length={1} angle={angle} ticks={ticks} sinceTick={sinceTick} />
-      </div>
+      <ClockScene copy={copy} length={1} angle={angle} ticks={ticks} sinceTick={sinceTick} />
       <ul className="mechanism-key" role="list">
         <li>{copy.movement}</li>
         <li>{copy.dial}</li>

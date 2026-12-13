@@ -3,6 +3,7 @@ prokhover:
     experiments:
       flywheel:
         chapter: mechanics
+        demo-before-sections: true
         challenges:
         - id: variation
           control: rimMass
@@ -10,21 +11,34 @@ prokhover:
           target: 0.5
           translations:
             ru:
-              title: Перепад скорости
-              question: При тех же толчках подбери массу обода, чтобы перепад угловой скорости составил {target}.
-              hint: У тяжёлого обода больше момент инерции. Если перепад велик, увеличь массу.
-              explanation: При том же радиусе рост массы с 8 до 12 кг увеличивает момент инерции в 1,5 раза. Перепад падает
-                с 0,75 до 0,5 рад/с.
+              title: "Сгладить ход"
+              question: "При массе 8 кг перепад скорости равен 0,75 рад/с. Какой обод уменьшит перепад до {target} при тех же толчках?"
+              hint: "Если удвоить массу обода, перепад уменьшится вдвое. Во сколько раз нужно уменьшить его здесь?"
+              explanation: "Переход с 8 на 12 кг увеличил инерцию в 1,5 раза. Перепад уменьшился в те же 1,5 раза. Для разгона такого колеса нужно больше энергии."
             en:
-              title: Speed variation
-              question: With the same pushes, what rim mass gives a speed variation of {target}?
-              hint: A heavier rim has more inertia. Increase the mass if the variation is too large.
-              explanation: At fixed radius, raising the mass from 8 to 12 kg increases inertia by a factor of 1.5. The speed
-                variation falls from 0.75 to 0.5 rad/s.
+              title: "Smooth the motion"
+              question: "An 8 kg rim gives a speed swing of 0.75 rad/s. What rim mass reduces it to {target} with the same pushes?"
+              hint: "Doubling rim mass halves the swing. By what factor must the swing decrease here?"
+              explanation: "Increasing the mass from 8 to 12 kg multiplied inertia by 1.5. The swing fell by the same factor. Starting the heavier wheel takes more energy."
+        - id: drive
+          control: pulse
+          metric: variation
+          target: 0.5
+          translations:
+            ru:
+              title: "Тот же результат без утяжеления"
+              question: "На стенде снова обод 8 кг. При отклонении момента на 3 Н·м перепад равен 0,75 рад/с. Какое отклонение даст те же {target}?"
+              hint: "При прежней массе перепад пропорционален отклонению момента мотора от среднего. Уменьши его в том же отношении."
+              explanation: "При отклонении 2 Н·м мотор чередует 6 и 2 Н·м вместо 7 и 1 Н·м. Более ровная подача энергии дала тот же результат, что тяжёлый обод."
+            en:
+              title: "Same result with a lighter rim"
+              question: "Back at 8 kg, a 3 N·m deviation from mean torque gives a 0.75 rad/s swing. What deviation gives the same {target} as before?"
+              hint: "With a fixed rim the speed swing scales with torque deviation. Reduce both by the same factor."
+              explanation: "At a deviation of 2 N·m the motor alternates between 6 and 2 N·m instead of 7 and 1 N·m. Smoother input matched the heavier rim."
         translations:
           ru:
             animation-title: Как лёгкий и тяжёлый маховики держат скорость
-            animation-intro: Сравните высоту двух пиков при одном толчке. Рыжая линия — скорость лёгкого колеса, зелёная — тяжёлого. График показывает один цикл, а колёса продолжают вращаться в следующем.
+            animation-intro: Один цикл мотора растянут до восьми секунд. Точки на графике показывают текущую скорость, а под колёсами указаны максимум и перепад за весь цикл.
             fallback: При одинаковых толчках скорость колеса с ободом 16 кг меняется в четыре раза меньше, чем с ободом 4 кг того же диаметра.
             labels:
               flowReleasing: "Мотор крутит слабее. Маховик замедляется и отдаёт часть запаса нагрузке."
@@ -37,9 +51,9 @@ prokhover:
               light: Лёгкий обод
               heavy: Тяжёлый обод
               rimMass: Масса обода
-              pulse: Сила толчков мотора
+              pulse: Отклонение момента от среднего
               speed: Скорость вращения
-              currentSpeed: Скорость сейчас
+              peakSpeed: Максимальная скорость
               oneCycle: один цикл мотора
               variation: Перепад скорости
               stored: Запас энергии
@@ -55,7 +69,7 @@ prokhover:
               assumptions: Радиус обода 0,5 м. Нагрузка всегда сопротивляется вращению с моментом 4 Н·м. Каждые полсекунды момент мотора меняется с 4 плюс выбранная величина на 4 минус эта величина и обратно.
           en:
             animation-title: How light and heavy flywheels hold their speed
-            animation-intro: Compare the height of the two peaks during the same push. Orange shows the speed of the lighter wheel, green the heavier one. The graph covers one cycle, and the wheels keep turning into the next.
+            animation-intro: One motor cycle takes eight seconds on screen. The dots track current speed. The values below each wheel show the peak and the range for a whole cycle.
             fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
             labels:
               flowReleasing: "The motor turns less strongly. The wheel slows down and returns some of its stored energy to the load."
@@ -68,9 +82,9 @@ prokhover:
               light: Light rim
               heavy: Heavy rim
               rimMass: Rim mass
-              pulse: Motor push strength
+              pulse: Torque deviation from the mean
               speed: Rotational speed
-              currentSpeed: Current speed
+              peakSpeed: Peak speed
               oneCycle: one motor cycle
               variation: Speed change
               stored: Stored energy

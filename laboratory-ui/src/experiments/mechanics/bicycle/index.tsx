@@ -1,4 +1,4 @@
-import { bicycleTransmission, simulateBicycle, standardBicycle, type BicycleInputs } from './model';
+import { hillGears, hillDistance, bicycleTransmission, simulateBicycle, standardBicycle, type BicycleInputs } from './model';
 import { measure, type Copy } from '../../../format';
 import { MechanicsLab } from '../../../mechanics-lab';
 import type { LabProps } from '../../../challenge';
@@ -70,31 +70,33 @@ function BicycleScene({ inputs, turns, copy }: { inputs: BicycleInputs; turns: n
   );
 }
 
-const presets = [
-  { front: 32, rear: 32, cadence: 60 },
-  { front: 48, rear: 16, cadence: 60 },
-];
-
 export function Demo({ copy }: { copy: Copy }) {
-  const { panel, time } = useVisibleLoop(3400, 2200);
-  const turns = Math.max(0, Math.min(1, (time - 300) / 1700));
+  const { panel, time } = useVisibleLoop(6000, 4800);
+  const pedalTurns = Math.max(0, (time - 400) / 1900);
   return (
     <div className="lever-demo" ref={panel}>
-      {presets.map((inputs, index) => {
-        const { ratio, distancePerTurn, torqueMultiplier } = bicycleTransmission(inputs);
+      {hillGears.map(({ inputs, distancePerTurn, torqueMultiplier }, index) => {
+        const turns = Math.min(pedalTurns, hillDistance / distancePerTurn);
+        const effort = 100 * hillGears[0].torqueMultiplier / torqueMultiplier;
+        const travelled = turns * distancePerTurn;
         return (
-          <section className="lever-comparison" key={inputs.front}>
-            <h3>{index === 0 ? copy.low : copy.high}</h3>
+          <section className="lever-comparison" key={inputs.rear}>
+            <h3>{index === 0 ? copy.high : copy.low}</h3>
             <BicycleScene copy={copy} inputs={inputs} turns={turns} />
             <dl className="lever-comparison-metrics">
-              <div><dt>{copy.ratio}</dt><dd>{measure(ratio, copy.turns)}</dd></div>
+              <div><dt>{copy.pedalTurns}</dt><dd>{measure(turns, copy.turns)}</dd></div>
               <div>
-                <dt>{copy.distance}</dt><dd>{measure(distancePerTurn, copy.metre)}</dd>
+                <dt>{copy.travelled}</dt><dd>{measure(travelled, copy.metre)}</dd>
                 <span className="lever-meter lever-meter-travel" aria-hidden="true">
-                  <span style={{ width: `${100 * ratio * turns / 3}%` }} />
+                  <span style={{ width: `${100 * travelled / hillDistance}%` }} />
                 </span>
               </div>
-              <div><dt>{copy.wheelTorque}</dt><dd>{measure(torqueMultiplier, '×')}</dd></div>
+              <div>
+                <dt>{copy.pedalEffort}</dt><dd>{measure(effort, '%')}</dd>
+                <span className="lever-meter" aria-hidden="true">
+                  <span style={{ width: `${effort}%` }} />
+                </span>
+              </div>
             </dl>
           </section>
         );
@@ -114,13 +116,12 @@ export function Lab({ copy, challenges }: LabProps) {
     simulate={simulateBicycle} speed={0.65}
     scene={(inputs, turns) => <BicycleScene inputs={inputs} turns={turns ?? 0} copy={copy} />}
     metrics={inputs => {
-      const { ratio, distancePerTurn, speed } = bicycleTransmission(inputs);
+      const { ratio, distancePerTurn, speed, torqueMultiplier } = bicycleTransmission(inputs);
       return [
         { key: 'ratio', value: ratio, unit: 'turns' },
         { key: 'distance', value: distancePerTurn, unit: 'metre' },
         { key: 'speed', value: speed, unit: 'speedUnit' },
+        { key: 'torqueMultiplier', value: torqueMultiplier, unit: 'times' },
       ];
-    }}
-    details={inputs => <p className="lever-result">{copy.torque} <strong>
-      {measure(bicycleTransmission(inputs).torqueMultiplier, '×')}</strong></p>} />;
+    }} />;
 }

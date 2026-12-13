@@ -5,6 +5,7 @@ import {
   flywheelDefaults, flywheelMaxSpeed, flywheelRunTime, flywheelStartSpeed, flywheelState, simulateFlywheel,
 } from './model';
 import { radiansPerDegree } from '../../../physics/planar';
+import { DemoControls } from '../../../demo-controls';
 import { useVisibleLoop } from '../../../use-visible-loop';
 
 type FlywheelSettings = typeof flywheelDefaults;
@@ -15,7 +16,8 @@ const heavy = { rimMass: 16, pulse: 3 };
 const lightColor = '#a64b20';
 const heavyColor = '#276b5b';
 const demoCycleDuration = 1;
-const demoCycleMilliseconds = 4000;
+const demoNumber = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 3 });
+const demoCycleMilliseconds = 8000;
 
 function Rotor({ copy, settings, frame, color }: {
   copy: Copy; settings: FlywheelSettings; frame: FlywheelFrame; color: string;
@@ -86,7 +88,8 @@ function EnergyFlow({ copy, charging }: { copy: Copy; charging: boolean }) {
 }
 
 export function Demo({ copy }: { copy: Copy }) {
-  const { panel, time } = useVisibleLoop(null, 2600);
+  const player = useVisibleLoop(null, 4000);
+  const { panel, time } = player;
   // Only the graph cursor wraps. The wheels preserve their angle between motor cycles.
   const seconds = time / demoCycleMilliseconds;
   const wheels = [
@@ -96,20 +99,20 @@ export function Demo({ copy }: { copy: Copy }) {
   const { charging, cycleTime } = wheels[0].frame;
 
   return <div ref={panel} className="flywheel-demo">
-    <Phase copy={copy} state={charging ? 'charging' : 'releasing'} />
+    <DemoControls player={player} copy={copy} />
     <EnergyFlow copy={copy} charging={charging} />
     <div className="lever-demo">
       {wheels.map(({ settings, label, color, frame }) => (
         <DemoCard key={settings.rimMass} title={`${label} · ${measure(settings.rimMass, copy.kg)}`}>
           <Rotor copy={copy} settings={settings} frame={frame} color={color} />
           <dl className="lever-comparison-metrics">
-            <div><dt>{copy.currentSpeed}</dt>
-              <dd data-current-speed={frame.rotation.angularVelocity}>
-                {measure(frame.rotation.angularVelocity, copy.angularUnit)}
+            <div><dt>{copy.peakSpeed}</dt>
+              <dd data-peak-speed={flywheelState(settings, 0.5).maxSpeed}>
+                {demoNumber.format(flywheelState(settings, 0.5).maxSpeed)} {copy.angularUnit}
               </dd>
             </div>
             <div><dt>{copy.variation}</dt>
-              <dd>{measure(flywheelState(settings, 0.5).maxSpeed - flywheelStartSpeed, copy.angularUnit)}</dd>
+              <dd>{demoNumber.format(flywheelState(settings, 0.5).maxSpeed - flywheelStartSpeed)} {copy.angularUnit}</dd>
             </div>
           </dl>
         </DemoCard>

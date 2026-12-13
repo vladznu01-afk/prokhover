@@ -43,3 +43,16 @@ test('the first lifting mark beats balance and the observation ends before fligh
     assert.equal(frame.launchSpeed, 0);
   }
 });
+
+test('each follow-up requires a fresh prediction with the settings left by the last task', () => {
+  for (const [slug, goals] of Object.entries(experiments)) {
+    let inputs;
+    for (const [index, goal] of goals.entries()) {
+      const { defaults, read } = goal.scenario;
+      if (goals[index - 1]?.control !== goal.control) inputs = { ...defaults };
+      assert.notEqual(assess(goal, read(inputs, goal.metric)), 'solved', slug + '/' + goal.id);
+      inputs[goal.control] = goal.prediction;
+      assert.equal(assess(goal, read(inputs, goal.metric)), 'solved', slug + '/' + goal.id);
+    }
+  }
+});

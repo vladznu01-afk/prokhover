@@ -1,26 +1,54 @@
 # How bicycle gears work
 
-When the pedals turn, the front chainring pulls the chain. The chain turns the rear sprocket, which drives the wheel through the hub. The sprocket sizes determine how many times the wheel turns for each turn of the pedals.
+The road turns uphill. You push harder and harder, but the pedal barely moves. Your hand is on the shifter. **Which rear sprocket will make the climb easier?**
 
-## Chain and sprockets {#chain}
+Choose the larger one. Each push takes less force, but reaching the top takes more turns of the pedals. Here is why the two go together.
 
-One turn of a 48-tooth chainring pulls 48 links of chain past a point. The 16-tooth rear sprocket needs 16 links for a full turn, so it turns three times.
+## How a push on the pedal moves the bike {#chain}
 
-## Rear sprocket {#rear}
+Pressing the pedal turns the toothed wheel at your feet, the **chainring**. Its teeth pull the top run of the chain. The chain turns the rear sprocket, which drives the rear wheel. The tyre pushes backwards on the road and the road pushes the bike forwards.
 
-The rear sprocket drives the wheel through the hub while you pedal. In the example below, the rear sprocket and wheel make the same number of turns.
+## Why a larger rear sprocket helps uphill {#rear}
 
-## What changes in one turn of the pedals?
+Try pushing a door open close to its hinges. It is much easier at the handle. A larger rear sprocket works the same way. The chain pulls farther from the wheel axle. Even with less chain tension the tyre can push just as hard on the road, so your legs can push less.
 
-Both sets of pedals in the animation turn once. Take a wheel with a **2.1 m** circumference. Multiply that by the number of wheel turns to get the distance.
+## Why does the easier gear take more turns?
 
-| Teeth front / rear | Wheel turns | Distance |
-| --- | --- | --- |
-| 32 / 32 | 32 ÷ 32 = **1** | **2.1 m** |
-| 48 / 16 | 48 ÷ 16 = **3** | **6.3 m** |
+One turn of a 32-tooth chainring advances the chain by 32 links. How many times can those links turn the rear sprocket?
 
-On a climb it helps to **use a larger rear sprocket**. With 48 teeth at the front, switching from 16 to 32 at the rear halves the distance per pedal turn. At the same crank torque, the wheel gets roughly twice as much torque. It's easier to get moving, and the same distance takes more pedal turns. [Gearing for flats and climbs, Shimano](https://bike.shimano.com/stories/article/a-guide-to-shimano-1x-and-2x-gearing-setups-for-gravel.html)
+<figure class="lesson-steps pair">
+<figcaption>One pedal turn · 32 teeth at the front</figcaption>
+<div><strong>16 teeth at the rear</strong><span>The first 16 links turn the wheel once. The remaining 16 turn it again. That makes 32 ÷ 16 = 2 turns.</span></div>
+<div><strong>32 teeth at the rear</strong><span>All 32 links go into a single wheel turn. That makes 32 ÷ 32 = 1 turn.</span></div>
+</figure>
 
-## Why bicycles needed a chain
+Each wheel turn covers the circumference of the tyre, **2.1 m** in our example. One pedal turn takes you 4.2 m with the small rear sprocket and 2.1 m with the large one.
 
-When the pedals are attached directly to the front axle, one pedal turn gives one wheel turn. Early riders got more distance per turn from a bigger wheel. A chain let them get more distance by changing the number of teeth. The Rover Company built its 1885 bicycle with a chain driving the rear wheel. [The 1885 Rover, Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885-bicycle)
+With the larger rear sprocket you can ride at half the speed while keeping your rhythm. To maintain the same road speed you would have to pedal twice as fast.
+
+## What if you shift at the front?
+
+At the pedals the effect reverses. A **smaller chainring** moves less chain per turn, but the same push produces more chain tension. This helps on a hill just like a larger rear sprocket.
+
+<figure class="lesson-steps pair">
+<figcaption>Start with 48 teeth in front and 16 at the rear. The wheel turns three times.</figcaption>
+<div><strong>Increase the rear sprocket</strong><span>48 ÷ 32 = 1.5 wheel turns.</span></div>
+<div><strong>Reduce the front chainring</strong><span>24 ÷ 16 = 1.5 wheel turns.</span></div>
+</figure>
+
+Both changes halve the distance per pedal turn. [Choosing climbing gears, Shimano](https://bike.shimano.com/stories/article/a-guide-to-shimano-1x-and-2x-gearing-setups-for-gravel.html)
+
+## Reading the lab instruments
+
+The turning effect of a force is called **torque**. Think of the door and the [lever principle](/en/learning-mode/lever). Divide rear teeth by front teeth to find the wheel torque relative to pedal torque. With equal tooth counts the instrument reads **1 ×**.
+
+To calculate speed you also need **cadence**, the number of pedal turns per minute. Here is an example with equal tooth counts.
+
+<figure class="lesson-steps path">
+<figcaption>From one pedal turn to road speed</figcaption>
+<div><strong>2.1 m</strong><span>per pedal turn</span></div>
+<div><strong>2.1 × 60 = 126 m</strong><span>in one minute at 60 turns per minute</span></div>
+<div><strong>126 × 60 = 7,560 m</strong><span>in one hour, giving 7.56 km/h</span></div>
+</figure>
+
+The comparison assumes steady riding on the same slope and ignores chain losses and air resistance.

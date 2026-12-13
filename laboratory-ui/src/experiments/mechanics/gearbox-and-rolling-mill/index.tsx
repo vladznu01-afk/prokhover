@@ -3,74 +3,105 @@ import type { LabProps } from '../../../challenge';
 import { useId } from 'react';
 import { measure, type Copy } from '../../../format';
 import { MechanicsLab } from '../../../mechanics-lab';
-import { rollingDefaults, rollingMill } from './model';
+import { initialStrip, rollingDefaults, rollingMill, millMotion } from './model';
 import { ToothedWheel } from '../../../toothed-wheel';
 import { useVisibleLoop } from '../../../use-visible-loop';
+import { DemoControls } from '../../../demo-controls';
 
-function RollingScene({ copy, settings, time }: { copy: Copy; settings: typeof rollingDefaults; time: number }) {
-  const { turns, lengthRatio } = rollingMill(settings);
-  const clip = useId();
-  const thickness = settings.thickness * 3;
-  const drive = settings.driveTeeth * 1.07;
-  const driven = settings.drivenTeeth * 1.07;
-  const outputX = 83 + drive + driven - 3;
-  const inputTurns = Math.min(1, time / 2.8);
-  const outputTurns = inputTurns * turns;
-  const rollerAngle = outputTurns * 360;
-  const strip = `M23 95H177l13 ${12 - thickness / 2}H333v${thickness}H190L177 119H23Z`;
-  const feedPixels = outputTurns * 2 * Math.PI * 37;
-  const rollOffset = 37 + thickness / 2;
+function Gear({ x, y, teeth, pitch, angle, fill }: {
+  x: number; y: number; teeth: number; pitch: number; angle: number; fill: string;
+}) {
+  return <g transform={`translate(${x} ${y}) rotate(${angle})`}>
+    <ToothedWheel radius={pitch + 2.2} toothDepth={5} teeth={teeth} fill={fill} />
+    <circle cy={-pitch * .78} r="5" fill="#723719" stroke="#fff4cc" strokeWidth="2" />
+  </g>;
+}
+
+function RollingScene({ copy, settings, inputTurns, demo = false }: {
+  copy: Copy; settings: typeof rollingDefaults; inputTurns: number; demo?: boolean;
+}) {
+  const { lengthRatio, finalLength } = rollingMill(settings);
+  const { inputAngle, upperAngle, lowerAngle, exitTravel, entryTravel } = millMotion(settings, inputTurns);
+  const id = useId();
+  const drive = settings.driveTeeth * 1.28;
+  const driven = settings.drivenTeeth * 1.28;
+  const smallX = 162 - driven - drive;
+  const halfGap = settings.thickness * 1.5;
+  const centre = 174;
+  const radius = 56;
+  const offset = radius + halfGap;
+  const top = centre - 62;
+  const bottom = centre + 62;
+  const bite = Math.sqrt(radius ** 2 - (offset - 12) ** 2);
+  const strip = `M416 162H${562 - bite} A56 56 0 0 0 562 ${centre - halfGap}H708v${2 * halfGap}H562 A56 56 0 0 0 ${562 - bite} 186H416Z`;
 
   return <div className="rolling-scene">
-    <div className="mechanics-pair">
-      <figure className="crane-figure mechanics-detail">
-        <figcaption>{copy.left}</figcaption>
-        <svg viewBox="0 0 360 174" role="img" aria-label={copy.gearDiagram}>
-          <rect x="22" y="24" width="291" height="124" rx="8" fill="#ede5d0" stroke="#af9f80" />
-          <path d="M37 86H83" stroke="#8c8875" strokeWidth="9" />
-          <path d={`M${outputX} 86H332`} stroke="#55766b" strokeWidth="10" />
-          <path d="m325 77 13 9-13 9" stroke="#294f44" strokeWidth="3" fill="none" />
-          <g transform={`translate(83 86) rotate(${inputTurns * 360})`} data-rolling-drive>
-            <ToothedWheel radius={drive} teeth={settings.driveTeeth} fill="#d2a15a" />
-            <circle cy={-drive * .83} r="4" fill="#783516" />
+    <figure className="crane-figure mill-figure">
+      <svg viewBox="0 0 730 350" role="img" aria-label={copy.diagram}>
+        <defs>
+          <linearGradient id={id} x2="0" y2="100%">
+            <stop stopColor="#55716b" /><stop offset=".32" stopColor="#c9d4c3" />
+            <stop offset=".6" stopColor="#91a69b" /><stop offset="1" stopColor="#49635e" />
+          </linearGradient>
+        </defs>
+        <g fill="#294f44" fontSize="24" fontWeight="650" fontFamily="system-ui, sans-serif" textAnchor="middle">
+          <text x="128" y="26">{copy.gearbox}</text>
+          <text x="337" y="26">{copy.pair}</text>
+          <text x="562" y="26">{copy.rolls}</text>
+        </g>
+        <g data-rolling-drive>
+          <Gear x={smallX} y={top} teeth={settings.driveTeeth} pitch={drive} angle={inputAngle} fill="#e1a456" />
+        </g>
+        <g data-rolling-driven>
+          <Gear x={162} y={top} teeth={settings.drivenTeeth} pitch={driven}
+                angle={upperAngle - 90 / settings.drivenTeeth} fill="#8daea1" />
+        </g>
+        {[top, bottom].map((y, index) => {
+          const rollY = centre + (index ? offset : -offset);
+          const angle = index ? lowerAngle : upperAngle;
+          return <g key={index}>
+            {!index && <rect x="162" y={y - 10} width="175" height="20" fill={`url(#${id})`} stroke="#41564c"/>}
+            <Gear x={337} y={y} teeth={32} pitch={62} angle={angle - 90 / 32} fill="#afbfab" />
+            <path d={`M337 ${y - 10}L495 ${rollY - 10}v20L337 ${y + 10}Z`} fill={`url(#${id})`} stroke="#41564c" />
+            <path d={`M495 ${rollY - radius}a38 56 0 0 0 0 112h67v-112Z`}
+                  fill={`url(#${id})`} stroke="#41564c" strokeWidth="2" />
+          </g>;
+        })}
+        <path d={strip} fill="#d88a51" stroke="#954e27" strokeWidth="2" data-rolled-strip={settings.thickness} />
+        <g stroke="#fff5db" strokeWidth="3" fill="none">
+          <path d="M418 174H562" strokeDasharray="4 14" strokeDashoffset={-entryTravel} />
+          <path d="M562 174H706" strokeDasharray={`4 ${18 * lengthRatio - 4}`} strokeDashoffset={-exitTravel} />
+        </g>
+        {[centre - offset, centre + offset].map((y, index) => (
+          <g key={index} transform={`translate(562 ${y}) rotate(${index ? lowerAngle : upperAngle})`} data-rolling-roll>
+            <circle r={radius} fill="#78998e" stroke="#334f46" strokeWidth="2.5" />
+            <circle r="46" fill="none" stroke="#d4dfca" strokeWidth="2" />
+            <path d="M0-46v92m-46-46h92" stroke="#49665d" strokeWidth="3" />
+            <circle r="10" fill="#38584c" /><circle cy="-44" r="6" fill="#fff3c9" stroke="#38584c" strokeWidth="2" />
           </g>
-          <g transform={`translate(${outputX} 86) rotate(${-rollerAngle + 180 / settings.drivenTeeth})`} data-rolling-driven>
-            <ToothedWheel radius={driven} teeth={settings.drivenTeeth} fill="#8fa398" />
-            <circle cy={-driven * .83} r="4" fill="#275748" />
-          </g>
-        </svg>
-        <p>{copy.inputShaft} <strong>{measure(inputTurns, copy.revolutions)}</strong> · {copy.outputShaft} <strong>{measure(outputTurns, copy.revolutions)}</strong></p>
-      </figure>
-      <figure className="crane-figure mechanics-detail">
-        <figcaption>{copy.right}</figcaption>
-        <svg viewBox="0 0 360 208" role="img" aria-label={copy.rollDiagram}>
-          <defs><clipPath id={clip}><path d={strip} /></clipPath></defs>
-          <path d="M21 107H72m-8-7 8 7-8 7" fill="none" stroke="#55766b" strokeWidth="4"
-                transform="translate(0 -57)" />
-          <rect x="160" y="19" width="57" height="175" rx="5" fill="#c6c6af" stroke="#617168" strokeWidth="2" />
-          <path d={`M72 50h20V${107 + rollOffset}H190M92 ${107 - rollOffset}H190`} stroke="#55766b" strokeWidth="4" fill="none" />
-          <path d={strip} fill="#d68954" stroke="#975632" strokeWidth="2" data-rolled-strip={settings.thickness} />
-          <g clipPath={`url(#${clip})`} stroke="#fff1cd" strokeWidth="2.5">
-            <path d="M23 107H177" strokeDasharray="4 12" strokeDashoffset={-feedPixels / lengthRatio} />
-            <path d="M190 107H333" strokeDasharray={`4 ${16 * lengthRatio - 4}`} strokeDashoffset={-feedPixels} />
-          </g>
-          {[-1, 1].map(side => (
-            <g key={side} transform={`translate(190 ${107 + side * rollOffset}) rotate(${side * rollerAngle})`} data-rolling-roll>
-              <circle r="37" fill="#829589" stroke="#445a51" strokeWidth="2" />
-              <circle r="29" fill="none" stroke="#c1cab3" strokeWidth="2" />
-              <path d="M0-29v58m-29-29h58" stroke="#4b6559" strokeWidth="3" />
-              <circle cy="-27" r="4" fill="#274b40" />
-            </g>
-          ))}
-        </svg>
-        <p>{copy.rollDrive}</p>
-      </figure>
-    </div>
+        ))}
+        <path d={`M${smallX} ${top + drive + 6}V195 M162 ${top + driven + 6}V195`}
+              fill="none" stroke="#907a59" strokeWidth="1.5" />
+        <path d={`M415 ${bottom + 13}V305`} fill="none" stroke="#907a59" strokeWidth="1.5" />
+        <g fill="none" stroke="#28594c" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+          <path d={`M625 ${centre - offset + 13}q5-29-12-52m-1 13 1-13 12 4`} />
+          <path d={`M625 ${centre + offset - 13}q5 29-12 52m-1-13 1 13 12-4`} />
+        </g>
+        <path d="M638 150h62m-11-8 11 8-11 8" stroke="#984722" strokeWidth="4" fill="none" />
+        <g textAnchor="middle" fontFamily="system-ui, sans-serif" fill="#55422f" fontWeight="650" fontSize="24">
+          <text x={smallX} y="222">{settings.driveTeeth}</text>
+          <text x="162" y="222">{settings.drivenTeeth}</text>
+          <text x="415" y="330">{copy.shafts}</text>
+          <text x="669" y="205" fontSize="19">{copy.strip}</text>
+        </g>
+      </svg>
+      <figcaption>{demo && <strong>{copy.turnComparison}</strong>} {copy.rollDrive}</figcaption>
+    </figure>
     <div className="mechanics-lengths" data-length-ratio={lengthRatio}>
       <strong>{copy.samePiece}</strong>
       {[
-        { label: copy.beforeRolling, length: 10, thickness: 8 },
-        { label: copy.afterRolling, length: 10 * lengthRatio, thickness: settings.thickness },
+        { label: copy.beforeRolling, ...initialStrip },
+        { label: copy.afterRolling, length: finalLength, thickness: settings.thickness },
       ].map(piece => <div key={piece.label} className="mechanics-length-row">
         <span>{piece.label} · {measure(piece.length, copy.centimetre)} × {measure(piece.thickness, copy.mm)}</span>
         <span className="mechanics-length-scale" aria-hidden="true">
@@ -82,8 +113,11 @@ function RollingScene({ copy, settings, time }: { copy: Copy; settings: typeof r
 }
 
 export function Demo({ copy }: { copy: Copy }) {
-  const { panel, time } = useVisibleLoop(5000, 3300);
-  return <div ref={panel}><RollingScene copy={copy} settings={rollingDefaults} time={time / 1000} /></div>;
+  const player = useVisibleLoop(null, 6000);
+  return <div ref={player.panel}>
+    <DemoControls player={player} copy={copy} />
+    <RollingScene copy={copy} settings={rollingDefaults} demo inputTurns={player.time / 6000} />
+  </div>;
 }
 
 export function Lab({ copy, challenges }: LabProps) {
@@ -94,13 +128,13 @@ export function Lab({ copy, challenges }: LabProps) {
       { key: 'thickness', min: 3, max: 8, step: 1, unit: 'mm' },
     ]}
     simulate={() => timedRun(2.8)}
-    scene={(settings, time, labels) => <RollingScene copy={labels} settings={settings} time={time ?? 0} />}
+    scene={(settings, time, labels) => <RollingScene copy={labels} settings={settings} inputTurns={(time ?? 0) / 2.8} />}
     metrics={settings => {
       const result = rollingMill(settings);
       return [
         { key: 'turns', value: result.turns, unit: 'revolutions' },
         { key: 'torqueRatio', value: result.torqueRatio, unit: 'times' },
-        { key: 'lengthRatio', value: result.lengthRatio, unit: 'times' },
+        { key: 'finalLength', value: result.finalLength, unit: 'centimetre' },
       ];
     }} />;
 }

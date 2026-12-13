@@ -5,31 +5,45 @@ prokhover:
         chapter: mechanics
         demo-after: perpetual-motion
         challenges:
+        - id: loss
+          control: resistance
+          metric: heat
+          target: 0
+          translations:
+            ru:
+              title: "Вращение без питания"
+              question: "Мотор отключён, в колесе 64 Дж. При каком сопротивлении за 6 с на нагрев уйдёт {target}? Сравни начальный и конечный запасы."
+              hint: "Всё, что теряет колесо при отключённом моторе, в модели переходит в нагрев. Может ли трение отнять энергию без нагрева?"
+              explanation: "При нулевом сопротивлении сохраняются исходные 64 Дж. Колесо продолжает вращаться, но лишней энергии для лампы нет. Подключение нагрузки замедлило бы его."
+            en:
+              title: "Coasting without power"
+              question: "The motor is off and the wheel starts with 64 J. Which resistance gives {target} of heating in 6 s? Compare the initial and final stores."
+              hint: "In this model all the energy lost by the unpowered wheel becomes heat. Can friction take energy without heating anything?"
+              explanation: "At zero resistance the initial 64 J remain. The wheel coasts with no extra energy to light a lamp. Drawing power would slow it down."
         - id: energy
           control: motorTorque
           metric: stored
           target: 64
           translations:
             ru:
-              title: Запас энергии
-              question: Какой момент мотора сохранит начальные {target} через 6 с при сопротивлении 0,8 и скорости 8 рад/с?
-              hint: Момент сопротивления равен коэффициенту сопротивления, умноженному на скорость. Мотор должен его уравновесить.
-              explanation: Мотор даёт 0,8 × 8 = 6,4 Н·м. Энергия вращения постоянна, потому что вся работа мотора восполняет
-                потери на нагрев.
+              title: "Найти источник энергии"
+              question: "Сопротивление вернулось. Скорость в начале 8 рад/с. На каждый рад/с приходится 0,8 Н·м тормозящего момента. Какой момент мотора сохранит {target} через 6 с?"
+              hint: "Чтобы скорость не менялась, мотор должен уравновесить торможение. Сравни работу мотора и нагрев."
+              explanation: "Мотор даёт 0,8 × 8 = 6,4 Н·м. За 6 с он передал 307,2 Дж, и ровно столько ушло на нагрев. Прежние 64 Дж сохранились за счёт внешнего питания."
             en:
-              title: Stored energy
-              question: What motor torque keeps the initial {target} after 6 s at a resistance coefficient of 0.8 and initial
-                speed of 8 rad/s?
-              hint: Multiply the resistance coefficient by the speed to find the resisting torque. The motor must balance
-                it.
-              explanation: The motor supplies 0.8 × 8 = 6.4 N·m. Rotational energy stays constant because the motor replaces
-                all the energy lost as heat.
+              title: "Trace the energy source"
+              question: "Resistance is back. Each rad/s adds 0.8 N·m of braking torque. Starting at 8 rad/s, what motor torque keeps {target} after 6 s?"
+              hint: "Balance the braking torque to hold speed steady. Compare motor work with heating."
+              explanation: "The motor supplies 0.8 × 8 = 6.4 N·m. It delivered 307.2 J in 6 s and just as much became heat. External power kept the original 64 J intact."
         translations:
           ru:
             animation-title: Маховик на стенде и три идеи вечного двигателя
-            animation-intro: Оранжевая метка показывает вращение маховика. Слева он замедляется, справа его крутит двигатель с внешним питанием. Ниже три схемы показывают, где каждой идее нужен источник энергии.
+            animation-intro: Оба диска начинают с 64 Дж. Слева мотор отключён, справа он поддерживает скорость. Движение замедлено вдвое. Под каждым диском показан итог за шесть секунд опыта.
             fallback: При выключенном двигателе трение переводит начальную энергию вращения в нагрев. Сопротивление можно поставить на ноль и сравнить результат.
             labels:
+              endStore: Осталось через 6 с
+              motorWork: От мотора за 6 с
+              totalHeat: На нагрев за 6 с
               initialEnergy: "Запас в начале"
               totalOut: "Запас сейчас и нагрев"
               totalIn: "Начальный запас и работа мотора"
@@ -54,7 +68,7 @@ prokhover:
               waterDiagram: Верхний бак опустошается, вода скапливается в нижнем. Пунктирная труба показывает путь, для которого нужен насос.
               waterPromise: Падающая вода крутит колесо.
               waterCatch: Реальное колесо отдаёт меньше энергии, чем нужно насосу для возврата воды.
-              resistance: Сопротивление вращению
+              resistance: Коэффициент сопротивления
               motorTorque: Момент мотора на валу
               stored: Энергия вращения
               workIn: Работа двигателя
@@ -65,9 +79,12 @@ prokhover:
               assumptions: Модель считает сопротивление пропорциональным скорости вращения. Оранжевый цвет отмечает нагрев условно. Начальная энергия плюс работа двигателя равны энергии вращения и энергии, ушедшей в нагрев.
           en:
             animation-title: A flywheel on a test stand and three perpetual motion ideas
-            animation-intro: Follow the orange mark on the flywheel. The left wheel slows down. The right wheel is turned by an externally powered motor. The three diagrams below show where each proposal needs an energy input.
+            animation-intro: Both discs start with 64 J. The motor is off on the left and holds the speed steady on the right. Playback runs at half speed. Each panel shows the totals after six seconds.
             fallback: With the motor switched off, friction turns the initial rotational energy into heating. Set the resistance to zero to compare.
             labels:
+              endStore: Stored after 6 s
+              motorWork: From motor in 6 s
+              totalHeat: Heating in 6 s
               initialEnergy: "Starting energy"
               totalOut: "Current store and heating"
               totalIn: "Starting store and motor work"
@@ -92,7 +109,7 @@ prokhover:
               waterDiagram: The upper tank drains and water collects in the lower one. A dashed pipe shows the path that requires a pump.
               waterPromise: Falling water turns the wheel.
               waterCatch: A real wheel delivers less energy than the pump needs to send the water back up.
-              resistance: Resistance to rotation
+              resistance: Resistance coefficient
               motorTorque: Motor torque
               stored: Rotational energy
               workIn: Motor work

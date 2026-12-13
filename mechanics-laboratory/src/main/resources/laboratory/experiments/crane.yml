@@ -3,6 +3,7 @@ prokhover:
     experiments:
       crane:
         chapter: mechanics
+        demo-before-sections: true
         challenges:
         - id: sway
           control: trolleyAcceleration
@@ -24,8 +25,8 @@ prokhover:
                 time.
         translations:
           ru:
-            animation-title: Как груз переезжает с одной площадки на другую
-            animation-intro: Найдите рыжий барабан лебёдки слева. На этой упрощённой схеме трос идёт от барабана к тележке и вниз к крюку. Когда тележка едет вправо, барабан выдаёт ровно столько троса, сколько нужно для удлинения горизонтального участка. Ящик остаётся на той же высоте.
+            animation-title: Как перенести ящик через забор
+            animation-intro: Лебёдка поднимает и опускает крюк. Её двигатель вращает рыжий барабан слева от башни. На него наматывается трос, как нитка на катушку.
             fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
             labels:
               degree: °
@@ -35,11 +36,11 @@ prokhover:
               second: с
               diagram: Слева от башни барабан лебёдки, справа на стреле тележка с подвешенным ящиком. Зелёная линия идёт от оси башни до тележки.
               lifting: Подъём
-              liftingDetail: Лебёдка наматывает трос. Ящик поднимается выше забора.
+              liftingDetail: Тележка стоит. Барабан наматывает трос, и ящик поднимается выше забора.
               carrying: Перенос
-              carryingDetail: Тележка проезжает 15 м. Вылет растёт с 5 до 20 м.
+              carryingDetail: Тележка едет вправо. На схеме барабан выпускает трос вслед за ней, чтобы ящик оставался на одной высоте.
               lowering: Опускание
-              loweringDetail: Лебёдка разматывает трос. Ящик опускается на площадку.
+              loweringDetail: Тележка останавливается над площадкой. Трос разматывается, и крюк опускается.
               mass: Масса груза
               targetReach: Заданный вылет
               cableLength: Длина троса
@@ -57,8 +58,8 @@ prokhover:
               torque: кН·м
               assumptions: Зелёная линия показывает расстояние от оси башни до тележки. При качании ящик может отклоняться от этой отметки. Время пути отсчитывается до остановки тележки. Момент рассчитан для неподвижного ящика в конце пути. В модели трос длиной 8 м качается в одной плоскости без ветра, а колебания постепенно затухают.
           en:
-            animation-title: How the crane moves a load between two platforms
-            animation-intro: Watch the orange winch drum on the left. In this simplified sketch the rope runs from the drum to the trolley and down to the hook. As the trolley moves right, the drum pays out just enough rope to extend the horizontal section. The crate stays at the same height.
+            animation-title: How to lift the crate over the fence
+            animation-intro: The hoist winch raises and lowers the hook. Its motor turns the orange drum to the left of the tower, winding in rope like thread on a spool.
             fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
             labels:
               degree: °
@@ -68,11 +69,11 @@ prokhover:
               second: s
               diagram: The winch drum sits left of the tower. A crate hangs from the trolley on the right. A green line runs from the tower axis to the trolley.
               lifting: Lift
-              liftingDetail: The winch winds in rope until the crate clears the fence.
+              liftingDetail: The trolley stays still. The drum winds in rope until the crate clears the fence.
               carrying: Carry
-              carryingDetail: The trolley travels 15 m. The radius grows from 5 to 20 m.
+              carryingDetail: The trolley moves right. In this sketch the drum lets out rope as the trolley moves away, keeping the crate level.
               lowering: Lower
-              loweringDetail: The winch unwinds the rope and the crate lands on the platform.
+              loweringDetail: The trolley stops above the platform. The drum lets out rope and the hook descends.
               mass: Load mass
               targetReach: Target reach
               cableLength: Rope length

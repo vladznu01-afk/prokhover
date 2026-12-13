@@ -5,6 +5,10 @@ prokhover:
       en: Laboratory
     guidance:
       ru:
+        pauseDemo: Пауза
+        resumeDemo: Продолжить
+        slowDemo: Вдвое медленнее
+        replayDemo: Сначала
         restart: Начать заново
         measurements: Показания приборов
         running: Опыт идёт…
@@ -12,6 +16,10 @@ prokhover:
         aboveGoal: Выше цели
         belowGoal: Ниже цели
       en:
+        pauseDemo: Pause
+        resumeDemo: Resume
+        slowDemo: Half speed
+        replayDemo: Replay
         restart: Start over
         measurements: Measurements
         running: Experiment in progress…

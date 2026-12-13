@@ -144,6 +144,7 @@ class ContentController(
         laboratory.experiment(topic.urlSlug, language.code)?.let { experiment ->
             val config = laboratory.experiments.getValue(topic.urlSlug)
             model.addAttribute("laboratoryChallenges", config.challenges)
+            model.addAttribute("demoBeforeSections", config.demoBeforeSections)
             model.addAttribute("demoAfter", config.demoAfter ?: spreads.keys.last())
             model.addAttribute("laboratoryExperiment", experiment)
             model.addAttribute("laboratoryLabel", laboratory.label(language.code))

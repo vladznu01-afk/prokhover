@@ -4,6 +4,7 @@ import { DemoCard, MechanicsLab } from '../../../mechanics-lab';
 import { energyDefaults, initialRotorEnergy, simulateEnergy } from './model';
 import { PerpetualIdeas } from './perpetual-ideas';
 import { radiansPerDegree } from '../../../physics/planar';
+import { DemoControls } from '../../../demo-controls';
 import { useVisibleLoop } from '../../../use-visible-loop';
 
 function Bench({ copy, angle, powered, heat }: {
@@ -17,9 +18,7 @@ function Bench({ copy, angle, powered, heat }: {
         <path d="M75 129H254" stroke="#abb4ad" strokeWidth="3" />
         {powered && (
           <g data-energy-motor>
-            <path d="M48 143q-21 0-22 13h-7" fill="none" stroke="#424c46" strokeWidth="4" />
-            <path d="M14 156H8m6 5H8" stroke="#424c46" strokeWidth="2" />
-            <rect x="13" y="152" width="8" height="12" rx="2" fill="#424c46" />
+            <path d="M48 143q-21 0-22 13H0" fill="none" stroke="#424c46" strokeWidth="4" />
             <path d="M55 158v29h44v-29" fill="#677a70" stroke="#465b52" strokeWidth="2" />
             <rect x="44" y="112" width="67" height="50" rx="13" fill="#597d72" stroke="#3b584e" strokeWidth="2.5" />
             <path d="M54 120h43m-43 8h43m-43 8h43m-43 8h43m-43 8h43" stroke="#91aaa0" strokeWidth="2.5" />
@@ -52,29 +51,31 @@ function Bench({ copy, angle, powered, heat }: {
   );
 }
 
+const benchRuns = [0, 6.4].map(motorTorque => ({
+  powered: motorTorque > 0,
+  ...simulateEnergy({ ...energyDefaults, motorTorque }),
+}));
+
 function BenchComparison({ copy }: { copy: Copy }) {
-  const { panel, time } = useVisibleLoop(8000, 5450);
-  const seconds = Math.min(6, time / 1000);
-  const slowingEnergy = initialRotorEnergy * Math.exp(-0.8 * seconds);
-  return (
-    <div ref={panel} className="lever-demo energy-bench-comparison">
-      <DemoCard title={copy.unpowered}>
-        <Bench copy={copy} angle={20 * -Math.expm1(-.4 * seconds)} powered={false}
-               heat={initialRotorEnergy - slowingEnergy} />
-        <dl className="lever-comparison-metrics">
-          <div><dt>{copy.stored}</dt><dd>{measure(slowingEnergy, copy.joule)}</dd></div>
-          <div><dt>{copy.workIn}</dt><dd>{measure(0, copy.joule)}</dd></div>
-        </dl>
-      </DemoCard>
-      <DemoCard title={copy.powered}>
-        <Bench copy={copy} angle={8 * seconds} powered heat={6.4 * 8 * seconds} />
-        <dl className="lever-comparison-metrics">
-          <div><dt>{copy.stored}</dt><dd>{measure(initialRotorEnergy, copy.joule)}</dd></div>
-          <div><dt>{copy.workIn}</dt><dd>{measure(6.4 * 8 * seconds, copy.joule)}</dd></div>
-        </dl>
-      </DemoCard>
+  const player = useVisibleLoop(12000, 12000, true);
+  const seconds = player.time / 2000;
+  return <div ref={player.panel}>
+    <DemoControls player={player} copy={copy} />
+    <div className="lever-demo energy-bench-comparison">
+      {benchRuns.map(({ powered, frames, stepSeconds }) => {
+        const frame = frames[Math.min(frames.length - 1, Math.round(seconds / stepSeconds))];
+        const final = frames[frames.length - 1];
+        return <DemoCard key={String(powered)} title={powered ? copy.powered : copy.unpowered}>
+          <Bench copy={copy} angle={frame.rotation.angle} powered={powered} heat={frame.heat} />
+          <dl className="lever-comparison-metrics">
+            <div><dt>{copy.endStore}</dt><dd>{measure(final.energy, copy.joule)}</dd></div>
+            <div><dt>{copy.motorWork}</dt><dd>{measure(final.workIn, copy.joule)}</dd></div>
+            <div><dt>{copy.totalHeat}</dt><dd>{measure(final.heat, copy.joule)}</dd></div>
+          </dl>
+        </DemoCard>;
+      })}
     </div>
-  );
+  </div>;
 }
 
 export function Demo({ copy }: { copy: Copy }) {

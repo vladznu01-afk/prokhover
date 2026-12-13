@@ -133,6 +133,8 @@
   font: 500 .875rem/1.4 system-ui, sans-serif;
 }
 
+.lever-metrics:has(> div:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
 .lever-metrics > div {
   overflow-wrap: anywhere;
   padding: .55rem .65rem;
@@ -386,29 +388,11 @@
 
 .energy-idea-grid {
   display: grid;
-  gap: 1.15rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 1rem;
 }
 
-.energy-idea {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  gap: .6rem 1rem;
-  align-items: end;
-  padding: .65rem .85rem 1rem;
-}
-
-.energy-idea .crane-figure {
-  grid-row: span 2;
-}
-
-.energy-idea p:last-child {
-  align-self: start;
-}
-
-@media (max-width: 700px) {
-  .energy-idea { grid-template-columns: 1fr; }
-  .energy-idea .crane-figure { grid-row: auto; }
-}
+.energy-idea { padding: .65rem .85rem 1rem; }
 
 .energy-idea p {
   margin: .4rem 0 0;
@@ -630,3 +614,35 @@
 
 .lab-reading { margin-top: .6rem; font-weight: 400; }
 .lab-reading p { margin-block: .5rem; }
+
+.demo-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-block: .75rem;
+}
+.demo-controls button {
+  min-height: 40px;
+  padding: .45rem .8rem;
+  border: 1px solid #879e90;
+  border-radius: .4rem;
+  background: #fffaf0;
+  color: #254f43;
+  cursor: pointer;
+  font: 600 .9rem/1.3 system-ui, sans-serif;
+}
+.demo-controls button:is(:first-child, [aria-pressed=true]) { background: #26574a; color: white; }
+.demo-controls button:hover { border-color: #203d34; box-shadow: 0 1px 3px #294f4430; }
+.demo-controls button:focus-visible { outline: 3px solid #b35728; outline-offset: 2px; }
+.mill-figure { padding: .8rem .35rem; }
+.mill-figure svg { max-width: 860px; }
+.mill-figure figcaption {
+  max-width: 72ch;
+  margin: .5rem auto 0;
+  padding-inline: .5rem;
+  font: .96rem/1.5 system-ui, sans-serif;
+}
+.mill-figure figcaption strong { display: block; color: #205749; margin-bottom: .3rem; }
+@media (max-width: 580px) {
+  .demo-controls button { font-size: .8rem; padding-inline: .55rem; }
+}

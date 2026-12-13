@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { firstContact, gravity, integrateBody, integrateRotation, rotate, tangentVelocity } from '../src/physics/planar.ts';
-import { bicycleTransmission, simulateBicycle, standardBicycle } from '../src/experiments/mechanics/bicycle/model.ts';
+import { hillDistance, hillGears, bicycleTransmission, simulateBicycle, standardBicycle } from '../src/experiments/mechanics/bicycle/model.ts';
 import { simulateClock, standardClock } from '../src/experiments/mechanics/timepieces/model.ts';
 import { craneMoment, travelTime, simulateCrane, standardCrane, startReach } from '../src/experiments/mechanics/crane/model.ts';
-import { rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
+import { millMotion, rollingDefaults, rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
 import { stitching } from '../src/experiments/mechanics/loom-and-sewing-machine/model.ts';
 import { flywheelDefaults, simulateFlywheel } from '../src/experiments/mechanics/flywheel/model.ts';
 import { energyDefaults, initialRotorEnergy, simulateEnergy } from '../src/experiments/mechanics/perpetual-motion/model.ts';
@@ -91,6 +91,16 @@ test('load mass changes the static moment while leaving the ideal swing unchange
   assert.equal(craneMoment(2, 20), 2 * craneMoment(2, 10));
 });
 
+test('changing only the rear sprocket halves the required pedal force over the same climb', () => {
+  const [small, large] = hillGears;
+  assert.equal(small.inputs.front, large.inputs.front);
+  assert.equal(small.inputs.cadence, large.inputs.cadence);
+  assert.equal(hillDistance, 4.2);
+  assert.equal(hillDistance / small.distancePerTurn, 1);
+  assert.equal(hillDistance / large.distancePerTurn, 2);
+  assert.equal(small.torqueMultiplier / large.torqueMultiplier, 0.5);
+});
+
 test('bicycle gearing trades wheel torque for travel and speed at a set cadence', () => {
   const lower = { front: 32, rear: 32, cadence: 60 };
   const higher = { front: 48, rear: 16, cadence: 60 };
@@ -115,7 +125,7 @@ test('a longer pendulum extends the time between ticks and produces fewer ticks'
 
 test('reduction trades output turns for torque and rolling conserves strip volume', () => {
   const result = rollingMill({ driveTeeth: 20, drivenTeeth: 40, thickness: 4 });
-  assert.deepEqual(result, { turns: 0.5, torqueRatio: 2, lengthRatio: 2 });
+  assert.deepEqual(result, { turns: 0.5, torqueRatio: 2, lengthRatio: 2, finalLength: 20 });
   assert.equal(rollingMill({ driveTeeth: 20, drivenTeeth: 40, thickness: 8 }).lengthRatio, 1);
 });
 
@@ -164,5 +174,19 @@ test('rotor energy accounting balances with or without a motor', () => {
   assert.ok(powered.workIn > 0);
   for (const result of [passive, powered]) {
     assert.ok(Math.abs(initialRotorEnergy + result.workIn - result.energy - result.heat) < 1e-8);
+  }
+});
+
+test('the gearbox turns the two rolls in opposite directions and feeds the strip to the right', () => {
+  const full = millMotion(rollingDefaults, 2);
+  assert.equal(full.inputAngle, 720);
+  assert.equal(full.upperAngle, -360);
+  assert.equal(full.lowerAngle, 360);
+  assert.ok(full.exitTravel > 0);
+  assert.equal(full.exitTravel, 2 * full.entryTravel);
+  assert.ok(millMotion(rollingDefaults, 2.01).exitTravel > full.exitTravel);
+  for (const thickness of [3, 5, 8]) {
+    const frame = millMotion({ ...rollingDefaults, thickness }, 1);
+    assert.ok(Math.abs(frame.entryTravel * 8 - frame.exitTravel * thickness) < 1e-8);
   }
 });

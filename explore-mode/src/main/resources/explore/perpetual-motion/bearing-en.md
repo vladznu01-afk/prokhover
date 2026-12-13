@@ -1,23 +1,23 @@
-# What a bearing is
+# Inside the green support
 
-Imagine a jar with a loose ring around it. Press the ring against the side of the jar and try to turn the jar: the surfaces rub against each other. A bearing also lets two parts turn relative to each other. In a common **ball bearing**, steel balls sit between them. The balls let the parts move with less resistance, even while supporting the weight of a wheel or shaft.
+Look along the shaft at a cutaway of the bearing. Balls roll between two surfaces that would otherwise slide against each other.
 
 ## Shaft {#shaft}
 
-Here we are looking straight down the shaft, so we see its circular end in the middle of the drawing. On this stand the shaft turns and carries the tightly fitted inner ring with it.
+The centre circle is the end of the rod that turns the disc.
 
 ## Inner ring {#inner}
 
-The blue ring turns with the shaft. Balls roll in a groove on its outer surface. A second track for the balls runs around the inside of the outer ring.
+The blue ring fits tightly on the shaft and turns with it. The balls roll in a groove around its edge.
 
 ## Balls {#balls}
 
-The light circles between the rings are steel balls. They carry the load from one ring to the other while rolling. The thin ochre band represents the **cage**. It keeps the balls apart so that they do not bunch up and rub against each other. [Rings, balls and the cage, SKF](https://www.skf.com/se/products/rolling-bearings/principles-of-rolling-bearing-selection/general-bearing-knowledge/bearing-basics/components-and-materials)
+The pale balls transfer load between the rings. A thin ochre band called the **cage** keeps them spaced apart.
 
-## Outer ring and housing {#outer}
+## Outer ring {#outer}
 
-On the stand, the green outer ring is fixed inside the housing. The housing transfers the load to the base. On many bicycles it is the other way round: the axle is fixed in the fork, and the hub, the centre of the wheel, turns around it. Bearings work in both arrangements because one ring can turn relative to the other. [How bearings support shafts and wheels, SKF](https://www.skf.com/group/products/rolling-bearings/principles-of-rolling-bearing-selection/general-bearing-knowledge/bearing-basics)
+Fixed in the green housing, this ring carries the weight of the shaft and disc down to the base.
 
-## Why the wheel still slows down
+## Can we eliminate every loss?
 
-A bearing reduces resistance so the wheel rolls longer. Some energy still goes into bearing friction, moving the lubricant and pushing air aside. The parts may warm too little to notice by touch. Orange in the animation marks where the model accounts for that energy.
+Even a good bearing has friction. The disc also pushes air around. Imagine removing both effects and the free disc keeps its speed. Connect a lamp through a generator and the store starts to fall. [Bearing components, SKF](https://www.skf.com/se/products/rolling-bearings/principles-of-rolling-bearing-selection/general-bearing-knowledge/bearing-basics/components-and-materials)

@@ -1,17 +1,16 @@
 import { type ReactNode } from 'react';
 import { type Copy } from '../../../format';
 import { DemoCard } from '../../../mechanics-lab';
+import { DemoControls } from '../../../demo-controls';
 import { useVisibleLoop } from '../../../use-visible-loop';
 
-function Idea({ title, diagram, promise, catchText, draw }: {
-  title: string; diagram: string; promise: string; catchText: string;
+function Idea({ progress, title, diagram, promise, catchText, draw }: {
+  progress: number; title: string; diagram: string; promise: string; catchText: string;
   draw: (progress: number) => ReactNode;
 }) {
-  const { panel, time } = useVisibleLoop(6600, 5450);
-  const progress = Math.min(1, time / 3200);
   return (
     <DemoCard title={title}>
-      <div ref={panel} className="energy-idea" data-perpetual-idea>
+      <div className="energy-idea" data-perpetual-idea>
         <figure className="crane-figure">
           <svg viewBox="0 0 310 176" role="img" aria-label={diagram}>{draw(progress)}</svg>
         </figure>
@@ -40,8 +39,8 @@ function WeightWheel({ progress }: { progress: number }) {
 }
 
 function MagnetRamp({ progress }: { progress: number }) {
-  const x = 70 + 137 * progress ** 2;
-  const y = 131 - 38 * progress ** 2;
+  const x = 70 + 140 * progress ** 2;
+  const y = 150 - (x - 51) * 53 / 174 - 13;
   return <>
     <path d="M51 150l174-53v14L51 163Z" fill="#ac9069" stroke="#76583b" strokeWidth="2" />
     <path d="M222 69h41v40h-41Z" fill="#7b5448" stroke="#5d4742" strokeWidth="2" />
@@ -55,11 +54,12 @@ function MagnetRamp({ progress }: { progress: number }) {
 }
 
 function WaterLoop({ progress }: { progress: number }) {
-  const depth = 26 * (1 - progress);
+  const depth = 23 * (1 - progress);
+  const received = 23 * 128 / 177 * progress;
   return <>
     <path d="M59 38v25h130v-25M48 132v32h181v-32" fill="#ece3cd" stroke="#6d6c5a" strokeWidth="3" />
     <path d={`M60 ${63 - depth}h128v${depth}H60Z`} fill="#6593a3" />
-    <path d={`M50 ${157 - progress * 12}h177v${5 + progress * 12}H50Z`} fill="#6593a3" />
+    <path d={`M50 ${157 - received}h177v${5 + received}H50Z`} fill="#6593a3" />
     <path d="M229 147h25V51h-65" fill="none" stroke="#5d7169" strokeWidth="4" strokeDasharray="5 4" />
     <path d="M246 107l16 16m0-16-16 16" stroke="#a74d30" strokeWidth="3" />
     <g transform={`translate(145 113) rotate(${340 * (1 - (1 - progress) ** 2)})`}>
@@ -67,20 +67,23 @@ function WaterLoop({ progress }: { progress: number }) {
       <path d="M0-22v44m-22-22h44m-38-16 32 32m0-32-32 32" stroke="#7f623e" strokeWidth="3" />
       <circle r="5" fill="#7f623e" />
     </g>
-    <path d="M163 62q0 11-2 17v9" fill="none" stroke="#6593a3" strokeWidth={8 * Math.sqrt(1 - progress)} />
+    <path d="M163 62q0 11-2 17v17" fill="none" stroke="#6593a3" strokeWidth={8 * Math.sqrt(1 - progress)} />
   </>;
 }
 
 export function PerpetualIdeas({ copy }: { copy: Copy }) {
+  const player = useVisibleLoop(6000, 6000, true);
+  const progress = player.time / 6000;
   return (
-    <section className="energy-ideas">
+    <section className="energy-ideas" ref={player.panel}>
       <h3>{copy.ideasTitle}</h3>
+      <DemoControls player={player} copy={copy} />
       <div className="energy-idea-grid">
-        <Idea title={copy.weightTitle} diagram={copy.weightDiagram} promise={copy.weightPromise}
+        <Idea progress={progress} title={copy.weightTitle} diagram={copy.weightDiagram} promise={copy.weightPromise}
               catchText={copy.weightCatch} draw={progress => <WeightWheel progress={progress} />} />
-        <Idea title={copy.magnetTitle} diagram={copy.magnetDiagram} promise={copy.magnetPromise}
+        <Idea progress={progress} title={copy.magnetTitle} diagram={copy.magnetDiagram} promise={copy.magnetPromise}
               catchText={copy.magnetCatch} draw={progress => <MagnetRamp progress={progress} />} />
-        <Idea title={copy.waterTitle} diagram={copy.waterDiagram} promise={copy.waterPromise}
+        <Idea progress={progress} title={copy.waterTitle} diagram={copy.waterDiagram} promise={copy.waterPromise}
               catchText={copy.waterCatch} draw={progress => <WaterLoop progress={progress} />} />
       </div>
     </section>
