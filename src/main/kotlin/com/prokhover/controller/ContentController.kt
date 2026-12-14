@@ -8,6 +8,7 @@ import com.prokhover.model.SiteRoutes
 import com.prokhover.service.ContentService
 import com.prokhover.service.SeoService
 import com.prokhover.service.SeoService.Breadcrumb
+import jakarta.servlet.http.HttpServletRequest
 import org.springframework.http.HttpStatus
 import org.springframework.stereotype.Controller
 import org.springframework.ui.Model
@@ -46,7 +47,10 @@ class ContentController(
     )
 
     @GetMapping("", "/")
-    fun home(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
+    fun home(@ModelAttribute("language") language: SiteLanguage, model: Model, request: HttpServletRequest): Any {
+        if (request.requestURI.removePrefix(request.contextPath) == "/en") {
+            return permanentRedirect(language.url("/")).apply { setPropagateQueryParams(true) }
+        }
         val labels = content.site(language).labels
         model.addAttribute("localizedPath", "/")
         model.addAttribute("seo", seo.page(language, "/", labels.homeSeoTitle, labels.homeSeoDescription))
@@ -259,9 +263,11 @@ class ContentController(
         @PathVariable slug: String,
         model: Model
     ): String {
-        val article = content.site(language).article(slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
+        val site = content.site(language)
+        val article = site.article(slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
         val path = SiteRoutes.article(slug)
         model.addAttribute("article", article)
+        model.addAttribute("relatedArticles", site.relatedArticles(article))
         model.addAttribute("activeCategory", article.category)
         model.addAttribute("localizedPath", path)
         model.addAttribute("seo", seo.page(

@@ -391,3 +391,19 @@ a { color: inherit; text-decoration: none; }
   .footer-wrap { flex-wrap: wrap; }
   .footer-copyright { width: 100%; margin-inline-start: 0; }
 }
+
+.related-articles {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.related-articles h2 { margin: 0 0 10px; font-size: 1.5rem; }
+.related-articles a {
+  display: block;
+  width: fit-content;
+  padding-block: 6px;
+  color: #295e60;
+  font-size: 1.125rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}

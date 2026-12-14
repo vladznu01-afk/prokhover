@@ -18,6 +18,11 @@
     <th:block th:if="${article.entry.lifeWheel}">
       <section th:replace="~{fragments/life-wheel :: wheel}"></section>
     </th:block>
+    <nav class="related-articles" th:unless="${relatedArticles.empty}" aria-labelledby="related-title">
+      <h2 id="related-title" th:text="${language.code == 'ru' ? 'Ещё по теме' : 'Related articles'}">Related articles</h2>
+      <a th:each="other : ${relatedArticles}" th:href="@{${language.url('/article/' + other.entry.slug)}}"
+         th:text="${other.entry.title}">Article title</a>
+    </nav>
   </article>
 </main>
 <footer th:replace="~{fragments/footer :: footer}"></footer>

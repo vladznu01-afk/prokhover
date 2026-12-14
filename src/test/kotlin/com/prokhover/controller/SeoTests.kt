@@ -258,6 +258,25 @@ class SeoTests {
         }
     }
 
+    @Test
+    fun `canonical English home preserves campaign parameters and articles link to localized siblings`() {
+        val alias = get("/en?utm_source=example")
+        assertEquals(301, alias.statusCode())
+        assertEquals("/en/?utm_source=example", alias.headers().firstValue("location").orElseThrow())
+        for ((prefix, lang) in listOf("" to "ru", "/en" to "en")) {
+            for (route in listOf("/", "/learning-mode/lever", "/article/california-gold-rush")) {
+                val response = get(prefix + route)
+                assertEquals(200, response.statusCode())
+                assertEquals(lang, response.headers().firstValue("Content-Language").orElseThrow())
+                if (route.startsWith("/article/")) {
+                    val related = response.body().substringAfter("""class="related-articles"""", "").substringBefore("</nav>")
+                    assertTrue("""href="$prefix/article/""" in related)
+                    assertTrue(route !in related)
+                }
+            }
+        }
+    }
+
     private fun get(path: String, accept: String = "*/*"): HttpResponse<String> = http.send(
         HttpRequest.newBuilder(URI.create("http://127.0.0.1:$port$path")).header("Accept", accept).GET().build(),
         HttpResponse.BodyHandlers.ofString()
