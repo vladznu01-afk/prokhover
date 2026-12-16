@@ -1,0 +1,43 @@
+body, body.landing-layout {
+  --paper: var(--season-paper);
+  --forest: var(--season-panel);
+  --landing-ink: var(--season-ink);
+  --landing-muted: var(--season-muted);
+  --landing-line: var(--season-line);
+  background-color: var(--paper);
+}
+
+body::before {
+  content: "";
+  display: block;
+  flex: none;
+  height: 72px;
+  background: var(--season-panel) repeat-x center top;
+}
+
+body .site-header {
+  background: var(--season-paper);
+  border-color: var(--season-line);
+}
+body .site-header :is(.brand, .learning-link) { color: var(--season-accent); }
+body .site-header .learning-icon {
+  background: var(--season-tint);
+  border-color: var(--season-line);
+}
+body .site-header .language-switch a:is(:hover, [aria-current="true"]) {
+  background: var(--season-accent);
+  color: white;
+}
+body .site-header :is(.nav-link, .learning-link):is(:hover, [aria-current]) {
+  color: var(--season-accent);
+  background: var(--season-tint);
+}
+body .site-footer {
+  color: var(--season-muted);
+  background: var(--season-tint);
+  border-color: var(--season-line);
+}
+
+@media print {
+  body::before { display: none; }
+}

@@ -1,0 +1,13 @@
+:root {
+  --season-paper: #f3faff;
+  --season-panel: #103c50;
+  --season-ink: #123449;
+  --season-muted: #405e6c;
+  --season-line: #bed6e2;
+  --season-accent: #123449;
+  --season-tint: #e4f2fa;
+}
+body::before { background-image: url(village.svg); }
+@media (max-width: 650px) {
+  body::before { background-position: 16% top; }
+}

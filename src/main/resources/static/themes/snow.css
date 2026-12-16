@@ -1,0 +1,35 @@
+.winter-toggle {
+  position: absolute;
+  top: 6px;
+  right: max(12px, env(safe-area-inset-right));
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid #b2d8e8;
+  border-radius: 22px;
+  background: #092b47ed;
+  color: white;
+  font: 600 13px system-ui, sans-serif;
+  cursor: pointer;
+}
+.winter-toggle::before { content: "❄"; margin-right: 7px; font-size: 17px; }
+.winter-toggle:hover { background: #165475; }
+.winter-toggle:focus-visible { outline: 3px solid #ffce70; }
+
+.winter-snow {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  z-index: 3;
+}
+.winter-snow i {
+  position: absolute;
+  color: #529cc2;
+  font-style: normal;
+  line-height: 1;
+  text-shadow: 0 0 2px white;
+}
+@media (prefers-reduced-motion: reduce), print {
+  .winter-snow, .winter-toggle { display: none; }
+}

@@ -1,0 +1,13 @@
+:root {
+  --season-paper: #fff9f0;
+  --season-panel: #322241;
+  --season-ink: #342544;
+  --season-muted: #635269;
+  --season-line: #e6cfb9;
+  --season-accent: #973b0b;
+  --season-tint: #ffebd4;
+}
+body::before { background-image: url(midnight.svg); }
+@media (max-width: 640px) {
+  body::before { background-position: 8% top; }
+}

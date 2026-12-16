@@ -1,0 +1,18 @@
+:root {
+  --season-paper: #fffcf5;
+  --season-panel: #123f35;
+  --season-ink: #203931;
+  --season-muted: #505e55;
+  --season-line: #e6d6c3;
+  --season-accent: #991c31;
+  --season-tint: #f9eee5;
+}
+body::before { background-image: url(garland.svg); }
+
+.winter-toggle {
+  top: 16px;
+  border-color: #e6bd77;
+  background: #6e1124f5;
+}
+.winter-toggle:hover { background: #a01b31; }
+.winter-snow i { color: #6395b4; }

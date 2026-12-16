@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <th:block th:fragment="assets" th:with="theme=${@environment.getProperty('prokhover.theme', '')}">
+    <th:block th:with="snow=${theme == 'new-year' or theme == 'christmas'}">
+      <th:block th:if="${snow or theme == 'halloween'}">
+        <link rel="stylesheet" th:href="@{/themes/seasonal.css}">
+        <link th:if="${snow}" rel="stylesheet" th:href="@{/themes/snow.css}">
+        <link rel="stylesheet" th:href="@{/themes/{theme}/theme.css(theme=${theme})}">
+        <script th:if="${snow}" defer th:src="@{/themes/snow.js}"></script>
+      </th:block>
+    </th:block>
+  </th:block>
+</head>
+</html>

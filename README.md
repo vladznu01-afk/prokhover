@@ -12,6 +12,19 @@ Use JDK 17 and the Gradle wrapper included in the repository.
 
 Open [the home page](http://localhost:8080/) or [the English edition](http://localhost:8080/en/). On Windows, run `gradlew.bat bootRun`.
 
+## Seasonal themes
+
+Set `prokhover.theme` at startup to apply one theme across both languages, including lessons and the 404 page. The default in `application.yml` is `new-year`. Set `prokhover.theme=none` for the standard design. Unknown names also use the standard design.
+
+```sh
+./gradlew bootRun --args="--prokhover.theme=christmas"
+./gradlew bootRun --args="--prokhover.theme=halloween"
+```
+
+The New Year and Christmas snow control remembers the visitor’s preference. Reduced motion disables snowfall. Halloween uses no extra JavaScript.
+
+To add a theme, create `src/main/resources/static/themes/<name>/theme.css` with the color variables and banner used by `themes/seasonal.css`. Keep artwork and optional scripts beside it. Register the name and any script in `templates/fragments/theme.html`.
+
 ## Project structure
 
 | Directory | Contents |
