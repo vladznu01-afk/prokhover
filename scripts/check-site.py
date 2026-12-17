@@ -11,7 +11,7 @@ import subprocess
 import tempfile
 import time
 from urllib.error import URLError
-from urllib.parse import quote, urljoin, urlsplit
+from urllib.parse import quote, unquote, urljoin, urlsplit
 from urllib.request import urlopen
 from xml.etree import ElementTree
 
@@ -20,6 +20,11 @@ class Links(HTMLParser):
     def __init__(self):
         super().__init__()
         self.targets = set()
+        self.ids = set()
+        self.anchors = set()
+        self.in_template = 0
+        self.alternates = []
+        self.images = set()
         self.canonicals = []
         self.robots = []
         self.descriptions = []
@@ -27,6 +32,16 @@ class Links(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
+        if tag == "template":
+            self.in_template += 1
+        if not self.in_template and attributes.get("id"):
+            self.ids.add(attributes["id"])
+        if not self.in_template and tag == "a" and attributes.get("href"):
+            self.anchors.add(attributes["href"])
+        if tag == "link" and attributes.get("hreflang"):
+            self.alternates.append((attributes["hreflang"], attributes.get("href")))
+        if tag == "img" and attributes.get("src"):
+            self.images.add(attributes["src"])
         if tag == "meta" and attributes.get("name") == "description":
             self.descriptions.append((attributes.get("content") or "").strip())
         if tag == "img" and "alt" not in attributes:
@@ -45,6 +60,10 @@ class Links(HTMLParser):
                     parts = candidate.split()
                     if parts:
                         self.targets.add(parts[0])
+
+    def handle_endtag(self, tag):
+        if tag == "template" and self.in_template:
+            self.in_template -= 1
 
 
 def local_path(address):
@@ -66,7 +85,10 @@ def read_page(base, path, *, direct=False):
 
 def check_site(base):
     _, sitemap = read_page(base, "/sitemap.xml")
-    locations = ElementTree.fromstring(sitemap).findall("{*}url/{*}loc")
+    entries = ElementTree.fromstring(sitemap).findall("{*}url")
+    locations = [entry.find("{*}loc") for entry in entries]
+    images = {loc.text: {img.text for img in entry.findall("{*}image/{*}loc")}
+              for loc, entry in zip(locations, entries)}
     canonical_by_path = {local_path(urlsplit(entry.text)): entry.text for entry in locations}
     pages = set(canonical_by_path)
     if not pages:
@@ -77,10 +99,22 @@ def check_site(base):
     referrers = {}
     errors = []
     descriptions = {}
+    translations = {}
+    fragments = set()
+    for entry, loc in zip(entries, locations):
+        path = local_path(urlsplit(loc.text))
+        ru = path.removeprefix("/en") if path.startswith("/en/") else path
+        expected = {"ru": site_origin + ru, "en": site_origin + "/en" + ru, "x-default": site_origin + ru}
+        if any(local_path(urlsplit(url)) not in pages for url in expected.values()):
+            errors.append(f"{path}: missing translated page in sitemap")
+        alternate_links = [(link.get("hreflang"), link.get("href")) for link in entry.findall("{*}link")]
+        if len(alternate_links) != 3 or dict(alternate_links) != expected:
+            errors.append(f"{path}: incorrect sitemap language links")
+        translations[path] = expected
 
     def check(path, collect_links=False):
         try:
-            headers, body = read_page(base, path, direct=collect_links)
+            headers, body = read_page(base, path, direct=True)
             media_type = headers.get_content_type()
             if Path(urlsplit(path).path).suffix == ".avif" and (media_type != "image/avif" or not body):
                 raise ValueError(f"expected an AVIF image, got {media_type}")
@@ -96,6 +130,11 @@ def check_site(base):
                 expected = canonical_by_path[path]
                 if links.canonicals != [expected]:
                     raise ValueError(f"expected canonical {expected}, got {links.canonicals}")
+                if len(links.alternates) != 3 or dict(links.alternates) != translations[path]:
+                    raise ValueError(f"incorrect hreflang links: {links.alternates}")
+                missing = images[expected] - {urljoin(expected, src) for src in links.images}
+                if missing:
+                    raise ValueError(f"sitemap images missing from page: {missing}")
                 directives = links.robots + headers.get_all("X-Robots-Tag", [])
                 if any({"noindex", "none"}.intersection(re.split(r"[\s,:]+", rule.lower())) for rule in directives):
                     raise ValueError("sitemap page has a noindex directive")
@@ -104,6 +143,8 @@ def check_site(base):
             return path, set(), str(error)
         return path, set(), None
 
+    ids = {}
+    navigation = {}
     with ThreadPoolExecutor(max_workers=8) as pool:
         for path, links, error in pool.map(lambda path: check(path, True), sorted(pages)):
             if error:
@@ -113,14 +154,38 @@ def check_site(base):
             previous = descriptions.setdefault(key, path)
             if previous != path:
                 errors.append(f"{path}: same meta description as {previous}")
+            ids[path] = links.ids
+            navigation[path] = set()
             for target in links.targets:
                 address = urlsplit(urljoin(site_origin + path, target))
                 if address.scheme in {"http", "https"} and address.hostname in site_hosts:
-                    referrers.setdefault(local_path(address), path)
+                    destination = local_path(address)
+                    referrers.setdefault(destination, path)
+                    if target in links.anchors and destination in pages:
+                        navigation[path].add(destination)
+                        if address.fragment:
+                            fragments.add((path, destination, unquote(address.fragment)))
+
+        for source, destination, fragment in sorted(fragments):
+            if destination in ids and fragment not in ids[destination]:
+                errors.append(f"{source}: missing target {destination}#{fragment}")
 
         for path, _, error in pool.map(check, sorted(referrers.keys() - pages)):
             if error:
                 errors.append(f"{path} (linked from {referrers[path]}): {error}")
+
+    # A language switch or an inert template should never be the only way to reach a page.
+    if not errors:
+        for home in ("/", "/en/"):
+            language_pages = {p for p in pages if p.startswith("/en/") == (home == "/en/")}
+            reached = set()
+            pending = {home}
+            while pending:
+                current = pending.pop()
+                reached.add(current)
+                pending.update((navigation.get(current, set()) & language_pages) - reached)
+            for path in sorted(language_pages - reached):
+                errors.append(f"{path}: no crawlable link path from {home}")
 
     print(f"Checked {len(pages)} published pages and {len(pages | referrers.keys())} unique local URLs.")
     return errors

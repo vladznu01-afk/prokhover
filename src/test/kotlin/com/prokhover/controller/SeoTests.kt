@@ -82,9 +82,28 @@ class SeoTests {
         assertTrue("$origin/en/learning-mode?page=7" in urls)
         assertEquals(urls.size * 3, xml.getElementsByTagNameNS("http://www.w3.org/1999/xhtml", "link").length)
 
+        val images = xml.getElementsByTagNameNS("http://www.google.com/schemas/sitemap-image/1.1", "loc")
+        val sources = (0 until images.length).map { images.item(it).textContent }
+        assertTrue("$origin/images/graph-theory-cover.avif" in sources)
+        assertTrue("$origin/images/learning/pendulum-theory.avif" in sources)
+        assertTrue(sources.none { it in urls })
+
         val robots = get("/robots.txt")
         assertEquals(200, robots.statusCode())
         assertTrue("Sitemap: $origin/sitemap.xml" in robots.body())
+    }
+
+    @Test
+    fun `IT article navigation follows course order in each language`() {
+        for (prefix in listOf("", "/en")) {
+            val base = "$prefix/category/it-tech/articles/svg"
+            val first = get("$base/svg-introduction").body().substringAfter("it-neighbors")
+            assertTrue("""rel="prev"""" !in first)
+            assertTrue("""href="$base/tag-svg-and-svg-basics"""" in first)
+            val second = get("$base/tag-svg-and-svg-basics").body().substringAfter("it-neighbors")
+            assertTrue("""href="$base/svg-introduction"""" in second)
+            assertTrue("""href="$base/svg-course-basics-shapes"""" in second)
+        }
     }
 
     @Test

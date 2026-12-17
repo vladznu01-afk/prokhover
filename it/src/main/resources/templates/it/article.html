@@ -22,6 +22,15 @@
         </th:block>
       </dl>
     </details>
+    <nav class="related-articles it-neighbors" th:if="${previousArticle != null or nextArticle != null}"
+         th:aria-label="${course.title.text(language.code)}">
+      <a th:if="${previousArticle != null}" rel="prev"
+         th:href="@{${language.url('/category/it-tech/articles/' + previousArticle.key)}}"
+         th:text="|${site.labels.previous} · ${previousArticle.title}|">Previous</a>
+      <a th:if="${nextArticle != null}" rel="next"
+         th:href="@{${language.url('/category/it-tech/articles/' + nextArticle.key)}}"
+         th:text="|${nextArticle.title} · ${site.labels.next}|">Next</a>
+    </nav>
   </article>
 </main>
 <footer th:replace="~{fragments/footer :: footer}"></footer>

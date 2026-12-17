@@ -8,7 +8,7 @@ A rod called the shaft runs from the motor on the left to the disc on the right.
 
 ## Bearing {#bearing}
 
-The shaft passes through a [bearing](/en/learning-mode/perpetual-motion#lesson-perpetual-bearing) inside the green housing. It supports the shaft and reduces friction.
+The shaft passes through a bearing inside the green housing. It supports the shaft and reduces friction.
 
 ## Rim {#rim}
 

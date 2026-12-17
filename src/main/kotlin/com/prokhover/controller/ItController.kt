@@ -65,6 +65,10 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
         model.addAttribute("localizedPath", path)
         model.addAttribute("course", course)
         model.addAttribute("itArticle", article)
+        val lessons = catalog.courseArticles(language.code, course)
+        val position = lessons.indexOf(article)
+        model.addAttribute("previousArticle", lessons.getOrNull(position - 1))
+        model.addAttribute("nextArticle", lessons.getOrNull(position + 1))
         model.addAttribute("glossary", catalog.glossary(language.code, key))
         model.addAttribute("seo", seo.page(
             language, path, article.title, article.description, article = true,

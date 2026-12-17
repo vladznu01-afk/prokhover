@@ -123,6 +123,8 @@
   outline-offset: 3px;
 }
 
+.it-neighbors { overflow-wrap: anywhere; }
+.it-neighbors,
 .it-article-page > h1,
 .it-article-page > .it-breadcrumb {
   max-width: 760px;

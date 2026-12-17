@@ -58,6 +58,28 @@ class SeoService(
         }
     }
 
+    private val imagesByPage = buildMap {
+        for (language in SiteLanguage.entries) {
+            for (category in content.site(language).categories) {
+                for (article in category.articles) {
+                    put(language.url(SiteRoutes.article(article.entry.slug)), buildSet {
+                        add("/images/${article.entry.image}")
+                        inlineImage.findAll(article.html).forEach { add(it.groupValues[1]) }
+                    })
+                }
+            }
+            for (chapter in learning.chapters) {
+                for (topic in chapter.topics) {
+                    val first = topic.availableLesson ?: continue
+                    val spreads = listOf(first) + topic.followUpLessons
+                    put(language.url(topic.path), spreads.mapTo(linkedSetOf()) {
+                        learning.lesson(it, language.code).illustration.src
+                    })
+                }
+            }
+        }
+    }
+
     val robots: String = "User-agent: *\nAllow: /\n\nSitemap: $origin/sitemap.xml\n"
     val sitemap: String by lazy(::renderSitemap)
 
@@ -115,6 +137,8 @@ class SeoService(
         xml.writeDefaultNamespace("http://www.sitemaps.org/schemas/sitemap/0.9")
         val xhtml = "http://www.w3.org/1999/xhtml"
         xml.writeNamespace("xhtml", xhtml)
+        val image = "http://www.google.com/schemas/sitemap-image/1.1"
+        xml.writeNamespace("image", image)
         for (path in indexablePaths) {
             val alternates = alternates(path)
             for (language in SiteLanguage.entries) {
@@ -128,6 +152,13 @@ class SeoService(
                     xml.writeAttribute("rel", "alternate")
                     xml.writeAttribute("hreflang", code)
                     xml.writeAttribute("href", target)
+                }
+                for (src in imagesByPage[language.url(path)].orEmpty()) {
+                    xml.writeStartElement("image", "image", image)
+                    xml.writeStartElement("image", "loc", image)
+                    xml.writeCharacters(origin + src)
+                    xml.writeEndElement()
+                    xml.writeEndElement()
                 }
                 xml.writeEndElement()
             }
@@ -166,6 +197,7 @@ class SeoService(
     )
 
     private companion object {
+        val inlineImage = Regex("""<img\s[^>]*?\bsrc=["'](/(?:images|articles)/[^"'\s]+)["']""")
         val whitespace = Regex("\\s+")
     }
 }
