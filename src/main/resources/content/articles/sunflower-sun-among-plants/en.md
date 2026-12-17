@@ -1,79 +1,35 @@
-Among the thousands of plants, sunflowers are difficult to confuse with any other. The tall stem, wide leaves and huge golden basket made it one of the most recognizable plants in the world. It seems as if this flower was specially created as a small image of the sun: yellow petals resemble rays, and the dark middle is a solar disk.
+Do sunflowers follow the sun all day? Look across a field in late afternoon. The buds on young plants may point west, while many open flowers still face east. The difference comes down to **how much the stem is still growing**.
 
-## 1. Sunflowers come from America.
+## How a young sunflower turns
 
-![Sunflowers come from America.](/images/sunflower-sun-among-plants-origin.avif)
+![A young sunflower changes direction as the sun moves across the sky](/images/sunflower-sun-among-plants-heliotropism.avif)
 
-The birthplace of sunflower is considered North America. Wild species of this plant grew in the territory of modern USA long before the appearance of Europeans there. Native Americans have been growing and using sunflowers for thousands of years.
+At sunrise the bud faces east. During the day, the east side of the stem just below the bud grows a little faster than the west side. The longer side forms the outside of a curve, so the top bends west. This daily tracking of the sun is called **heliotropism**.
 
-The plant came to Europe after the discovery of America, probably in the XVI century. At first, it was grown mainly as an unusual ornamental plant. Tall stems and huge yellow inflorescences were very different from the usual European flowers.
+To picture the bend, put two strips of paper of equal length together and hold their ends in place. Slide a little more of one strip between your fingers. The extra length makes that strip bow outward. In the stem, the two sides are joined along their length, so they bend together.
 
-## 2. Acquaintance with the plant
+## How does the bud get back to the east overnight?
 
-Annual sunflower (Helianthus annuus) is a herbaceous plant of the family Astronomic. Under favorable conditions, its height is usually 1.5-3 meters, and individual plants can grow even higher. The stem is straight, durable and covered with hard hairs. Large leaves reach 30-40 cm in length.
+At night the west side grows faster. By dawn the bud has turned east again. The plant has an internal daily rhythm, a **circadian clock**, that helps time this reversal.
 
-The main feature of the plant is a large inflorescence-basket, whose diameter can range from 10 to 40 cm. In fact, it is made up of hundreds or even thousands of small flowers. The root system of sunflowers is able to penetrate into the soil to a depth of 2-3 meters, so that the plant can receive moisture from deep layers of the soil.
+Researchers moved sunflowers from outdoors to a room with a stationary overhead light. The plants kept swinging east and west for several days. A moving light source alone could not explain that persistence. [The 2016 experiment on growth and the sunflower’s internal clock](https://pubmed.ncbi.nlm.nih.gov/27493185/)
 
-## 3. It's not really one flower.
+## Why do open sunflowers face east?
 
-What is usually called a sunflower flower, from the point of view of botany is an entire inflorescence - a basket.
+![A sunflower head, stem and root system](/images/sunflower-sun-among-plants-origin.avif)
 
-On the edges there are large yellow tongue flowers. They create the impression of petals and make the plant look like a huge sun. However, in the center are hundreds and sometimes thousands of tiny tubular flowers.
+As the flower head opens, stem growth slows. The difference in growth between the two sides becomes smaller. Many heads settle facing east, where the first rays of sunlight warm them in the morning.
 
-Each of them is able to participate in the formation of seeds.
+In experiments that compared east-facing heads with heads turned west, the east-facing ones warmed earlier and attracted more pollinators in the morning. A separate field study that counted visits across the **whole day** found no consistent advantage in total visits. A head can get an earlier start without getting more visitors overall. [Morning observations](https://pubmed.ncbi.nlm.nih.gov/27493185/) · [All-day observations](https://pubmed.ncbi.nlm.nih.gov/39395022/)
 
-## 4. Is it true that the sunflower always turns behind the sun?
+## How does one sunflower produce so many seeds?
 
-![Sunflower turns towards the sun](/images/sunflower-sun-among-plants-heliotropism.avif)
+![Sunflower seeds beside bottles of sunflower oil](/images/sunflower-sun-among-plants-seeds.avif)
 
-The name Helianthus is derived from the Greek words helios (sun) and anthos (flower), reflecting the ability of the plant to follow the sun throughout the day from east to west, and turn back at night.
+The sunflower head is a cluster of small flowers. The yellow blades around the edge belong to **ray florets**. Look closely at the centre and you will see many tiny **disc florets**. Each fertile disc floret can develop into a dry fruit containing one seed. What we crack between our fingers is the fruit wall. The kernel inside is the seed. [Stages of sunflower flowering and seed development](https://www.aciar.gov.au/sites/default/files/legacy/sunflower_171_lr.pdf#page=28)
 
-This phenomenon is called heliotropism. It is associated with uneven growth of different sides of the stem: one side grows a little faster than the other, causing the top to gradually change direction.
+Watch a [bee collecting pollen](/en/article/bees-small-part-of-huge-system) walk across the centre. It can visit many flowers without leaving the same head.
 
-When the plant matures and begins to actively bloom, its movement usually stops. Most mature sunflowers remain mostly east-facing.
+## What to look for in your garden
 
-## 5. What you need to grow
-
-### Temperature.
-
-Sunflower is a heat-loving plant. Seeds begin to germinate at a temperature of about +5 ... + 8 ° C, but the most favorable for growth is the temperature of +20 ... + 25 ° C. Young plants are able to tolerate short-term spring frosts up to about -4 ... -6 ° C, but a strong and prolonged cold snap can slow down their development.
-
-### Climate.
-
-Sunflowers grow best in regions with warm or moderately warm climates and a long sunny period. The plant requires a fairly long growing season without severe frosts. It is relatively resistant to drought due to its powerful root system, which can penetrate the soil to a depth of 2-3 meters.
-
-### watering
-
-Sunflower especially needs moisture during periods of active growth, the formation of buds and flowering. At the same time, the plant does not tolerate stagnation of water and soil moisture. Due to its deep root system, an adult sunflower can use moisture from the lower layers of the soil and tolerate short-term drought.
-
-### Lighting
-
-Sunflower belongs to light-loving plants and develops best in open, well-lit areas. Lack of sunlight can lead to slowing growth, stretching the stem and reducing the size of the inflorescence. For normal development, the plant needs to receive direct sunlight most of the day.
-
-## 6. Usefulness of the seed
-
-![Sunflower seeds](/images/sunflower-sun-among-plants-seeds.avif)
-
-Sunflower seeds under their shell hide elements such as potassium, calcium, magnesium, phosphorus, zinc, vitamins A, C, D, E, PP, group B. Interestingly, 100 g of seeds contains 311 mg of magnesium. To get the same rate, for example, you will need to eat 6 times more rye bread. Seeds are valuable as a food product, since they contain a complex of natural biologically active compounds: carotenoids, phospholipids that contribute to the normalization of fat metabolism, reducing cholesterol in the body.
-
-The uniqueness of seeds is that during the long winter, unlike fruits, they do not lose their usefulness, since under a strong shell the nucleus is reliably protected from the influence of the external environment.
-
-In addition, sunflower seeds contain polyunsaturated fatty acids important for human health. In the dried seeds, "living" components are preserved - phospholipids, sterols, fat-soluble vitamins that prevent aging. However, all of the above advantages relate to dried seeds, as frying destroys up to 90% of nutrients.
-
-## 7. Sunflower in legends and myths
-
-### The Legend of Clythia and the Sun God
-
-The most famous story is connected with the ancient Greek nymph Clythia, who irrevocably loved the sun god Helios. According to legend, she spent days watching him move across the sky and after his death turned into a flower constantly facing the sun. Later this myth was associated with the sunflower.
-
-### Sunflower as a symbol of the sun among the ancient peoples of America
-
-For some peoples of the Americas, sunflowers were associated with the sun and its life force. The bright round inflorescence resembled a solar disk, so the plant was perceived as a symbol of light, warmth and fertility.
-
-### The legend of the faithful flower
-
-In the European tradition, there was a beautiful legend about a flower that loved the sun so much that it could not turn away from him. So the sunflower became a symbol of loyalty and constancy. Watching young plants, people really noticed that they turn after the movement of the sun.
-
-### The golden flower that brings happiness
-
-In some folk beliefs, sunflowers were considered a plant that can attract prosperity and joy to the house. Its golden petals were compared with the sun’s rays, and the flower itself was perceived as a symbol of prosperity, vitality and luck.
+Choose a closed bud and a fully open head in the same sunny patch. Photograph both from the same spot in the morning and again late in the afternoon. Use a fence post as a fixed reference. Which moved farther? Check the bud again the next morning to catch the second half of its daily journey.
