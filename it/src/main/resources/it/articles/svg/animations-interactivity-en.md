@@ -1,4 +1,5 @@
-# SVG Animation & Interactivity
+# SVG Animation and Interactivity
+
 ## Animation and interactivity
 
 Congrats, we made it to the finish line! Static vector graphics are great, but SVG truly shines when it moves and reacts to users.

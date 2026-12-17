@@ -1,4 +1,4 @@
-# Stage 5. Browser to Server Flow
+# How a Browser Sends a Request to a Server · Step 5
 
 When a user clicks a button in the browser, the request crosses several network and infrastructure layers before backend business logic runs. If you inspect only endpoint code, you may miss the real source of failure. That is why engineers should understand the full path: from browser and DNS to gateway, API service, and the response path back.
 

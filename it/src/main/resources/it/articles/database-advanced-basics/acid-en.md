@@ -1,50 +1,35 @@
-# ACID
+# ACID Properties Explained with a SQL Transaction
 
-## Why this matters
+A warehouse moves three boxes between shelves. How do the four ACID properties protect a SQL transaction if the move is interrupted?
 
-How the four ACID properties describe transaction behavior during failures and concurrent access to data.
+## A transfer in PostgreSQL
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+Use a fresh session for this example. The temporary table lasts only for this session. We start with ten boxes on shelf 1 and four on shelf 2.
 
-![Practical flow](/it-assets/images/sql/sql-course-cover.avif)
+~~~sql
+CREATE TEMP TABLE stock (
+    id int PRIMARY KEY,
+    quantity int NOT NULL CHECK (quantity >= 0)
+);
+INSERT INTO stock VALUES (1, 10), (2, 4);
 
-## Основные термины
-
-Article terms: Atomicity, Consistency, Isolation, Durability.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Живой пример
-
-```sql
 BEGIN;
-UPDATE accounts SET balance = balance - 100 WHERE id = 1;
-UPDATE accounts SET balance = balance + 100 WHERE id = 2;
+UPDATE stock SET quantity = quantity - 3 WHERE id = 1;
+UPDATE stock SET quantity = quantity + 3 WHERE id = 2;
 COMMIT;
-```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+SELECT * FROM stock ORDER BY id;
+~~~
 
-## Как читать и проектировать решение
+The result is 7 and 7. Both shelves together still hold 14 boxes.
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+## What does each property protect?
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+* **Atomicity.** Replace COMMIT with ROLLBACK in a fresh run. Both updates disappear together and the balances stay at 10 and 4.
+* **Consistency.** The check constraint rejects a negative quantity. It cannot catch a missing destination row. A real transfer must verify that each update affected exactly one row before committing.
+* **Isolation.** With a shared table under PostgreSQL’s default Read Committed isolation, another session reading both rows in one query cannot see the uncommitted subtraction. The temporary table here is private, so it cannot demonstrate concurrent reads.
+* **Durability.** For an ordinary logged table with synchronous local commits, a confirmed commit survives a database restart. A temporary table disappears when its session ends, so use a persistent test table to explore durability.
 
-## Последовательность работы
+## What if shelf 2 is missing?
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Итог
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+Change the second UPDATE to target shelf 3. PostgreSQL updates zero rows without raising an error. If you commit, the total drops to 11. The database applied both statements exactly as written. Your application must detect the missing shelf and roll back. [PostgreSQL tutorial on transactions](https://www.postgresql.org/docs/current/tutorial-transactions.html)

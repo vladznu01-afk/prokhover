@@ -1,4 +1,4 @@
-# Structuring, Grouping & Reusing
+# Grouping and Reusing SVG Elements
 
 The larger your SVG file becomes, the harder it is to navigate. If you are drawing a complex illustration or creating an icon system, just throwing `<path>` after `<path>` is a bad idea.
 

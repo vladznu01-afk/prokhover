@@ -1,4 +1,4 @@
-# Lambda Expressions
+# How Lambda Expressions Work in Java
 
 A lambda expression is an anonymous implementation of a functional interface. It lets Java treat a small piece of behavior as a value that can be passed to a method, stored in a variable, or composed with another operation. A lambda has no independent type: its target type comes from the context where it is used.
 

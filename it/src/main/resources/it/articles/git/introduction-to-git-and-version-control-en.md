@@ -59,7 +59,7 @@ git config --global --list
 
 Use the same email as your GitHub account if you want author attribution later.
 
-| Что важно понимать | Почему это помогает |
+| Key idea | Why it helps |
 | --- | --- |
 | Commit is a milestone, not a backup | You can rollback and explain intent |
 | Branch is an isolated line of work | Risk is contained until merge |

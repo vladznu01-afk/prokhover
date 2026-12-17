@@ -1,4 +1,4 @@
-# Functional Interfaces
+# Functional Interfaces in Java
 
 A functional interface is an interface with exactly one abstract method. Its single method describes the operation a lambda must implement. Java may add default and static methods without breaking the rule. `@FunctionalInterface` asks the compiler to verify the contract.
 

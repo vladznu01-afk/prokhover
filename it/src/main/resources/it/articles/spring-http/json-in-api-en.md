@@ -1,4 +1,4 @@
-# Stage 3. JSON in API
+# How JSON Represents Data in an HTTP API · Step 3
 
 In API work, JSON should be treated as a public contract between client and server. This contract is consumed not only by backend developers, but also by frontend apps, mobile clients, automated tests, partner integrations, and analytics pipelines. If the contract is vague, even a small change can break another system. That is why JSON must be designed as a stable interface with clear fields, predictable types, and explicit error rules.
 

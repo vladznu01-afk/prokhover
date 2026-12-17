@@ -1,4 +1,4 @@
-# Functional Interfaces
+# Функциональные интерфейсы в Java
 
 Functional interface — это interface ровно с одним abstract method. Этот метод описывает операцию, которую должна реализовать lambda. `default` и `static` методы не нарушают правило. Аннотация `@FunctionalInterface` просит компилятор проверить такой контракт.
 

@@ -1,4 +1,4 @@
-# HTTP Status Codes
+# Как вернуть HTTP-код ответа в Spring Boot
 
 ## Зачем это нужно
 

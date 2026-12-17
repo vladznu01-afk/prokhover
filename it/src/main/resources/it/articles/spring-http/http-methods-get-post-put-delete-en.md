@@ -1,4 +1,4 @@
-# Stage 1. HTTP Methods: GET, POST, PUT, DELETE
+# HTTP Methods Explained with GET, POST, PUT and DELETE · Step 1
 
 When a beginner sees an API for the first time, it may look like a random set of URLs. In reality, API communication follows a protocol. A protocol is simply a set of shared rules. The browser, mobile app, and server can work together only because they all understand the same rules.
 

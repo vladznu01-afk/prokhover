@@ -1,4 +1,4 @@
-# Authentication vs Authorization
+# Аутентификация и авторизация в Spring Security
 
 ## Зачем это нужно
 

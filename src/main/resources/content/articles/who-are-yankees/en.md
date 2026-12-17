@@ -28,6 +28,10 @@ In the East, on **July 1–3**, Confederate general **Robert E. Lee**, commander
 
 [![Map of July 1863 showing Lee’s advance north toward Gettysburg and two Union victories on the Mississippi River: Vicksburg on July 4 and Port Hudson on July 9.](/images/yankees-civil-war-1863.avif)](/images/yankees-civil-war-1863.avif "Open the full-size map")
 
+## 1864. Who were the Galvanized Yankees?
+
+A soldier could become a Yankee without ever having lived in the North. Starting in 1864, some Confederate prisoners of war took an oath of allegiance to the United States and joined the U.S. Volunteer Infantry. These men became known as **Galvanized Yankees**. The War Department sent regiments west to serve on the frontier so the men could avoid fighting their former comrades. [U.S. National Archives guide to their service records, 1864–1866](https://www.archives.gov/files/calendar/genealogy-fair/2011/handouts/army-1of4-921-galvanized-yankees.pdf)
+
 ## 1865. How the war ended in the East
 
 By the spring of 1865, Grant commanded all Union armies. When Confederate defenses near Petersburg collapsed, Lee withdrew his army to the west. Union troops entered Richmond on **April 3**. On **April 9**, Lee surrendered the Army of Northern Virginia to Grant at the village of **Appomattox Court House**. Other Confederate armies surrendered later. In December, the Thirteenth Amendment was ratified, abolishing slavery in the United States with an exception for punishment of a crime. [Map of Lee’s retreat — NPS](https://www.nps.gov/apco/learn/education/map-of-the-appomattox-campaign.htm) · [Surrenders after Appomattox — NPS](https://home.nps.gov/apco/learn/historyculture/surrender-events-after-appomattox.htm) · [Thirteenth Amendment — National Archives](https://www.archives.gov/milestone-documents/13th-amendment)

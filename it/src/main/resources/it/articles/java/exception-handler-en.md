@@ -1,4 +1,4 @@
-# `@ExceptionHandler`
+# Handling Spring MVC Errors with @ExceptionHandler
 
 `@ExceptionHandler` connects an exception type with a method that creates a response. The annotation can be placed in a controller for local behavior or in advice for shared behavior. It is a mapping mechanism, not a replacement for domain design: the service still throws a meaningful exception, and the handler translates it at the web boundary.
 

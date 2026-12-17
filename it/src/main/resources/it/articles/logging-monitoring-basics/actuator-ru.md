@@ -1,4 +1,4 @@
-# Spring Boot Actuator
+# Как проверить состояние и метрики Spring Boot через Actuator
 
 ## Зачем это нужно
 

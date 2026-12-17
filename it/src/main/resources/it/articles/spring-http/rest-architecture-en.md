@@ -1,4 +1,4 @@
-# Stage 2. REST Essentials
+# REST Architecture and HTTP Resources · Step 2
 
 REST is a practical way to design HTTP APIs so they stay understandable when the project grows. Its main idea is simple: model your API around resources and use HTTP semantics consistently. If this foundation is stable, documentation is shorter, integrations are faster, and maintenance cost is lower.
 

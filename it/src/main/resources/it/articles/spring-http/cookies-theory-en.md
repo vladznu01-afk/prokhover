@@ -1,4 +1,4 @@
-# Stage 7. Cookies
+# How Browsers Store and Send HTTP Cookies · Step 7
 
 A cookie is a small state fragment that a server writes into the browser through `Set-Cookie`, and the browser later sends back automatically on matching requests. At first this looks simple, but real production behavior depends on browser policy, domain topology, HTTPS, `SameSite`, proxy layers, and frontend flow design. That is why cookies should be treated as a dedicated browser-server contract.
 

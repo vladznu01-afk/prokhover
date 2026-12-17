@@ -1,4 +1,4 @@
-# Stage 10. Cookie vs Session vs JWT
+# Cookies, Sessions and JWTs in Web Applications · Step 10
 
 The debate `cookie vs session vs JWT` is often framed incorrectly because these belong to different abstraction layers. Cookie is a browser delivery/storage mechanism. Session is a server-side stateful auth model. JWT is a signed stateless claim format. So the real engineering question is which combination best matches product requirements.
 

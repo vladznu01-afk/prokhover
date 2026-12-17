@@ -1,4 +1,4 @@
-# Stage 6. CORS Fundamentals
+# How CORS and Preflight Requests Work · Step 6
 
 CORS (Cross-Origin Resource Sharing) is a browser rule that decides whether JavaScript on one page may read a response from another origin. Important scope: CORS does not “secure the whole API.” It controls browser-side read access. That is why “server returned 200 but frontend still got a CORS error” is a normal real-world case.
 

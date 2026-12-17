@@ -7,12 +7,12 @@ article:
   published-on: '2026-12-04'
   translations:
     ru:
-      title: 'Ветряные турбины: энергия, которую создаёт ветер'
-      excerpt: Как ветер превращается в электричество, из чего состоят турбины и почему их строят на суше и в море.
-      read-time: 8 мин чтения
+      title: Как ветряная турбина вырабатывает электричество
+      excerpt: Разберём устройство ротора и генератора, посчитаем выработку турбины мощностью 2 МВт и выясним, почему в сильный ветер лопасти могут остановиться.
+      read-time: 3 мин чтения
       image-alt: Ветряные турбины на равнине, в море и на холмах
     en:
       title: How Wind Turbines Generate Electricity
-      excerpt: How wind turns into electricity, what turbines are made of and why they are built on land and at sea.
-      read-time: 8 min read
+      excerpt: Follow the blades, shaft and generator, calculate the output of a 2 MW turbine and see why a rotor can stop in strong winds.
+      read-time: 3 min read
       image-alt: Wind turbines on a plain, offshore, and on hills

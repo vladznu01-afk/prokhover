@@ -98,3 +98,5 @@ The result is a connected graph with no cycles, a **tree**. It includes every or
 What counts as a vertex depends on the question. In Königsberg an entire riverbank fit into a single dot because only the crossings mattered. The courier needed individual intersections, travel times and directions. When the town just wanted to keep everyone connected during repairs, we could erase the numbers again.
 
 Related reading — [How America’s main highways are numbered](/en/article/us-highway-numbering).
+
+If a street grid forces you to travel along two sides of each block, can smaller blocks make your route as short as the diagonal? Try the [staircase paradox](/en/article/mathematical-paradoxes).

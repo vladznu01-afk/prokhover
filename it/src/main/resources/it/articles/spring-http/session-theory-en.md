@@ -1,4 +1,4 @@
-# Stage 8. Sessions
+# How Server Sessions Keep Users Signed In · Step 8
 
 Session-based authentication follows a simple idea: server stores login state, while browser sends only a session id. This is not an outdated pattern. It remains a practical model for products that need strict access control, immediate forced logout, and centralized visibility of active user sessions.
 

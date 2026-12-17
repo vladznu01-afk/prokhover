@@ -1,50 +1,33 @@
-# reduce()
-
-## Why this matters
+# Summing Values with Java Stream reduce()
 
 How reduce() combines Java stream elements into one result and how the identity value and accumulator work together.
 
-This article moves from the basic term to a practical pipeline. A lambda is not a standalone data type; it becomes a value of a specific functional interface. A Stream does not store elements and does not replace a Collection: it is a computation pipeline that reads a source and builds a result.
+## Try the example in Java 17 or later
+
+~~~java
+import java.util.List;
+
+class Example {
+    public static void main(String[] args) {
+        System.out.println(List.of(4, 7, 2).stream().reduce(0, Integer::sum));
+    }
+}
+~~~
+
+Expected output
+
+~~~text
+13
+~~~
+
+## How the result is built
+
+The accumulator starts at zero. Adding 4, then 7, then 2 gives the successive totals 4, 11 and 13. Zero is the identity because adding it leaves a number unchanged.
 
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Термины
+## Change one thing
 
-The key concepts are: reduction, identity, accumulator, combiner.
+Use List.<Integer>of() as the source. No addition takes place and the result is 0. The overload without an identity returns an empty Optional for an empty stream.
 
-When reading Stream code, find the source first, then intermediate operations, and finally the terminal operation. Intermediate operations usually return another Stream and are lazy. A terminal operation starts evaluation. A lambda defines a small rule: test, transform, consume, or create a value.
-
-## Пример
-
-```java
-int total = orders.stream().mapToInt(Order::getAmount).reduce(0, Integer::sum);
-```
-
-Run the example with a User or Order class. Change the condition and result type, then explain which interface receives the lambda. Notice that calling stream() alone does not execute the pipeline.
-
-## Таблица
-
-| Tool | Purpose |
-|---|---|
-| Predicate | Describes a test that returns boolean |
-| Function | Transforms one value into another |
-| Consumer | Performs an action without returning a value |
-| Stream | Lazy pipeline for processing elements |
-| Collector | Rule for assembling elements into a result |
-
-## Как выбирать операцию
-
-Use filter and Predicate when elements must be kept or rejected. Use map and Function when each element becomes another object. Use Consumer for an effect such as logging, but do not turn an entire pipeline into side effects. Use reduce for one combined value and collect for a collection or grouping.
-
-A Stream does not mutate its source Collection. It describes a computation, and the terminal operation reads the source. Order matters: filtering before mapping can reduce work, sorting compares elements, and limit can stop reading in a suitable pipeline. Do not make a long chain unreadable; extract complex rules into a named method.
-
-## Практическая последовательность
-
-1. Choose the identity and result type.
-2. Combine elements with an accumulator.
-3. Produce one final value.
-4. Check empty and large inputs.
-
-## Итог
-
-A lambda expresses a small rule, a functional interface defines its contract, and the Stream API composes those rules into a readable data-processing pipeline.
+[How Java Optional Handles Missing Values](/en/category/it-tech/articles/java/optional)

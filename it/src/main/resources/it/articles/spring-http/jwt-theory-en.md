@@ -1,4 +1,4 @@
-# Stage 9. JWT Basics
+# How JSON Web Tokens Work · Step 9
 
 JWT (JSON Web Token) is a compact format for transferring claims between parties, most commonly between client applications and APIs. JWT is often described as “great for microservices,” but that is true only with strict validation architecture. A token alone is not security. Security comes from correct issuance, consistent validation, and disciplined key management.
 

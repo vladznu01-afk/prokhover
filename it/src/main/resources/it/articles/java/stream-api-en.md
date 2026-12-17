@@ -1,50 +1,33 @@
-# Stream API
-
-## Why this matters
+# How a Java Stream Pipeline Works
 
 How a Java Stream pipeline works and how intermediate operations differ from the terminal operation that triggers processing.
 
-This article moves from the basic term to a practical pipeline. A lambda is not a standalone data type; it becomes a value of a specific functional interface. A Stream does not store elements and does not replace a Collection: it is a computation pipeline that reads a source and builds a result.
+## Try the example in Java 17 or later
+
+~~~java
+import java.util.List;
+
+class Example {
+    public static void main(String[] args) {
+        System.out.println(List.of("Ada", "Jo", "Lin").stream().filter(s -> s.length() == 3).count());
+    }
+}
+~~~
+
+Expected output
+
+~~~text
+2
+~~~
+
+## How the result is built
+
+The list supplies three names. The filter describes which ones qualify. The terminal count operation starts evaluation and counts Ada and Lin. The source list still contains Jo.
 
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Термины
+## Change one thing
 
-The key concepts are: Stream, Collection, intermediate operation, terminal operation, lazy evaluation.
+Replace count() with toList(). The same test now gives [Ada, Lin]. Create a fresh stream for a second terminal operation.
 
-When reading Stream code, find the source first, then intermediate operations, and finally the terminal operation. Intermediate operations usually return another Stream and are lazy. A terminal operation starts evaluation. A lambda defines a small rule: test, transform, consume, or create a value.
-
-## Пример
-
-```java
-long count = users.stream().filter(User::isActive).count();
-```
-
-Run the example with a User or Order class. Change the condition and result type, then explain which interface receives the lambda. Notice that calling stream() alone does not execute the pipeline.
-
-## Таблица
-
-| Tool | Purpose |
-|---|---|
-| Predicate | Describes a test that returns boolean |
-| Function | Transforms one value into another |
-| Consumer | Performs an action without returning a value |
-| Stream | Lazy pipeline for processing elements |
-| Collector | Rule for assembling elements into a result |
-
-## Как выбирать операцию
-
-Use filter and Predicate when elements must be kept or rejected. Use map and Function when each element becomes another object. Use Consumer for an effect such as logging, but do not turn an entire pipeline into side effects. Use reduce for one combined value and collect for a collection or grouping.
-
-A Stream does not mutate its source Collection. It describes a computation, and the terminal operation reads the source. Order matters: filtering before mapping can reduce work, sorting compares elements, and limit can stop reading in a suitable pipeline. Do not make a long chain unreadable; extract complex rules into a named method.
-
-## Практическая последовательность
-
-1. Create a Stream from a Collection.
-2. Add intermediate operations.
-3. Start a terminal operation.
-4. Verify the computed result.
-
-## Итог
-
-A lambda expresses a small rule, a functional interface defines its contract, and the Stream API composes those rules into a readable data-processing pipeline.
+[Java Stream filter() and Predicate Examples](/en/category/it-tech/articles/java/filter)

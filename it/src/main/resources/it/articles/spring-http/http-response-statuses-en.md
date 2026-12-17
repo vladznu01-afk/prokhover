@@ -1,4 +1,4 @@
-# Stage 4. Response Status Codes
+# How to Read HTTP Response Status Codes · Step 4
 
 An HTTP status code is the first result signal a client receives, even before parsing the response body. In API systems this is critical: mobile apps, frontend clients, retry logic, monitoring, and alerts all react to that code. Because of that, status codes are part of the API contract, not a cosmetic detail.
 

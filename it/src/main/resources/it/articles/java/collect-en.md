@@ -1,50 +1,34 @@
 # collect() and Collectors
 
-## Why this matters
-
 Use collect() and Collectors to turn a stream into a list, set or map and group elements by a key.
 
-This article moves from the basic term to a practical pipeline. A lambda is not a standalone data type; it becomes a value of a specific functional interface. A Stream does not store elements and does not replace a Collection: it is a computation pipeline that reads a source and builds a result.
+## Try the example in Java 17 or later
+
+~~~java
+import java.util.List;
+import java.util.stream.Collectors;
+
+class Example {
+    public static void main(String[] args) {
+        System.out.println(List.of("Ada", "Li", "Jo").stream().collect(Collectors.groupingBy(String::length)));
+    }
+}
+~~~
+
+Expected output
+
+~~~text
+{2=[Li, Jo], 3=[Ada]}
+~~~
+
+## How the result is built
+
+Each name supplies a key through its length. Li and Jo share the same key, so both go into one list. The map may print its keys in either order.
 
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Термины
+## Change one thing
 
-The key concepts are: toList, toSet, toMap, groupingBy, partitioningBy, joining.
+Pass Collectors.counting() as the second argument to groupingBy. Key 2 now maps to the count 2 and key 3 to 1. Choose this when you only need group sizes.
 
-When reading Stream code, find the source first, then intermediate operations, and finally the terminal operation. Intermediate operations usually return another Stream and are lazy. A terminal operation starts evaluation. A lambda defines a small rule: test, transform, consume, or create a value.
-
-## Пример
-
-```java
-Map<Status, List<Order>> groups = orders.stream().collect(Collectors.groupingBy(Order::getStatus));
-```
-
-Run the example with a User or Order class. Change the condition and result type, then explain which interface receives the lambda. Notice that calling stream() alone does not execute the pipeline.
-
-## Таблица
-
-| Tool | Purpose |
-|---|---|
-| Predicate | Describes a test that returns boolean |
-| Function | Transforms one value into another |
-| Consumer | Performs an action without returning a value |
-| Stream | Lazy pipeline for processing elements |
-| Collector | Rule for assembling elements into a result |
-
-## Как выбирать операцию
-
-Use filter and Predicate when elements must be kept or rejected. Use map and Function when each element becomes another object. Use Consumer for an effect such as logging, but do not turn an entire pipeline into side effects. Use reduce for one combined value and collect for a collection or grouping.
-
-A Stream does not mutate its source Collection. It describes a computation, and the terminal operation reads the source. Order matters: filtering before mapping can reduce work, sorting compares elements, and limit can stop reading in a suitable pipeline. Do not make a long chain unreadable; extract complex rules into a named method.
-
-## Практическая последовательность
-
-1. Choose a Collector.
-2. Define the result container.
-3. Group or partition the elements.
-4. Return the completed structure.
-
-## Итог
-
-A lambda expresses a small rule, a functional interface defines its contract, and the Stream API composes those rules into a readable data-processing pipeline.
+[Summing Values with Java Stream reduce()](/en/category/it-tech/articles/java/reduce)

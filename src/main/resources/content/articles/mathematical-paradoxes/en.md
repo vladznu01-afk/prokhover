@@ -1,10 +1,8 @@
-A pencil line joins opposite corners of a square sheet of paper. Taking the side of the sheet as one unit, the line measures **1.41421356237…** The line has an endpoint. Why does its decimal expansion have no last digit?
+Why does a staircase stay longer than the diagonal even as the steps shrink? Across a square one metre wide, you still travel **one metre across and one metre up**. Smaller steps change how closely you follow the diagonal. They leave the total distance unchanged.
 
 ## What is a paradox?
 
 A **paradox** is a statement or argument that leads to a surprising conclusion, sometimes even a contradiction. The interesting part is finding the step that felt obvious until you saw where it led. [MathWorld’s definition of a paradox](https://mathworld.wolfram.com/Paradox.html)
-
-With the square, that step is easy to miss. We start with a true observation, “The digits after the decimal point go on forever.” Then we slip into a different claim, “The distance must go on forever too.” Does the second statement follow from the first?
 
 ## Two ways to cross a square
 
@@ -16,11 +14,25 @@ The route along the bottom edge and up the right edge measures **1 + 1 = 2** uni
 
 We can also find the length exactly. By the Pythagorean theorem, the square of the hypotenuse equals the sum of the squares of the legs. That gives **1² + 1² = 2**. We write **√2** for the positive number that gives 2 when multiplied by itself. **√2 is a finite number between 1 and 2.** The radical sign gives us a way to write it exactly. [The diagonal of a unit square and the properties of √2](https://mathworld.wolfram.com/PythagorassConstant.html)
 
+## The staircase paradox. Why doesn’t 2 turn into √2?
+
+A staircase connects the bottom left and top right corners of a one-metre square. With two steps, each step is half a metre wide and half a metre high. With a hundred steps, each is just a centimetre wide and a centimetre high. From a distance the staircase looks like a straight line.
+
+The horizontal segments together span the width of the square, one metre. The vertical segments add another metre. Even a staircase of a million steps has a total length of **two metres**.
+
+As the steps shrink, every point on the staircase gets close to the diagonal. It’s tempting to conclude that their lengths must get close too. Yet on each step we still follow two sides of a little square. Cut across every corner diagonally and you save the same **2 − √2 ≈ 0.586 m**, however many steps you started with. [The diagonal paradox in MathWorld](https://mathworld.wolfram.com/DiagonalParadox.html)
+
+A similar question comes up on city maps. In the [article on graph theory](/en/article/graph-theory) you can compare routes when roads and bridges constrain your choice of path.
+
 ## Where do all the digits fit?
+
+A pencil line joins opposite corners of a square sheet of paper. Taking the side of the sheet as one unit, the line measures **1.41421356237…** The line has an endpoint. Why does its decimal expansion have no last digit?
+
+We start with a true observation, “The digits after the decimal point go on forever.” Then we slip into a different claim, “The distance must go on forever too.” Does the second statement follow from the first?
 
 A metre of ribbon is cut into three equal pieces. Each measures exactly **⅓ of a metre**. In decimals that’s **0.333… metres**. The three pieces still add up to one metre.
 
-The first gives us 3 decimetres, the next adds 3 centimetres, then 3 millimetres. Each three contributes a tenth as much as the one before. Even all the threes after the first together add less than a decimetre.
+The first 3 gives us 3 decimetres, the next adds 3 centimetres, then 3 millimetres. Each three contributes a tenth as much as the one before. Even all the threes after the first together add less than a decimetre.
 
 The digits of √2 vary, but each decimal place is still worth a tenth of the previous one. For a square one metre on a side, **1.4 m** gives us a metre and four decimetres. **1.41 m** takes us down to centimetres and **1.414 m** to millimetres.
 
@@ -37,16 +49,6 @@ From **(a/b)² = 2** we get **a² = 2b²**. The square of a is even. So a itself
 Write **a = 2k**. Substituting gives **4k² = 2b²**, or **b² = 2k²**. By the same reasoning, b is even too.
 
 We’ve reduced the fraction as far as possible, yet we can still divide both parts by two. The contradiction came from assuming that such a fraction exists.
-
-## The staircase paradox. Why doesn’t 2 turn into √2?
-
-A staircase connects the bottom left and top right corners of a one-metre square. With two steps, each step is half a metre wide and half a metre high. With a hundred steps, each is just a centimetre wide and a centimetre high. From a distance the staircase looks like a straight line.
-
-The horizontal segments together span the width of the square, one metre. The vertical segments add another metre. Even a staircase of a million steps has a total length of **two metres**.
-
-As the steps shrink, every point on the staircase gets close to the diagonal. It’s tempting to conclude that their lengths must get close too. Yet on each step we still follow two sides of a little square. Cut across every corner diagonally and you save the same **2 − √2 ≈ 0.586 m**, however many steps you started with. [The diagonal paradox in MathWorld](https://mathworld.wolfram.com/DiagonalParadox.html)
-
-A similar question comes up on city maps. In the [article on graph theory](/en/article/graph-theory) you can compare routes when roads and bridges constrain your choice of path.
 
 ## Zeno’s paradox. When does a journey of infinitely many parts end?
 
