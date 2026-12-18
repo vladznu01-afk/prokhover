@@ -1,4 +1,4 @@
-To a British speaker, a *Yankee* can be any American. In the American South, the word traditionally calls to mind Northerners, and in its narrowest sense it refers to New Englanders. During the Civil War, Confederates often used it for Union soldiers. To work out who the word refers to, ask **who is speaking and when**. [The history of Yankee and “Yankee Doodle” — Library of Congress](https://www.loc.gov/item/today-in-history/april-19/)
+To a British speaker, a *Yankee* can be any American. In the American South, the word traditionally calls to mind Northerners, and in its narrowest sense it refers to New Englanders. During the Civil War, Confederates often used it for Union soldiers. That usage explains a surprising nickname. **Galvanized Yankees** were former Confederate prisoners who took an oath of allegiance to the United States and enlisted in the Union Army. [The history of Yankee and “Yankee Doodle” — Library of Congress](https://www.loc.gov/item/today-in-history/april-19/)
 
 ## The 1700s. From colonists to “Yankee Doodle”
 
@@ -30,7 +30,15 @@ In the East, on **July 1–3**, Confederate general **Robert E. Lee**, commander
 
 ## 1864. Who were the Galvanized Yankees?
 
-A soldier could become a Yankee without ever having lived in the North. Starting in 1864, some Confederate prisoners of war took an oath of allegiance to the United States and joined the U.S. Volunteer Infantry. These men became known as **Galvanized Yankees**. The War Department sent regiments west to serve on the frontier so the men could avoid fighting their former comrades. [U.S. National Archives guide to their service records, 1864–1866](https://www.archives.gov/files/calendar/genealogy-fair/2011/handouts/army-1of4-921-galvanized-yankees.pdf)
+At **Point Lookout**, a Union prison camp in Maryland, Confederate prisoners faced a choice in 1864. They could seek a prisoner exchange or take an oath of allegiance to the United States. One option for men who took the oath was to enlist in the First U.S. Volunteer Infantry, a Union regiment. [Recruitment at Point Lookout — U.S. National Archives](https://www.archives.gov/publications/prologue/2005/winter/galvanized.html)
+
+### Why call them “galvanized”?
+
+Galvanizing coats a metal with a thin layer of another metal. Fellow prisoners used the nickname as an insult. They suggested that a blue Union uniform only covered up the Confederate underneath. The men’s letters tell a more complicated story. Some wanted to escape prison conditions. Others hoped that army pay would help their families or had come to doubt the Confederate cause. [What the soldiers wrote home — National Archives](https://www.archives.gov/publications/prologue/2005/winter/galvanized.html)
+
+### Where did they serve?
+
+The first recruits were told they might fight in the South. In August 1864, Union general Ulysses S. Grant instead assigned the First U.S. Volunteers to the upper Missouri River. At Fort Rice in Dakota Territory, men from the regiment helped travelers and monitored trade with Native communities. A soldier who had entered a Maryland prison in Confederate service could finish the year guarding a U.S. Army post on the northern Plains. [The regiment’s western assignment](https://www.archives.gov/publications/prologue/2005/winter/galvanized.html) · [Guide to military service records, 1864–66](https://www.archives.gov/files/calendar/genealogy-fair/2011/handouts/army-1of4-921-galvanized-yankees.pdf)
 
 ## 1865. How the war ended in the East
 

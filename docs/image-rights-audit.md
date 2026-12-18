@@ -710,3 +710,7 @@
 - [Чертёж треугольника](../src/main/resources/static/articles/mathematical-paradoxes/diagrams/diagonal.svg) — собственная разметка SVG из геометрических примитивов. Опубликованный файл служит исходником. Катеты по 240 единиц.
 - [Переселение в отеле Гильберта](../src/main/resources/static/articles/mathematical-paradoxes/diagrams/hilbert-hotel.svg) — собственная векторная иллюстрация, написанная вручную в SVG без сторонних материалов. Исходник совпадает с опубликованным файлом `hilbert-hotel.svg`.
 - Схемы линейки и лестницы удалены из обеих версий статьи. Исходная разметка HTML, CSS и SVG сохранена в истории проекта в коммите `7f71b92`.
+
+### Staircase comparison, 2026-12-19
+
+- [step-length.svg](../src/main/resources/static/articles/mathematical-paradoxes/diagrams/step-length.svg) — original hand-coded SVG. The published file is the source. Two 240-unit squares use equal horizontal and vertical increments of 120 and 30 respectively. No third-party artwork or uploaded references.

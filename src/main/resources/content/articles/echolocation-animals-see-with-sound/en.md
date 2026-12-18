@@ -1,4 +1,6 @@
-A bat is chasing a moth in the dark. How can it tell whether the moth is getting closer? **Echolocation** means making a sound and listening for its reflection. If the next echo comes back sooner after the call, the moth is closer.
+**Animal echolocation** is a way of locating objects by making sounds and listening for echoes. Many bats hunt insects this way, dolphins track fish underwater, and some birds navigate dark caves. The delay between a call and its echo tells an animal how far away an object is.
+
+Imagine a bat chasing a moth. Two moths could be equally far away, one to the left and one to the right. How does the bat know which way to turn?
 
 ## How does an echo reveal distance?
 
@@ -7,6 +9,10 @@ A bat is chasing a moth in the dark. How can it tell whether the moth is getting
 Imagine clapping in front of a wall. The sound travels to the wall and back. Walk halfway to the wall and clap again. The sound now travels half as far in each direction, so the delay before the echo is halved. In a small room the two sounds may blend together.
 
 A bat faces the same round trip. If a call travels a total of six metres before the bat hears its echo, the reflecting object is **three metres away**. The other three metres are the journey back.
+
+## How does a bat tell left from right?
+
+An echo from the left has a slightly shorter trip to the bat’s left ear. The bat can detect the tiny difference in arrival times. Move the moth to the right while keeping its distance from the bat the same. The right ear now gets the echo first, even though the round-trip time to the centre of the bat’s head stays the same. [How bats use both ears — Virginia Department of Wildlife Resources](https://dwr.virginia.gov/wildlife/bats/bat-biology-and-ecology/)
 
 ## Why do bats speed up their calls?
 
@@ -32,4 +38,4 @@ Oilbirds and some swiftlets make clicks as they fly inside dark caves. The echo 
 
 In a ten-week study, blind and sighted participants practised making clicks with their tongues and listening to the echoes. They improved at tasks such as judging the size of an object. [Training tasks and results in PLOS ONE](https://pubmed.ncbi.nlm.nih.gov/34077457/)
 
-Think back to the moth. A louder echo alone could mean the moth turned and reflected more sound. A shorter delay tells the bat something more specific. The sound had a shorter trip to make.
+Think back to the chase. A louder echo alone could mean the moth turned and reflected more sound. A shorter delay tells the bat something more specific. The sound had a shorter trip to make.

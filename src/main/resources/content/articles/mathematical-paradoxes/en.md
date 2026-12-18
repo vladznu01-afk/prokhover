@@ -1,10 +1,20 @@
-Why does a staircase stay longer than the diagonal even as the steps shrink? Across a square one metre wide, you still travel **one metre across and one metre up**. Smaller steps change how closely you follow the diagonal. They leave the total distance unchanged.
+In the **staircase paradox**, a path of tiny steps gets closer and closer to the diagonal of a unit square. Yet every staircase measures **2 units**, and the diagonal measures **√2**, about 1.414. How can two paths look almost identical and still differ so much in length?
 
-## What is a paradox?
+## What changes when you make the steps smaller?
 
-A **paradox** is a statement or argument that leads to a surprising conclusion, sometimes even a contradiction. The interesting part is finding the step that felt obvious until you saw where it led. [MathWorld’s definition of a paradox](https://mathworld.wolfram.com/Paradox.html)
+![Two staircases cross equal squares. With eight steps the teal path hugs the red diagonal more closely than with two. Both paths travel one unit right and one unit up.](/articles/mathematical-paradoxes/diagrams/step-length.svg)
 
-## Two ways to cross a square
+Trace the teal path on the left. Two half-unit moves to the right add up to one unit. Two half-unit climbs add another. On the right, each move is only an eighth of a unit, but you make eight moves in each direction. You still travel one unit across and one up.
+
+## Where does the extra distance go in the limit?
+
+Imagine snipping off each corner by taking the red shortcut across its little square. When you double the number of steps, each shortcut saves half as much distance. You also get twice as many shortcuts. **The total saving stays the same**, about 0.586 units.
+
+The tempting mistake is to assume that when two paths get close everywhere, their lengths must also get close. Every finite staircase keeps turning at right angles. The limiting path runs diagonally the whole way. Measuring that line gives a different answer from taking the limit of the staircase lengths. [MathWorld’s explanation of the diagonal paradox](https://mathworld.wolfram.com/DiagonalParadox.html)
+
+A similar question comes up on city maps. In the [article on graph theory](/en/article/graph-theory) you can compare routes when roads and bridges constrain your choice of path.
+
+## Why is the diagonal √2 units long?
 
 The diagonal cuts the square into two right triangles. The two sides that meet at a right angle are the **legs**. The side opposite the right angle is the **hypotenuse**, shown in red.
 
@@ -13,16 +23,6 @@ The diagonal cuts the square into two right triangles. The two sides that meet a
 The route along the bottom edge and up the right edge measures **1 + 1 = 2** units. The straight route is shorter. Before calculating a single decimal place, we already have an upper bound on the length.
 
 We can also find the length exactly. By the Pythagorean theorem, the square of the hypotenuse equals the sum of the squares of the legs. That gives **1² + 1² = 2**. We write **√2** for the positive number that gives 2 when multiplied by itself. **√2 is a finite number between 1 and 2.** The radical sign gives us a way to write it exactly. [The diagonal of a unit square and the properties of √2](https://mathworld.wolfram.com/PythagorassConstant.html)
-
-## The staircase paradox. Why doesn’t 2 turn into √2?
-
-A staircase connects the bottom left and top right corners of a one-metre square. With two steps, each step is half a metre wide and half a metre high. With a hundred steps, each is just a centimetre wide and a centimetre high. From a distance the staircase looks like a straight line.
-
-The horizontal segments together span the width of the square, one metre. The vertical segments add another metre. Even a staircase of a million steps has a total length of **two metres**.
-
-As the steps shrink, every point on the staircase gets close to the diagonal. It’s tempting to conclude that their lengths must get close too. Yet on each step we still follow two sides of a little square. Cut across every corner diagonally and you save the same **2 − √2 ≈ 0.586 m**, however many steps you started with. [The diagonal paradox in MathWorld](https://mathworld.wolfram.com/DiagonalParadox.html)
-
-A similar question comes up on city maps. In the [article on graph theory](/en/article/graph-theory) you can compare routes when roads and bridges constrain your choice of path.
 
 ## Where do all the digits fit?
 
@@ -49,6 +49,10 @@ From **(a/b)² = 2** we get **a² = 2b²**. The square of a is even. So a itself
 Write **a = 2k**. Substituting gives **4k² = 2b²**, or **b² = 2k²**. By the same reasoning, b is even too.
 
 We’ve reduced the fraction as far as possible, yet we can still divide both parts by two. The contradiction came from assuming that such a fraction exists.
+
+## What is a paradox?
+
+A **paradox** is a statement or argument that leads to a surprising conclusion, sometimes even a contradiction. The interesting part is finding the step that felt obvious until you saw where it led. [MathWorld’s definition of a paradox](https://mathworld.wolfram.com/Paradox.html)
 
 ## Zeno’s paradox. When does a journey of infinitely many parts end?
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 374" font-family="Georgia, serif" fill="#103f46" text-anchor="middle" role="img" aria-labelledby="title desc">
+  <title id="title">Two steps and eight steps across a unit square</title>
+  <desc id="desc">The teal paths follow the edges of smaller and smaller squares. Both measure two units. The straight red diagonal measures the square root of two.</desc>
+  <rect width="640" height="374" rx="18" fill="#f7f1df"/>
+  <g font-size="29">
+    <text x="164" y="39">2 steps</text>
+    <text x="476" y="39">8 steps</text>
+  </g>
+  <g fill="#e1efe6" stroke="#90aaa3" stroke-width="2">
+    <rect x="44" y="60" width="240" height="240"/>
+    <rect x="356" y="60" width="240" height="240"/>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M44 300h120v-120h120v-120 M356 300h30v-30h30v-30h30v-30h30v-30h30v-30h30v-30h30v-30h30v-30" stroke="#16575a" stroke-width="6"/>
+    <path d="M44 300l240 -240 M356 300l240 -240" stroke="#b53e24" stroke-width="5"/>
+  </g>
+  <g font-size="27">
+    <text x="164" y="347">2 × (½ + ½) = 2</text>
+    <text x="476" y="347">8 × (⅛ + ⅛) = 2</text>
+  </g>
+</svg>
