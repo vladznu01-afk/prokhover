@@ -38,15 +38,19 @@ export function Animation<Settings, State>({ defaults, simulate, speed = 1, scen
         request = requestAnimationFrame(tick);
       }
     }
-    const observer = new IntersectionObserver(([entry]) => {
+    const observer = typeof IntersectionObserver === 'undefined' ? undefined : new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
       update();
     });
-    observer.observe(container.current!);
+    if (observer) observer.observe(container.current!);
+    else {
+      visible = true;
+      update();
+    }
     reduced.addEventListener('change', update);
     document.addEventListener('visibilitychange', update);
     return () => {
-      observer.disconnect();
+      observer?.disconnect();
       cancelAnimationFrame(request);
       reduced.removeEventListener('change', update);
       document.removeEventListener('visibilitychange', update);

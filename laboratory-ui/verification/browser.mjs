@@ -5,7 +5,9 @@ import { experiments } from './scenarios.mjs';
 
 const origin = new URL(process.argv[2]).origin;
 const manifest = JSON.parse(readFileSync(new URL('../build/vite/.vite/manifest.json', import.meta.url)));
-const entries = Object.values(manifest).filter(chunk => chunk.isDynamicEntry);
+const entries = Object.values(manifest).filter(chunk => chunk.isDynamicEntry && chunk.src.startsWith('src/experiments/'));
+const loader = '/lab-assets/' + manifest['src/main.tsx'].file;
+const renderer = '/lab-assets/' + manifest['src/render.tsx'].file;
 const browser = await chromium.launch({ channel: 'chrome' });
 
 async function verify(page, slug, tasks, language) {
@@ -85,6 +87,23 @@ try {
     const base = origin + '/en/learning-mode/';
     await page.goto(base + 'finding-water');
     assert.equal(loaded.size, 0);
+    // A long lesson should load only the bootstrap while the reader is at the top.
+    await page.goto(base + 'lever');
+    const animation = page.locator('#lever-animation');
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    assert.ok((await animation.boundingBox()).y > 840 + 400);
+    assert.deepEqual([...loaded].filter(path => path.endsWith('.js')), [loader]);
+    await animation.evaluate(section => window.scrollBy(0, section.getBoundingClientRect().top - innerHeight - 200));
+    await animation.locator('svg').first().waitFor({ state: 'attached' });
+    assert.ok(loaded.has(renderer));
+    assert.ok((await animation.boundingBox()).y > 840, 'preload before the animation is visible');
+    for (const hash of ['#lever-animation', '#laboratory']) {
+      await page.goto(base + 'finding-water');
+      await page.goto(base + 'lever' + hash);
+      await page.locator('[data-laboratory-mount] input').waitFor();
+      const heading = await page.locator(hash + ' h2').first().boundingBox();
+      assert.ok(heading.y >= 0 && heading.y < 420, hash + ' heading should be in the upper half');
+    }
     for (const [slug, tasks] of Object.entries(experiments)) {
       loaded.clear();
       await page.goto(base + slug);
