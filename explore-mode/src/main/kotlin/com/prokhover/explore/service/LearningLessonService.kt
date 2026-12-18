@@ -32,20 +32,15 @@ class LearningLessonService(
     private val chaptersBySlug = chapters.associateBy { it.slug }
     private val topicsByUrlSlug = chapters.flatMap { chapter -> chapter.topics.map { chapter to it } }
         .associateBy { (_, topic) -> topic.urlSlug }
-    private val locales = setOf("ru", "en")
+    private val locales = setOf("en")
     private val lessons = properties.lessons.mapValues { (id, lesson) ->
         require(lesson.markdown.keys == locales && locales.all { !lesson.illustration.alt[it].isNullOrBlank() }) {
-            "Missing RU/EN Markdown or illustration alt for $id"
+            "Missing English Markdown or illustration alt for $id"
         }
         lesson.markdown.mapValues { (language, path) -> loadLesson(lesson, language, path, parser, renderer) }
     }
 
     init {
-        for ((id, translations) in lessons) {
-            require(translations.values.map { lesson -> lesson.notes.map { it.id } }.distinct().size == 1) {
-                "Mismatched RU/EN note order for $id"
-            }
-        }
         require(chaptersBySlug.size == chapters.size) { "Explore chapter slugs must be unique" }
         require(topicsByUrlSlug.size == chapters.sumOf { it.topics.size }) { "Explore topic URL slugs must be globally unique" }
         for (chapter in chapters) {
@@ -148,7 +143,7 @@ class LearningLessonService(
                 }
                 val label = (link.firstChild as? Text)?.takeIf { it.next == null }?.literal
                 require(!label.isNullOrBlank()) { "Term '$key' needs a plain-text label in $path" }
-                val accessibleLabel = if (language == "ru") "Что значит «$label»?" else "What does “$label” mean?"
+                val accessibleLabel = "What does “$label” mean?"
                 val html = buildString {
                     val writer = HtmlWriter(this)
                     writer.tag("span", mapOf("class" to "lesson-term"))

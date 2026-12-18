@@ -1,16 +1,8 @@
 prokhover:
   laboratory:
     labels:
-      ru: Лаборатория
       en: Laboratory
     guidance:
-      ru:
-        restart: Начать заново
-        measurements: Показания приборов
-        running: Опыт идёт…
-        solved: Цель достигнута
-        aboveGoal: Выше цели
-        belowGoal: Ниже цели
       en:
         restart: Start over
         measurements: Measurements

@@ -1,654 +1,653 @@
-# Порядок и русские названия по русскому издательскому превью.
 prokhover:
   explore:
     catalog:
       - slug: introduction
-        title: { ru: "Введение", en: "Introduction" }
+        title: { en: "Introduction" }
         topics:
           - slug: introduction
-            title: { ru: "Введение", en: "Introduction" }
+            title: { en: "Introduction" }
             lesson: introduction
       - slug: first-things
-        title: { ru: "Азы выживания", en: "Survival Basics" }
+        title: { en: "Survival Basics" }
         topics:
           - slug: making-fire
-            title: { ru: "Как добыть огонь?", en: "Making Fire" }
+            title: { en: "Making Fire" }
             lesson: making-fire
             follow-up-lessons: [friction, campfire]
           - slug: finding-water
-            title: { ru: "Как найти воду?", en: "How to Find Water" }
+            title: { en: "How to Find Water" }
             lesson: finding-water
           - slug: edible-plants
-            title: { ru: "Съедобные и несъедобные растения", en: "Edible and Inedible Plants" }
+            title: { en: "Edible and Inedible Plants" }
             lesson: edible-plants
             follow-up-lessons: [plant-safety, plant-preparation]
           - slug: rope
-            title: { ru: "Верёвки", en: "Rope" }
+            title: { en: "Rope" }
             lesson: rope
             follow-up-lessons: [rope-twisting, rope-ancient-uses]
           - slug: simple-tools
-            title: { ru: "Простейшие орудия", en: "Simple Tools" }
+            title: { en: "Simple Tools" }
             lesson: simple-tools
             follow-up-lessons: [tools-spear, tools-axe, tools-drill]
           - slug: simple-housing
-            title: { ru: "Простое жилище", en: "Simple Housing" }
+            title: { en: "Simple Housing" }
             lesson: simple-housing
             follow-up-lessons: [housing-tarp, housing-bed, housing-check]
           - slug: soap
-            title: { ru: "Мыло", en: "Soap" }
+            title: { en: "Soap" }
             lesson: soap
             follow-up-lessons: [soap-molecule, soap-history, soap-making]
       - slug: medicine
-        title: { ru: "Медицина", en: "Medicine" }
+        title: { en: "Medicine" }
         topics:
           - slug: healing-herbs
-            title: { ru: "Целебные растения", en: "Healing Herbs" }
+            title: { en: "Healing Herbs" }
             locked: true
           - slug: steam-bath
-            title: { ru: "Баня", en: "Steam Bath" }
+            title: { en: "Steam Bath" }
             locked: true
           - slug: penicillin
-            title: { ru: "Пенициллин", en: "Penicillin" }
+            title: { en: "Penicillin" }
             locked: true
           - slug: surgery
-            title: { ru: "Хирургия", en: "Surgery" }
+            title: { en: "Surgery" }
             locked: true
           - slug: anatomy-and-blood
-            title: { ru: "Анатомия и кровь", en: "Anatomy and Blood" }
+            title: { en: "Anatomy and Blood" }
             locked: true
           - slug: dentistry
-            title: { ru: "Стоматология", en: "Dentistry" }
+            title: { en: "Dentistry" }
             locked: true
           - slug: childbirth
-            title: { ru: "Роды", en: "Childbirth" }
+            title: { en: "Childbirth" }
             locked: true
           - slug: epidemics
-            title: { ru: "Эпидемии", en: "Epidemics" }
+            title: { en: "Epidemics" }
             locked: true
           - slug: x-ray
-            title: { ru: "Рентгеновское обследование", en: "X-ray Examination" }
+            title: { en: "X-ray Examination" }
             locked: true
       - slug: plants
-        title: { ru: "Растения", en: "Plants" }
+        title: { en: "Plants" }
         topics:
           - slug: exotic-fruits
-            title: { ru: "Экзотические плоды", en: "Exotic Fruits" }
+            title: { en: "Exotic Fruits" }
             locked: true
           - slug: fungi
-            title: { ru: "Грибы", en: "Fungi" }
+            title: { en: "Fungi" }
             locked: true
           - slug: staple-crops
-            title: { ru: "Базовые культуры", en: "Staple Crops" }
+            title: { en: "Staple Crops" }
             locked: true
           - slug: crop-rotation
-            title: { ru: "Севооборот", en: "Crop Rotation" }
+            title: { en: "Crop Rotation" }
             locked: true
           - slug: farming-tools
-            title: { ru: "Сельскохозяйственный инвентарь", en: "Farming Tools" }
+            title: { en: "Farming Tools" }
             locked: true
           - slug: scarecrows-and-mole-traps
-            title: { ru: "Пугала и ловушки для кротов", en: "Scarecrows and Mole Traps" }
+            title: { en: "Scarecrows and Mole Traps" }
             locked: true
           - slug: wine
-            title: { ru: "Вино", en: "Wine" }
+            title: { en: "Wine" }
             locked: true
           - slug: tea
-            title: { ru: "Чай", en: "Tea" }
+            title: { en: "Tea" }
             locked: true
           - slug: coffee
-            title: { ru: "Кофе", en: "Coffee" }
+            title: { en: "Coffee" }
             locked: true
           - slug: chocolate-and-cacao
-            title: { ru: "Шоколад и какао", en: "Chocolate and Cacao" }
+            title: { en: "Chocolate and Cacao" }
             locked: true
           - slug: rice-and-hydroponics
-            title: { ru: "Рис и гидропоника", en: "Rice and Hydroponics" }
+            title: { en: "Rice and Hydroponics" }
             locked: true
       - slug: animals
-        title: { ru: "Животные", en: "Animals" }
+        title: { en: "Animals" }
         topics:
           - slug: traps
-            title: { ru: "Ловушки", en: "Traps" }
+            title: { en: "Traps" }
             locked: true
           - slug: fishing
-            title: { ru: "Рыбалка", en: "Fishing" }
+            title: { en: "Fishing" }
             locked: true
           - slug: leathercraft
-            title: { ru: "Кожевенное ремесло", en: "Leathercraft" }
+            title: { en: "Leathercraft" }
             locked: true
           - slug: livestock
-            title: { ru: "Скотоводство", en: "Livestock" }
+            title: { en: "Livestock" }
             locked: true
           - slug: silk
-            title: { ru: "Шелк", en: "Silk" }
+            title: { en: "Silk" }
             locked: true
           - slug: beekeeping
-            title: { ru: "Пчеловодство", en: "Beekeeping" }
+            title: { en: "Beekeeping" }
             locked: true
           - slug: edible-insects
-            title: { ru: "Съедобные насекомые", en: "Edible Insects" }
+            title: { en: "Edible Insects" }
             locked: true
           - slug: oyster-farming
-            title: { ru: "Устричная ферма", en: "Oyster Farming" }
+            title: { en: "Oyster Farming" }
             locked: true
           - slug: biofuel
-            title: { ru: "Биотопливо", en: "Biofuel" }
+            title: { en: "Biofuel" }
             locked: true
       - slug: food
-        title: { ru: "Еда", en: "Food" }
+        title: { en: "Food" }
         topics:
           - slug: bread
-            title: { ru: "Хлеб", en: "Bread" }
+            title: { en: "Bread" }
             locked: true
           - slug: salt-and-preservation
-            title: { ru: "Соль и консервы", en: "Salt and Preservation" }
+            title: { en: "Salt and Preservation" }
             locked: true
           - slug: drying-and-smoking
-            title: { ru: "Вяление и копчение", en: "Drying and Smoking" }
+            title: { en: "Drying and Smoking" }
             locked: true
           - slug: spices
-            title: { ru: "Приправы", en: "Spices" }
+            title: { en: "Spices" }
             locked: true
           - slug: sugar
-            title: { ru: "Сахар", en: "Sugar" }
+            title: { en: "Sugar" }
             locked: true
           - slug: curd-and-cheese
-            title: { ru: "Творог и сыр", en: "Curd and Cheese" }
+            title: { en: "Curd and Cheese" }
             locked: true
           - slug: beer
-            title: { ru: "Пиво", en: "Beer" }
+            title: { en: "Beer" }
             locked: true
       - slug: materials
-        title: { ru: "Материалы", en: "Materials" }
+        title: { en: "Materials" }
         topics:
           - slug: metals-and-ores
-            title: { ru: "Металлы и руды", en: "Metals and Ores" }
+            title: { en: "Metals and Ores" }
             locked: true
           - slug: mining
-            title: { ru: "Горное дело", en: "Mining" }
+            title: { en: "Mining" }
             locked: true
           - slug: glass
-            title: { ru: "Стекло", en: "Glass" }
+            title: { en: "Glass" }
             locked: true
           - slug: rubber
-            title: { ru: "Резина", en: "Rubber" }
+            title: { en: "Rubber" }
             locked: true
           - slug: rectification
-            title: { ru: "Ректификация", en: "Rectification" }
+            title: { en: "Rectification" }
             locked: true
           - slug: cotton-and-yarn
-            title: { ru: "Хлопок и пряжа", en: "Cotton and Yarn" }
+            title: { en: "Cotton and Yarn" }
             locked: true
           - slug: paints-and-brushes
-            title: { ru: "Краски и кисти", en: "Paints and Brushes" }
+            title: { en: "Paints and Brushes" }
             locked: true
           - slug: gunpowder
-            title: { ru: "Порох", en: "Gunpowder" }
+            title: { en: "Gunpowder" }
             locked: true
           - slug: oil-refining
-            title: { ru: "Перегонка нефти", en: "Oil Refining" }
+            title: { en: "Oil Refining" }
             locked: true
       - slug: tools
-        title: { ru: "Инструменты", en: "Tools" }
+        title: { en: "Tools" }
         topics:
           - slug: multitool
-            title: { ru: "Мультитул", en: "Multitool" }
+            title: { en: "Multitool" }
             locked: true
           - slug: measuring-tools
-            title: { ru: "Измерительные инструменты", en: "Measuring Tools" }
+            title: { en: "Measuring Tools" }
             locked: true
           - slug: wheel
-            title: { ru: "Колесо", en: "Wheel" }
+            title: { en: "Wheel" }
             locked: true
           - slug: potters-wheel
-            title: { ru: "Гончарный круг", en: "Potter’s Wheel" }
+            title: { en: "Potter’s Wheel" }
             locked: true
           - slug: forging
-            title: { ru: "Кузнечное дело", en: "Forging" }
+            title: { en: "Forging" }
             locked: true
           - slug: glue-and-tape
-            title: { ru: "Клей и клейкая лента", en: "Glue and Adhesive Tape" }
+            title: { en: "Glue and Adhesive Tape" }
             locked: true
           - slug: welding
-            title: { ru: "Сварка", en: "Welding" }
+            title: { en: "Welding" }
             locked: true
           - slug: machining
-            title: { ru: "Механическая металлообработка", en: "Machining" }
+            title: { en: "Machining" }
             locked: true
       - slug: building
-        title: { ru: "Строительство", en: "Building" }
+        title: { en: "Building" }
         topics:
           - slug: bricks-and-cement
-            title: { ru: "Кирпичи и цемент", en: "Bricks and Cement" }
+            title: { en: "Bricks and Cement" }
             locked: true
           - slug: roads
-            title: { ru: "Дороги", en: "Roads" }
+            title: { en: "Roads" }
             locked: true
           - slug: arches-and-bridges
-            title: { ru: "Арки и мосты", en: "Arches and Bridges" }
+            title: { en: "Arches and Bridges" }
             locked: true
           - slug: roofing-and-tiles
-            title: { ru: "Кровля и черепица", en: "Roofing and Tiles" }
+            title: { en: "Roofing and Tiles" }
             locked: true
           - slug: water-supply-and-sewage
-            title: { ru: "Водоснабжение и водоотведение", en: "Water Supply and Sewage" }
+            title: { en: "Water Supply and Sewage" }
             locked: true
           - slug: reinforced-concrete
-            title: { ru: "Железобетон", en: "Reinforced Concrete" }
+            title: { en: "Reinforced Concrete" }
             locked: true
       - slug: mechanics
-        title: { ru: "Механика", en: "Mechanics" }
+        title: { en: "Mechanics" }
         topics:
           - slug: motion-and-acceleration
-            title: { ru: "Движение, скорость и ускорение", en: "Motion, Speed and Acceleration" }
+            title: { en: "Motion, Speed and Acceleration" }
             locked: true
           - slug: newtons-laws
-            title: { ru: "Силы и законы Ньютона", en: "Forces and Newton’s Laws" }
+            title: { en: "Forces and Newton’s Laws" }
             locked: true
           - slug: friction
-            title: { ru: "Трение и сцепление", en: "Friction and Traction" }
+            title: { en: "Friction and Traction" }
             locked: true
           - slug: momentum-and-collisions
-            title: { ru: "Импульс и столкновения", en: "Momentum and Collisions" }
+            title: { en: "Momentum and Collisions" }
             locked: true
           - slug: work-energy-and-power
-            title: { ru: "Работа, энергия и мощность", en: "Work, Energy and Power" }
+            title: { en: "Work, Energy and Power" }
             locked: true
           - slug: rotation-and-torque
-            title: { ru: "Вращение и момент силы", en: "Rotation and Torque" }
+            title: { en: "Rotation and Torque" }
             locked: true
           - slug: center-of-mass-and-equilibrium
-            title: { ru: "Центр масс и равновесие", en: "Center of Mass and Equilibrium" }
+            title: { en: "Center of Mass and Equilibrium" }
             locked: true
           - slug: lever
-            title: { ru: "Как работает рычаг", en: "How a Lever Works" }
+            title: { en: "How a Lever Works" }
             lesson: lever
           - slug: inclined-plane-and-screw
-            title: { ru: "Наклонная плоскость и винт", en: "Inclined Plane and Screw" }
+            title: { en: "Inclined Plane and Screw" }
             locked: true
           - slug: pulleys
-            title: { ru: "Блоки и полиспасты", en: "Pulleys and Block and Tackle" }
+            title: { en: "Pulleys and Block and Tackle" }
             locked: true
           - slug: crane
-            title: { ru: "Подъёмный кран", en: "Tower Crane" }
+            title: { en: "Tower Crane" }
             lesson: crane
           - slug: axles-and-bearings
-            title: { ru: "Оси и подшипники", en: "Axles and Bearings" }
+            title: { en: "Axles and Bearings" }
             locked: true
           - slug: gears-and-gear-ratios
-            title: { ru: "Зубчатые колёса и передаточное отношение", en: "Gears and Gear Ratios" }
+            title: { en: "Gears and Gear Ratios" }
             locked: true
           - slug: belt-and-chain-drives
-            title: { ru: "Ремённые и цепные передачи", en: "Belt and Chain Drives" }
+            title: { en: "Belt and Chain Drives" }
             locked: true
           - slug: bicycle
-            title: { ru: "Велосипед", en: "Bicycle" }
+            title: { en: "Bicycle" }
             lesson: bicycle
           - slug: gearbox-and-rolling-mill
-            title: { ru: "Редуктор и прокатный стан", en: "Gearbox and Rolling Mill" }
+            title: { en: "Gearbox and Rolling Mill" }
             lesson: gearbox-and-rolling-mill
           - slug: oscillations-and-pendulums
-            title: { ru: "Колебания и маятник", en: "Oscillations and Pendulums" }
+            title: { en: "Oscillations and Pendulums" }
             locked: true
           - slug: timepieces
-            title: { ru: "Часы", en: "Timepieces" }
+            title: { en: "Timepieces" }
             lesson: timepieces
           - slug: flywheel
-            title: { ru: "Маховик", en: "Flywheel" }
+            title: { en: "Flywheel" }
             lesson: flywheel
             follow-up-lessons: [flywheel-energy]
           - slug: perpetual-motion
-            title: { ru: "Вечное движение", en: "Perpetual Motion" }
+            title: { en: "Perpetual Motion" }
             lesson: perpetual-motion
       - slug: optics
-        title: { ru: "Оптика", en: "Optics" }
+        title: { en: "Optics" }
         topics:
           - slug: lenses-and-refraction
-            title: { ru: "Линзы и преломление", en: "Lenses and Refraction" }
+            title: { en: "Lenses and Refraction" }
             locked: true
           - slug: eyeglasses
-            title: { ru: "Очки", en: "Eyeglasses" }
+            title: { en: "Eyeglasses" }
             locked: true
           - slug: mirrors
-            title: { ru: "Зеркала", en: "Mirrors" }
+            title: { en: "Mirrors" }
             locked: true
           - slug: microscope
-            title: { ru: "Микроскоп", en: "Microscope" }
+            title: { en: "Microscope" }
             locked: true
           - slug: photography
-            title: { ru: "Фотография", en: "Photography" }
+            title: { en: "Photography" }
             locked: true
           - slug: animation
-            title: { ru: "Анимация", en: "Animation" }
+            title: { en: "Animation" }
             locked: true
       - slug: electricity
-        title: { ru: "Электричество", en: "Electricity" }
+        title: { en: "Electricity" }
         topics:
           - slug: battery
-            title: { ru: "Электрическая батарея", en: "Battery" }
+            title: { en: "Battery" }
             locked: true
           - slug: generators
-            title: { ru: "Генераторы", en: "Generators" }
+            title: { en: "Generators" }
             locked: true
           - slug: wires-and-transformers
-            title: { ru: "Провода и трансформаторы", en: "Wires and Transformers" }
+            title: { en: "Wires and Transformers" }
             locked: true
           - slug: incandescent-bulbs
-            title: { ru: "Лампы накаливания", en: "Incandescent Bulbs" }
+            title: { en: "Incandescent Bulbs" }
             locked: true
           - slug: electronics-and-soldering
-            title: { ru: "Электроника и паяльник", en: "Electronics and Soldering" }
+            title: { en: "Electronics and Soldering" }
             locked: true
           - slug: power-plants
-            title: { ru: "Электростанции", en: "Power Plants" }
+            title: { en: "Power Plants" }
             locked: true
       - slug: sailing
-        title: { ru: "Мореплавание", en: "Sailing" }
+        title: { en: "Sailing" }
         topics:
           - slug: compass-and-navigation
-            title: { ru: "Компас и навигация", en: "Compass and Navigation" }
+            title: { en: "Compass and Navigation" }
             locked: true
           - slug: sails
-            title: { ru: "Паруса", en: "Sails" }
+            title: { en: "Sails" }
             locked: true
           - slug: boats-and-buoyancy
-            title: { ru: "Лодки и плавучесть", en: "Boats and Buoyancy" }
+            title: { en: "Boats and Buoyancy" }
             locked: true
           - slug: nautical-knots
-            title: { ru: "Морские узлы", en: "Nautical Knots" }
+            title: { en: "Nautical Knots" }
             locked: true
           - slug: meteorology
-            title: { ru: "Метеорология", en: "Meteorology" }
+            title: { en: "Meteorology" }
             locked: true
           - slug: paddle-wheel-boat
-            title: { ru: "Колесное судно", en: "Paddle Wheel Boat" }
+            title: { en: "Paddle Wheel Boat" }
             locked: true
           - slug: submarine
-            title: { ru: "Подводная лодка", en: "Submarine" }
+            title: { en: "Submarine" }
             locked: true
       - slug: aviation
-        title: { ru: "Авиация", en: "Aviation" }
+        title: { en: "Aviation" }
         topics:
           - slug: aeronautics
-            title: { ru: "Воздухоплавание", en: "Aeronautics" }
+            title: { en: "Aeronautics" }
             locked: true
           - slug: airplanes
-            title: { ru: "Самолеты", en: "Airplanes" }
+            title: { en: "Airplanes" }
             locked: true
           - slug: gyroplane
-            title: { ru: "Автожир", en: "Gyroplane" }
+            title: { en: "Gyroplane" }
             locked: true
           - slug: airship
-            title: { ru: "Дирижабль", en: "Airship" }
+            title: { en: "Airship" }
             locked: true
           - slug: parachute
-            title: { ru: "Парашют", en: "Parachute" }
+            title: { en: "Parachute" }
             locked: true
       - slug: industry
-        title: { ru: "Промышленность", en: "Industry" }
+        title: { en: "Industry" }
         topics:
           - slug: windmill
-            title: { ru: "Ветряная мельница", en: "Windmill" }
+            title: { en: "Windmill" }
             locked: true
           - slug: printing-press
-            title: { ru: "Печатный станок", en: "Printing Press" }
+            title: { en: "Printing Press" }
             locked: true
           - slug: loom-and-sewing-machine
-            title: { ru: "Ткацкий станок и швейная машинка", en: "Loom and Sewing Machine" }
+            title: { en: "Loom and Sewing Machine" }
             lesson: loom-and-sewing-machine
           - slug: hydraulic-press
-            title: { ru: "Гидравлический пресс", en: "Hydraulic Press" }
+            title: { en: "Hydraulic Press" }
             locked: true
           - slug: metallurgy
-            title: { ru: "Металлургия", en: "Metallurgy" }
+            title: { en: "Metallurgy" }
             locked: true
           - slug: steam-engine
-            title: { ru: "Паровой двигатель", en: "Steam Engine" }
+            title: { en: "Steam Engine" }
             locked: true
           - slug: combustion-engine
-            title: { ru: "Двигатель внутреннего сгорания", en: "Internal Combustion Engine" }
+            title: { en: "Internal Combustion Engine" }
             locked: true
           - slug: railroad
-            title: { ru: "Железная дорога", en: "Railroad" }
+            title: { en: "Railroad" }
             locked: true
           - slug: waste-management
-            title: { ru: "Утилизация отходов", en: "Waste Management" }
+            title: { en: "Waste Management" }
             locked: true
       - slug: military
-        title: { ru: "Военное дело", en: "Military" }
+        title: { en: "Military" }
         topics:
           - slug: martial-arts
-            title: { ru: "Боевые искусства", en: "Martial Arts" }
+            title: { en: "Martial Arts" }
             locked: true
           - slug: melee-weapons
-            title: { ru: "Холодное оружие", en: "Melee Weapons" }
+            title: { en: "Melee Weapons" }
             locked: true
           - slug: armor-and-chain-mail
-            title: { ru: "Доспехи и кольчуга", en: "Armor and Chain Mail" }
+            title: { en: "Armor and Chain Mail" }
             locked: true
           - slug: bow-and-crossbow
-            title: { ru: "Лук и арбалет", en: "Bow and Crossbow" }
+            title: { en: "Bow and Crossbow" }
             locked: true
           - slug: siege-engines
-            title: { ru: "Осадные орудия", en: "Siege Engines" }
+            title: { en: "Siege Engines" }
             locked: true
           - slug: making-fire
             url-slug: military-making-fire
-            title: { ru: "Как добыть огонь?", en: "Making Fire" }
+            title: { en: "Making Fire" }
             locked: true
           - slug: tank
-            title: { ru: "Танк", en: "Tank" }
+            title: { en: "Tank" }
             locked: true
           - slug: coilgun
-            title: { ru: "Пушка Гаусса", en: "Coilgun" }
+            title: { en: "Coilgun" }
             locked: true
       - slug: everyday-life
-        title: { ru: "Повседневная жизнь", en: "Everyday Life" }
+        title: { en: "Everyday Life" }
         topics:
           - slug: alarm-clock
-            title: { ru: "Будильник", en: "Alarm Clock" }
+            title: { en: "Alarm Clock" }
             locked: true
           - slug: toothbrush-and-toothpaste
-            title: { ru: "Щетка и зубная паста", en: "Toothbrush and Toothpaste" }
+            title: { en: "Toothbrush and Toothpaste" }
             locked: true
           - slug: refrigerator
-            title: { ru: "Холодильник", en: "Refrigerator" }
+            title: { en: "Refrigerator" }
             locked: true
           - slug: kitchen-appliances
-            title: { ru: "Кухонные приборы", en: "Kitchen Appliances" }
+            title: { en: "Kitchen Appliances" }
             locked: true
           - slug: clothing-care
-            title: { ru: "Уход за одеждой", en: "Clothing Care" }
+            title: { en: "Clothing Care" }
             locked: true
           - slug: jeans-and-zipper
-            title: { ru: "Джинсы и молния", en: "Jeans and Zipper" }
+            title: { en: "Jeans and Zipper" }
             locked: true
           - slug: perfume
-            title: { ru: "Парфюмерия", en: "Perfume" }
+            title: { en: "Perfume" }
             locked: true
           - slug: locks-and-keys
-            title: { ru: "Замки и ключи", en: "Locks and Keys" }
+            title: { en: "Locks and Keys" }
             locked: true
           - slug: pen-and-pencil
-            title: { ru: "Ручка и карандаш", en: "Pen and Pencil" }
+            title: { en: "Pen and Pencil" }
             locked: true
           - slug: paper
-            title: { ru: "Бумага", en: "Paper" }
+            title: { en: "Paper" }
             locked: true
           - slug: condoms
-            title: { ru: "Презервативы", en: "Condoms" }
+            title: { en: "Condoms" }
             locked: true
       - slug: word
-        title: { ru: "Слово", en: "Word" }
+        title: { en: "Word" }
         topics:
           - slug: pigeon-mail
-            title: { ru: "Голубиная почта", en: "Pigeon Mail" }
+            title: { en: "Pigeon Mail" }
             locked: true
           - slug: radio
-            title: { ru: "Радио", en: "Radio" }
+            title: { en: "Radio" }
             locked: true
           - slug: telegraph
-            title: { ru: "Телеграф", en: "Telegraph" }
+            title: { en: "Telegraph" }
             locked: true
           - slug: telephone
-            title: { ru: "Телефон", en: "Telephone" }
+            title: { en: "Telephone" }
             locked: true
           - slug: ciphers
-            title: { ru: "Шифры", en: "Ciphers" }
+            title: { en: "Ciphers" }
             locked: true
           - slug: typewriter
-            title: { ru: "Пишущая машинка", en: "Typewriter" }
+            title: { en: "Typewriter" }
             locked: true
       - slug: art
-        title: { ru: "Искусство", en: "Art" }
+        title: { en: "Art" }
         topics:
           - slug: painting
-            title: { ru: "Живопись", en: "Painting" }
+            title: { en: "Painting" }
             locked: true
           - slug: modern-art
-            title: { ru: "Современное искусство", en: "Modern Art" }
+            title: { en: "Modern Art" }
             locked: true
           - slug: poetry
-            title: { ru: "Поэзия", en: "Poetry" }
+            title: { en: "Poetry" }
             locked: true
           - slug: theater
-            title: { ru: "Театр", en: "Theater" }
+            title: { en: "Theater" }
             locked: true
           - slug: origami
-            title: { ru: "Оригами", en: "Origami" }
+            title: { en: "Origami" }
             locked: true
           - slug: tattoos
-            title: { ru: "Татуировки", en: "Tattoos" }
+            title: { en: "Tattoos" }
             locked: true
           - slug: bonsai-and-ikebana
-            title: { ru: "Бонсаи и икебана", en: "Bonsai and Ikebana" }
+            title: { en: "Bonsai and Ikebana" }
             locked: true
           - slug: magic-tricks
-            title: { ru: "Фокусы", en: "Magic Tricks" }
+            title: { en: "Magic Tricks" }
             locked: true
       - slug: music
-        title: { ru: "Музыка", en: "Music" }
+        title: { en: "Music" }
         topics:
           - slug: music
-            title: { ru: "Музыка", en: "Music" }
+            title: { en: "Music" }
             locked: true
           - slug: jaw-harp
-            title: { ru: "Варган", en: "Jaw Harp" }
+            title: { en: "Jaw Harp" }
             locked: true
           - slug: drum
-            title: { ru: "Барабан", en: "Drum" }
+            title: { en: "Drum" }
             locked: true
           - slug: berimbau
-            title: { ru: "Беримбау", en: "Berimbau" }
+            title: { en: "Berimbau" }
             locked: true
           - slug: saxophone
-            title: { ru: "Саксофон", en: "Saxophone" }
+            title: { en: "Saxophone" }
             locked: true
           - slug: organ
-            title: { ru: "Орган", en: "Organ" }
+            title: { en: "Organ" }
             locked: true
           - slug: sitar
-            title: { ru: "Ситар", en: "Sitar" }
+            title: { en: "Sitar" }
             locked: true
           - slug: music-box
-            title: { ru: "Музыкальная шкатулка", en: "Music Box" }
+            title: { en: "Music Box" }
             locked: true
           - slug: phonograph
-            title: { ru: "Фонограф", en: "Phonograph" }
+            title: { en: "Phonograph" }
             locked: true
           - slug: rave
-            title: { ru: "Рейв", en: "Rave" }
+            title: { en: "Rave" }
             locked: true
       - slug: human
-        title: { ru: "Человек", en: "Human" }
+        title: { en: "Human" }
         topics:
           - slug: breathing
-            title: { ru: "Дыхание", en: "Breathing" }
+            title: { en: "Breathing" }
             locked: true
           - slug: meditation
-            title: { ru: "Медитация", en: "Meditation" }
+            title: { en: "Meditation" }
             locked: true
           - slug: self-improvement
-            title: { ru: "Самосовершенствование", en: "Self-Improvement" }
+            title: { en: "Self-Improvement" }
             locked: true
           - slug: yoga
-            title: { ru: "Йога", en: "Yoga" }
+            title: { en: "Yoga" }
             locked: true
           - slug: qigong
-            title: { ru: "Цигун", en: "Qigong" }
+            title: { en: "Qigong" }
             locked: true
           - slug: dreams
-            title: { ru: "Сновидения", en: "Dreams" }
+            title: { en: "Dreams" }
             locked: true
           - slug: psychotherapy
-            title: { ru: "Психотерапия", en: "Psychotherapy" }
+            title: { en: "Psychotherapy" }
             locked: true
       - slug: games
-        title: { ru: "Игры", en: "Games" }
+        title: { en: "Games" }
         topics:
           - slug: dice
-            title: { ru: "Игральные кости", en: "Dice" }
+            title: { en: "Dice" }
             locked: true
           - slug: mancala-tigers-and-goats
-            title: { ru: "Манкала, тигры и козы", en: "Mancala, Tigers and Goats" }
+            title: { en: "Mancala, Tigers and Goats" }
             locked: true
           - slug: chess
-            title: { ru: "Шахматы", en: "Chess" }
+            title: { en: "Chess" }
             locked: true
           - slug: go
-            title: { ru: "Го", en: "Go" }
+            title: { en: "Go" }
             locked: true
           - slug: playing-cards
-            title: { ru: "Игральные карты", en: "Playing Cards" }
+            title: { en: "Playing Cards" }
             locked: true
           - slug: nine-mens-morris
-            title: { ru: "Мельница", en: "Nine Men’s Morris" }
+            title: { en: "Nine Men’s Morris" }
             locked: true
           - slug: grid-game
-            title: { ru: "Игра в таблице", en: "Grid Game" }
+            title: { en: "Grid Game" }
             locked: true
       - slug: gastronomy
-        title: { ru: "Гастрономия", en: "Gastronomy" }
+        title: { en: "Gastronomy" }
         topics:
           - slug: sushi
-            title: { ru: "Суши", en: "Sushi" }
+            title: { en: "Sushi" }
             locked: true
           - slug: ramen
-            title: { ru: "Лапша рамен", en: "Ramen Noodles" }
+            title: { en: "Ramen Noodles" }
             locked: true
           - slug: fast-food
-            title: { ru: "Фастфуд", en: "Fast Food" }
+            title: { en: "Fast Food" }
             locked: true
           - slug: soft-drinks
-            title: { ru: "Газированные напитки", en: "Soft Drinks" }
+            title: { en: "Soft Drinks" }
             locked: true
           - slug: spirits
-            title: { ru: "Крепкие напитки", en: "Spirits" }
+            title: { en: "Spirits" }
             locked: true
           - slug: cocktails
-            title: { ru: "Коктейли", en: "Cocktails" }
+            title: { en: "Cocktails" }
             locked: true
           - slug: desserts
-            title: { ru: "Десерты", en: "Desserts" }
+            title: { en: "Desserts" }
             locked: true
           - slug: molecular-gastronomy
-            title: { ru: "Молекулярная кухня", en: "Molecular Gastronomy" }
+            title: { en: "Molecular Gastronomy" }
             locked: true
       - slug: society
-        title: { ru: "Общество", en: "Society" }
+        title: { en: "Society" }
         topics:
           - slug: rites-of-passage
-            title: { ru: "Обряды инициации", en: "Rites of Passage" }
+            title: { en: "Rites of Passage" }
             locked: true
           - slug: channeling-aggression
-            title: { ru: "Снижение агрессии", en: "Channeling Aggression" }
+            title: { en: "Channeling Aggression" }
             locked: true
           - slug: storytelling
-            title: { ru: "Сторителлинг", en: "Storytelling" }
+            title: { en: "Storytelling" }
             locked: true
           - slug: cities
-            title: { ru: "Города", en: "Cities" }
+            title: { en: "Cities" }
             locked: true
           - slug: festivals
-            title: { ru: "Праздники", en: "Festivals" }
+            title: { en: "Festivals" }
             locked: true

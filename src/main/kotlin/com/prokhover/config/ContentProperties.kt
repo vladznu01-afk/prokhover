@@ -47,7 +47,6 @@ data class ContentProperties(
         val explorePageOf: String,
         val explorePrevious: String,
         val exploreNext: String,
-        val languageNavigation: String,
         val latestArticles: String,
         val allCategories: String,
         val allArticles: String,
@@ -79,6 +78,7 @@ data class ContentProperties(
         val body: String,
         val lifeWheel: Boolean = false,
         val publishedOn: LocalDate? = null,
+        val modifiedOn: LocalDate? = null,
         val imageAlt: String = "",
         val script: String? = null,
         val sharedStyle: String? = null

@@ -11,7 +11,6 @@
   const pager = document.querySelector('.explore-pager');
   const previous = pager.querySelector('[rel="prev"]');
   const next = pager.querySelector('[rel="next"]');
-  const languageLinks = [...document.querySelectorAll('.language-switch a')];
   const narrowScreen = window.matchMedia('(max-width: 860px)');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const chapters = [...source.content.children];
@@ -118,13 +117,6 @@
     }
     updatePagerLink(previous, current - 1);
     updatePagerLink(next, current + 1);
-    const topicUrl = locationForTopic(currentTopic);
-    for (const link of languageLinks) {
-      const url = new URL(link.href);
-      url.hash = topicUrl.hash;
-      url.search = topicUrl.search;
-      link.href = url.href;
-    }
   }
 
   function render(index, animate) {

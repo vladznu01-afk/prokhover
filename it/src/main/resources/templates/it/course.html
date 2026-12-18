@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
 <head th:replace="~{fragments/head :: head}"></head>
 <body>
 <header th:replace="~{fragments/header :: header('it-tech')}"></header>
@@ -10,16 +10,16 @@
 
   <div class="it-course-intro">
     <div class="it-intro">
-      <p class="it-meta"><span th:text="${course.focus.text(language.code)}">Java</span>
-        <span th:text="${course.level.text(language.code)}">Beginner to Intermediate</span></p>
-      <h1 th:text="${course.title.text(language.code)}">Course</h1>
-      <p th:text="${course.description.text(language.code)}">Course description</p>
+      <p class="it-meta"><span th:text="${course.focus.en}">Java</span>
+        <span th:text="${course.level.en}">Beginner to Intermediate</span></p>
+      <h1 th:text="${course.title.en}">Course</h1>
+      <p th:text="${course.description.en}">Course description</p>
     </div>
     <img th:src="@{${course.image}}" alt="" width="400" height="225" decoding="async">
   </div>
 
   <section class="it-section" aria-labelledby="it-theory">
-    <h2 id="it-theory" th:text="${course.sectionTitle?.text(language.code) ?: itLabels.theory}">Theory</h2>
+    <h2 id="it-theory" th:text="${course.sectionTitle?.en ?: itLabels.theory}">Theory</h2>
     <ol class="it-article-list">
       <li th:each="article : ${articles}">
         <a th:href="@{${language.url('/category/it-tech/articles/' + article.key)}}"

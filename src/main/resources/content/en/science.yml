@@ -4,9 +4,8 @@ prokhover:
       en:
         categories:
           science:
-            name: Science & Technology
-            description: Mathematics, living systems, space, inventions and energy.
-            short-name: Science
+            name: Science
+            description: Explore mathematics, space, technology, biology, health and sport.
             position: 2
             subcategories:
               - slug: mathematics
@@ -19,3 +18,9 @@ prokhover:
                 name: Inventions
               - slug: energy
                 name: Energy & Transport
+              - slug: human-body
+                name: The Body & Self-Care
+              - slug: treatment
+                name: Treatment
+              - slug: sport
+                name: Sport

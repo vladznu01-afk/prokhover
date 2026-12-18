@@ -10,12 +10,6 @@ prokhover:
           target: 8
           maximum: true
           translations:
-            ru:
-              title: Раскачивание груза
-              question: Ящик массой 2 т нужно переместить с отметки 5 м на отметку 20 м. Подбери ускорение, при котором трос отклонится от вертикали не больше чем на {target}.
-              hint: При резком разгоне груз отстаёт от тележки. Попробуй разогнать её плавнее.
-              explanation: При меньшем ускорении трос меньше отклоняется от вертикали. Тележка проходит те же 15 м за большее
-                время.
             en:
               title: Load swing
               question: Move the 2-tonne crate from the 5 m mark to the 20 m mark. Which acceleration keeps the rope within {target} of vertical?
@@ -23,37 +17,6 @@ prokhover:
               explanation: Gentler acceleration keeps the cable closer to vertical. The trolley covers the same 15 m in more
                 time.
         translations:
-          ru:
-            fallback: При разгоне тележки ящик отстаёт. При торможении он по инерции движется вперёд и после остановки продолжает качаться.
-            labels:
-              degree: °
-              winch: Лебёдка
-              radius: Вылет
-              trolleyPosition: Тележка
-              second: с
-              diagram: Слева от башни барабан лебёдки, справа на стреле тележка с подвешенным ящиком. Зелёная линия идёт от оси башни до тележки.
-              lifting: Подъём
-              liftingDetail: Тележка стоит. Барабан наматывает трос, и ящик поднимается выше забора.
-              carrying: Перенос
-              carryingDetail: Тележка едет вправо. На схеме барабан выпускает трос вслед за ней, чтобы ящик оставался на одной высоте.
-              lowering: Опускание
-              loweringDetail: Тележка останавливается над площадкой. Трос разматывается, и крюк опускается.
-              mass: Масса груза
-              targetReach: Заданный вылет
-              cableLength: Длина троса
-              trolleyAcceleration: Ускорение тележки
-              travelTime: Время пути тележки
-              targetMoment: Момент груза при 20 м
-              sway: Наибольший угол качания
-              ready: Тележка у башни
-              accelerating: Тележка разгоняется
-              braking: Тележка тормозит
-              stationary: Тележка остановилась
-              tonne: т
-              metre: м
-              acceleration: м/с²
-              torque: кН·м
-              assumptions: Зелёная линия показывает расстояние от оси башни до тележки. При качании ящик может отклоняться от этой отметки. Время пути отсчитывается до остановки тележки. Момент рассчитан для неподвижного ящика в конце пути. В модели трос длиной 8 м качается в одной плоскости без ветра, а колебания постепенно затухают.
           en:
             fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
             labels:

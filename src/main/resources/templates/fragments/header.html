@@ -48,12 +48,6 @@
       </span>
       <span class="learning-label" th:text="${site.labels.learningMode}">Learning mode</span>
     </a>
-    <div class="language-switch" role="group" th:aria-label="${site.labels.languageNavigation}">
-      <a lang="ru" hreflang="ru" aria-label="Русский" th:href="@{${localizedPath}}"
-         th:aria-current="${language.code == 'ru' ? 'true' : null}">RU</a>
-      <a lang="en" hreflang="en" aria-label="English" th:href="@{${'/en' + localizedPath}}"
-         th:aria-current="${language.code == 'en' ? 'true' : null}">EN</a>
-    </div>
   </div>
 </header>
 <svg th:fragment="categoryIcon(slug)" class="nav-category-icon" width="18" height="18"

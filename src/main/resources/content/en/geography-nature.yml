@@ -5,7 +5,7 @@ prokhover:
         categories:
           geography-nature:
             name: Nature
-            description: Animals, weather, and how our planet works.
+            description: Explore wildlife, plants, gardens, weather and the forces that shape Earth.
             position: 1
             subcategories:
               - slug: weather
@@ -16,3 +16,5 @@ prokhover:
                 name: Wildlife
               - slug: pets
                 name: Domesticated Animals
+              - slug: garden
+                name: Gardening

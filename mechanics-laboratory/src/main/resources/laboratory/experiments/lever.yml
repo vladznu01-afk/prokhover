@@ -9,12 +9,6 @@ prokhover:
           metric: effortTorque
           target: 60
           translations:
-            ru:
-              title: Равновесие
-              question: Камень давит с силой 100 Н в 0,6 м от опоры. Где нажать с силой 60 Н, чтобы доска осталась в равновесии?
-              context: Сила — это толчок или тяга. Её измеряют в ньютонах (Н). Чтобы удержать яблоко массой 100 г, нужна сила около 1 Н.
-              hint: Момент силы — это сила, умноженная на плечо. У камня он равен 100 × 0,6 = 60 Н·м. Подбери расстояние, чтобы у руки момент был таким же.
-              explanation: На расстоянии 1 м оба момента равны 60 Н·м. Доска не поворачивается.
             en:
               title: Balance
               question: A rock exerts 100 N at 0.6 m from the pivot. Where should you apply 60 N to keep the board balanced?
@@ -27,18 +21,6 @@ prokhover:
           target: 60
           firstAboveStep: 3
           translations:
-            ru:
-              title: Поднять камень
-              question: Где нажать ближе всего к опоре, чтобы камень начал подниматься? Сила та же, 60 Н. Шаг ползунка 5 см.
-              hint: Передвинь стрелку дальше от опоры. Сила нажима останется прежней, но повернуть доску станет легче.
-              explanation: В 1 м от опоры доска в равновесии. Ещё 5 см дают руке преимущество. Камень тянет свою сторону вниз
-                с моментом 100 × 0,6 = 60 Н·м, а твой нажим даёт 60 × 1,05 = 63 Н·м. Поэтому камень поднимается.
-              belowGoal: Камень опустился
-              atLimit: Доска осталась на месте
-              atLimitHint: Ты нашёл точку равновесия. Чтобы камень пошёл вверх, передвинь руку на одну отметку дальше от опоры.
-              aboveGoal: Камень поднялся, но можно ближе
-              aboveGoalHint: Сдвигай руку к опоре, пока камень не перестанет подниматься. Какая отметка была последней удачной?
-              solved: Самая близкая отметка найдена
             en:
               title: Lift the rock
               question: How close to the pivot can you push and still lift the rock? Keep the same 60 N push. Each step is 5 cm.
@@ -53,34 +35,6 @@ prokhover:
                 worked?
               solved: You found the closest mark
         translations:
-          ru:
-            fallback: При равных моментах рычаг остаётся на месте. Больший момент нажима поднимает груз.
-            labels:
-              prediction: "Где нажмёшь?"
-              effortArm: "От опоры до руки"
-              diagram: Деревянная доска на опоре. Слева лежит камень, справа отмечена точка нажима.
-              load: Груз
-              pivot: Опора
-              effort: Нажим
-              pushAt: Точка нажима в {distance} от опоры
-              needed: Усилие для удержания груза
-              travel: Ход руки за весь подъём
-              loadWeight: Вес груза
-              loadArm: Плечо груза
-              appliedForce: Сила нажима
-              loadTorque: Момент груза
-              effortTorque: Момент нажима
-              lift: Груз поднимается
-              drop: Груз опускается
-              airborne: Камень оторвался от доски
-              landed: Камень приземлился
-              launchSpeed: Скорость при отрыве
-              speedUnit: м/с
-              balance: Рычаг в равновесии
-              newton: Н
-              metre: м
-              centimetre: см
-              torque: Н·м
           en:
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:

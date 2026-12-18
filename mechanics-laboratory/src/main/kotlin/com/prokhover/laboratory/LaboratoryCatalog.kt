@@ -71,10 +71,10 @@ class LaboratoryCatalog(
     )
 
     private companion object {
-        val locales = setOf("ru", "en")
+        val locales = setOf("en")
 
         fun validateCopy(id: String, copy: Map<String, Map<String, String>>, required: Set<String>) {
-            require(copy.keys == locales) { "Expected RU and EN for $id" }
+            require(copy.keys == locales) { "Expected English for $id" }
             val keys = copy.values.flatMap { it.keys }.toSet() + required
             for ((language, text) in copy) {
                 val missing = keys.filter { text[it].isNullOrBlank() }

@@ -7,7 +7,7 @@
 # muted sage and warm cream, landscape 3:2 crop with the principal objects safe near the center. No
 # readable text, numbers, logos, hands, decorative wheel, or generated typography.
 article:
-  category: home-garden
+  category: culture
   subcategory: everyday-habits
   accent: green
   image: time-management-weekly-plan.avif
@@ -16,11 +16,6 @@ article:
   life-wheel: true
   script: life-wheel.js
   translations:
-    ru:
-      title: Тайм-менеджмент без перегруза
-      excerpt: Как оценить восемь сфер жизни, выбрать одно изменение и найти для него место в своём расписании.
-      read-time: 5 мин чтения
-      image-alt: Открытый ежедневник, карандаш и наручные часы на столе.
     en:
       title: Time management without the overload
       excerpt: Rate eight areas of life, pick one useful change, and make room for it in your week.

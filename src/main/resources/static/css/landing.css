@@ -14,24 +14,18 @@
 .landing-layout .site-header { background: var(--paper); }
 
 .landing-layout .nav-wrap {
-  grid-template-columns: minmax(0, 1fr) auto auto auto;
   gap: clamp(6px, 1.4vw, 20px);
   min-height: 66px;
   max-width: 1248px;
   padding-inline: clamp(16px, 3vw, 36px);
 }
 
-.landing-layout .category-nav { display: none; }
-.landing-layout .category-menu { display: block; }
 
-.landing-layout .category-menu > summary,
-.landing-layout .language-switch {
+.landing-layout .category-menu > summary {
   border: 0;
   color: var(--landing-ink);
 }
 
-.landing-layout .language-switch a[aria-current="true"],
-.landing-layout .language-switch a:hover { background: var(--forest); }
 
 .landing-layout .category-menu-links {
   inset-inline: auto max(16px, calc((100% - 1176px) / 2));
@@ -244,7 +238,7 @@
 
 .landing-topics ul {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: clamp(12px, 2.5vw, 32px);
 }
 
@@ -284,7 +278,7 @@
   .landing-intro p { max-width: 36ch; }
   .landing-stories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .landing-picks { grid-template-columns: minmax(0, 1fr); }
-  .landing-topics ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .landing-topics ul { grid-template-columns: repeat(1, minmax(0, 1fr)); }
 }
 
 .page-layout {
@@ -312,7 +306,7 @@
 
 .directory-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: clamp(16px, 4vw, 44px);
 }
 
@@ -346,10 +340,7 @@
 }
 
 .directory-card[data-category="science"] { --icon-bg: #e3effb; --icon-ink: #305f9e; }
-.directory-card[data-category="home-garden"] { --icon-bg: #e6f1db; --icon-ink: #3d6c35; }
-.directory-card[data-category="it-tech"] { --icon-bg: #dceee5; --icon-ink: #315d46; }
 .directory-card[data-category="culture"] { --icon-bg: #f8e6f0; --icon-ink: #98406d; }
-.directory-card[data-category="medicine"] { --icon-bg: #fbe4e2; --icon-ink: #a14341; }
 .directory-card[data-category="geography-nature"] { --icon-bg: #def2ef; --icon-ink: #216c66; }
 
 .directory-name {

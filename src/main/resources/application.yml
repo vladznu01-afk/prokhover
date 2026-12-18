@@ -6,22 +6,13 @@ spring:
   config:
     import:
       - classpath:it/catalog.yml
-      - classpath:content/it-tech.yml
       - classpath:content/life-wheel.yml
       - classpath:explore-imports.properties
       - classpath:laboratory-imports.properties
       - classpath:laboratory-ui.properties
-      - classpath:content/ru/site.yml
-      - classpath:content/ru/science.yml
-      - classpath:content/ru/home-garden.yml
-      - classpath:content/ru/culture.yml
-      - classpath:content/ru/medicine.yml
-      - classpath:content/ru/geography-nature.yml
       - classpath:content/en/site.yml
       - classpath:content/en/science.yml
-      - classpath:content/en/home-garden.yml
       - classpath:content/en/culture.yml
-      - classpath:content/en/medicine.yml
       - classpath:content/en/geography-nature.yml
 server:
   port: 8080

@@ -79,20 +79,6 @@ class ContentService(
                 !area.name[language.code].isNullOrBlank() && !area.advice[language.code].isNullOrBlank()
             }
         }) { "The Life Wheel needs eight areas with translated advice" }
-        val russian = sites.getValue(SiteLanguage.RU)
-        val english = sites.getValue(SiteLanguage.EN)
-        require(russian.categories.map { it.slug } == english.categories.map { it.slug }) {
-            "Category slugs must match in both languages"
-        }
-        for ((ru, en) in russian.categories.zip(english.categories)) {
-            require(ru.subcategories.map { it.slug } == en.subcategories.map { it.slug }) {
-                "Subcategory slugs must match for ${ru.slug}"
-            }
-            require(ru.articles.map { it.entry.slug to it.entry.subcategory } ==
-                en.articles.map { it.entry.slug to it.entry.subcategory }) {
-                "Article and subcategory assignments must match for ${ru.slug}"
-            }
-        }
     }
 
     fun site(language: SiteLanguage): Site = sites.getValue(language)

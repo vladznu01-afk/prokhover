@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
 <head th:replace="~{fragments/head :: head}"></head>
 <body>
 <header th:replace="~{fragments/header :: header('it-tech')}"></header>
 <main class="shell it-page">
   <div class="it-intro">
     <h1>IT Tech</h1>
-    <p th:text="${site.category('it-tech').description}">Software development theory and tools.</p>
+    <p>Software development theory and tools.</p>
   </div>
 
   <section class="it-section" aria-labelledby="it-courses">
@@ -16,9 +16,9 @@
         <a class="it-course-card" th:href="@{${language.url('/category/it-tech/courses/' + course.slug)}}">
           <img th:src="@{${course.image}}" alt="" width="360" height="203" loading="lazy" decoding="async">
           <div class="it-card-copy">
-            <p class="it-meta" th:text="${course.focus.text(language.code)}">Java</p>
-            <h3 th:text="${course.title.text(language.code)}">Course</h3>
-            <p th:text="${course.description.text(language.code)}">Course description</p>
+            <p class="it-meta" th:text="${course.focus.en}">Java</p>
+            <h3 th:text="${course.title.en}">Course</h3>
+            <p th:text="${course.description.en}">Course description</p>
           </div>
         </a>
       </li>

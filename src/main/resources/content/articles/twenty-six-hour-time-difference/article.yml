@@ -5,12 +5,8 @@ article:
   image: twenty-six-hour-time-difference-cover.avif
   position: 37
   published-on: '2026-12-04'
+  modified-on: '2026-12-17'
   translations:
-    ru:
-      title: Почему между Киритимати и Бейкером 26 часов разницы
-      excerpt: Сравним UTC+14 и UTC−12 на примере Нового года. Как два часа на циферблате и один день на календаре складываются в 26 часов?
-      read-time: 2 мин чтения
-      image-alt: Земля в виде циферблата между рассветом и ночью
     en:
       title: Why Are Kiritimati and Baker Island 26 Hours Apart?
       excerpt: Compare UTC+14 with UTC−12 using a New Year example. See how two hours on the clock and a full calendar day add up to 26 hours.

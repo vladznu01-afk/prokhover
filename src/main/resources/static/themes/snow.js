@@ -2,7 +2,6 @@
   const key = 'prokhover.snow';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const compact = matchMedia('(max-width: 650px)');
-  const english = document.documentElement.lang === 'en';
   const toggle = document.createElement('button');
   toggle.type = 'button';
   toggle.className = 'winter-toggle';
@@ -20,9 +19,7 @@
   }
 
   function render() {
-    toggle.textContent = english
-      ? (enabled ? 'Stop snow' : 'Start snow')
-      : (enabled ? 'Выключить снег' : 'Включить снег');
+    toggle.textContent = enabled ? 'Stop snow' : 'Start snow';
     snow.replaceChildren();
     if (!enabled || reduced.matches) return;
 

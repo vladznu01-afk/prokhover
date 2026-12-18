@@ -16,9 +16,7 @@ data class ItProperties(
         val glossary: String
     )
 
-    data class LocalizedText(val ru: String, val en: String) {
-        fun text(language: String): String = if (language == "ru") ru else en
-    }
+    data class LocalizedText(val en: String)
 
     data class Course(
         val slug: String,

@@ -22,12 +22,10 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
 
     @GetMapping
     fun home(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
-        val description = if (language == SiteLanguage.RU)
-            "Теория разработки ПО с примерами и схемами. Java, Spring Boot, веб-API, базы данных и инструменты разработки."
-        else
-            "Learn software development with illustrated explanations of Java, Spring Boot, web APIs, databases, and tooling."
+        val title = "Programming and Web Development Courses"
+        val description = "Learn software development with illustrated explanations of Java, Spring Boot, web APIs, databases, and tooling."
         model.addAttribute("localizedPath", SiteRoutes.it)
-        model.addAttribute("seo", seo.page(language, SiteRoutes.it, "IT Tech", description))
+        model.addAttribute("seo", seo.page(language, SiteRoutes.it, title, description))
         model.addAttribute("courses", catalog.courses)
         return "it/index"
     }
@@ -40,10 +38,10 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
     ): String {
         val course = catalog.course(slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
         val path = SiteRoutes.course(slug)
-        val title = course.title.text(language.code)
+        val title = course.title.en
         model.addAttribute("localizedPath", path)
         model.addAttribute("seo", seo.page(
-            language, path, title, course.description.text(language.code), course.image,
+            language, path, title, course.description.en, course.image,
             breadcrumbs = listOf(Breadcrumb("IT Tech", SiteRoutes.it), Breadcrumb(title, path))
         ))
         model.addAttribute("course", course)
@@ -75,7 +73,7 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
             publishedOn = article.publishedOn,
             breadcrumbs = listOf(
                 Breadcrumb("IT Tech", SiteRoutes.it),
-                Breadcrumb(course.title.text(language.code), SiteRoutes.course(course.slug)),
+                Breadcrumb(course.title.en, SiteRoutes.course(course.slug)),
                 Breadcrumb(article.title, path)
             )
         ))

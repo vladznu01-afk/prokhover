@@ -4,9 +4,8 @@ prokhover:
       en:
         categories:
           culture:
-            name: Culture & History
-            description: History, traditions, art, and architecture.
-            short-name: Culture
+            name: Culture
+            description: Explore history, traditions, art, architecture, food and everyday habits.
             position: 3
             subcategories:
               - slug: history
@@ -17,3 +16,7 @@ prokhover:
                 name: Books & Arts
               - slug: architecture
                 name: Architecture
+              - slug: food
+                name: Food
+              - slug: everyday-habits
+                name: Home & Habits

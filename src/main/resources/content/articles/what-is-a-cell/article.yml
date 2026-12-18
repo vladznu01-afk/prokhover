@@ -6,11 +6,6 @@ article:
   position: 83
   published-on: '2026-12-12'
   translations:
-    ru:
-      title: Что такое клетка, что у неё внутри и как она делится
-      excerpt: Проследим путь от гена до белка и разберёмся, как из одной клетки с 46 хромосомами получаются две с таким же набором.
-      read-time: 6 мин чтения
-      image-alt: В конце деления две половины животной клетки соединяет тонкая перемычка. В каждой половине уже есть ядро.
     en:
       title: What Is a Cell, What’s Inside It, and How Does It Divide?
       excerpt: Follow a protein from gene to membrane and find out how one cell with 46 chromosomes gives rise to two cells with 46 each.

@@ -24,10 +24,6 @@ body .site-header .learning-icon {
   background: var(--season-tint);
   border-color: var(--season-line);
 }
-body .site-header .language-switch a:is(:hover, [aria-current="true"]) {
-  background: var(--season-accent);
-  color: white;
-}
 body .site-header :is(.nav-link, .learning-link):is(:hover, [aria-current]) {
   color: var(--season-accent);
   background: var(--season-tint);

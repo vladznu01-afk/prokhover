@@ -9,11 +9,6 @@ prokhover:
           metric: upper
           target: 80
           translations:
-            ru:
-              title: Свет или вода?
-              question: "Меняйте яркость лампы. При каком положении ползунка насос вернёт наверх больше всего воды?"
-              hint: Сделайте свет тусклее и посмотрите, к какой отметке поднимется вода.
-              explanation: Когда лампа погасла, насосу досталось больше энергии. Но из-за трения немного воды всё равно осталось внизу.
             en:
               title: Light or water?
               question: "Change the brightness of the lamp. Which setting lets the pump return the most water?"
@@ -24,41 +19,12 @@ prokhover:
           metric: upper
           target: 100
           translations:
-            ru:
-              title: А если помочь насосу?
-              question: "Лампа снова горит. Подключите батарею к насосу и верните воду к пунктиру. Как понять, что это уже не вечный двигатель?"
-              hint: Внизу ещё есть вода. Попробуйте увеличить помощь батареи.
-              explanation: Бак снова полон, но батарея потратила часть заряда. Чтобы всё повторить, ей придётся снова отдавать энергию.
             en:
               title: What if we help the pump?
               question: "The lamp is back on. Use the battery to bring the water up to the dashed line. What tells you this is not perpetual motion?"
               hint: Some water is still in the lower tank. Try giving the pump more help.
               explanation: The tank is full again, but the battery has used some of its charge. It must supply energy again on every pass.
         translations:
-          ru:
-            fallback: Чем ярче лампа, тем меньше воды насос возвращает наверх.
-            labels:
-              context: В начале вся вода была в верхнем баке. Рисунок показывает, где она окажется после одного прохода через колесо.
-              lamp: Яркость лампы
-              battery: Помощь батареи
-              off: Не горит
-              dim: Тускло
-              bright: Ярко
-              disconnected: Отключена
-              weak: Слабая
-              strong: Сильная
-              start: В начале
-              after: После работы насоса
-              top: Верхний бак
-              bottom: Нижний бак
-              upper: Верхний бак
-              lower: Нижний бак
-              full: Полный
-              almost: Почти полный
-              partial: Больше половины
-              low: Меньше половины
-              left: Осталась вода
-              empty: Пустой
           en:
             fallback: The brighter the lamp, the less water the pump returns.
             labels:

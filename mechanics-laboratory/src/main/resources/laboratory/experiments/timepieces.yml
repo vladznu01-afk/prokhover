@@ -10,11 +10,6 @@ prokhover:
           target: 1.5
           tolerance: 0.03
           translations:
-            ru:
-              title: "Настроить полный цикл"
-              question: "Маятник длиной 1 м возвращается к исходному краю примерно за 2 с. Подбери длину для периода {target} с допуском 0,03 с. Угол 8°."
-              hint: "Период нужно уменьшить. При малых углах длина меняется как квадрат отношения периодов."
-              explanation: "При длине 0,55 м полный цикл занимает около 1,49 с. За это время маятник дважды проходит середину, так что между щелчками около 0,75 с."
             en:
               title: "Set a full cycle"
               question: "A 1 m pendulum returns to its starting side in about 2 s. Set the period to {target} within 0.03 s at 8°."
@@ -26,39 +21,12 @@ prokhover:
           target: 0.9
           tolerance: 0.01
           translations:
-            ru:
-              title: "Исправить спешащие часы"
-              question: "После первой настройки стрелка шагает слишком часто. Как изменить длину, чтобы между щелчками проходило {target} с допуском 0,01 с?"
-              hint: "Сначала удвой интервал между щелчками, чтобы получить нужный период. Сравни его с прежним."
-              explanation: "При 0,8 м полный цикл занимает около 1,8 с. Его половина даёт 0,9 с. Удлинение маятника замедлило ход стрелки."
             en:
               title: "Slow a fast clock"
               question: "The hand now steps too often. Adjust the length for {target} between ticks, within 0.01 s."
               hint: "Double the tick interval to find the required period. Compare it with the previous period."
               explanation: "At 0.8 m the full cycle takes about 1.8 s. Half of that is 0.9 s. Lengthening the pendulum slowed the hand."
         translations:
-          ru:
-            fallback: Длинный маятник качается медленнее. У маятника длиной около метра между соседними щелчками проходит примерно секунда.
-            labels:
-              catchToothDetail: "Второй упор ловит зуб. Стрелка продвинулась."
-              catchTooth: "Следующий захват"
-              releaseToothDetail: "Маятник отводит упор. Колесо делает шаг."
-              releaseTooth: "Зуб свободен"
-              lockToothDetail: "Анкер упирается в зуб. Колесо ждёт."
-              lockTooth: "Удержание"
-              diagram: Слева часовой механизм с гирей, зубчатым колесом, анкером и маятником. Справа циферблат с красной секундной стрелкой.
-              movement: Малая шестерня и спусковое колесо закреплены на одном валу. Для наглядности они разнесены и соединены пунктиром.
-              dial: За один щелчок спусковое колесо проходит половину шага зубьев. Передача к стрелке показана условно.
-              length: Длина маятника
-              amplitude: Начальный угол
-              halfCycle: Между щелчками
-              period: Полный цикл маятника
-              elapsed: Время опыта
-              ticks: Число щелчков
-              metre: м
-              degree: °
-              second: с
-              assumptions: Модель рассчитывает свободное качание без трения. Шаг колеса и стрелки привязан к проходу через середину. Сцепление показано схематически. Небольшой толчок маятнику приходит от колеса и в расчёте не учитывается.
           en:
             fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
             labels:

@@ -9,11 +9,6 @@ prokhover:
           metric: distance
           target: 4.2
           translations:
-            ru:
-              title: "Путь за оборот педалей"
-              question: "Передняя звезда имеет 36 зубьев. Сколько зубьев нужно сзади, чтобы проехать {target} за оборот педалей?"
-              hint: "Раздели путь на окружность колеса 2,1 м. Сколько оборотов должна сделать задняя звезда?"
-              explanation: "Колесо должно повернуться дважды. Цепь за это время проходит 36 зубьев, значит, на один оборот задней звезды приходится 18."
             en:
               title: "Distance per pedal turn"
               question: "With 36 teeth up front, how many rear teeth give {target} per pedal turn?"
@@ -24,11 +19,6 @@ prokhover:
           metric: torqueMultiplier
           target: 1
           translations:
-            ru:
-              title: "Старт в гору"
-              question: "Сзади теперь 24 зуба. Подбери переднюю звезду для подъёма, чтобы момент на колесе равнялся моменту на педалях ({target})."
-              hint: "Момент на колесе растёт, когда передняя звезда становится меньше. Какой паре соответствует один оборот колеса за оборот педалей?"
-              explanation: "У обеих звёзд по 24 зуба. При том же нажиме колесо получает вдвое больший момент, чем в первой задаче, а путь за оборот вдвое короче."
             en:
               title: "Hill start"
               question: "The rear sprocket now has 24 teeth. Choose a front ring that delivers the full pedal torque to the wheel ({target})."
@@ -39,40 +29,12 @@ prokhover:
           metric: speed
           target: 18.9
           translations:
-            ru:
-              title: "Темп на равнине"
-              question: "На передаче 36 спереди и 24 сзади велосипед проходит 3,15 м за оборот педалей. Какой темп нужен для скорости {target}?"
-              hint: "Переведи километры в метры и раздели на 60 минут. Сколько отрезков по 3,15 м укладывается в минуту?"
-              explanation: "При 100 оборотах в минуту путь равен 315 м за минуту. За час получится 315 × 60 = 18 900 м. Для разгона на этой передаче пришлось чаще крутить педали."
             en:
               title: "Cadence on level ground"
               question: "With 36 teeth in front and 24 at the rear, each pedal turn covers 3.15 m. What cadence gives {target}?"
               hint: "Convert kilometres to metres and divide by 60 minutes. How many 3.15 m stretches fit into a minute?"
               explanation: "At 100 turns per minute the bike covers 315 m each minute, or 315 × 60 = 18,900 m in an hour. On this fixed gear the rider has to pedal faster."
         translations:
-          ru:
-            fallback: На задней звезде с 16 зубьями для подъёма на 4,2 м нужен один оборот педалей. На звезде с 32 зубьями — два оборота при вдвое меньшем нажиме.
-            labels:
-              times: ×
-              torqueMultiplier: Момент на колесе относительно педалей
-              travelled: Пройдено
-              pedalTurns: Обороты педалей
-              pedalEffort: Нажим на педаль
-              diagram: Велосипед сбоку. Цепь связывает переднюю звезду у педалей с задней звездой в центре колеса. Красные метки показывают вращение колёс.
-              low: Большая звезда сзади · 32 зуба
-              high: Малая звезда сзади · 16 зубьев
-              front: Зубья передней звезды
-              rear: Зубья задней звезды
-              cadence: Частота педалирования
-              ratio: Обороты колеса на оборот педалей
-              distance: Путь за оборот педалей
-              speed: Скорость при заданном темпе
-              teeth: зуб.
-              rpm: об/мин
-              turns: об.
-              metre: м
-              speedUnit: км/ч
-              assumptions: Модель считает передачу при постоянном темпе. Окружность колеса 2,1 м, колёса катятся без проскальзывания. Сопротивление дороги и потери в цепи не учитываются.
           en:
             fallback: Climbing 4.2 m takes one pedal turn with 16 rear teeth or two turns at half the pedal force with 32 rear teeth.
             labels:

@@ -1,16 +1,11 @@
 article:
-  category: medicine
+  category: science
   subcategory: treatment
   accent: blue
   image: hydrogel-tissue-regeneration-cover.avif
   position: 27
   published-on: '2026-12-04'
   translations:
-    ru:
-      title: Гидрогель. Новая технология регенерации тканей
-      excerpt: Как современные гидрогели помогают управлять заживлением ран и почему такие материалы перспективны для медицины.
-      read-time: 8 мин чтения
-      image-alt: Схема раны с гидрогелем и этапами восстановления кожи
     en:
       title: How Hydrogels Can Help Regenerate Tissue
       excerpt: How hydrogels can support wound healing and why researchers are exploring them for tissue repair.

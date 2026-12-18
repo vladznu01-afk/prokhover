@@ -2,7 +2,7 @@ Only **two northern white rhinos** remain. Najin and her daughter Fatu live at O
 
 ## Two subspecies of white rhino
 
-The northern and southern white rhinos are two subspecies of the [white rhino, one of five living rhino species](/en/article/rhino-species). That close relationship matters. Scientists plan to transfer an embryo created from a northern white rhino egg and sperm to a **southern white rhino**. She would carry the calf, while both genetic parents would be northern white rhinos.
+The northern and southern white rhinos are two subspecies of the [white rhino, one of five living rhino species](/en/article/rhino-species). That close relationship matters. Scientists have already tried transferring an embryo created from a northern white rhino egg and sperm to a **southern white rhino**. She would carry the calf, while both genetic parents would be northern white rhinos.
 
 ## Why did thousands of rhinos disappear?
 
@@ -29,6 +29,10 @@ The team collects immature eggs from Fatu and lets them mature in the laboratory
 On September 24, 2023, the BioRescue team transferred **two southern white rhino embryos** to Curra, a southern white rhino at Ol Pejeta. Curra died of an infection. An examination revealed a 70-day pregnancy with one developing embryo. DNA testing confirmed that it came from the transfer.
 
 The team had shown that a lab-created embryo could develop in a surrogate. A live birth with a northern white rhino embryo remained a separate challenge. [BioRescue’s report on Curra’s pregnancy](https://www.biorescue.org/en/news/worlds-first-successful-embryo-transfer-rhinos-paves-way-saving-northern-white-rhinos)
+
+## What changed in 2025?
+
+In the second half of 2025 the team carried out three transfers at Ol Pejeta. As in Curra’s case, the surrogates were southern white rhinos. This time the embryos came from **northern white rhinos**. In its [April 22, 2026 report](https://biorescue.org/en/news/new-embryo-boosts-survival-chances-northern-white-rhino), BioRescue said that none of the three attempts had led to a sustained pregnancy.
 
 ## Would one calf save the subspecies?
 

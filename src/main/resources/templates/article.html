@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
 <head th:replace="~{fragments/head :: head}"></head>
 <body>
 <header th:replace="~{fragments/header :: header(${activeCategory})}"></header>
@@ -9,7 +9,7 @@
     <div class="article-label" th:text="${article.categoryName}">Category</div>
     <h1 th:text="${article.entry.title}">Article title</h1>
     <p class="article-lead" th:text="${article.entry.excerpt}">Article summary</p>
-    <div class="article-meta" th:replace="~{fragments/article-meta :: meta(${article.entry.publishedOn}, ${article.entry.readTime})}"></div>
+    <div class="article-meta" th:replace="~{fragments/article-meta :: meta(${article.entry.publishedOn}, ${article.entry.readTime}, ${article.entry.modifiedOn})}"></div>
     <img class="article-cover" th:if="${article.entry.image != ''}"
          th:src="@{'/images/' + ${article.entry.image}}" th:alt="${article.coverAlt}"
          th:attr="srcset=${article.cover?.srcset},sizes=${article.cover != null ? '(max-width: 1180px) 94vw, 1116px' : null},
@@ -19,7 +19,7 @@
       <section th:replace="~{fragments/life-wheel :: wheel}"></section>
     </th:block>
     <nav class="related-articles" th:unless="${relatedArticles.empty}" aria-labelledby="related-title">
-      <h2 id="related-title" th:text="${language.code == 'ru' ? 'Ещё по теме' : 'Related articles'}">Related articles</h2>
+      <h2 id="related-title">Related articles</h2>
       <a th:each="other : ${relatedArticles}" th:href="@{${language.url('/article/' + other.entry.slug)}}"
          th:text="${other.entry.title}">Article title</a>
     </nav>

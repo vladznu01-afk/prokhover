@@ -1,29 +1,25 @@
-We used to think of space as an infinite and pure space. But around the Earth already accumulated a huge amount of man-made debris: broken satellites, parts of rockets, fragments of spacecraft and even tiny pieces of materials left after collisions and destruction.
+Why can’t we just leave a satellite in orbit when it stops responding? It keeps moving at high speed, but its operator can no longer steer it out of another spacecraft’s way. One collision can turn two large objects into thousands of smaller ones.
 
-NASA calls low Earth orbit a kind of “dump”. The problem is that these debris don't just stay motionless in space. They move at tremendous speeds and can collide with working satellites or other spacecraft.
+## How two satellites left thousands of fragments behind
 
-## 1. Garbage gets bigger and bigger.
+On February 10, 2009, the American communications satellite Iridium-33 and the Russian military satellite Kosmos-2251 crossed paths over Siberia. They were closing on each other at **11.7 kilometres per second** when they hit. Both broke apart. The [European Space Agency (ESA) account of the collision](https://www.esa.int/ga/articles/about-space-debris) puts the number of trackable fragments at more than 2,300.
 
-It is estimated that the number of satellites around the Earth could increase dramatically in the coming years, from about 9,000 to more than 60,000 by 2030. At the same time, more than 100 trillion small and untraceable fragments of old satellites and other objects are already around the planet.
+The impact gave each piece a slightly different push. Some sped up and others slowed down. Their orbits changed and the pieces gradually spread apart. Anyone predicting close encounters now had thousands of separate paths to consider.
 
-Satellites are really necessary in the modern world. They help with navigation, communication, Earth observation, climate study and provide a variety of familiar technologies. So it's not about stopping using space.
+## How much space debris orbits Earth?
 
-The problem is that the space industry is growing faster than the international rules that should govern it.
+Space debris includes human-made objects that have stopped serving a purpose, from entire spent rocket stages to tiny shards. When you see a count of debris, check the smallest size it includes.
 
-## 2. Don't repeat the fate of the oceans
+[ESA’s model for February 2026](https://sdup.esoc.esa.int/discosweb/statistics/) estimated **1.5 million** pieces larger than 1 cm and up to 10 cm across. In the next size range down, larger than 1 mm and up to 1 cm, the estimate rose to **230 million**. Scientists use statistical models because tracking every tiny fragment individually is impossible.
 
-![Don't repeat the fate of the oceans](/images/space-debris-scientists-warn-point-2.avif)
+## Why doesn’t debris fall straight back to Earth?
 
-An international team of scientists believes that the situation resembles the history of ocean pollution. Humanity has long used the seas as an almost endless resource, and the consequences – plastic pollution, ecosystem destruction and overfishing – have become noticeable even when the problem has proved difficult to fix.
+Even in low Earth orbit a fragment encounters air molecules. The drag gradually lowers its orbit. As it descends, the air gets denser and the drag increases. Above 800 km the air is so thin that [debris can stay in orbit for decades](https://www.esa.int/ga/articles/about-space-debris).
 
-Scientists warn that the same scenario cannot be allowed with space. If general rules are not established now, some orbital regions may become too dangerous or even unusable in the future.
+## What can ocean pollution teach us about satellites?
 
-## Who should be responsible for space debris?
+![Keeping waste out of shared environments](/images/space-debris-scientists-warn-point-2.avif)
 
-The researchers propose creating a legally binding international agreement that would define the responsibility of states and companies for satellites from their launch.
+In March 2023 marine pollution researcher Imogen Napper and her colleagues published a [letter in Science](https://researchportal.plymouth.ac.uk/en/publications/protect-earths-orbit-avoid-high-seas-mistakes/) comparing Earth’s orbit to the high seas. The owner benefits from a working satellite. Other operators share the burden of avoiding any debris it leaves behind.
 
-That is, the manufacturer and operator must think not only about how to send the device into orbit, but also about what will happen to it after its completion.
-
-The authors of the study believe that humanity still has the opportunity to avoid a serious crisis. To do this, you need to act in advance, rather than waiting for the orbit around the Earth to turn into another huge landfill.
-
-The study, “Protect Earth’s orbit: Avoid high seas mistakes,” was published in the journal Science.
+The authors proposed an international agreement to assign responsibility for satellites. For a spacecraft that needs its engine to leave a busy orbit, one practical decision comes before launch. How much fuel should the operator reserve for that final manoeuvre, and when should it happen while the satellite still responds to commands?

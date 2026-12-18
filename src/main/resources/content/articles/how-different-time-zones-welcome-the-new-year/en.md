@@ -30,7 +30,7 @@ The offsets reflect the turn of 2026 to 2027. Some cities change their clocks in
 
 The first midnight on this timeline comes at 10:00 UTC on December 31. Exactly a day later, at 10:00 UTC on January 1, the New Year reaches Honolulu, Hawaii. One hour later, it’s midnight in **Pago Pago**, the capital of American Samoa. The gap between the first and last inhabited time zones is **25 hours**.
 
-**UTC−12** accounts for the final hour. This offset is usually shown near Baker and Howland, two uninhabited US islands. Midnight there falls at 12:00 UTC on January 1, **26 hours** after midnight on Kiritimati. [Baker Island refuge](https://www.fws.gov/refuge/baker-island/about-us) · [Howland Island refuge](https://www.fws.gov/locations/howland-island-national-wildlife-refuge/about-us)
+**UTC−12** accounts for the final hour. This offset is usually shown near Baker and Howland, two uninhabited US islands. Midnight there falls at 12:00 UTC on January 1, **26 hours** after midnight on Kiritimati. [Baker Island refuge](https://www.fws.gov/locations/baker-island-national-wildlife-refuge) · [Howland Island refuge](https://www.fws.gov/locations/howland-island-national-wildlife-refuge/about-us)
 
 ## When it’s December 30, December 31 and January 1 at once
 

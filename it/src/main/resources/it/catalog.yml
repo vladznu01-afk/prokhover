@@ -3,20 +3,16 @@ prokhover:
   it:
     default-article-published-on: "2026-12-04"
     labels:
-      ru:
-        courses: Курсы
-        theory: Теория
-        glossary: Словарь терминов
       en:
         courses: Courses
         theory: Theory
         glossary: Glossary
     courses:
       - slug: svg
-        title: { ru: "Курс по SVG", en: "Complete SVG Course" }
-        description: { ru: "Структура SVG, базовые фигуры, стили, трансформации, переиспользование и анимация.", en: "Learn SVG end-to-end: structure, shapes, styling, transforms, reuse patterns, and animation." }
-        level: { ru: "От начального до продвинутого", en: "Beginner to Advanced" }
-        focus: { ru: "SVG", en: "SVG" }
+        title: { en: "Complete SVG Course" }
+        description: { en: "Learn SVG end-to-end: structure, shapes, styling, transforms, reuse patterns, and animation." }
+        level: { en: "Beginner to Advanced" }
+        focus: { en: "SVG" }
         image: /it-assets/svg-course-main.avif
         articles:
           - svg/svg-introduction
@@ -27,11 +23,11 @@ prokhover:
           - svg/structuring-grouping-reusing
           - svg/animations-interactivity
       - slug: prompt-engineering
-        title: { ru: "Промпт-инжиниринг", en: "Prompt engineering" }
-        description: { ru: "Можно ли записать двоих на субботу? На примере гончарной мастерской вы научитесь давать языковой модели нужные данные, замечать необоснованные обещания и проверять ответы на новых задачах.", en: "Can two people join Saturday’s class? Help a pottery studio answer its customers. Learn to give a language model the facts it needs, catch promises it can’t keep and test your prompt on new requests." }
-        level: { ru: "От начального до среднего", en: "Beginner to intermediate" }
-        focus: { ru: "ИИ", en: "AI" }
-        section-title: { ru: "Десять практических уроков", en: "Ten hands-on lessons" }
+        title: { en: "Prompt engineering" }
+        description: { en: "Can two people join Saturday’s class? Help a pottery studio answer its customers. Learn to give a language model the facts it needs, catch promises it can’t keep and test your prompt on new requests." }
+        level: { en: "Beginner to intermediate" }
+        focus: { en: "AI" }
+        section-title: { en: "Ten hands-on lessons" }
         image: /it-assets/images/prompt/studio.avif
         articles:
           - prompt/prompt-engineering-introduction
@@ -45,10 +41,10 @@ prokhover:
           - prompt/safety-and-prompt-injection
           - prompt/evaluation-and-iteration
       - slug: spring
-        title: { ru: "Основы Spring и Spring Boot", en: "Spring framework || Spring boot basic" }
-        description: { ru: "От Spring Framework и контейнера Core до устройства Boot, Web MVC, JPA, Security, тестирования, наблюдаемости и REST API для продакшена.", en: "A structured Spring learning path: Spring Framework first, then Core container, Boot internals, Web MVC, JPA, Security, testing, observability, and production-ready REST API practices." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Spring Boot", en: "Spring Boot" }
+        title: { en: "Spring framework || Spring boot basic" }
+        description: { en: "A structured Spring learning path: Spring Framework first, then Core container, Boot internals, Web MVC, JPA, Security, testing, observability, and production-ready REST API practices." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Spring Boot" }
         image: /it-assets/images/spring/spring-boot-basic-cover.avif
         articles:
           - spring/spring-ecosystem-overview
@@ -72,10 +68,10 @@ prokhover:
           - spring/api-security-practice
           - spring/production-checklist
       - slug: java-core
-        title: { ru: "Основы Java Core", en: "Java Core Fundamentals" }
-        description: { ru: "Базовый путь по Java Core, от языка и JVM до ООП, памяти, коллекций, многопоточности, обобщений, потоков и лямбда-выражений.", en: "A beginner-friendly Java Core path: language basics, JVM model, OOP, memory, collections, multithreading, generics, streams, and lambdas." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Java", en: "Java" }
+        title: { en: "Java Core Fundamentals" }
+        description: { en: "A beginner-friendly Java Core path: language basics, JVM model, OOP, memory, collections, multithreading, generics, streams, and lambdas." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Java" }
         image: /it-assets/images/java/java-core.avif
         articles:
           - java/java-basics
@@ -90,10 +86,10 @@ prokhover:
           - java/stream-api-and-optional
           - java/functional-interfaces-and-lambdas
       - slug: http
-        title: { ru: "Основы HTTP", en: "HTTP basics" }
-        description: { ru: "Методы HTTP, REST, JSON-контракты, коды ответа, жизненный цикл запроса браузера, CORS и способы аутентификации с Cookie, Session и JWT.", en: "Practical course on core HTTP concepts for backend developers: methods, REST, JSON contract, status codes, browser request lifecycle, CORS, and authentication models (Cookie/Session/JWT)." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Основы бэкенда", en: "Backend Fundamentals" }
+        title: { en: "HTTP basics" }
+        description: { en: "Practical course on core HTTP concepts for backend developers: methods, REST, JSON contract, status codes, browser request lifecycle, CORS, and authentication models (Cookie/Session/JWT)." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Backend Fundamentals" }
         image: /it-assets/images/spring-http/http-basics-cover.avif
         articles:
           - spring-http/http-methods-get-post-put-delete
@@ -107,10 +103,10 @@ prokhover:
           - spring-http/jwt-theory
           - spring-http/auth-state-strategies
       - slug: sql
-        title: { ru: "SQL и базы данных", en: "SQL and Databases" }
-        description: { ru: "Реляционная модель, ER-проектирование, запросы, соединения, агрегирование, индексы, нормализация, транзакции, изоляция и планы выполнения запросов.", en: "Practical SQL course: relational model, ER design, query composition, joins, aggregations, indexing, normalization, transactions, isolation levels, and query-plan optimization." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Базы данных", en: "Databases" }
+        title: { en: "SQL and Databases" }
+        description: { en: "Practical SQL course: relational model, ER design, query composition, joins, aggregations, indexing, normalization, transactions, isolation levels, and query-plan optimization." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Databases" }
         image: /it-assets/images/sql/sql-course-cover.avif
         articles:
           - sql/relational-model
@@ -124,10 +120,10 @@ prokhover:
           - sql/isolation-levels
           - sql/explain-and-optimization
       - slug: jpa
-        title: { ru: "Основы JPA и Hibernate", en: "JPA and Hibernate Fundamentals" }
-        description: { ru: "ORM, сущности, репозитории и CRUD, связи, JPQL, способы загрузки, транзакции, проблема N+1, DTO, миграции и отображение данных.", en: "A practical JPA course for backend developers: ORM basics, entities, repositories, CRUD, relationships, JPQL, fetch strategies, transactions, N+1, DTO boundaries, migrations, and mapping strategies." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Хранение данных в Java", en: "Java Persistence" }
+        title: { en: "JPA and Hibernate Fundamentals" }
+        description: { en: "A practical JPA course for backend developers: ORM basics, entities, repositories, CRUD, relationships, JPQL, fetch strategies, transactions, N+1, DTO boundaries, migrations, and mapping strategies." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Java Persistence" }
         image: /it-assets/images/jpa/jpa-hibernate-fundamentals-preview.avif
         articles:
           - jpa/jpa-introduction
@@ -144,10 +140,10 @@ prokhover:
           - jpa/service-layer-transactions
           - jpa/mapping-strategies
       - slug: docker
-        title: { ru: "Основы Docker", en: "Docker Fundamentals" }
-        description: { ru: "Контейнеры, образы, Dockerfile, жизненный цикл контейнера, хранение данных, сети, Compose, Spring Boot, безопасность и развёртывание.", en: "A practical Docker course: containerization basics, images, Dockerfile, container lifecycle, data persistence, networking, Compose, Spring Boot workflows, security, and production deployment." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "DevOps", en: "DevOps" }
+        title: { en: "Docker Fundamentals" }
+        description: { en: "A practical Docker course: containerization basics, images, Dockerfile, container lifecycle, data persistence, networking, Compose, Spring Boot workflows, security, and production deployment." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "DevOps" }
         image: /it-assets/images/docker/docker-course-cover.avif
         articles:
           - docker/containerization-fundamentals
@@ -161,10 +157,10 @@ prokhover:
           - docker/docker-security
           - docker/production-docker
       - slug: git
-        title: { ru: "Основы Git и контроля версий", en: "Git and Version Control Fundamentals" }
-        description: { ru: "Репозитории, коммиты, история изменений, ветки, конфликты, GitHub, pull request, восстановление и рабочий процесс команды.", en: "A practical Git course for junior backend and frontend developers: version control concepts, repositories, commits, change tracking, branches, conflicts, GitHub, pull requests, recovery tools, and team workflow." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Инструменты разработчика", en: "Developer Tools" }
+        title: { en: "Git and Version Control Fundamentals" }
+        description: { en: "A practical Git course for junior backend and frontend developers: version control concepts, repositories, commits, change tracking, branches, conflicts, GitHub, pull requests, recovery tools, and team workflow." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Developer Tools" }
         image: /it-assets/images/git/preview-course.avif
         articles:
           - git/introduction-to-git-and-version-control
@@ -177,10 +173,10 @@ prokhover:
           - git/history-recovery-and-advanced-tools
           - git/workflow-and-best-practices
       - slug: java-build-tools
-        title: { ru: "Сборка Java с Maven и Gradle", en: "Java Build Tools: Maven and Gradle" }
-        description: { ru: "Maven и Gradle, управление зависимостями, многомодульные проекты, плагины, профили, BOM, упаковка и репозитории артефактов.", en: "A practical course on Java build systems: Maven, Gradle, dependency management, multi-module projects, plugins, profiles, BOM, packaging, and artifact repositories." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Инструменты сборки", en: "Build Tools" }
+        title: { en: "Java Build Tools: Maven and Gradle" }
+        description: { en: "A practical course on Java build systems: Maven, Gradle, dependency management, multi-module projects, plugins, profiles, BOM, packaging, and artifact repositories." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Build Tools" }
         image: /it-assets/images/build-tools/build-tools-course-cover.avif
         articles:
           - build-tools/maven-basics
@@ -193,10 +189,10 @@ prokhover:
           - build-tools/packaging
           - build-tools/artifact-repositories
       - slug: api-design
-        title: { ru: "Проектирование API для бэкенда", en: "API Design for Backend Developers" }
-        description: { ru: "Практики REST, модель Ричардсона, пагинация, сортировка, фильтрация, версионирование, OpenAPI, Swagger, валидация, ошибки и HATEOAS.", en: "A practical backend course on REST best practices, Richardson maturity, pagination, sorting, filtering, versioning, OpenAPI, Swagger, validation, error handling, and HATEOAS basics." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Проектирование API", en: "API Design" }
+        title: { en: "API Design for Backend Developers" }
+        description: { en: "A practical backend course on REST best practices, Richardson maturity, pagination, sorting, filtering, versioning, OpenAPI, Swagger, validation, error handling, and HATEOAS basics." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "API Design" }
         image: /it-assets/images/api-design/api-design-course-cover.avif
         articles:
           - api-design/rest-best-practices
@@ -210,10 +206,10 @@ prokhover:
           - api-design/validation-error-handling
           - api-design/hateoas-overview
       - slug: backend-architecture
-        title: { ru: "Основы архитектуры бэкенда", en: "Backend Architecture Fundamentals" }
-        description: { ru: "Слоистая, чистая и гексагональная архитектура, принципы SOLID, DRY, KISS и YAGNI, шаблоны, DTO, мапперы, внедрение зависимостей и границы транзакций.", en: "A practical backend architecture course covering layered, clean, and hexagonal architecture, SOLID, DRY, KISS, YAGNI, design patterns, DTOs, mappers, dependency injection, and transaction boundaries." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Архитектура", en: "Architecture" }
+        title: { en: "Backend Architecture Fundamentals" }
+        description: { en: "A practical backend architecture course covering layered, clean, and hexagonal architecture, SOLID, DRY, KISS, YAGNI, design patterns, DTOs, mappers, dependency injection, and transaction boundaries." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Architecture" }
         image: /it-assets/images/architecture/architecture-course-cover.avif
         articles:
           - architecture/layered-architecture
@@ -229,10 +225,10 @@ prokhover:
           - architecture/dependency-injection
           - architecture/transaction-boundaries
       - slug: java-exceptions
-        title: { ru: "Исключения и обработка ошибок в Java", en: "Java Exceptions & Error Handling" }
-        description: { ru: "Как работают исключения Java и как строить надёжную обработку ошибок в приложениях Spring Boot.", en: "Learn how Java exceptions work and how to design reliable error handling in Spring Boot applications." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Java", en: "Java" }
+        title: { en: "Java Exceptions & Error Handling" }
+        description: { en: "Learn how Java exceptions work and how to design reliable error handling in Spring Boot applications." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Java" }
         image: /it-assets/images/java/java-core.avif
         articles:
           - java/what-is-exception
@@ -245,10 +241,10 @@ prokhover:
           - java/controller-advice
           - java/production-error-handling
       - slug: java-streams
-        title: { ru: "Потоки и лямбда-выражения в Java", en: "Java Streams & Lambdas" }
-        description: { ru: "Лямбда-выражения, функциональные интерфейсы, Stream API, Optional и конвейеры обработки данных на бэкенде.", en: "Learn to read and write modern Java code with lambda expressions, functional interfaces, Stream API, Optional, and backend data pipelines." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Java", en: "Java" }
+        title: { en: "Java Streams & Lambdas" }
+        description: { en: "Learn to read and write modern Java code with lambda expressions, functional interfaces, Stream API, Optional, and backend data pipelines." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Java" }
         image: /it-assets/images/java/java-core.avif
         articles:
           - java/functional-programming
@@ -265,10 +261,10 @@ prokhover:
           - java/method-references
           - java/streams-in-backend
       - slug: rest-api-spring-boot
-        title: { ru: "REST API на Spring Boot", en: "REST API with Spring Boot" }
-        description: { ru: "Как устроены REST API на Spring Boot и как с ними работают DTO, валидация, пагинация, фильтрация и глобальная обработка ошибок.", en: "A practical course for creating complete REST APIs with Spring Boot, DTOs, validation, pagination, filtering, and global error handling." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Проектирование API", en: "API Design" }
+        title: { en: "REST API with Spring Boot" }
+        description: { en: "A practical course for creating complete REST APIs with Spring Boot, DTOs, validation, pagination, filtering, and global error handling." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "API Design" }
         image: /it-assets/images/api-design/api-design-course-cover.avif
         articles:
           - rest-api-spring-boot/what-is-rest-api
@@ -283,10 +279,10 @@ prokhover:
           - rest-api-spring-boot/filtering
           - rest-api-spring-boot/global-error-handling
       - slug: spring-security
-        title: { ru: "Основы Spring Security", en: "Spring Security Fundamentals" }
-        description: { ru: "Аутентификация, авторизация, хеширование паролей, роли, JWT и защита конечных точек Spring Boot.", en: "Understand authentication, authorization, password hashing, roles, JWT, and secured Spring Boot endpoints." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Безопасность", en: "Security" }
+        title: { en: "Spring Security Fundamentals" }
+        description: { en: "Understand authentication, authorization, password hashing, roles, JWT, and secured Spring Boot endpoints." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Security" }
         image: /it-assets/images/spring/spring-boot-basic-cover.avif
         articles:
           - spring-security-fundamentals/authentication-vs-authorization
@@ -297,10 +293,10 @@ prokhover:
           - spring-security-fundamentals/jwt-basics
           - spring-security-fundamentals/secured-endpoints
       - slug: database-advanced
-        title: { ru: "Базы данных. Продвинутые основы", en: "Database Advanced Basics" }
-        description: { ru: "От CRUD и SQL до транзакций, ACID, индексов, оптимизации JOIN, загрузки в Hibernate и миграций.", en: "Move from basic CRUD and SQL to transactions, ACID, indexes, JOIN optimization, Hibernate loading, and migrations." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Базы данных", en: "Databases" }
+        title: { en: "Database Advanced Basics" }
+        description: { en: "Move from basic CRUD and SQL to transactions, ACID, indexes, JOIN optimization, Hibernate loading, and migrations." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Databases" }
         image: /it-assets/images/sql/sql-course-cover.avif
         articles:
           - database-advanced-basics/transactions
@@ -314,10 +310,10 @@ prokhover:
           - database-advanced-basics/flyway
           - database-advanced-basics/liquibase
       - slug: logging-monitoring
-        title: { ru: "Основы логирования и мониторинга", en: "Logging & Monitoring Basics" }
-        description: { ru: "Диагностика приложений Spring Boot с помощью SLF4J, Logback, структурированных логов и Actuator.", en: "Learn to diagnose a running Spring Boot application with SLF4J, Logback, structured logs, and Actuator." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "Наблюдаемость", en: "Observability" }
+        title: { en: "Logging & Monitoring Basics" }
+        description: { en: "Learn to diagnose a running Spring Boot application with SLF4J, Logback, structured logs, and Actuator." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "Observability" }
         image: /it-assets/images/spring/spring-boot-basic-cover.avif
         articles:
           - logging-monitoring-basics/why-logging
@@ -328,10 +324,10 @@ prokhover:
           - logging-monitoring-basics/logback
           - logging-monitoring-basics/actuator
       - slug: linux-command-line
-        title: { ru: "Основы Linux и командной строки", en: "Linux / Command Line Basics" }
-        description: { ru: "Девять уроков для тех, кто впервые открыл терминал. В каждом — одна основная задача, пример результата и дополнительное упражнение.", en: "Nine lessons for your first time in a terminal. Each has one main task, an example of what you’ll see, and extra practice." }
-        level: { ru: "Начальный", en: "Beginner" }
-        focus: { ru: "Инструменты разработчика", en: "Developer Tools" }
+        title: { en: "Linux / Command Line Basics" }
+        description: { en: "Nine lessons for your first time in a terminal. Each has one main task, an example of what you’ll see, and extra practice." }
+        level: { en: "Beginner" }
+        focus: { en: "Developer Tools" }
         image: /it-assets/images/linux/course-overview.avif
         articles:
           - linux-command-line-basics/terminal-basics
@@ -344,10 +340,10 @@ prokhover:
           - linux-command-line-basics/ports
           - linux-command-line-basics/ssh
       - slug: cicd
-        title: { ru: "Основы CI/CD", en: "CI/CD Basics" }
-        description: { ru: "Что происходит после git push и как устроен конвейер с тестами, артефактами, Docker и развёртыванием.", en: "Understand what happens after git push and build a simple CI/CD pipeline with tests, artifacts, Docker, and deployment." }
-        level: { ru: "От начального до среднего", en: "Beginner to Intermediate" }
-        focus: { ru: "DevOps", en: "DevOps" }
+        title: { en: "CI/CD Basics" }
+        description: { en: "Understand what happens after git push and build a simple CI/CD pipeline with tests, artifacts, Docker, and deployment." }
+        level: { en: "Beginner to Intermediate" }
+        focus: { en: "DevOps" }
         image: /it-assets/images/docker/docker-course-cover.avif
         articles:
           - cicd-basics/what-is-ci-cd

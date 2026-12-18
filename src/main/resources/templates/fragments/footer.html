@@ -5,6 +5,7 @@
   <div class="shell footer-wrap">
     <a th:href="@{${language.url('/')}}"><img th:src="@{/logo.svg}" width="252" height="56" alt="Prokhover"></a>
     <nav class="footer-links">
+      <a th:href="@{${language.url('/category/it-tech')}}">Programming courses</a>
       <a th:if="${localizedPath != '/' && localizedPath != '/categories'}" th:href="@{${language.url('/categories')}}"
          th:text="${site.labels.allCategories}">All Categories</a>
       <a th:href="@{${language.url('/about')}}" th:aria-current="${localizedPath == '/about' ? 'page' : null}"

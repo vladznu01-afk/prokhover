@@ -2,132 +2,119 @@ prokhover:
   explore:
     lessons:
       finding-water:
-        markdown: { ru: explore/finding-water/ru.md, en: explore/finding-water/en.md }
+        markdown: { en: explore/finding-water/en.md }
         layout: feature
         illustration:
           src: /images/learning/finding-water.avif
           width: 1164
           height: 796
           alt:
-            ru: Разрез склона. Вода просачивается через песок, движется вдоль слоя, который хуже пропускает воду, и выходит в ручей.
             en: A hillside cross-section. Water seeps through sand, follows a less permeable layer, and emerges into a stream.
       simple-tools:
-        markdown: { ru: explore/simple-tools/ru.md, en: explore/simple-tools/en.md }
+        markdown: { en: explore/simple-tools/en.md }
         layout: sequence
         illustration:
           src: /images/learning/tools-stone-flake.avif
           width: 1144
           height: 547
           alt:
-            ru: Слева округлый отбойник, в центре каменное ядрище со следами сколов, справа тонкий отщеп с острой кромкой.
             en: A rounded hammerstone on the left, a stone core with flake scars in the centre, and a thin sharp-edged flake on the right.
       tools-spear:
-        markdown: { ru: explore/simple-tools/spear-ru.md, en: explore/simple-tools/spear-en.md }
+        markdown: { en: explore/simple-tools/spear-en.md }
         layout: sequence
         illustration:
           src: /images/learning/tools-wooden-spear.avif
           width: 1144
           height: 126
           alt:
-            ru: Тонкое деревянное копьё VI из Шёнингена показано горизонтально. Иллюстрация по археологической фотографии.
             en: The slender wooden spear VI from Schöningen is shown horizontally in a drawing based on an archaeological photograph.
       tools-axe:
-        markdown: { ru: explore/simple-tools/axe-ru.md, en: explore/simple-tools/axe-en.md }
+        markdown: { en: explore/simple-tools/axe-en.md }
         layout: sequence
         illustration:
           src: /images/learning/tools-stone-axe.avif
           width: 1144
           height: 309
           alt:
-            ru: Деревянная рукоять проходит через отверстие в каменной головке топора из Винельца.
             en: A wooden handle passes through a hole in the stone axe head from Vinelz.
       tools-drill:
-        markdown: { ru: explore/simple-tools/drill-ru.md, en: explore/simple-tools/drill-en.md }
+        markdown: { en: explore/simple-tools/drill-en.md }
         layout: sequence
         illustration:
           src: /images/learning/tools-drill-saw.avif
           width: 1144
           height: 534
           alt:
-            ru: Слева кремнёвое остриё сверлит отверстие в зелёной каменной заготовке. Справа край кремнёвой пластинки прорезает борозду.
             en: On the left, a flint point bores a hole in a green stone blank. On the right, the edge of a flint blade cuts a groove.
       simple-housing:
-        markdown: { ru: explore/simple-housing/ru.md, en: explore/simple-housing/en.md }
+        markdown: { en: explore/simple-housing/en.md }
         layout: sequence
         illustration:
           src: /images/learning/housing-site.avif
           width: 1096
           height: 376
           alt:
-            ru: Вода собирается в ложбине слева. Спальный коврик лежит выше, на ровной площадке справа.
             en: Water collects in the dip at left. The sleeping pad is higher up on a level patch to the right.
       housing-tarp:
-        markdown: { ru: explore/simple-housing/tarp-ru.md, en: explore/simple-housing/tarp-en.md }
+        markdown: { en: explore/simple-housing/tarp-en.md }
         layout: sequence
         illustration:
           src: /images/learning/housing-tarp.avif
           width: 1096
           height: 556
           alt:
-            ru: Тент перекинут через шнур между двумя деревьями. Четыре оттяжки идут от углов к колышкам.
             en: A tarp hangs over a cord between two trees, with four guylines from the corners to the stakes.
       housing-bed:
-        markdown: { ru: explore/simple-housing/bed-ru.md, en: explore/simple-housing/bed-en.md }
+        markdown: { en: explore/simple-housing/bed-en.md }
         layout: sequence
         illustration:
           src: /images/learning/housing-floor.avif
           width: 1096
           height: 556
           alt:
-            ru: Слои спального места снизу вверх. Грунт, водостойкая подстилка, утепляющий коврик и спальник.
             en: The layers of a sleeping area from the bottom up. Soil, waterproof groundsheet, insulated pad and sleeping bag.
       housing-check:
-        markdown: { ru: explore/simple-housing/check-ru.md, en: explore/simple-housing/check-en.md }
+        markdown: { en: explore/simple-housing/check-en.md }
         layout: sequence
         illustration:
           src: /images/learning/housing-check.avif
           width: 1096
           height: 569
           alt:
-            ru: Угол тента натянут оттяжкой. Капли падают с края крыши за пределами спального места.
             en: A guyline holds the tarp corner taut. Water drips from the roof edge outside the sleeping area.
       soap:
-        markdown: { ru: explore/soap/ru.md, en: explore/soap/en.md }
+        markdown: { en: explore/soap/en.md }
         layout: sequence
         illustration:
           src: /images/learning/soap-rinse.avif
           width: 980
           height: 506
           alt:
-            ru: Слева руки растирают пену, справа смывают её под струёй воды.
             en: On the left, hands rub in lather. On the right, running water rinses the lather away.
       soap-molecule:
-        markdown: { ru: explore/soap/molecule-ru.md, en: explore/soap/molecule-en.md }
+        markdown: { en: explore/soap/molecule-en.md }
         layout: feature
         illustration:
           src: /images/learning/soap.avif
           width: 1176
           height: 794
           alt:
-            ru: Молекулы мыла вокруг капли жира. Тёмные хвосты обращены к маслу, круглые головки — к воде.
             en: Soap molecules around an oil droplet, with dark tails facing the oil and round heads facing the water.
       soap-history:
-        markdown: { ru: explore/soap/history-ru.md, en: explore/soap/history-en.md }
+        markdown: { en: explore/soap/history-en.md }
         layout: sequence
         illustration:
           src: /images/learning/soap-history.avif
           width: 1120
           height: 546
           alt:
-            ru: Древесная зола в глиняной миске, кувшин с маслом и горшок с нагретой смесью.
             en: Wood ash in an earthenware bowl, a jug of oil, and a pot holding a heated mixture.
       soap-making:
-        markdown: { ru: explore/soap/making-ru.md, en: explore/soap/making-en.md }
+        markdown: { en: explore/soap/making-en.md }
         layout: sequence
         illustration:
           src: /images/learning/soap-making.avif
           width: 1120
           height: 510
           alt:
-            ru: Мыльную массу выливают в форму. Рядом затвердевший брусок и три отрезанных куска мыла.
             en: Soap mixture pouring into a mould, next to a solid block and three cut bars of soap.

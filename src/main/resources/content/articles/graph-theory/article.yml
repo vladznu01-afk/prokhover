@@ -7,12 +7,6 @@ article:
   published-on: '2026-12-12'
   script: bridge-game.js
   translations:
-    ru:
-      title: Теория графов. От семи мостов Кёнигсберга до маршрута курьера
-      excerpt: Можно ли пройти по каждому мосту ровно один раз? Попробуйте сами, а затем выясните, почему курьер экономит пять минут, проезжая
-        лишний участок дороги.
-      read-time: 8 мин чтения
-      image-alt: Двое пешеходов на деревянном мосту в старинном городе. Художественная иллюстрация.
     en:
       title: Graph Theory, from the Seven Bridges of Königsberg to a Courier’s Route
       excerpt: Can you cross every bridge exactly once? Try it yourself, then see how a courier saves five minutes by taking an extra stretch

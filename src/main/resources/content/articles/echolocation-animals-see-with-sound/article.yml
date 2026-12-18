@@ -5,12 +5,8 @@ article:
   image: echolocation-animals-see-with-sound-point-2.avif
   position: 36
   published-on: '2026-12-04'
+  modified-on: '2026-12-17'
   translations:
-    ru:
-      title: Эхолокация у животных. Как летучие мыши, дельфины и птицы находят путь
-      excerpt: Как летучая мышь узнаёт, что догоняет мотылька? Проследим путь звука туда и обратно и выясним, как животные измеряют расстояние по эху.
-      read-time: 3 мин чтения
-      image-alt: Дельфин и летучая мышь со схемами звуковых волн
     en:
       title: Animal Echolocation in Bats, Dolphins and Birds
       excerpt: How does a bat know it is catching up with a moth? Follow a sound out and back to see how animals use echoes to measure distance.

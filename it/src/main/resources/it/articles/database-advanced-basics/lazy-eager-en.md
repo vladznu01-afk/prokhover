@@ -1,51 +1,35 @@
-# Lazy vs Eager Loading
+# Lazy vs Eager Loading in JPA
 
-## Why this matters
+## Why does opening an order run another query?
 
-When an ORM loads related objects with LAZY and EAGER fetching and how that choice affects database queries.
+An order history screen shows only numbers and dates. Opening a receipt adds the products in that order. How can Hibernate load just the data each screen needs?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+Hibernate maps database rows to Java objects. One order can have many line items. In this example the order is a PurchaseOrder object, and its items field holds the lines on the receipt.
 
-![Practical flow](/it-assets/images/sql/sql-course-cover.avif)
-
-## Key terms
-
-Article terms: lazy loading, eager loading, proxy, LazyInitializationException.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```sql
-@Entity
-class Order {
-    @OneToMany(fetch = FetchType.LAZY)
-    List<OrderItem> items;
-}
+```java
+@OneToMany(fetch = FetchType.LAZY)
+private List<OrderItem> items;
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+## Change only the fetch strategy
 
-## Design considerations
+Load the same order in a fresh session each time. With LAZY, Hibernate can leave the collection unloaded. Reading the order date then needs no item rows. Iterating over the items for the receipt can trigger a second query that selects lines by order ID.
 
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
+Change LAZY to EAGER. The provider must now fetch the collection when loading the order, even for the history screen. It can use a join or separate queries. [Jakarta Persistence](https://jakarta.ee/specifications/platform/10/apidocs/jakarta/persistence/FetchType.html) allows a provider to fetch lazy data early, so check the SQL log to see what happened.
 
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
+## Count the queries for three orders
 
-## Steps
+Suppose one query returns three orders. With an empty cache, no batching and a separate query for each unloaded collection, printing all three receipts takes four queries. This is the N+1 problem. One query finds the orders and another runs for each order.
 
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
+For a single receipt, ask for the items explicitly in the JPQL query, which uses Java entity and field names.
 
-## Summary
+```sql
+select distinct o from PurchaseOrder o
+left join fetch o.items where o.id = :id
+```
 
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+The left join keeps the order even when its receipt has no lines. Test with an empty order and one with two lines. Check that both orders can be found and that reading the lines after the query triggers no further item lookup.
+
+## What if the session has closed?
+
+If the view first reads an unloaded collection after the session closes, Hibernate can throw [LazyInitializationException](https://docs.hibernate.org/orm/6.6/javadocs/org/hibernate/LazyInitializationException.html). Build the receipt while the session is open and pass the finished data to the view. Keep the history query limited to the fields that screen displays.

@@ -1,16 +1,12 @@
 article:
-  category: home-garden
+  category: geography-nature
   subcategory: garden
   accent: amber
   image: sunflower-sun-among-plants-origin.avif
   position: 22
   published-on: '2026-12-04'
+  modified-on: '2026-12-17'
   translations:
-    ru:
-      title: Почему подсолнухи поворачиваются за солнцем, а потом смотрят на восток?
-      excerpt: Днём бутоны подсолнуха склоняются к западу, а за ночь возвращаются на восток. Как их поворачивает растущий стебель и что меняется при цветении?
-      read-time: 3 мин чтения
-      image-alt: Подсолнечник со схемами цветка, семян и корней
     en:
       title: Why Do Sunflowers Follow the Sun and Then Face East?
       excerpt: Young sunflower buds turn west by day and return east at night. See how stem growth drives the movement and why it slows when flowers open.

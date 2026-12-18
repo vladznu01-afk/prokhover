@@ -5,12 +5,8 @@ article:
   image: mathematical-paradoxes-cover.avif
   position: 85
   published-on: '2026-12-12'
+  modified-on: '2026-12-17'
   translations:
-    ru:
-      title: Парадокс лестницы и другие математические парадоксы
-      excerpt: Почему длина лестницы в единичном квадрате всегда равна 2, а длина диагонали равна √2? Разберём рисунок, путь Зенона и отель Гильберта.
-      read-time: 6 мин чтения
-      image-alt: Человек в жёлтом плаще стоит у начала красной диагонали на квадратной плите. За дальним углом в туман уходят ступени.
     en:
       title: The Staircase Paradox and Other Mathematical Puzzles
       excerpt: Why does a staircase across a unit square always measure 2 when the diagonal measures √2? Explore the diagram, Zeno’s journey and Hilbert’s hotel.

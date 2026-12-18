@@ -10,7 +10,7 @@ import kotlin.test.assertTrue
 import org.junit.jupiter.api.Test
 
 class LaboratoryCatalogTests {
-    private fun <T> translated(value: T) = mapOf("ru" to value, "en" to value)
+    private fun <T> translated(value: T) = mapOf("en" to value)
     private fun labels(vararg keys: String) = keys.associateWith { it }
     private val guidance = translated(labels(
         "restart", "measurements", "running", "solved", "aboveGoal", "belowGoal",
@@ -31,8 +31,8 @@ class LaboratoryCatalogTests {
     }
 
     @Test
-    fun `reject missing locales and inconsistent scene labels`() {
-        assertFailsWith<IllegalArgumentException> { catalog(topic.copy(translations = topic.translations - "ru")) }
+    fun `reject missing English content and inconsistent scene labels`() {
+        assertFailsWith<IllegalArgumentException> { catalog(topic.copy(translations = topic.translations - "en")) }
         val incomplete = copy.copy(labels = copy.labels - "speed")
         assertFailsWith<IllegalArgumentException> {
             catalog(topic.copy(translations = topic.translations + ("en" to incomplete)))

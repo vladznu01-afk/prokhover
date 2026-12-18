@@ -3,7 +3,6 @@ prokhover:
     lessons:
       bicycle:
         markdown:
-          ru: explore/bicycle/ru.md
           en: explore/bicycle/en.md
         layout: annotated
         illustration:
@@ -11,7 +10,6 @@ prokhover:
           width: 987
           height: 664
           alt:
-            ru: Велосипед сбоку. Цепь идёт от большой звезды у педалей к меньшей звезде у оси заднего колеса.
             en: A bicycle from the side. The chain runs from the large chainring at the pedals to the smaller sprocket at the rear wheel.
         points:
           chain: { x: 39, y: 67 }

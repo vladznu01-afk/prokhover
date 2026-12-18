@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:lang="${language.code}">
 <head th:replace="~{fragments/head :: head}"></head>
 <body>
 <header th:replace="~{fragments/header :: header('it-tech')}"></header>
@@ -8,10 +8,10 @@
     <nav class="it-breadcrumb" aria-label="IT Tech">
       <a th:href="@{${language.url('/category/it-tech')}}">IT Tech</a>
       <a th:href="@{${language.url('/category/it-tech/courses/' + course.slug)}}"
-         th:text="${course.title.text(language.code)}">Course</a>
+         th:text="${course.title.en}">Course</a>
     </nav>
     <h1 th:text="${itArticle.title}">Article</h1>
-    <div class="article-meta" th:replace="~{fragments/article-meta :: meta(${itArticle.publishedOn}, ${null})}"></div>
+    <div class="article-meta" th:replace="~{fragments/article-meta :: meta(${itArticle.publishedOn}, ${null}, ${null})}"></div>
     <div class="markdown-content it-prose" th:utext="${itArticle.html}"></div>
     <details class="it-glossary markdown-content" th:if="${!glossary.empty}">
       <summary th:text="${itLabels.glossary}">Glossary</summary>
@@ -23,7 +23,7 @@
       </dl>
     </details>
     <nav class="related-articles it-neighbors" th:if="${previousArticle != null or nextArticle != null}"
-         th:aria-label="${course.title.text(language.code)}">
+         th:aria-label="${course.title.en}">
       <a th:if="${previousArticle != null}" rel="prev"
          th:href="@{${language.url('/category/it-tech/articles/' + previousArticle.key)}}"
          th:text="|${site.labels.previous} · ${previousArticle.title}|">Previous</a>

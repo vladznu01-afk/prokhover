@@ -5,12 +5,8 @@ article:
   image: how-mycelium-works-cover.avif
   position: 49
   published-on: '2026-12-04'
+  modified-on: '2026-12-17'
   translations:
-    ru:
-      title: Что такое мицелий и как растёт грибница
-      excerpt: Почему грибы появляются после дождя? Проследим путь грибной нити внутри бревна и выясним, что останется в почве, если сорвать гриб.
-      read-time: 3 мин чтения
-      image-alt: Нити грибницы в разрезе почвы под грибом
     en:
       title: What Is Mycelium? How Fungal Threads Grow and Feed
       excerpt: Why do mushrooms appear after rain? Follow a fungal thread through a fallen log and see what remains underground when you pick a mushroom.

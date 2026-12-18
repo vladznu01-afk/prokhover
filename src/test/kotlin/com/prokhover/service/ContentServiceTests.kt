@@ -25,7 +25,7 @@ class ContentServiceTests @Autowired constructor(private val content: ContentSer
     }
 
     @Test
-    fun `subcategories cover each article exactly once in both languages`() {
+    fun `subcategories cover each article exactly once`() {
         for (language in SiteLanguage.entries) {
             val site = content.site(language)
             for (category in site.categories.filter { it.subcategories.isNotEmpty() }) {
@@ -33,13 +33,14 @@ class ContentServiceTests @Autowired constructor(private val content: ContentSer
                 val displayedSlugs = category.subcategories.flatMap { it.articles }.map { it.entry.slug }.sorted()
                 assertEquals(expectedSlugs, displayedSlugs, "${language.code}/${category.slug}")
             }
-            val body = site.category("medicine")!!.subcategories.single { it.slug == "human-body" }
+            assertEquals(listOf("geography-nature", "science", "culture"), site.categories.map { it.slug })
+            val body = site.category("science")!!.subcategories.single { it.slug == "human-body" }
             assertTrue(body.articles.any { it.entry.slug == "seaweed-baths" })
         }
     }
 
     @Test
-    fun `comparison tables render in both languages`() {
+    fun `comparison tables render`() {
         for (language in SiteLanguage.entries) {
             val article = content.site(language).article("potato-sweet-potato-or-jerusalem-artichoke")!!
             assertTrue(article.html.contains("<table>"), language.code)
@@ -47,7 +48,7 @@ class ContentServiceTests @Autowired constructor(private val content: ContentSer
     }
 
     @Test
-    fun `magazine covers have descriptions in both languages`() {
+    fun `magazine covers have descriptions`() {
         for (language in SiteLanguage.entries) {
             val missing = content.site(language).categories.flatMap { it.articles }
                 .filter { it.entry.image.isNotBlank() && it.entry.imageAlt.isBlank() }

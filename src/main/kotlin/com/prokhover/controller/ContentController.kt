@@ -41,9 +41,11 @@ class ContentController(
         "animals" to ("geography-nature" to null),
         "technology" to ("science" to null),
         "architecture" to ("culture" to "architecture"),
-        "sport-health" to ("medicine" to "sport"),
-        "food" to ("home-garden" to "food"),
-        "productivity" to ("home-garden" to "everyday-habits")
+        "medicine" to ("science" to null),
+        "home-garden" to ("culture" to null),
+        "sport-health" to ("science" to "sport"),
+        "food" to ("culture" to "food"),
+        "productivity" to ("culture" to "everyday-habits")
     )
 
     @GetMapping("", "/")
@@ -102,8 +104,7 @@ class ContentController(
             return permanentRedirect(language.url(path))
         }
         val sections = catalogPage.chapters.joinToString(", ") { it.title.getValue(language.code) }
-        val description = if (language == SiteLanguage.RU) "Разделы оглавления: $sections."
-            else "Chapters in this part of the catalog: $sections."
+        val description = "Chapters in this part of the catalog: $sections."
         model.addAttribute("seo", seo.page(
             language, path, paginatedTitle(labels.learningMode, labels.explorePage, catalogPage.number), description
         ))
@@ -194,10 +195,7 @@ class ContentController(
     @GetMapping("/categories")
     fun categories(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
         val labels = content.site(language).labels
-        val description = if (language == SiteLanguage.RU)
-            "Все рубрики журнала Prokhover о природе, науке, культуре, здоровье, повседневной жизни и IT."
-        else
-            "Browse all Prokhover topics, including nature, science, culture, health, everyday life, and IT."
+        val description = "Browse Prokhover articles on nature, science and culture."
         model.addAttribute("localizedPath", SiteRoutes.categories)
         model.addAttribute("seo", seo.page(language, SiteRoutes.categories, labels.mainNavigation, description))
         return "categories"
@@ -211,7 +209,8 @@ class ContentController(
         @RequestParam(required = false) page: Int?,
         model: Model
     ): Any {
-        val former = formerCategories[slug]
+        val former = if (slug == "home-garden" && subcategory == "garden")
+            "geography-nature" to "garden" else formerCategories[slug]
         val site = content.site(language)
         val category = site.category(former?.first ?: slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
         val categoryPath = SiteRoutes.category(category.slug)
@@ -274,6 +273,7 @@ class ContentController(
             language, path, article.entry.title, article.entry.excerpt,
             article.entry.image.takeIf { it.isNotBlank() }?.let { "/images/$it" }, article = true,
             publishedOn = article.entry.publishedOn,
+            modifiedOn = article.entry.modifiedOn,
             breadcrumbs = listOf(Breadcrumb(article.categoryName, SiteRoutes.category(article.category)), Breadcrumb(article.entry.title, path))
         ))
         if (article.entry.lifeWheel) model.addAttribute("lifeWheelAreas", content.lifeWheelAreas)

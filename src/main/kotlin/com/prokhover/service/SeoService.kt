@@ -41,7 +41,7 @@ class SeoService(
         for (chapter in learning.chapters) {
             for (topic in chapter.topics) if (topic.availableLesson != null) add(topic.path)
         }
-        for (category in content.site(SiteLanguage.RU).categories) {
+        for (category in content.site(SiteLanguage.EN).categories) {
             val path = SiteRoutes.category(category.slug)
             for (page in 1..SiteRoutes.categoryPageCount(category.articles.size)) add(SiteRoutes.page(path, page))
             for (subcategory in category.subcategories) {
@@ -55,6 +55,15 @@ class SeoService(
         for (course in itCatalog.courses) {
             add(SiteRoutes.course(course.slug))
             for (key in course.articles) add(SiteRoutes.itArticle(key))
+        }
+    }
+
+    // Only significant editorial revisions have a known modification date.
+    private val articleRevisions = buildMap {
+        for (category in content.site(SiteLanguage.EN).categories) {
+            for (article in category.articles) {
+                article.entry.modifiedOn?.let { put(SiteRoutes.article(article.entry.slug), it) }
+            }
         }
     }
 
@@ -92,10 +101,10 @@ class SeoService(
         article: Boolean = false,
         noIndex: Boolean = false,
         breadcrumbs: List<Breadcrumb> = emptyList(),
-        publishedOn: LocalDate? = null
+        publishedOn: LocalDate? = null,
+        modifiedOn: LocalDate? = null
     ): Page {
-        val alternates = alternates(path)
-        val canonical = alternates.getValue(language.code)
+        val canonical = url(language, path)
         val image = imagePath?.takeIf { it.startsWith("/") && !it.startsWith("//") }?.let { origin + it }
         val summary = summarize(description)
         val graph = buildList {
@@ -110,7 +119,10 @@ class SeoService(
                     "@type" to "Article", "headline" to title, "description" to summary,
                     "mainEntityOfPage" to canonical, "image" to (image ?: standardImage),
                     "inLanguage" to language.code, "publisher" to publisher
-                ) + listOfNotNull(publishedOn?.let { "datePublished" to it.toString() }))
+                ) + listOfNotNull(
+                    publishedOn?.let { "datePublished" to it.toString() },
+                    modifiedOn?.let { "dateModified" to it.toString() }
+                ))
             }
             if (breadcrumbs.isNotEmpty()) {
                 add(mapOf("@type" to "BreadcrumbList", "itemListElement" to breadcrumbs.mapIndexed { index, crumb ->
@@ -124,7 +136,7 @@ class SeoService(
                 .replace("<", "\\u003c")
         }
         return Page(
-            "$title — Prokhover", summary, canonical, alternates, if (article) "article" else "website",
+            "$title — Prokhover", summary, canonical, if (article) "article" else "website",
             image ?: standardImage, standardImage, noIndex, structuredData
         )
     }
@@ -135,23 +147,19 @@ class SeoService(
         xml.writeStartDocument("UTF-8", "1.0")
         xml.writeStartElement("urlset")
         xml.writeDefaultNamespace("http://www.sitemaps.org/schemas/sitemap/0.9")
-        val xhtml = "http://www.w3.org/1999/xhtml"
-        xml.writeNamespace("xhtml", xhtml)
         val image = "http://www.google.com/schemas/sitemap-image/1.1"
         xml.writeNamespace("image", image)
         for (path in indexablePaths) {
-            val alternates = alternates(path)
             for (language in SiteLanguage.entries) {
                 xml.writeCharacters("\n")
                 xml.writeStartElement("url")
                 xml.writeStartElement("loc")
-                xml.writeCharacters(alternates.getValue(language.code))
+                xml.writeCharacters(url(language, path))
                 xml.writeEndElement()
-                for ((code, target) in alternates) {
-                    xml.writeEmptyElement("xhtml", "link", xhtml)
-                    xml.writeAttribute("rel", "alternate")
-                    xml.writeAttribute("hreflang", code)
-                    xml.writeAttribute("href", target)
+                articleRevisions[path]?.let {
+                    xml.writeStartElement("lastmod")
+                    xml.writeCharacters(it.toString())
+                    xml.writeEndElement()
                 }
                 for (src in imagesByPage[language.url(path)].orEmpty()) {
                     xml.writeStartElement("image", "image", image)
@@ -177,9 +185,6 @@ class SeoService(
         return prefix.substringBeforeLast(' ', prefix).trimEnd(',', '.', ':') + "…"
     }
 
-    private fun alternates(path: String) =
-        SiteLanguage.entries.associate { it.code to url(it, path) } + ("x-default" to url(SiteLanguage.RU, path))
-
     private fun url(language: SiteLanguage, path: String) = origin + language.url(path)
 
     data class Breadcrumb(val name: String, val path: String)
@@ -188,7 +193,6 @@ class SeoService(
         val title: String,
         val description: String,
         val canonical: String,
-        val alternates: Map<String, String>,
         val type: String,
         val image: String,
         val standardImage: String,

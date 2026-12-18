@@ -56,7 +56,7 @@ async function verify(page, slug, tasks, language) {
 }
 
 try {
-  for (const [language, width] of [['ru', 390], ['en', 1280]]) {
+  for (const [language, width] of [['en', 390], ['en', 1280]]) {
     const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width, height: 840 } });
     page.setDefaultTimeout(5000);
     const errors = [];
@@ -68,7 +68,7 @@ try {
       if (url.pathname.startsWith('/lab-assets/')) loaded.add(url.pathname);
       return route.continue();
     });
-    const base = origin + (language === 'en' ? '/en' : '') + '/learning-mode/';
+    const base = origin + '/en/learning-mode/';
     await page.goto(base + 'finding-water');
     assert.equal(loaded.size, 0);
     for (const [slug, tasks] of Object.entries(experiments)) {

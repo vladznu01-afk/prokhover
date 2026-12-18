@@ -5,14 +5,10 @@ article:
   image: space-debris-scientists-warn-cover.avif
   position: 40
   published-on: '2026-12-04'
+  modified-on: '2026-12-18'
   translations:
-    ru:
-      title: 'Космический мусор: учёные призывают не повторять ошибки'
-      excerpt: Почему орбита Земли всё больше напоминает свалку и какие правила нужны, чтобы не повторить судьбу океанов.
-      read-time: 4 мин чтения
-      image-alt: Фрагменты космического мусора над Землёй
     en:
-      title: 'Space Debris: Why Scientists Want Us to Learn from Past Mistakes'
-      excerpt: Why debris is building up in Earth’s orbit and what rules might help keep the problem under control.
-      read-time: 4 min read
+      title: 'How Much Space Debris Orbits Earth and Why Is It Dangerous?'
+      excerpt: How a collision left over 2,300 trackable fragments, what ESA counts and why debris can stay in orbit for decades.
+      read-time: 3 min read
       image-alt: Fragments of space debris above Earth

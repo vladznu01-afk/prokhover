@@ -26,6 +26,9 @@ class ArticleCatalog {
                 .bind("article", Metadata::class.java).get()
             require(metadata.translations.keys == languages) { "Expected $languages for $slug" }
             require(metadata.position > 0) { "Invalid position: $slug" }
+            require(metadata.modifiedOn == null || metadata.modifiedOn >= metadata.publishedOn) {
+                "Modification predates publication: $slug"
+            }
             slug to metadata
         }.sortedBy { it.second.position }
 
@@ -56,7 +59,7 @@ class ArticleCatalog {
                 slug = slug, title = text.title, excerpt = text.excerpt, readTime = text.readTime,
                 position = metadata.position, accent = metadata.accent, subcategory = metadata.subcategory,
                 image = metadata.image, body = body, lifeWheel = metadata.lifeWheel,
-                publishedOn = metadata.publishedOn, imageAlt = text.imageAlt,
+                publishedOn = metadata.publishedOn, modifiedOn = metadata.modifiedOn, imageAlt = text.imageAlt,
                 script = metadata.script?.let { asset(slug, it, "js") },
                 sharedStyle = metadata.sharedStyle?.let { asset("shared", it, "css") }
             )
@@ -75,6 +78,7 @@ class ArticleCatalog {
         val subcategory: String,
         val position: Int,
         val publishedOn: LocalDate,
+        val modifiedOn: LocalDate? = null,
         val image: String,
         val accent: String,
         val translations: Map<String, Translation>,

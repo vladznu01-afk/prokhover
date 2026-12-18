@@ -9,11 +9,6 @@ prokhover:
           metric: turns
           target: 0.4
           translations:
-            ru:
-              title: "Замедлить валки"
-              question: "На ведущей шестерне 20 зубьев. Сколько зубьев нужно на ведомой, чтобы за оборот ведущей выходной вал сделал {target}?"
-              hint: "За оборот через зацепление пройдут 20 зубьев. Какую часть окружности большой шестерни они должны занять?"
-              explanation: "20 зубьев составляют две пятых от 50. За пять оборотов мотора выходной вал сделает два."
             en:
               title: "Slow the rolls"
               question: "The driver has 20 teeth. Choose the driven gear so the output shaft makes {target} per input turn."
@@ -24,11 +19,6 @@ prokhover:
           metric: torqueRatio
           target: 2.5
           translations:
-            ru:
-              title: "Сохранить выигрыш"
-              question: "Теперь на ведомой шестерне 40 зубьев. Какую ведущую выбрать, чтобы сохранить выигрыш в моменте {target}?"
-              hint: "Число зубьев ведомой раздели на число зубьев ведущей. Сравни с отношением в прошлом опыте."
-              explanation: "40 ÷ 16 = 2,5. У пар 16 и 40, 20 и 50 одинаковое отношение зубьев. Обе дают 0,4 оборота на выходе."
             en:
               title: "Keep the torque gain"
               question: "The driven gear now has 40 teeth. Which driver keeps a torque multiplier of {target}?"
@@ -39,43 +29,12 @@ prokhover:
           metric: finalLength
           target: 16
           translations:
-            ru:
-              title: "Полоса заданной длины"
-              question: "Заготовка длиной 10 см и толщиной 8 мм должна стать длиной {target}. Какой толщины она выйдет при прежней ширине?"
-              hint: "При постоянной ширине произведение длины и толщины одинаково до и после прокатки."
-              explanation: "10 × 8 = 16 × 5. Толщина уменьшилась до 5 мм. Длину определяет изменение формы, а шестерни передают вращение валкам."
             en:
               title: "Roll to length"
               question: "The strip starts 10 cm long and 8 mm thick. What thickness gives a length of {target} at the same width?"
               hint: "Length times thickness stays the same on both sides of the rolls."
               explanation: "10 × 8 = 16 × 5. The strip ends up 5 mm thick. The change in shape sets the length while the gears drive the rolls."
         translations:
-          ru:
-            fallback: При 20 зубьях на ведущей шестерне и 40 на ведомой выходной вал делает пол-оборота на один оборот входного. Полоса толщиной 8 мм, прокатанная до 4 мм без изменения ширины, становится примерно вдвое длиннее.
-            labels:
-              finalLength: Длина после прокатки
-              centimetre: "см"
-              afterRolling: "После прокатки"
-              beforeRolling: "До прокатки"
-              samePiece: "Один отрезок металла на общей шкале"
-              rollDrive: Посередине две одинаковые шестерни. Верхняя крутит нижнюю в обратную сторону. Поэтому в зазоре оба валка тянут полосу вправо.
-              shafts: Вал
-              pair: Связь валов
-              turnComparison: Два оборота малой шестерни дают один оборот большой.
-              strip: Полоса
-              diagram: Условная схема привода. Большая шестерня и верхний валок сидят на одном валу. Две одинаковые шестерни передают вращение на нижний вал и меняют его направление.
-              gearbox: Редуктор
-              rolls: Валки
-              driveTeeth: Зубья ведущей шестерни
-              drivenTeeth: Зубья ведомой шестерни
-              thickness: Толщина полосы после прокатки
-              turns: Выходных оборотов на один входной
-              torqueRatio: Выигрыш в моменте
-              teeth: зуб.
-              mm: мм
-              revolutions: об.
-              times: ×
-              assumptions: Модель считает передачу без потерь и прокатку без изменения ширины и объёма. Начальная толщина полосы 8 мм.
           en:
             fallback: With 20 teeth on the driver and 40 on the driven gear, one input turn gives half an output turn. An 8 mm strip rolled to 4 mm at the same width grows to about twice its length.
             labels:

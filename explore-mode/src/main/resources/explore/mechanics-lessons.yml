@@ -2,66 +2,61 @@ prokhover:
   explore:
     lessons:
       gearbox-and-rolling-mill:
-        markdown: { ru: explore/gearbox-and-rolling-mill/ru.md, en: explore/gearbox-and-rolling-mill/en.md }
+        markdown: { en: explore/gearbox-and-rolling-mill/en.md }
         layout: annotated
         illustration:
           src: /images/learning/rolling-theory.avif
           width: 1144
           height: 546
           alt:
-            ru: Слева малая и большая шестерни в зацеплении. Справа металлическая полоса проходит между двумя валками.
             en: A small and large gear mesh on the left. A strip of metal passes between two rolls on the right.
         points:
           gears: { x: 25, y: 58 }
           rolls: { x: 76, y: 54 }
       loom-and-sewing-machine:
-        markdown: { ru: explore/loom-and-sewing-machine/ru.md, en: explore/loom-and-sewing-machine/en.md }
+        markdown: { en: explore/loom-and-sewing-machine/en.md }
         layout: diagram
         illustration:
           src: /images/learning/textile-theory.avif
           width: 1144
           height: 584
           alt:
-            ru: Деревянный ткацкий станок с натянутыми нитями и швейная машинка с иглой над тканью.
             en: A wooden loom with taut threads and a sewing machine with its needle over fabric.
         points:
           loom: { x: 25, y: 48 }
           needle: { x: 60, y: 74 }
       flywheel:
-        markdown: { ru: explore/flywheel/ru.md, en: explore/flywheel/en.md }
+        markdown: { en: explore/flywheel/en.md }
         layout: annotated
         illustration:
           src: /images/learning/flywheel-treadle.avif
           width: 800
           height: 843
           alt:
-            ru: Ножная машинка Singer. Под столом широкая педаль и большое чугунное колесо, над столом справа малое колесо.
             en: A Singer treadle machine. Under the table are a wide treadle and a large cast-iron wheel. Above it is a smaller wheel on the right.
         points:
           treadle: { x: 27, y: 79 }
           flywheel: { x: 63, y: 66 }
           upper-wheel: { x: 65, y: 12 }
       flywheel-energy:
-        markdown: { ru: explore/flywheel/energy-ru.md, en: explore/flywheel/energy-en.md }
+        markdown: { en: explore/flywheel/energy-en.md }
         layout: annotated
         illustration:
           src: /images/learning/perpetual-test-stand.avif
           width: 1140
           height: 590
           alt:
-            ru: На общей станине слева электромотор, посередине опора с подшипником, справа металлический диск с оранжевой меткой.
             en: On a common base are an electric motor on the left, a bearing housing in the middle and a metal disk with an orange mark on the right.
         points:
           shaft: { x: 48, y: 47 }
           bearing: { x: 63, y: 36 }
           rim: { x: 89, y: 14 }
       perpetual-motion:
-        markdown: { ru: explore/perpetual-motion/ru.md, en: explore/perpetual-motion/en.md }
+        markdown: { en: explore/perpetual-motion/en.md }
         layout: sequence
         illustration:
           src: /images/learning/perpetual-water.avif
           width: 900
           height: 375
           alt:
-            ru: Вода из верхнего бака падает на колесо и собирается в нижнем баке. Крест на трубе справа отмечает место, где нужен насос.
             en: Water from the upper tank drives a wheel and collects below. The cross on the right marks where the return pipe needs a pump.

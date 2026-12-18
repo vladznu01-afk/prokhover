@@ -9,11 +9,6 @@ prokhover:
           metric: variation
           target: 0.5
           translations:
-            ru:
-              title: "Сгладить ход"
-              question: "При массе 8 кг перепад скорости равен 0,75 рад/с. Какой обод уменьшит перепад до {target} при тех же толчках?"
-              hint: "Если удвоить массу обода, перепад уменьшится вдвое. Во сколько раз нужно уменьшить его здесь?"
-              explanation: "Переход с 8 на 12 кг увеличил инерцию в 1,5 раза. Перепад уменьшился в те же 1,5 раза. Для разгона такого колеса нужно больше энергии."
             en:
               title: "Smooth the motion"
               question: "An 8 kg rim gives a speed swing of 0.75 rad/s. What rim mass reduces it to {target} with the same pushes?"
@@ -24,46 +19,12 @@ prokhover:
           metric: variation
           target: 0.5
           translations:
-            ru:
-              title: "Тот же результат без утяжеления"
-              question: "На стенде снова обод 8 кг. При отклонении момента на 3 Н·м перепад равен 0,75 рад/с. Какое отклонение даст те же {target}?"
-              hint: "При прежней массе перепад пропорционален отклонению момента мотора от среднего. Уменьши его в том же отношении."
-              explanation: "При отклонении 2 Н·м мотор чередует 6 и 2 Н·м вместо 7 и 1 Н·м. Более ровная подача энергии дала тот же результат, что тяжёлый обод."
             en:
               title: "Same result with a lighter rim"
               question: "Back at 8 kg, a 3 N·m deviation from mean torque gives a 0.75 rad/s swing. What deviation gives the same {target} as before?"
               hint: "With a fixed rim the speed swing scales with torque deviation. Reduce both by the same factor."
               explanation: "At a deviation of 2 N·m the motor alternates between 6 and 2 N·m instead of 7 and 1 N·m. Smoother input matched the heavier rim."
         translations:
-          ru:
-            fallback: При одинаковых толчках скорость колеса с ободом 16 кг меняется в четыре раза меньше, чем с ободом 4 кг того же диаметра.
-            labels:
-              flowReleasing: "Мотор крутит слабее. Маховик замедляется и отдаёт часть запаса нагрузке."
-              flowCharging: "Мотор ведёт нагрузку и ускоряет колесо. Запас энергии растёт."
-              flowLoad: "Нагрузка"
-              flowWheel: "Маховик"
-              flowMotor: "Мотор"
-              diagram: Вид маховика спереди. На ободе яркая метка, центр колеса совпадает с осью вала.
-              graph: Скорость вращения по секундам. Вершина каждого пика приходится на смену сильного толчка слабым.
-              light: Лёгкий обод
-              heavy: Тяжёлый обод
-              rimMass: Масса обода
-              pulse: Отклонение момента от среднего
-              speed: Скорость вращения
-              peakSpeed: Максимальная скорость
-              oneCycle: один цикл мотора
-              variation: Перепад скорости
-              stored: Запас энергии
-              ready: Скорость перед запуском
-              charging: Мотор разгоняет маховик
-              releasing: Маховик отдаёт энергию нагрузке
-              complete: Сравни перепад скорости за опыт
-              kg: кг
-              torqueUnit: Н·м
-              angularUnit: рад/с
-              secondUnit: с
-              joule: Дж
-              assumptions: Радиус обода 0,5 м. Нагрузка всегда сопротивляется вращению с моментом 4 Н·м. Каждые полсекунды момент мотора меняется с 4 плюс выбранная величина на 4 минус эта величина и обратно.
           en:
             fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
             labels:

@@ -39,7 +39,7 @@ After walking across a synthetic carpet, you can build up enough charge that bri
 
 A typical doorknob spark is brief and usually causes only a sting or a startle. A sudden movement can still matter if you’re on a ladder, near moving machinery or holding something hot.
 
-A 2017 systematic review of static electric fields found that the available evidence did not indicate adverse biological effects in humans or other vertebrates. Strong enough fields can be felt through their effect on hair and skin. Lightning and sparks near flammable vapour or dust present separate risks. [Systematic review — Environmental Health](https://doi.org/10.1186/s12940-017-0248-y)
+A 2017 systematic review of static electric fields found that the available evidence did not indicate adverse biological effects in humans or other vertebrates. Strong enough fields can be felt through their effect on hair and skin. Lightning and sparks near flammable vapour or dust present separate risks. [Systematic review — Environmental Health](https://link.springer.com/article/10.1186/s12940-017-0248-y)
 
 ## 6. Why does it matter for electronics and industry?
 

@@ -9,12 +9,6 @@ prokhover:
           metric: density
           target: 25
           translations:
-            ru:
-              title: Плотность стежков
-              question: Какую длину стежка выбрать, чтобы на 10 см шва получилось {target}?
-              hint: В 10 см ровно 100 мм. Чем длиннее стежок, тем меньше стежков помещается на этом отрезке.
-              explanation: 25 стежков по 4 мм дают 100 мм шва. Частота работы иглы меняет скорость шитья, а длина стежка задаёт
-                плотность.
             en:
               title: Stitch density
               question: Which stitch length fits {target} into 10 cm of seam?
@@ -22,45 +16,6 @@ prokhover:
               explanation: 25 stitches of 4 mm span 100 mm. Needle rate controls sewing speed while stitch length sets the
                 density.
         translations:
-          ru:
-            fallback: Ткацкий станок переплетает нити в полотно. Швейная машинка соединяет готовую ткань. Стежок 2 мм даёт 50 стежков на 10 см, а стежок 5 мм даёт 20.
-            labels:
-              sewCloseUp: "Под тканью. Крючок подхватывает красную петлю и обводит её вокруг шпульки."
-              weaveCloseUp: "Два прохода челнока крупным планом. Красная нить проходит попеременно над синими и под ними."
-              weave: Ткацкий станок
-              sew: Швейная машинка
-              loomDiagram: Вид сверху. Челнок тянет оранжевый уток между синими нитями основы. Планка придвигает уток к краю ткани.
-              sewingDiagram: Разрез машинки. Игла опускает красную нить под два слоя ткани. Крючок ведёт петлю вокруг шпульки с зелёной нитью.
-              loomEndView: Проход для челнока. Вид вдоль основы
-              warpThread: Основа
-              weftThread: Уток
-              upperThread: Верхняя нить
-              lowerThread: Нить со шпульки
-              loomOpen: Открыть проход
-              loomOpenDetail: Часть синих нитей поднимается. Под ними открывается проход для челнока.
-              loomPass: Провести уток
-              loomPassDetail: Челнок идёт поперёк станка и тянет за собой оранжевую нить.
-              loomPack: Прижать нить
-              loomPackDetail: Золотистая планка придвигает оранжевую нить к краю полотна.
-              loomSwap: Сменить нити
-              loomSwapDetail: Прежде поднятые нити опускаются. На обратном пути челнок проходит под другой группой.
-              sewPierce: Проколоть ткань
-              sewPierceDetail: Игла проводит красную нить через оба слоя. Ткань в этот момент стоит на месте.
-              sewCatch: Подхватить петлю
-              sewCatchDetail: Игла начинает подниматься. Крючок цепляет красную петлю и протягивает её вокруг шпульки.
-              sewTighten: Затянуть стежок
-              sewTightenDetail: Петля стягивается к ткани и захватывает зелёную нить. Нити сцепляются между слоями.
-              sewFeed: Сдвинуть ткань
-              sewFeedDetail: Игла вышла из ткани. Зубчатая рейка сдвигает её на длину стежка.
-              stitchLength: Длина стежка
-              stitchesPerMinute: Стежков в минуту
-              density: Стежков на 10 см
-              feed: Подача ткани
-              mm: мм
-              perMinute: стежков/мин
-              stitches: стежков
-              feedUnit: мм/мин
-              assumptions: В опыте за цикл иглы получается один стежок. Подача ткани и захват петли показаны схематически.
           en:
             fallback: A loom interlaces threads to make cloth. A sewing machine joins existing fabric. A 2 mm stitch gives 50 stitches per 10 cm, while a 5 mm stitch gives 20.
             labels:

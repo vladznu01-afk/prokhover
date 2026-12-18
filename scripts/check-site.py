@@ -27,11 +27,22 @@ class Links(HTMLParser):
         self.images = set()
         self.canonicals = []
         self.robots = []
+        self.languages = []
+        self.titles = []
+        self.in_title = False
+        self.in_head = False
         self.descriptions = []
         self.missing_alt = []
 
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
+        if tag == "html":
+            self.languages.append(attributes.get("lang"))
+        if tag == "head":
+            self.in_head = True
+        if tag == "title" and self.in_head:
+            self.titles.append("")
+            self.in_title = True
         if tag == "template":
             self.in_template += 1
         if not self.in_template and attributes.get("id"):
@@ -61,7 +72,15 @@ class Links(HTMLParser):
                     if parts:
                         self.targets.add(parts[0])
 
+    def handle_data(self, data):
+        if self.in_title:
+            self.titles[-1] += data
+
     def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
+        if tag == "head":
+            self.in_head = False
         if tag == "template" and self.in_template:
             self.in_template -= 1
 
@@ -99,18 +118,12 @@ def check_site(base):
     referrers = {}
     errors = []
     descriptions = {}
-    translations = {}
+    titles = {}
     fragments = set()
     for entry, loc in zip(entries, locations):
         path = local_path(urlsplit(loc.text))
-        ru = path.removeprefix("/en") if path.startswith("/en/") else path
-        expected = {"ru": site_origin + ru, "en": site_origin + "/en" + ru, "x-default": site_origin + ru}
-        if any(local_path(urlsplit(url)) not in pages for url in expected.values()):
-            errors.append(f"{path}: missing translated page in sitemap")
-        alternate_links = [(link.get("hreflang"), link.get("href")) for link in entry.findall("{*}link")]
-        if len(alternate_links) != 3 or dict(alternate_links) != expected:
-            errors.append(f"{path}: incorrect sitemap language links")
-        translations[path] = expected
+        if not path.startswith("/en/") or entry.findall("{*}link"):
+            errors.append(f"{path}: expected an English-only sitemap entry")
 
     def check(path, collect_links=False):
         try:
@@ -123,6 +136,10 @@ def check_site(base):
                     raise ValueError(f"expected HTML, got {media_type}")
                 links = Links()
                 links.feed(body.decode("utf-8"))
+                if links.languages != ["en"] or headers.get("Content-Language") != "en":
+                    raise ValueError("expected English HTML and Content-Language")
+                if len(links.titles) != 1 or not links.titles[0].strip():
+                    raise ValueError("expected one nonempty title in head")
                 if links.missing_alt:
                     raise ValueError(f"images without alt: {links.missing_alt}")
                 if len(links.descriptions) != 1 or not links.descriptions[0]:
@@ -130,7 +147,7 @@ def check_site(base):
                 expected = canonical_by_path[path]
                 if links.canonicals != [expected]:
                     raise ValueError(f"expected canonical {expected}, got {links.canonicals}")
-                if len(links.alternates) != 3 or dict(links.alternates) != translations[path]:
+                if links.alternates:
                     raise ValueError(f"incorrect hreflang links: {links.alternates}")
                 missing = images[expected] - {urljoin(expected, src) for src in links.images}
                 if missing:
@@ -150,6 +167,10 @@ def check_site(base):
             if error:
                 errors.append(f"{path}: {error}")
                 continue
+            title = " ".join(links.titles[0].split()).casefold()
+            previous = titles.setdefault(title, path)
+            if previous != path:
+                errors.append(f"{path}: same page title as {previous}")
             key = " ".join(links.descriptions[0].split()).casefold()
             previous = descriptions.setdefault(key, path)
             if previous != path:
@@ -174,18 +195,16 @@ def check_site(base):
             if error:
                 errors.append(f"{path} (linked from {referrers[path]}): {error}")
 
-    # A language switch or an inert template should never be the only way to reach a page.
     if not errors:
-        for home in ("/", "/en/"):
-            language_pages = {p for p in pages if p.startswith("/en/") == (home == "/en/")}
-            reached = set()
-            pending = {home}
-            while pending:
-                current = pending.pop()
-                reached.add(current)
-                pending.update((navigation.get(current, set()) & language_pages) - reached)
-            for path in sorted(language_pages - reached):
-                errors.append(f"{path}: no crawlable link path from {home}")
+        home = "/en/"
+        reached = set()
+        pending = {home}
+        while pending:
+            current = pending.pop()
+            reached.add(current)
+            pending.update((navigation.get(current, set()) & pages) - reached)
+        for path in sorted(pages - reached):
+            errors.append(f"{path}: no crawlable link path from {home}")
 
     print(f"Checked {len(pages)} published pages and {len(pages | referrers.keys())} unique local URLs.")
     return errors

@@ -28,29 +28,45 @@ class SeoTests {
     private val laboratoryLessons get() = laboratory.experiments.keys
 
     @Test
-    fun `article assets load only on the pages that use them`() {
-        for (prefix in listOf("", "/en")) {
-            val paradoxes = get("$prefix/article/mathematical-paradoxes").body()
-            assertTrue("/articles/mathematical-paradoxes/article.css" in paradoxes)
-            assertTrue("/articles/mathematical-paradoxes/intervals.js" !in paradoxes)
-            assertTrue("data-root-zoom" !in paradoxes && "data-steps" !in paradoxes)
-            assertTrue("paradox-proof" !in paradoxes && "diagonal.svg" in paradoxes)
-            val graph = get("$prefix/article/graph-theory").body()
-            assertTrue("/articles/graph-theory/article.css" in graph)
-            assertTrue("/articles/graph-theory/bridge-game.js" in graph)
-            assertTrue("/articles/shared/" !in graph)
-            assertTrue("/articles/mathematical-paradoxes/" !in graph)
-            val fees = get("$prefix/article/where-card-payment-fees-go").body()
-            assertTrue("/articles/shared/money-diagram.css" in fees)
-            assertTrue("/articles/where-card-payment-fees-go/article.css" in fees)
-            assertTrue("/articles/graph-theory/" !in fees)
-            val plain = get("$prefix/article/static-electricity").body()
-            assertTrue("/articles/" !in plain)
-        }
+    fun `IT catalogue titles describe the courses in the page language`() {
+        val en = get("/en/category/it-tech").body()
+        assertTrue("<title>Programming and Web Development Courses — Prokhover</title>" in en)
     }
 
     @Test
-    fun `sitemap lists canonical translations and omits locked topics`() {
+    fun `article assets load only on the pages that use them`() {
+        val paradoxes = get("/en/article/mathematical-paradoxes").body()
+        assertTrue("/articles/mathematical-paradoxes/article.css" in paradoxes)
+        assertTrue("/articles/mathematical-paradoxes/intervals.js" !in paradoxes)
+        assertTrue("data-root-zoom" !in paradoxes && "data-steps" !in paradoxes)
+        assertTrue("paradox-proof" !in paradoxes && "diagonal.svg" in paradoxes)
+        val graph = get("/en/article/graph-theory").body()
+        assertTrue("/articles/graph-theory/article.css" in graph)
+        assertTrue("/articles/graph-theory/bridge-game.js" in graph)
+        assertTrue("/articles/shared/" !in graph)
+        assertTrue("/articles/mathematical-paradoxes/" !in graph)
+        val fees = get("/en/article/where-card-payment-fees-go").body()
+        assertTrue("/articles/shared/money-diagram.css" in fees)
+        assertTrue("/articles/where-card-payment-fees-go/article.css" in fees)
+        assertTrue("/articles/graph-theory/" !in fees)
+        val plain = get("/en/article/static-electricity").body()
+        assertTrue("/articles/" !in plain)
+    }
+
+    @Test
+    fun `editorial revisions match the sitemap and preserve the original date`() {
+        val sitemap = get("/sitemap.xml").body()
+        val path = "/en/article/northern-white-rhino"
+        val html = get(path).body()
+        val modified = Regex(""""dateModified":"([0-9-]+)"""").find(html)!!.groupValues[1]
+        assertTrue(""""datePublished":"2026-12-04"""" in html)
+        assertTrue("""<time datetime="$modified">""" in html)
+        assertTrue("<loc>$origin$path</loc><lastmod>$modified</lastmod>" in sitemap)
+        assertTrue("dateModified" !in get("/en/article/static-electricity").body())
+    }
+
+    @Test
+    fun `sitemap lists English canonical pages and omits locked topics`() {
         val sitemap = get("/sitemap.xml")
         assertEquals(200, sitemap.statusCode())
         val xml = DocumentBuilderFactory.newNSInstance().newDocumentBuilder()
@@ -58,29 +74,23 @@ class SeoTests {
         val locations = xml.getElementsByTagNameNS("http://www.sitemaps.org/schemas/sitemap/0.9", "loc")
         val urls = (0 until locations.length).map { locations.item(it).textContent }
         assertEquals(urls.size, urls.distinct().size)
-        assertTrue(urls.all { it.startsWith("$origin/") })
-        assertTrue("$origin/learning-mode/making-fire" in urls)
+        assertTrue(urls.all { it.startsWith("$origin/en/") })
         assertTrue("$origin/en/learning-mode/making-fire" in urls)
-        assertTrue("$origin/learning-mode/rope" in urls)
         assertTrue("$origin/en/learning-mode/rope" in urls)
-        assertTrue("$origin/article/rhino-species" in urls)
         assertTrue("$origin/en/article/rhino-species" in urls)
-        assertTrue("$origin/article/static-electricity" in urls)
         assertTrue("$origin/en/article/static-electricity" in urls)
-        for (prefix in listOf("", "/en")) {
-            for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap") + laboratoryLessons) {
-                assertTrue("$origin$prefix/learning-mode/$slug" in urls)
-            }
-            assertTrue("$origin$prefix/learning-mode/lenses-and-refraction" !in urls)
-            assertTrue("$origin$prefix/learning-mode/newtons-laws" !in urls)
-            assertTrue("$origin$prefix/category/it-tech" in urls)
-            assertTrue("$origin$prefix/category/home-garden?page=1" !in urls)
-            assertTrue("$origin$prefix/laboratory" !in urls)
+        for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap") + laboratoryLessons) {
+            assertTrue("$origin/en/learning-mode/$slug" in urls)
         }
+        assertTrue("$origin/en/learning-mode/lenses-and-refraction" !in urls)
+        assertTrue("$origin/en/learning-mode/newtons-laws" !in urls)
+        assertTrue("$origin/en/category/it-tech" in urls)
+        assertTrue("$origin/en/category/home-garden?page=1" !in urls)
+        assertTrue("$origin/en/laboratory" !in urls)
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
         assertTrue(urls.none { "?topic=" in it })
         assertTrue("$origin/en/learning-mode?page=7" in urls)
-        assertEquals(urls.size * 3, xml.getElementsByTagNameNS("http://www.w3.org/1999/xhtml", "link").length)
+        assertEquals(0, xml.getElementsByTagNameNS("http://www.w3.org/1999/xhtml", "link").length)
 
         val images = xml.getElementsByTagNameNS("http://www.google.com/schemas/sitemap-image/1.1", "loc")
         val sources = (0 until images.length).map { images.item(it).textContent }
@@ -94,16 +104,14 @@ class SeoTests {
     }
 
     @Test
-    fun `IT article navigation follows course order in each language`() {
-        for (prefix in listOf("", "/en")) {
-            val base = "$prefix/category/it-tech/articles/svg"
-            val first = get("$base/svg-introduction").body().substringAfter("it-neighbors")
-            assertTrue("""rel="prev"""" !in first)
-            assertTrue("""href="$base/tag-svg-and-svg-basics"""" in first)
-            val second = get("$base/tag-svg-and-svg-basics").body().substringAfter("it-neighbors")
-            assertTrue("""href="$base/svg-introduction"""" in second)
-            assertTrue("""href="$base/svg-course-basics-shapes"""" in second)
-        }
+    fun `IT article navigation follows course order`() {
+        val base = "/en/category/it-tech/articles/svg"
+        val first = get("$base/svg-introduction").body().substringAfter("it-neighbors")
+        assertTrue("""rel="prev"""" !in first)
+        assertTrue("""href="$base/tag-svg-and-svg-basics"""" in first)
+        val second = get("$base/tag-svg-and-svg-basics").body().substringAfter("it-neighbors")
+        assertTrue("""href="$base/svg-introduction"""" in second)
+        assertTrue("""href="$base/svg-course-basics-shapes"""" in second)
     }
 
     @Test
@@ -113,43 +121,39 @@ class SeoTests {
             "soap" to listOf("soap", "soap-molecule", "soap-history", "soap-making")
         )
         val spreadId = Regex("""<section[^>]*\bid="lesson-([a-z-]+)"""")
-        for (prefix in listOf("", "/en")) {
-            for ((slug, ids) in expected) {
-                val response = get("$prefix/learning-mode/$slug")
-                assertEquals(200, response.statusCode())
-                assertEquals(ids, spreadId.findAll(response.body()).map { it.groupValues[1] }.toList())
-            }
+        for ((slug, ids) in expected) {
+            val response = get("/en/learning-mode/$slug")
+            assertEquals(200, response.statusCode())
+            assertEquals(ids, spreadId.findAll(response.body()).map { it.groupValues[1] }.toList())
         }
     }
 
     @Test
     fun `mechanics laboratory is embedded in the lever lesson`() {
-        for (prefix in listOf("", "/en")) {
-            val lessonPath = "$prefix/learning-mode/lever"
-            val oldPage = get("$prefix/laboratory")
-            assertEquals(301, oldPage.statusCode())
-            val target = URI.create(oldPage.headers().firstValue("location").orElseThrow())
-            assertEquals(lessonPath, target.path)
-            assertEquals("laboratory", target.fragment)
+        val lessonPath = "/en/learning-mode/lever"
+        val oldPage = get("/en/laboratory")
+        assertEquals(301, oldPage.statusCode())
+        val target = URI.create(oldPage.headers().firstValue("location").orElseThrow())
+        assertEquals(lessonPath, target.path)
+        assertEquals("laboratory", target.fragment)
 
-            val lesson = get(lessonPath)
-            assertEquals(200, lesson.statusCode())
-            assertTrue("""id="laboratory"""" in lesson.body())
-            assertTrue("""src="/lab-assets/""" in lesson.body())
+        val lesson = get(lessonPath)
+        assertEquals(200, lesson.statusCode())
+        assertTrue("""id="laboratory"""" in lesson.body())
+        assertTrue("""src="/lab-assets/""" in lesson.body())
 
-            for (slug in laboratoryLessons) {
-                val experiment = get("$prefix/learning-mode/$slug")
-                assertEquals(200, experiment.statusCode())
-                assertTrue("""id="$slug-animation"""" !in experiment.body())
-                assertTrue("""data-laboratory-topic="$slug"""" in experiment.body())
-                assertTrue("""id="laboratory"""" in experiment.body())
-            }
-
-            val unrelatedLesson = get("$prefix/learning-mode/rope")
-            assertEquals(200, unrelatedLesson.statusCode())
-            assertTrue("""id="laboratory"""" !in unrelatedLesson.body())
-            assertTrue("/lab-assets/" !in unrelatedLesson.body())
+        for (slug in laboratoryLessons) {
+            val experiment = get("/en/learning-mode/$slug")
+            assertEquals(200, experiment.statusCode())
+            assertTrue("""id="$slug-animation"""" !in experiment.body())
+            assertTrue("""data-laboratory-topic="$slug"""" in experiment.body())
+            assertTrue("""id="laboratory"""" in experiment.body())
         }
+
+        val unrelatedLesson = get("/en/learning-mode/rope")
+        assertEquals(200, unrelatedLesson.statusCode())
+        assertTrue("""id="laboratory"""" !in unrelatedLesson.body())
+        assertTrue("/lab-assets/" !in unrelatedLesson.body())
     }
 
     @Test
@@ -162,88 +166,80 @@ class SeoTests {
             "timepieces", "flywheel", "perpetual-motion"
         )
         val topicId = Regex("""id="topic-mechanics/([a-z-]+)"""")
-        for (prefix in listOf("", "/en")) {
-            val base = "$prefix/learning-mode"
-            val catalog = get("$base?page=4")
-            assertEquals(200, catalog.statusCode())
-            val visibleCatalog = catalog.body().substringBefore("""<template id="explore-all-chapters">""")
-            assertEquals(expected, topicId.findAll(visibleCatalog).map { it.groupValues[1] }.toList())
-            val newTopic = visibleCatalog.substringAfter("""id="topic-mechanics/newtons-laws"""").substringBefore("</li>")
-            assertTrue("""class="explore-topic-card is-locked"""" in newTopic)
-            assertTrue((if (prefix.isEmpty()) "Скоро" else "Coming soon") in newTopic)
-            assertTrue("""name="robots" content="noindex,follow"""" in get("$base/newtons-laws").body())
+        val base = "/en/learning-mode"
+        val catalog = get("$base?page=4")
+        assertEquals(200, catalog.statusCode())
+        val visibleCatalog = catalog.body().substringBefore("""<template id="explore-all-chapters">""")
+        assertEquals(expected, topicId.findAll(visibleCatalog).map { it.groupValues[1] }.toList())
+        val newTopic = visibleCatalog.substringAfter("""id="topic-mechanics/newtons-laws"""").substringBefore("</li>")
+        assertTrue("""class="explore-topic-card is-locked"""" in newTopic)
+        assertTrue("Coming soon" in newTopic)
+        assertTrue("""name="robots" content="noindex,follow"""" in get("$base/newtons-laws").body())
 
-            val movedTopic = "$base/loom-and-sewing-machine"
-            val oldLesson = get("$base/mechanics/loom-and-sewing-machine")
-            assertEquals(301, oldLesson.statusCode())
-            assertEquals(movedTopic, URI.create(oldLesson.headers().firstValue("location").orElseThrow()).path)
-            val oldCatalog = get("$base?topic=mechanics%2Floom-and-sewing-machine")
-            assertEquals(301, oldCatalog.statusCode())
-            val destination = URI.create(oldCatalog.headers().firstValue("location").orElseThrow())
-            assertEquals(movedTopic, destination.toString())
-            val industryCatalog = get("$base?page=5").body()
-                .substringBefore("""<template id="explore-all-chapters">""")
-            assertTrue("""id="topic-industry/loom-and-sewing-machine"""" in industryCatalog)
-        }
+        val movedTopic = "$base/loom-and-sewing-machine"
+        val oldLesson = get("$base/mechanics/loom-and-sewing-machine")
+        assertEquals(301, oldLesson.statusCode())
+        assertEquals(movedTopic, URI.create(oldLesson.headers().firstValue("location").orElseThrow()).path)
+        val oldCatalog = get("$base?topic=mechanics%2Floom-and-sewing-machine")
+        assertEquals(301, oldCatalog.statusCode())
+        val destination = URI.create(oldCatalog.headers().firstValue("location").orElseThrow())
+        assertEquals(movedTopic, destination.toString())
+        val industryCatalog = get("$base?page=5").body()
+            .substringBefore("""<template id="explore-all-chapters">""")
+        assertTrue("""id="topic-industry/loom-and-sewing-machine"""" in industryCatalog)
     }
 
     @Test
     fun `first page uses its clean URL in pagination and redirects duplicates`() {
-        for (prefix in listOf("", "/en")) {
-            for (route in listOf("/category/home-garden", "/category/science", "/learning-mode")) {
-                val canonical = "$prefix$route"
-                val duplicate = get("$canonical?page=1")
-                assertEquals(301, duplicate.statusCode(), canonical)
-                assertEquals(canonical, duplicate.headers().firstValue("location").orElseThrow())
-                assertEquals(200, get(canonical).statusCode())
-            }
-
-            val category = "$prefix/category/science"
-            val secondPage = get("$category?page=2")
-            assertEquals(200, secondPage.statusCode())
-            val pagination = secondPage.body().substringAfter("""<nav class="pagination"""").substringBefore("</nav>")
-            assertTrue("""href="$category"""" in pagination)
-            assertTrue("?page=1" !in pagination)
-            assertTrue("""rel="canonical" href="$origin$category?page=2"""" in secondPage.body())
+        for (route in listOf("/category/culture", "/category/science", "/learning-mode")) {
+            val canonical = "/en$route"
+            val duplicate = get("$canonical?page=1")
+            assertEquals(301, duplicate.statusCode(), canonical)
+            assertEquals(canonical, duplicate.headers().firstValue("location").orElseThrow())
+            assertEquals(200, get(canonical).statusCode())
         }
+
+        val category = "/en/category/science"
+        val secondPage = get("$category?page=2")
+        assertEquals(200, secondPage.statusCode())
+        val pagination = secondPage.body().substringAfter("""<nav class="pagination"""").substringBefore("</nav>")
+        assertTrue("""href="$category"""" in pagination)
+        assertTrue("?page=1" !in pagination)
+        assertTrue("""rel="canonical" href="$origin$category?page=2"""" in secondPage.body())
     }
 
     @Test
     fun `legacy topic queries lead to published lessons or catalog cards`() {
-        for (prefix in listOf("", "/en")) {
-            val base = "$prefix/learning-mode"
-            val published = get("$base?topic=mechanics%2Fgearbox-and-rolling-mill")
-            assertEquals(301, published.statusCode())
-            assertEquals("$base/gearbox-and-rolling-mill", published.headers().firstValue("location").orElseThrow())
-            assertEquals(404, get("$base?topic=art%2Funknown-topic").statusCode())
+        val base = "/en/learning-mode"
+        val published = get("$base?topic=mechanics%2Fgearbox-and-rolling-mill")
+        assertEquals(301, published.statusCode())
+        assertEquals("$base/gearbox-and-rolling-mill", published.headers().firstValue("location").orElseThrow())
+        assertEquals(404, get("$base?topic=art%2Funknown-topic").statusCode())
 
-            val response = get("$base?topic=art%2Fpoetry")
-            assertEquals(301, response.statusCode())
-            val target = URI.create(response.headers().firstValue("location").orElseThrow())
-            assertEquals(base, target.path)
-            assertEquals("page=7", target.query)
-            assertEquals("topic-art/poetry", target.fragment)
+        val response = get("$base?topic=art%2Fpoetry")
+        assertEquals(301, response.statusCode())
+        val target = URI.create(response.headers().firstValue("location").orElseThrow())
+        assertEquals(base, target.path)
+        assertEquals("page=7", target.query)
+        assertEquals("topic-art/poetry", target.fragment)
 
-            val catalog = get("$base?page=7")
-            assertEquals(200, catalog.statusCode())
-            assertTrue("""rel="canonical" href="$origin$base?page=7"""" in catalog.body())
-            assertTrue("""id="topic-art/poetry"""" in catalog.body())
-        }
+        val catalog = get("$base?page=7")
+        assertEquals(200, catalog.statusCode())
+        assertTrue("""rel="canonical" href="$origin$base?page=7"""" in catalog.body())
+        assertTrue("""id="topic-art/poetry"""" in catalog.body())
     }
 
     @Test
     fun `magazine and IT articles expose a localized machine readable publication date`() {
         val dateElement = Regex("""<time datetime="(\d{4}-\d{2}-\d{2})">([^<]+)</time>""")
         for (route in listOf(
-            "/article/static-electricity",
             "/en/article/static-electricity",
-            "/category/it-tech/articles/svg/svg-introduction",
             "/en/category/it-tech/articles/svg/svg-introduction"
         )) {
             val response = get(route)
             assertEquals(200, response.statusCode(), route)
             val (iso, label) = requireNotNull(dateElement.find(response.body())) { route }.destructured
-            val language = if (route.startsWith("/en/")) SiteLanguage.EN else SiteLanguage.RU
+            val language = SiteLanguage.EN
             assertEquals(language.formatDate(LocalDate.parse(iso)), label)
             assertTrue(""""datePublished":"$iso"""" in response.body(), route)
         }
@@ -253,26 +249,25 @@ class SeoTests {
     fun `rendered metadata follows the canonical route and availability`() {
         val lesson = get("/en/learning-mode/making-fire?utm_source=example").body()
         assertTrue("""rel="canonical" href="$origin/en/learning-mode/making-fire"""" in lesson)
-        assertTrue("""href="$origin/learning-mode/making-fire" hreflang="ru"""" in lesson ||
-            """hreflang="ru" href="$origin/learning-mode/making-fire"""" in lesson)
+        assertTrue("hreflang" !in lesson && "language-switch" !in lesson)
         assertTrue("application/ld+json" in lesson && """"@type":"Article"""" in lesson)
-        assertTrue("""name="robots" content="noindex,follow"""" in get("/learning-mode/lenses-and-refraction").body())
-        val secondPage = "/category/geography-nature?page=2"
+        assertTrue("""name="robots" content="noindex,follow"""" in get("/en/learning-mode/lenses-and-refraction").body())
+        val secondPage = "/en/category/geography-nature?page=2"
         val secondCategoryPage = get(secondPage).body()
         assertTrue("""rel="canonical" href="$origin$secondPage"""" in secondCategoryPage)
-        assertTrue("· Страница 2 — Prokhover</title>" in secondCategoryPage)
+        assertTrue("· Page 2 — Prokhover</title>" in secondCategoryPage)
         assertEquals(404, get("/article/no-such-article").statusCode())
     }
 
     @Test
-    fun `both missing page templates preserve 404 and link to local navigation`() {
+    fun `missing pages preserve 404 and link to local navigation`() {
         for (prefix in listOf("", "/en")) {
             val response = get("$prefix/article/no-such-article", "text/html")
             assertEquals(404, response.statusCode())
             val page = response.body()
-            val heading = if (prefix.isEmpty()) "Страница не найдена" else "Page not found"
+            val heading = "Page not found"
             assertTrue("<h1>$heading</h1>" in page)
-            assertTrue("""href="$prefix/categories"""" in page)
+            assertTrue("""href="/en/categories"""" in page)
             assertTrue("""name="robots" content="noindex,follow"""" in page)
         }
     }
@@ -282,17 +277,33 @@ class SeoTests {
         val alias = get("/en?utm_source=example")
         assertEquals(301, alias.statusCode())
         assertEquals("/en/?utm_source=example", alias.headers().firstValue("location").orElseThrow())
-        for ((prefix, lang) in listOf("" to "ru", "/en" to "en")) {
-            for (route in listOf("/", "/learning-mode/lever", "/article/california-gold-rush")) {
-                val response = get(prefix + route)
-                assertEquals(200, response.statusCode())
-                assertEquals(lang, response.headers().firstValue("Content-Language").orElseThrow())
-                if (route.startsWith("/article/")) {
-                    val related = response.body().substringAfter("""class="related-articles"""", "").substringBefore("</nav>")
-                    assertTrue("""href="$prefix/article/""" in related)
-                    assertTrue(route !in related)
-                }
+        for (route in listOf("/", "/learning-mode/lever", "/article/california-gold-rush")) {
+            val response = get("/en" + route)
+            assertEquals(200, response.statusCode())
+            assertEquals("en", response.headers().firstValue("Content-Language").orElseThrow())
+            if (route.startsWith("/article/")) {
+                val related = response.body().substringAfter("""class="related-articles"""", "").substringBefore("</nav>")
+                assertTrue("""href="/en/article/""" in related)
+                assertTrue(route !in related)
             }
+        }
+    }
+
+    @Test
+    fun `legacy pages redirect directly to their English equivalents`() {
+        for ((path, target) in mapOf(
+            "/" to "/en/",
+            "/article/static-electricity?utm_source=test" to "/en/article/static-electricity?utm_source=test",
+            "/learning-mode?page=2" to "/en/learning-mode?page=2",
+            "/category/it-tech" to "/en/category/it-tech",
+            "/category/home-garden/garden" to "/en/category/geography-nature/garden",
+            "/en/category/home-garden/food" to "/en/category/culture/food",
+            "/category/medicine/human-body" to "/en/category/science/human-body"
+        )) {
+            val response = get(path)
+            assertEquals(301, response.statusCode(), path)
+            assertEquals(target, response.headers().firstValue("location").orElseThrow(), path)
+            assertEquals(200, get(target).statusCode(), target)
         }
     }
 

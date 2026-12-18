@@ -6,7 +6,6 @@
   const status = game.querySelector('output');
   const closed = game.querySelector('input');
   const undo = game.querySelector('[data-undo]');
-  const en = document.documentElement.lang === 'en';
   const route = [];
   const lands = new Map();
   const bridges = new Map();
@@ -24,7 +23,7 @@
   }
 
   for (const [land, x, y] of [['A', 320, 56], ['B', 150, 240], ['C', 320, 424], ['D', 570, 240]]) {
-    const button = marker(x, y, land, en ? 'Start at ' + land : 'Начать с ' + land);
+    const button = marker(x, y, land, 'Start at ' + land);
     button.dataset.land = land;
     button.onclick = () => {
       route.push({land});
@@ -39,7 +38,7 @@
   ];
   edges.forEach(([ends, x, y], index) => {
     const number = index + 1;
-    const label = (en ? 'Bridge ' : 'Мост ') + number + ', ' + ends[0] + ' — ' + ends[1];
+    const label = ('Bridge ') + number + ', ' + ends[0] + ' — ' + ends[1];
     const button = marker(x, y, number, label);
     button.onclick = () => {
       const current = route.at(-1).land;
@@ -67,13 +66,13 @@
     }
     undo.disabled = !current;
     if (!current) {
-      status.textContent = en ? 'Choose a starting letter, then a bridge number.' : 'Выберите букву для старта, затем номер моста.';
+      status.textContent = 'Choose a starting letter, then a bridge number.';
       return;
     }
     const count = route.length - 1;
     const trail = route.map(step => step.land).join(' → ');
-    const result = count === total ? (en ? 'All crossed!' : 'Все мосты пройдены!')
-      : available ? '' : (en ? 'Dead end. Undo a move.' : 'Тупик. Отмените ход.');
+    const result = count === total ? ('All crossed!')
+      : available ? '' : ('Dead end. Undo a move.');
     status.textContent = trail + ' · ' + count + '/' + total + ' ' + result;
   }
 

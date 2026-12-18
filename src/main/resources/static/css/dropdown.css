@@ -7,7 +7,7 @@
 
 .site-header .nav-wrap {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto auto;
+  grid-template-columns: minmax(0, 1fr) auto auto;
   align-items: center;
   gap: 8px;
   min-height: 68px;
@@ -221,29 +221,8 @@
   background: #e9f1ec;
 }
 
-.language-switch {
-  display: inline-flex;
-  padding: 2px;
-  gap: 2px;
-  border: 1px solid #d7e7e8;
-  border-radius: 6px;
-  font: 600 12px/1 system-ui, sans-serif;
-}
 
-.language-switch a {
-  display: grid;
-  min-width: 44px;
-  min-height: 44px;
-  place-items: center;
-  border-radius: 3px;
-  color: #536b72;
-}
 
-.language-switch a:hover,
-.language-switch a[aria-current="true"] {
-  background: #172b35;
-  color: #fff;
-}
 
 .site-header :is(a, summary):focus-visible {
   outline: 2px solid #187174;
@@ -273,9 +252,9 @@
   color: #fff;
 }
 
-@media (min-width: 1340px) and (hover: hover) {
+@media (min-width: 960px) and (hover: hover) {
   .site-header .nav-wrap {
-    grid-template-columns: 174px minmax(0, 1fr) auto auto;
+    grid-template-columns: 174px minmax(0, 1fr) auto;
     gap: clamp(14px, 1.25vw, 20px);
     min-height: 68px;
   }
@@ -294,7 +273,6 @@
 }
 
 @media (max-width: 480px) {
-  .language-switch a { min-width: 36px; }
   .category-menu > summary > span { display: none; }
 
   .category-menu > summary::after,
