@@ -598,3 +598,35 @@
 .mill-figure figcaption strong { display: block; color: #205749; margin-bottom: .3rem; }
 @media (max-width: 580px) {
 }
+
+.lesson-stages {
+  display: flex;
+  background: #fffaf0;
+  border: 1px solid #d5c7aa;
+  font: 600 clamp(.875rem, 2vw, 1rem)/1.4 system-ui, sans-serif;
+}
+
+.lesson-stages a {
+  flex: 1;
+  text-align: center;
+  padding: .85rem .2rem;
+  color: #245c4e;
+  text-underline-offset: .22em;
+}
+
+.lesson-stages a + a { border-inline-start: 1px solid #d5c7aa; }
+.lesson-stages a:hover, .lesson-stages a:focus-visible { background: #e7ecdd; }
+
+.lesson-stage-label {
+  color: #65412a;
+  font: 600 .85rem/1.4 system-ui, sans-serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  scroll-margin-top: 1rem;
+}
+
+.lesson-animation {
+  max-width: 720px;
+  margin-inline: auto;
+  min-width: 0;
+}

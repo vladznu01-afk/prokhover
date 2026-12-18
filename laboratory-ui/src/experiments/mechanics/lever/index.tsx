@@ -35,9 +35,9 @@ function LeverRun({ inputs, copy, playback }: { inputs: LeverInputs; copy: Copy;
                      flight={{ extent, stone: detached ? frame.stone.position : undefined, trail }} />;
 }
 
-export function Lab({ copy, challenges }: LabProps) {
-  return <MechanicsLab copy={copy} defaults={liftingSetup} controls={controls} challenges={challenges}
-    simulate={inputs => simulateLever(inputs, true)} speed={0.65}
+export function Lab({ copy, challenges, demo }: LabProps) {
+  return <MechanicsLab demo={demo} copy={copy} defaults={demo ? { ...liftingSetup, effortArm: 1.25 } : liftingSetup} controls={controls} challenges={challenges}
+    simulate={inputs => simulateLever(inputs, !demo)} speed={demo ? 0.3 : 0.65}
     scene={(inputs, _, labels, playback) => <LeverRun inputs={inputs} copy={labels} playback={playback} />}
     metrics={inputs => {
       const forces = leverForces(inputs);

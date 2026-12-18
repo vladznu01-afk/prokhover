@@ -20,6 +20,7 @@ prokhover:
           en:
             fallback: The crate lags behind as the trolley speeds up. It swings ahead when the trolley brakes and keeps swinging after the trolley stops.
             labels:
+              animation: Watch the cable as the trolley starts and stops. The crate trails behind during acceleration, then swings ahead as the trolley brakes.
               degree: °
               winch: Winch
               radius: Radius

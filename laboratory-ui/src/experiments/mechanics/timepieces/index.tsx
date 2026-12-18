@@ -127,13 +127,13 @@ function ClockScene({ length, angle, ticks, sinceTick, copy }: {
   );
 }
 
-export function Lab({ copy, challenges }: LabProps) {
+export function Lab({ copy, challenges, demo }: LabProps) {
   const controls = [
     { key: 'length', min: 0.3, max: 1.5, step: 0.05, unit: 'metre' },
     { key: 'amplitude', min: 4, max: 20, step: 1, unit: 'degree' },
   ] as const;
 
-  return <MechanicsLab copy={copy} defaults={standardClock} controls={controls} challenges={challenges}
+  return <MechanicsLab demo={demo} copy={copy} defaults={standardClock} controls={controls} challenges={challenges}
     simulate={simulateClock} speed={1.3}
     scene={(inputs, frame, labels, playback) => {
       const completed = playback && playback.index === playback.simulation.frames.length - 1;

@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
+import { Animation } from './animation';
 import { measure, type Copy } from './format';
 import type { Simulation } from './physics/simulation';
 import { usePlayback, type Playback } from './physics/use-playback';
@@ -16,9 +17,8 @@ type Controls<Settings> = readonly {
 
 type Metric = { key: string; value: number | undefined; unit?: string; text?: string };
 
-export function MechanicsLab<Settings extends Record<string, number>, State>({
-  copy: common, defaults, controls, simulate, scene, metrics, challenges, speed = 1, details,
-}: {
+type MechanicsProps<Settings, State> = {
+  demo?: boolean;
   copy: Copy;
   defaults: Settings;
   controls: Controls<Settings>;
@@ -28,7 +28,15 @@ export function MechanicsLab<Settings extends Record<string, number>, State>({
   scene: (settings: Settings, frame: State | undefined, copy: Copy, playback: Playback<State> | undefined) => ReactNode;
   metrics: (settings: Settings, frame: State | undefined) => Metric[];
   details?: (settings: Settings, frame: State | undefined) => ReactNode;
-}) {
+};
+
+export function MechanicsLab<Settings extends Record<string, number>, State>(props: MechanicsProps<Settings, State>) {
+  return props.demo ? <Animation {...props} /> : <ChallengeLab {...props} />;
+}
+
+function ChallengeLab<Settings extends Record<string, number>, State>({
+  copy: common, defaults, controls, simulate, scene, metrics, challenges, speed = 1, details,
+}: MechanicsProps<Settings, State>) {
   const [taskIndex, setTaskIndex] = useState(0);
   const challenge = challenges[taskIndex];
   const copy = { ...common, ...challenge.labels };

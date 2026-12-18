@@ -7,7 +7,7 @@ import { craneMoment, travelTime, simulateCrane, standardCrane, startReach } fro
 import { millMotion, rollingDefaults, rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
 import { stitching } from '../src/experiments/mechanics/loom-and-sewing-machine/model.ts';
 import { flywheelDefaults, simulateFlywheel } from '../src/experiments/mechanics/flywheel/model.ts';
-import { waterLevels, simulateWater } from '../src/experiments/mechanics/perpetual-motion/model.ts';
+import { waterLevels, simulateWater, waterCycle } from '../src/experiments/mechanics/perpetual-motion/model.ts';
 import { simulate } from '../src/physics/simulation.ts';
 import { leverForces, simulateLever, standardLever } from '../src/experiments/mechanics/lever/model.ts';
 
@@ -181,4 +181,13 @@ test('the gearbox turns the two rolls in opposite directions and feeds the strip
     const frame = millMotion({ ...rollingDefaults, thickness }, 1);
     assert.ok(Math.abs(frame.entryTravel * 8 - frame.exitTravel * thickness) < 1e-8);
   }
+});
+
+test('water demonstration transfers the full tank and returns exactly the lab result', () => {
+  const inputs = { lamp: 1, battery: 0 };
+  const { frames } = waterCycle(inputs);
+  assert.deepEqual(frames[0], { upper: 100, lower: 0 });
+  assert.ok(frames.some(frame => frame.lower === 100));
+  assert.ok(frames.every(frame => frame.upper + frame.lower === 100));
+  assert.deepEqual(frames.at(-1), waterLevels(inputs));
 });

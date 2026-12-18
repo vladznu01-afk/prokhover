@@ -1,6 +1,6 @@
 import type { Copy } from './format';
 
-export type LabProps = { copy: Copy; challenges: Challenge[] };
+export type LabProps = { demo?: boolean; copy: Copy; challenges: Challenge[] };
 
 export type Challenge = {
   id: string;

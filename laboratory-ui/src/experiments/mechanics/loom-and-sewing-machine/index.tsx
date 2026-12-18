@@ -4,8 +4,8 @@ import { MechanicsLab } from '../../../mechanics-lab';
 import { sewingDefaults, stitching } from './model';
 import { SewingScene } from './sewing-scene';
 
-export function Lab({ copy, challenges }: LabProps) {
-  return <MechanicsLab challenges={challenges} copy={copy} defaults={sewingDefaults}
+export function Lab({ copy, challenges, demo }: LabProps) {
+  return <MechanicsLab demo={demo} challenges={challenges} copy={copy} defaults={sewingDefaults}
     controls={[
       { key: 'stitchLength', min: 2, max: 6, step: 0.5, unit: 'mm' },
       { key: 'stitchesPerMinute', min: 30, max: 120, step: 10, unit: 'perMinute' },

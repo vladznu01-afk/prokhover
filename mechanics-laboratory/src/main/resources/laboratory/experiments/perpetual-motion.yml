@@ -28,6 +28,7 @@ prokhover:
           en:
             fallback: The brighter the lamp, the less water the pump returns.
             labels:
+              animation: Water flows down to drive the wheel. The pump sends only part of it back up because the lamp uses energy and the mechanism loses some to friction. Each repeat starts with a fresh full tank.
               context: All the water starts in the upper tank. The picture shows where it ends up after one pass through the wheel.
               lamp: Lamp brightness
               battery: Battery assistance

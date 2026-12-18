@@ -11,3 +11,13 @@ export function waterLevels({ lamp, battery }: typeof defaults) {
 export function simulateWater(inputs: typeof defaults) {
   return { frames: [waterLevels(inputs)], stepSeconds: 1 };
 }
+
+// Illustrate one transfer and return at constant flow. The lab grades only the final levels.
+export function waterCycle(inputs: typeof defaults) {
+  const returned = waterLevels(inputs).upper;
+  const frames = Array.from({ length: 241 }, (_, i) => {
+    const upper = i <= 120 ? 100 * (120 - i) / 120 : returned * (i - 120) / 120;
+    return { upper, lower: 100 - upper };
+  });
+  return { frames, stepSeconds: 1 / 60 };
+}

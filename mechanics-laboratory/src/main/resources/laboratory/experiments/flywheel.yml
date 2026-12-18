@@ -28,6 +28,7 @@ prokhover:
           en:
             fallback: Given the same push, a 16 kg rim changes speed by a quarter as much as a 4 kg rim of the same diameter.
             labels:
+              animation: Follow the bright mark on the rim. The wheel stores energy as it speeds up, then gives some back as the drive weakens. The graph tracks the changing speed.
               flowReleasing: "The motor turns less strongly. The wheel slows down and returns some of its stored energy to the load."
               flowCharging: "The motor drives the load and speeds up the wheel. The wheel stores more energy."
               flowLoad: "Load"

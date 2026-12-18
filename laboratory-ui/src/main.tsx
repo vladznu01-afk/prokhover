@@ -36,6 +36,8 @@ async function mount(playground: HTMLElement) {
   const copy = labels(template.content);
   const challenges = Array.from(tasks.content.querySelectorAll<HTMLElement>('[data-id]'), readChallenge);
   const { Lab } = await modules[entry]();
+  const demo = playground.querySelector('[data-laboratory-demo]');
+  if (demo) createRoot(demo, { identifierPrefix: 'demo-' }).render(<Lab demo copy={copy} challenges={challenges} />);
   createRoot(lab).render(<Lab copy={copy} challenges={challenges} />);
 }
 

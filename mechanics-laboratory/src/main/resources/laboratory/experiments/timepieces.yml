@@ -30,6 +30,7 @@ prokhover:
           en:
             fallback: A longer pendulum swings more slowly. With a pendulum about a metre long, neighbouring ticks are roughly one second apart.
             labels:
+              animation: Watch the pendulum release the escape wheel one step at a time. The red seconds hand advances with each tick.
               catchToothDetail: "The other pallet catches a tooth. The hand has advanced."
               catchTooth: "Catch"
               releaseToothDetail: "The pendulum moves the pallet. The wheel takes a step."

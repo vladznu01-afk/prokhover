@@ -1,6 +1,6 @@
 import type { LabProps } from '../../../challenge';
 import { MechanicsLab } from '../../../mechanics-lab';
-import { defaults, simulateWater, waterLevels } from './model';
+import { defaults, simulateWater, waterLevels, waterCycle } from './model';
 
 function Tank({ y, level, title }: { y: number; level: number; title: string }) {
   return <g transform={`translate(12 ${y})`}>
@@ -11,17 +11,17 @@ function Tank({ y, level, title }: { y: number; level: number; title: string }) 
   </g>;
 }
 
-export function Lab({ copy, challenges }: LabProps) {
+export function Lab({ copy, challenges, demo }: LabProps) {
   const light = [copy.off, copy.dim, copy.bright];
   const level = (upper: number) => upper === 100 ? copy.full : upper >= 80 ? copy.almost : upper >= 50 ? copy.partial : copy.low;
-  return <MechanicsLab challenges={challenges} copy={copy} defaults={defaults}
+  return <MechanicsLab demo={demo} challenges={challenges} copy={copy} defaults={defaults}
     controls={[
       { key: 'lamp', min: 0, max: 2, step: 1, choices: ['off', 'dim', 'bright'] },
       { key: 'battery', min: 0, max: 2, step: 1, choices: ['disconnected', 'weak', 'strong'] },
     ]}
-    simulate={simulateWater}
-    scene={inputs => {
-      const { upper, lower } = waterLevels(inputs);
+    simulate={demo ? waterCycle : simulateWater}
+    scene={(inputs, frame) => {
+      const { upper, lower } = frame ?? waterLevels(inputs);
       return <svg viewBox="0 0 330 230" width="100%" role="img" aria-label={copy.after + '. ' + level(upper)}
                   fontFamily="system-ui, sans-serif" fontSize="15" fill="#293d37">
         <Tank y={22} level={upper} title={copy.top} />

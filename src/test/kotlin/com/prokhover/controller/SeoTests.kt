@@ -157,7 +157,12 @@ class SeoTests {
         for (slug in laboratoryLessons) {
             val experiment = get("/en/learning-mode/$slug")
             assertEquals(200, experiment.statusCode())
-            assertTrue("""id="$slug-animation"""" !in experiment.body())
+            val theory = experiment.body().indexOf("""id="theory"""")
+            val animation = experiment.body().indexOf("""id="$slug-animation"""")
+            val laboratory = experiment.body().indexOf("""id="laboratory"""")
+            assertTrue(theory >= 0 && theory < animation && animation < laboratory)
+            assertTrue("""href="#$slug-animation"""" in experiment.body())
+            assertTrue("data-laboratory-demo" in experiment.body())
             assertTrue("""data-laboratory-topic="$slug"""" in experiment.body())
             assertTrue("""id="laboratory"""" in experiment.body())
         }
@@ -165,6 +170,7 @@ class SeoTests {
         val unrelatedLesson = get("/en/learning-mode/rope")
         assertEquals(200, unrelatedLesson.statusCode())
         assertTrue("""id="laboratory"""" !in unrelatedLesson.body())
+        assertTrue("data-laboratory-demo" !in unrelatedLesson.body())
         assertTrue("/lab-assets/" !in unrelatedLesson.body())
     }
 

@@ -38,6 +38,7 @@ prokhover:
           en:
             fallback: Equal torques keep the lever still. A greater torque from the push lifts the load.
             labels:
+              animation: Watch the right end move down as the rock rises. The hand pushes farther from the pivot, so a smaller force can lift a heavier load.
               prediction: "Where will you push?"
               effortArm: "Distance from pivot to hand"
               diagram: A wooden board rests on a pivot. A rock sits on the left and the point where you push is marked on the right.

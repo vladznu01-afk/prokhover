@@ -10,7 +10,21 @@ const browser = await chromium.launch({ channel: 'chrome' });
 
 async function verify(page, slug, tasks, language) {
   const lab = page.locator('[data-laboratory-mount]');
-  assert.equal(await page.locator('[data-laboratory-demo], .demo-controls').count(), 0, slug);
+  const demo = page.locator('[data-laboratory-demo]');
+  await page.locator('.lesson-stages a[href="#' + slug + '-animation"]').click();
+  await demo.locator('svg').first().waitFor();
+  assert.equal(await demo.locator('button, input').count(), 0, slug);
+  assert.doesNotMatch(await demo.innerText(), /undefined|NaN/);
+  const still = await demo.innerHTML();
+  await page.waitForTimeout(100);
+  assert.equal(await demo.innerHTML(), still, slug + ' reduced motion');
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.waitForFunction(html => document.querySelector('[data-laboratory-demo]').innerHTML !== html, still);
+  const moving = await demo.innerHTML();
+  await page.waitForFunction(html => document.querySelector('[data-laboratory-demo]').innerHTML !== html, moving);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  assert.equal(await lab.locator('[data-result]').count(), 0, slug);
+  await page.locator('.lesson-stages a[href="#laboratory"]').click();
   const inputs = lab.locator('input[type=range]');
   const feedback = lab.locator('[data-result]');
   async function setValue(value) {

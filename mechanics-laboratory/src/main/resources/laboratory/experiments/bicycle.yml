@@ -38,6 +38,7 @@ prokhover:
           en:
             fallback: Climbing 4.2 m takes one pedal turn with 16 rear teeth or two turns at half the pedal force with 32 rear teeth.
             labels:
+              animation: Follow the red markers. The front chainring has 36 teeth and the rear sprocket has 24. Two turns of the pedals drive the rear wheel through three turns.
               times: ×
               torqueMultiplier: Wheel torque relative to pedal torque
               travelled: Distance travelled

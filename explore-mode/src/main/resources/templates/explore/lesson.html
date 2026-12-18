@@ -8,6 +8,11 @@
   <article class="lesson-book" aria-labelledby="lesson-title"
            th:data-laboratory-topic="${laboratoryExperiment != null ? topic.urlSlug : null}">
     <th:block th:if="${laboratoryExperiment != null}">
+      <nav class="lesson-stages" aria-label="Lesson sections">
+        <a href="#theory">Theory</a>
+        <a th:href="|#${topic.urlSlug}-animation|">Animation</a>
+        <a href="#laboratory" th:text="${laboratoryLabel}">Laboratory</a>
+      </nav>
       <template th:replace="~{laboratory/experiment :: labels}"></template>
       <template th:replace="~{laboratory/experiment :: challenges}"></template>
     </th:block>
@@ -20,6 +25,7 @@
              th:classappend="${lesson.layout.cssClass}">
       <th:block th:if="${status.first}">
         <nav th:replace="~{explore/fragments/breadcrumb :: breadcrumb}"></nav>
+        <p id="theory" class="lesson-stage-label" th:if="${laboratoryExperiment != null}">Theory</p>
       </th:block>
 
       <div class="lesson-intro">
@@ -63,6 +69,7 @@
       </section>
     </section>
     <th:block th:if="${laboratoryExperiment != null}">
+      <div th:replace="~{laboratory/experiment :: demonstration}"></div>
       <div th:replace="~{laboratory/experiment :: experiment}"></div>
     </th:block>
   </article>

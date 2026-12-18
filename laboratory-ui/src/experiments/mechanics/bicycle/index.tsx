@@ -69,14 +69,14 @@ function BicycleScene({ inputs, turns, copy }: { inputs: BicycleInputs; turns: n
   );
 }
 
-export function Lab({ copy, challenges }: LabProps) {
+export function Lab({ copy, challenges, demo }: LabProps) {
   const controls = [
     { key: 'front', min: 24, max: 52, step: 2, unit: 'teeth' },
     { key: 'rear', min: 12, max: 36, step: 2, unit: 'teeth' },
     { key: 'cadence', min: 40, max: 110, step: 5, unit: 'rpm' },
   ] as const;
 
-  return <MechanicsLab copy={copy} defaults={standardBicycle} controls={controls} challenges={challenges}
+  return <MechanicsLab demo={demo} copy={copy} defaults={standardBicycle} controls={controls} challenges={challenges}
     simulate={simulateBicycle} speed={0.65}
     scene={(inputs, turns) => <BicycleScene inputs={inputs} turns={turns ?? 0} copy={copy} />}
     metrics={inputs => {

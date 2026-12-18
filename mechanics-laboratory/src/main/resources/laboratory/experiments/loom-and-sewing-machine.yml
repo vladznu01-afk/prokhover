@@ -19,6 +19,7 @@ prokhover:
           en:
             fallback: A loom interlaces threads to make cloth. A sewing machine joins existing fabric. A 2 mm stitch gives 50 stitches per 10 cm, while a 5 mm stitch gives 20.
             labels:
+              animation: Watch the needle and the cloth. The fabric advances while the needle is clear. The distance between successive punctures sets the stitch length.
               sewCloseUp: "Below the fabric. The hook catches the red loop and carries it around the bobbin."
               weaveCloseUp: "Two passes up close. The red thread alternates over and under the blue threads."
               weave: Loom

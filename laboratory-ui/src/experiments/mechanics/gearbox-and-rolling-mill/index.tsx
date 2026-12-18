@@ -110,8 +110,8 @@ function RollingScene({ copy, settings, inputTurns, demo = false }: {
   </div>;
 }
 
-export function Lab({ copy, challenges }: LabProps) {
-  return <MechanicsLab challenges={challenges} copy={copy} defaults={rollingDefaults}
+export function Lab({ copy, challenges, demo }: LabProps) {
+  return <MechanicsLab demo={demo} challenges={challenges} copy={copy} defaults={rollingDefaults}
     controls={[
       { key: 'driveTeeth', min: 16, max: 30, step: 2, unit: 'teeth' },
       { key: 'drivenTeeth', min: 32, max: 54, step: 2, unit: 'teeth' },

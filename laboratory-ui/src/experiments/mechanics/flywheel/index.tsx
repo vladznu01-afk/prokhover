@@ -68,8 +68,8 @@ function labPhase(frame: FlywheelFrame) {
   return frame.charging ? 'charging' : 'releasing';
 }
 
-export function Lab({ copy, challenges }: LabProps) {
-  return <MechanicsLab challenges={challenges} copy={copy} defaults={flywheelDefaults}
+export function Lab({ copy, challenges, demo }: LabProps) {
+  return <MechanicsLab demo={demo} challenges={challenges} copy={copy} defaults={flywheelDefaults}
     controls={[
       { key: 'rimMass', min: 4, max: 16, step: 2, unit: 'kg' },
       { key: 'pulse', min: 1, max: 4, step: 0.5, unit: 'torqueUnit' },
