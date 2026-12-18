@@ -8,7 +8,6 @@ import com.prokhover.model.SiteRoutes
 import com.prokhover.service.ContentService
 import com.prokhover.service.SeoService
 import com.prokhover.service.SeoService.Breadcrumb
-import jakarta.servlet.http.HttpServletRequest
 import org.springframework.http.HttpStatus
 import org.springframework.stereotype.Controller
 import org.springframework.ui.Model
@@ -21,7 +20,7 @@ import org.springframework.web.server.ResponseStatusException
 import org.springframework.web.servlet.view.RedirectView
 
 @Controller
-@RequestMapping("", "/en")
+@RequestMapping("", "/en", "/ru")
 class ContentController(
     private val content: ContentService,
     private val learning: LearningLessonService,
@@ -49,10 +48,7 @@ class ContentController(
     )
 
     @GetMapping("", "/")
-    fun home(@ModelAttribute("language") language: SiteLanguage, model: Model, request: HttpServletRequest): Any {
-        if (request.requestURI.removePrefix(request.contextPath) == "/en") {
-            return permanentRedirect(language.url("/")).apply { setPropagateQueryParams(true) }
-        }
+    fun home(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
         val labels = content.site(language).labels
         model.addAttribute("localizedPath", "/")
         model.addAttribute("seo", seo.page(language, "/", labels.homeSeoTitle, labels.homeSeoDescription))
@@ -78,9 +74,10 @@ class ContentController(
         return "information"
     }
 
-    @GetMapping("/learning-mode")
+    @GetMapping("/learning-mode", "/learning-mode/page/{number:[0-9]+}")
     fun learningMode(
         @ModelAttribute("language") language: SiteLanguage,
+        @PathVariable(required = false) number: Int?,
         @RequestParam(required = false) page: Int?,
         @RequestParam(required = false) topic: String?,
         model: Model
@@ -97,10 +94,10 @@ class ContentController(
             }
             return permanentRedirect(language.url(path))
         }
-        val catalogPage = learning.catalogPage(page ?: 1)
+        val catalogPage = learning.catalogPage(number ?: page ?: 1)
         val labels = content.site(language).labels
         val path = catalogPath(catalogPage.number)
-        if (page != null && (page == 1 || page != catalogPage.number)) {
+        if (page != null || number != null && number != catalogPage.number) {
             return permanentRedirect(language.url(path))
         }
         val sections = catalogPage.chapters.joinToString(", ") { it.title.getValue(language.code) }
@@ -175,7 +172,6 @@ class ContentController(
         return RedirectView(language.url(topic.path) + anchor, true).apply {
             setStatusCode(HttpStatus.MOVED_PERMANENTLY)
             setExposeModelAttributes(false)
-            setPropagateQueryParams(true)
         }
     }
 
@@ -201,11 +197,15 @@ class ContentController(
         return "categories"
     }
 
-    @GetMapping("/category/{slug}", "/category/{slug}/{subcategory}")
+    @GetMapping(
+        "/category/{slug}", "/category/{slug}/{subcategory}",
+        "/category/{slug}/page/{number:[0-9]+}", "/category/{slug}/{subcategory}/page/{number:[0-9]+}"
+    )
     fun category(
         @ModelAttribute("language") language: SiteLanguage,
         @PathVariable slug: String,
         @PathVariable(required = false) subcategory: String?,
+        @PathVariable(required = false) number: Int?,
         @RequestParam(required = false) page: Int?,
         model: Model
     ): Any {
@@ -222,9 +222,9 @@ class ContentController(
         }
         val articles = selected?.articles ?: category.articles
         val pageCount = SiteRoutes.categoryPageCount(articles.size)
-        val currentPage = (page ?: 1).coerceIn(1, pageCount)
+        val currentPage = (number ?: page ?: 1).coerceIn(1, pageCount)
         val pagePath = SiteRoutes.page(path, currentPage)
-        if (former != null || (page != null && (page == 1 || page != currentPage))) {
+        if (former != null || page != null || number != null && number != currentPage) {
             return permanentRedirect(language.url(pagePath))
         }
         val articlesPerPage = SiteRoutes.articlesPerPage

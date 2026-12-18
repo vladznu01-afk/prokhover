@@ -4,9 +4,7 @@ When several programs accept requests on one computer, port numbers help send ea
 
 ## Start the server
 
-You’ll need Python 3. Open Bash and run:
-
-If `cd` reports an error, stop at that line and check the path.
+Use an empty practice directory so the Python 3 server has no personal files to serve. If the directory change fails, stop before starting the listener. Keep this shell open while you inspect its port from another one.
 
 ```bash
 mkdir -p ~/linux-practice/port-demo

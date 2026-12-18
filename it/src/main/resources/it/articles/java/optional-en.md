@@ -1,33 +1,39 @@
 # How Java Optional Handles Missing Values
 
-How Java’s Optional represents a missing value and how to choose a fallback when an Optional is empty.
+What should a receipt print when a customer leaves the pickup note blank? An `Optional<String>` represents a value that may be missing. A string of spaces is still a value until you decide how to treat it.
 
-## Try the example in Java 17 or later
+## Handle a missing field and an empty message
 
 ~~~java
 import java.util.Optional;
 
-class Example {
+class PickupNote {
     public static void main(String[] args) {
-        System.out.println(Optional.ofNullable("  Ana  ").map(String::trim).orElse("guest"));
+        for (String note : new String[] {null, "   ", "  Side door "}) {
+            String line = Optional.ofNullable(note)
+                .map(String::strip)
+                .filter(text -> !text.isEmpty())
+                .orElse("Front desk");
+            System.out.println(line);
+        }
     }
 }
 ~~~
 
-Expected output
-
-~~~text
-Ana
-~~~
-
-## How the result is built
-
-The value is present, so map removes surrounding spaces and orElse returns the trimmed name. Optional describes at most one value.
-
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Change one thing
+Each receipt takes a slightly different route.
 
-Use (String) null instead of the name and the result becomes guest. A string of spaces gives an empty string after trimming. Add .filter(s -> !s.isEmpty()) after map to use the fallback in that case too.
+~~~text
+Front desk
+Front desk
+Side door
+~~~
 
-[How Java Stream map() Transforms Elements](/en/category/it-tech/articles/java/map)
+For `null`, the optional starts empty and skips both operations. For spaces, trimming produces an empty string that fails the filter. The third note survives with the padding removed.
+
+## When the fallback takes work
+
+A literal like `"Front desk"` costs little. If you need a store lookup, `orElseGet(store::pickupPoint)` calls the lookup only when the optional is empty. With `orElse(store.pickupPoint())`, Java evaluates the argument even when the customer supplied a note.
+
+Compare trimming one optional note with [transforming every element of a stream](/en/category/it-tech/articles/java/map).

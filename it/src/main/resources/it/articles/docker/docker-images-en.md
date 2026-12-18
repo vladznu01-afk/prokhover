@@ -46,9 +46,9 @@ When you later run a container from that image, Docker does not download it agai
 
 On a server, the same idea applies. The server pulls images into its own local Docker storage. Your laptop image cache and the server image cache are separate. Pushing an image to a registry is what lets another machine pull the same artifact.
 
-## Commands to run and inspect
+## Trace an nginx tag to its local image
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+Compare the registry search results with the local listing after the pull. Find the row for tag `1.27` and compare its short image ID with the beginning of the full ID in the inspection output, after the algorithm prefix. The history view then shows which steps added size.
 
 ```bash
 docker search nginx

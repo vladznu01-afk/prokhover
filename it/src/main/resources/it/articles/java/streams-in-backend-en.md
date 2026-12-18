@@ -1,35 +1,38 @@
-# Stream API in Backend
+# Building a Backend Response with Java Streams
 
-How to use Java streams in backend code to select objects, transform data and prepare a response for the client.
+An order screen needs item names and quantities for the signed-in customer. The internal records also contain customer IDs and warehouse notes. How can a service keep those fields out of its response?
 
-## Try the example in Java 17 or later
+## Build a separate response record in Java 17
 
 ~~~java
 import java.util.List;
 
-class Example {
+class OrderSummary {
     public static void main(String[] args) {
-        record Order(long userId, String item) {}
-        var orders = List.of(new Order(7, "pen"), new Order(8, "book"));
-        System.out.println(orders.stream().filter(o -> o.userId() == 7).map(Order::item).toList());
+        record Order(int owner, String item, int qty, String bin) {}
+        record Line(String item, int qty) {}
+        var orders = List.of(new Order(7, "Pen", 2, "A5"),
+                             new Order(8, "Pad", 1, "B1"));
+        int customer = 7;
+        List<Line> response = orders.stream()
+            .filter(order -> order.owner() == customer)
+            .map(order -> new Line(order.item(), order.qty()))
+            .toList();
+        System.out.println(response);
     }
 }
 ~~~
 
-Expected output
-
-~~~text
-[pen]
-~~~
-
-## How the result is built
-
-The first operation keeps the order for user 7. The second extracts its item. If you extract the item first, the following operation only sees a string and cannot check the user ID.
-
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Change one thing
+The ownership check needs the original record. Once that check passes, constructing a `Line` limits the fields available to the response serializer. Java prints this diagnostic representation of the list.
 
-Select user 9 instead. The list is empty because no order matches. This example operates on data already in memory. For a large table, apply the selection in the database query.
+~~~text
+[Line[item=Pen, qty=2]]
+~~~
 
-[Java Stream filter() and Predicate Examples](/en/category/it-tech/articles/java/filter)
+## Check an account with no orders
+
+Set the customer to 9. The result should be an empty list. In a real service, obtain the customer identity from the authenticated session and enforce access when querying the database. Fetch only the required fields for that customer. Filtering an already loaded list here illustrates the order of operations.
+
+Practice [writing a predicate that keeps only matching records](/en/category/it-tech/articles/java/filter) before constructing the response.

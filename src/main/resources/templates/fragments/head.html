@@ -39,7 +39,7 @@
   </th:block>
   <link rel="stylesheet" th:href="@{/css/learning.css(v=13)}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
   <link rel="stylesheet" th:href="@{/css/explore-pagination.css}" th:if="${catalogPage != null}">
-  <script defer th:src="@{/js/explore-pagination.js(v=3)}" th:if="${catalogPage != null}"></script>
+  <script defer th:src="@{/js/explore-pagination.js(v=4)}" th:if="${catalogPage != null}"></script>
   <link rel="stylesheet" th:href="@{/css/it.css(v=3)}" th:if="${#strings.startsWith(localizedPath, '/category/it-tech')}">
   <th:block th:if="${#strings.startsWith(localizedPath, '/category/it-tech/articles/prompt/')}">
     <link rel="stylesheet" th:href="@{/articles/shared/prompt-engineering/course.css}">

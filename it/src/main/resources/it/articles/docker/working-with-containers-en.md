@@ -46,12 +46,12 @@ This distinction matters for debugging. `docker ps` only shows containers from t
 
 Files written inside the container are not automatically files in your project directory. They live in the container writable layer unless you mount a volume or bind mount. Logs are collected by Docker from the container process output.
 
-## Commands to run and inspect
+## Watch one browser request reach nginx
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+After starting `web`, visit `http://localhost:8080/` and find the GET request in the logs. Open a shell inside the running server and inspect `/usr/share/nginx/html`. Type `exit` to return to the host before inspecting and stopping the container.
 
 ```bash
-docker run -d --name web -p 8080:80 nginx:1.27
+docker run -d --name web -p 127.0.0.1:8080:80 nginx:1.27
 docker logs web
 docker exec -it web sh
 docker inspect web

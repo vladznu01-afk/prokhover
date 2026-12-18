@@ -44,15 +44,15 @@ This is why `db:5432` can work from an API container, while your browser cannot 
 
 On a server, the same distinction applies. External users reach public host ports or a reverse proxy. Containers reach each other through Docker networks and service names.
 
-## Commands to run and inspect
+## Resolve the database name from a neighboring container
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+Create a disposable database with a random password using OpenSSL. The temporary Alpine container asks Docker for the address of `db`. A returned IP confirms name resolution. Check database readiness separately with the last command and retry it if PostgreSQL is still starting.
 
 ```bash
 docker network create app-net
-docker run -d --name db --network app-net postgres:16
+docker run -d --name db --network app-net -e POSTGRES_PASSWORD="$(openssl rand -hex 16)" postgres:16
 docker run --rm --network app-net alpine nslookup db
-docker run -p 8080:8080 --network app-net app:dev
+docker exec db pg_isready -U postgres
 ```
 
 ## Reference table

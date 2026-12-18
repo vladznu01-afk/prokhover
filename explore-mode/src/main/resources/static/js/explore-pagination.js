@@ -47,8 +47,8 @@
     if (url.hash === '#topic-mechanics/loom-and-sewing-machine') return 'industry/loom-and-sewing-machine';
     if (url.hash.startsWith('#topic-')) return url.hash.slice('#topic-'.length);
     const chapter = url.hash.startsWith('#chapter-') ? url.hash.slice('#chapter-'.length) : '';
-    return firstTopicByChapter.get(chapter)
-      ?? (url.searchParams.has('page') ? serverTopic : firstCatalogTopic);
+    const page = chapterLinks.find(link => new URL(link.href).pathname === url.pathname);
+    return firstTopicByChapter.get(chapter) ?? firstTopicByChapter.get(page?.dataset.chapterLink) ?? serverTopic;
   }
 
   function paginate() {

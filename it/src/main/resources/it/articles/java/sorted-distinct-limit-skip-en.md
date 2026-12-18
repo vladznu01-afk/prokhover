@@ -1,33 +1,37 @@
 # Sorting and Paging Java Streams with sorted, distinct, skip and limit
 
-Sort a Java stream, remove duplicates and select a slice of elements. See why the order of skip() and limit() matters.
+A scoreboard shows two different scores per page. Two players share first place. Which scores should the second page show? Decide what counts as one row before calculating how many rows to skip.
 
-## Try the example in Java 17 or later
+## Page through distinct scores in descending order
 
 ~~~java
+import java.util.Comparator;
 import java.util.List;
 
-class Example {
+class ScorePage {
     public static void main(String[] args) {
-        System.out.println(List.of(4, 2, 4, 1, 3).stream().distinct().sorted().skip(1).limit(2).toList());
+        var scores = List.of(70, 90, 80, 90, 60);
+        int page = 2;
+        int size = 2;
+        var rows = scores.stream().distinct()
+            .sorted(Comparator.reverseOrder())
+            .skip((long) (page - 1) * size)
+            .limit(size).toList();
+        System.out.println(rows);
     }
 }
 ~~~
 
-Expected output
-
-~~~text
-[2, 3]
-~~~
-
-## How the result is built
-
-Removing duplicates and sorting gives [1, 2, 3, 4]. Skipping the first number leaves [2, 3, 4]. The limit keeps the first two of those.
-
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Change one thing
+Removing the tie and ordering the scores produces `[90, 80, 70, 60]`. Page one takes the first two rows. Skipping those two leaves the next pair.
 
-Swap skip and limit. The limit first selects [1, 2], so skipping one leaves only [2]. For a page of two items, skip the offset before applying the page size.
+~~~text
+[70, 60]
+~~~
 
-[How a Java Stream Pipeline Works](/en/category/it-tech/articles/java/stream-api)
+## Why a score might appear twice
+
+Move `distinct()` just after `skip(...)`. The first two raw entries in sorted order are both 90, so the second page now starts at 80. Page one also displays 80 because it removes the tie before taking two rows. Apply the same grouping and ordering rules to the complete input before cutting any page.
+
+Trace [when a stream starts processing entries](/en/category/it-tech/articles/java/stream-api) to see why a terminal operation matters.

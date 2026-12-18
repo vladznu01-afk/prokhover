@@ -9,7 +9,7 @@ import org.springframework.web.servlet.view.RedirectView
 
 @Controller
 class LaboratoryController {
-    @GetMapping("/laboratory", "/en/laboratory")
+    @GetMapping("/laboratory", "/en/laboratory", "/ru/laboratory")
     fun legacyLaboratory(@ModelAttribute("language") language: SiteLanguage): RedirectView =
         RedirectView(language.url("/learning-mode/lever#laboratory"), true).apply {
             setStatusCode(HttpStatus.MOVED_PERMANENTLY)

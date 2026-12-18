@@ -96,11 +96,11 @@ class SeoTests {
         assertTrue("$origin/en/learning-mode/lenses-and-refraction" !in urls)
         assertTrue("$origin/en/learning-mode/newtons-laws" !in urls)
         assertTrue("$origin/en/category/it-tech" in urls)
-        assertTrue("$origin/en/category/home-garden?page=1" !in urls)
+        assertTrue(urls.none { '?' in it || '#' in it })
         assertTrue("$origin/en/laboratory" !in urls)
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
         assertTrue(urls.none { "?topic=" in it })
-        assertTrue("$origin/en/learning-mode?page=7" in urls)
+        assertTrue("$origin/en/learning-mode/page/7" in urls)
         assertEquals(0, xml.getElementsByTagNameNS("http://www.w3.org/1999/xhtml", "link").length)
 
         val images = xml.getElementsByTagNameNS("http://www.google.com/schemas/sitemap-image/1.1", "loc")
@@ -179,7 +179,7 @@ class SeoTests {
         )
         val topicId = Regex("""id="topic-mechanics/([a-z-]+)"""")
         val base = "/en/learning-mode"
-        val catalog = get("$base?page=4")
+        val catalog = get("$base/page/4")
         assertEquals(200, catalog.statusCode())
         val visibleCatalog = catalog.body().substringBefore("""<template id="explore-all-chapters">""")
         assertEquals(expected, topicId.findAll(visibleCatalog).map { it.groupValues[1] }.toList())
@@ -196,7 +196,7 @@ class SeoTests {
         assertEquals(301, oldCatalog.statusCode())
         val destination = URI.create(oldCatalog.headers().firstValue("location").orElseThrow())
         assertEquals(movedTopic, destination.toString())
-        val industryCatalog = get("$base?page=5").body()
+        val industryCatalog = get("$base/page/5").body()
             .substringBefore("""<template id="explore-all-chapters">""")
         assertTrue("""id="topic-industry/loom-and-sewing-machine"""" in industryCatalog)
     }
@@ -212,12 +212,12 @@ class SeoTests {
         }
 
         val category = "/en/category/science"
-        val secondPage = get("$category?page=2")
+        val secondPage = get("$category/page/2")
         assertEquals(200, secondPage.statusCode())
         val pagination = secondPage.body().substringAfter("""<nav class="pagination"""").substringBefore("</nav>")
         assertTrue("""href="$category"""" in pagination)
         assertTrue("?page=1" !in pagination)
-        assertTrue("""rel="canonical" href="$origin$category?page=2"""" in secondPage.body())
+        assertTrue("""rel="canonical" href="$origin$category/page/2"""" in secondPage.body())
     }
 
     @Test
@@ -231,13 +231,13 @@ class SeoTests {
         val response = get("$base?topic=art%2Fpoetry")
         assertEquals(301, response.statusCode())
         val target = URI.create(response.headers().firstValue("location").orElseThrow())
-        assertEquals(base, target.path)
-        assertEquals("page=7", target.query)
+        assertEquals("$base/page/7", target.path)
+        assertEquals(null, target.query)
         assertEquals("topic-art/poetry", target.fragment)
 
-        val catalog = get("$base?page=7")
+        val catalog = get("$base/page/7")
         assertEquals(200, catalog.statusCode())
-        assertTrue("""rel="canonical" href="$origin$base?page=7"""" in catalog.body())
+        assertTrue("""rel="canonical" href="$origin$base/page/7"""" in catalog.body())
         assertTrue("""id="topic-art/poetry"""" in catalog.body())
     }
 
@@ -259,12 +259,12 @@ class SeoTests {
 
     @Test
     fun `rendered metadata follows the canonical route and availability`() {
-        val lesson = get("/en/learning-mode/making-fire?utm_source=example").body()
+        val lesson = get("/en/learning-mode/making-fire").body()
         assertTrue("""rel="canonical" href="$origin/en/learning-mode/making-fire"""" in lesson)
         assertTrue("hreflang" !in lesson && "language-switch" !in lesson)
         assertTrue("application/ld+json" in lesson && """"@type":"Article"""" in lesson)
         assertTrue("""name="robots" content="noindex,follow"""" in get("/en/learning-mode/lenses-and-refraction").body())
-        val secondPage = "/en/category/geography-nature?page=2"
+        val secondPage = "/en/category/geography-nature/page/2"
         val secondCategoryPage = get(secondPage).body()
         assertTrue("""rel="canonical" href="$origin$secondPage"""" in secondCategoryPage)
         assertTrue("· Page 2 — Prokhover</title>" in secondCategoryPage)
@@ -285,10 +285,10 @@ class SeoTests {
     }
 
     @Test
-    fun `canonical English home preserves campaign parameters and articles link to localized siblings`() {
+    fun `canonical English home drops campaign parameters and articles link to localized siblings`() {
         val alias = get("/en?utm_source=example")
         assertEquals(301, alias.statusCode())
-        assertEquals("/en/?utm_source=example", alias.headers().firstValue("location").orElseThrow())
+        assertEquals("/en/", alias.headers().firstValue("location").orElseThrow())
         for (route in listOf("/", "/learning-mode/lever", "/article/california-gold-rush")) {
             val response = get("/en" + route)
             assertEquals(200, response.statusCode())
@@ -305,8 +305,12 @@ class SeoTests {
     fun `legacy pages redirect directly to their English equivalents`() {
         for ((path, target) in mapOf(
             "/" to "/en/",
-            "/article/static-electricity?utm_source=test" to "/en/article/static-electricity?utm_source=test",
-            "/learning-mode?page=2" to "/en/learning-mode?page=2",
+            "/article/static-electricity?utm_source=test" to "/en/article/static-electricity",
+            "/ru/learning-mode?page=2&lang=ru" to "/en/learning-mode/page/2",
+            "/en/category/geography-nature?page=2" to "/en/category/geography-nature/page/2",
+            "/en/learning-mode/page/1" to "/en/learning-mode",
+            "/en/article/static-electricity?lang=ru" to "/en/article/static-electricity",
+            "/learning-mode?page=2" to "/en/learning-mode/page/2",
             "/category/it-tech" to "/en/category/it-tech",
             "/category/home-garden/garden" to "/en/category/geography-nature/garden",
             "/en/category/home-garden/food" to "/en/category/culture/food",

@@ -15,7 +15,7 @@ import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.server.ResponseStatusException
 
 @Controller
-@RequestMapping(SiteRoutes.it, "/en" + SiteRoutes.it)
+@RequestMapping(SiteRoutes.it, "/en" + SiteRoutes.it, "/ru" + SiteRoutes.it)
 class ItController(private val catalog: ItCatalogService, private val seo: SeoService) {
     @ModelAttribute("itLabels")
     fun labels(@ModelAttribute("language") language: SiteLanguage) = catalog.labels(language.code)

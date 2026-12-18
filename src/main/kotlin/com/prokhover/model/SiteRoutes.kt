@@ -13,7 +13,7 @@ object SiteRoutes {
     fun course(slug: String) = "$it/courses/$slug"
     fun itArticle(key: String) = "$it/articles/$key"
 
-    fun page(path: String, number: Int) = if (number == 1) path else "$path?page=$number"
+    fun page(path: String, number: Int) = if (number == 1) path else "$path/page/$number"
 
     fun categoryPageCount(articleCount: Int) = maxOf(1, (articleCount + articlesPerPage - 1) / articlesPerPage)
 }

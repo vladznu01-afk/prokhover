@@ -1,38 +1,36 @@
 # Predicate, Function, Consumer and Supplier
 
-Choose a Java functional interface for testing a condition, transforming input, performing an action or supplying a value.
+Which Java interface fits a callback? Trace what crosses the boundary of the call. A print desk needs a job name, a decision about printing, a formatted label and a way to send it to the printer.
 
-## Try the example in Java 17 or later
+## Connect four callbacks for one job
 
 ~~~java
 import java.util.function.*;
 
-class Example {
+class PrintDesk {
     public static void main(String[] args) {
-        Supplier<String> source = () -> "Ada";
-        Predicate<String> keep = s -> !s.isEmpty();
-        Function<String, Integer> size = String::length;
-        Consumer<Integer> show = System.out::println;
-        String name = source.get();
-        if (keep.test(name)) show.accept(size.apply(name));
+        Supplier<String> next = () -> "invoice";
+        Predicate<String> ready = name -> !name.isBlank();
+        Function<String, String> label = name -> "Print " + name;
+        Consumer<String> printer = System.out::println;
+        String job = next.get();
+        if (ready.test(job)) {
+            printer.accept(label.apply(job));
+        }
     }
 }
 ~~~
 
-Expected output
-
-~~~text
-3
-~~~
-
-## How the result is built
-
-The supplier provides a name with no input. The predicate tests it. The function converts it into an integer. The consumer prints that integer and returns no value.
-
 ![Java streams and lambdas](/it-assets/images/java/diagrams/lambda-functional.avif)
 
-## Change one thing
+The supplier takes no argument and returns the job. The predicate takes that name and returns a boolean. The function turns the name into a label. The consumer receives the label and prints it, returning no value.
 
-Return an empty string from the supplier. The test fails and nothing prints. A function applied directly to that string would have returned zero.
+~~~text
+Print invoice
+~~~
 
-[Java Method References and Lambda Expressions](/en/category/it-tech/articles/java/method-references)
+## Predict which calls disappear
+
+Make the supplier return a single space. The predicate still runs, but the condition prevents both formatting and printing. If you later need a character count, declare `Function<String, Integer> size = String::length;`. A function can change the type of its input as well as its value.
+
+Explore how [method references supply callbacks](/en/category/it-tech/articles/java/method-references) for checking and printing ticket codes.

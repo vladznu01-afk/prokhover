@@ -47,9 +47,9 @@ Locally, both steps may happen on your laptop. In CI, both steps may happen on a
 
 Testcontainers also needs a Docker environment. When tests run locally, Testcontainers talks to local Docker. When tests run in CI, it talks to Docker available in the CI environment. If Docker is not available there, those integration tests cannot start containers.
 
-## Commands to run and inspect
+## Check which Spring build Compose launches
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+Start beside the Maven wrapper. After packaging, compare the JAR filename under `target/` with the source in the Dockerfile’s COPY instruction. Check that the Compose service named `api` uses `spring-api:dev`. A different tag can leave you testing yesterday’s build.
 
 ```bash
 ./mvnw clean package

@@ -1,34 +1,35 @@
-# collect() and Collectors
+# Grouping Books by Shelf with Java Stream collect()
 
-Use collect() and Collectors to turn a stream into a list, set or map and group elements by a key.
+A librarian has a pile of returns. Which books belong on each shelf? The key for each group is the shelf code. Several titles can share it, so each key needs room for a list.
 
-## Try the example in Java 17 or later
+## Group books and keep just the titles
 
 ~~~java
 import java.util.List;
 import java.util.stream.Collectors;
 
-class Example {
+class ReturnDesk {
     public static void main(String[] args) {
-        System.out.println(List.of("Ada", "Li", "Jo").stream().collect(Collectors.groupingBy(String::length)));
+        record Book(String shelf, String title) {}
+        var returns = List.of(new Book("A", "Dune"), new Book("B", "Emma"),
+                              new Book("A", "Solaris"));
+        var shelves = returns.stream().collect(Collectors.groupingBy(
+            Book::shelf, Collectors.mapping(Book::title, Collectors.toList())));
+        System.out.println(shelves.get("A"));
     }
 }
 ~~~
 
-Expected output
-
-~~~text
-{2=[Li, Jo], 3=[Ada]}
-~~~
-
-## How the result is built
-
-Each name supplies a key through its length. Li and Jo share the same key, so both go into one list. The map may print its keys in either order.
-
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Change one thing
+The first book starts a group for A. Emma starts another group for B. Solaris joins the existing A group. The inner collector extracts a title as each book enters its group. Looking up A gives a predictable reading order even if the map displays its keys in a different order.
 
-Pass Collectors.counting() as the second argument to groupingBy. Key 2 now maps to the count 2 and key 3 to 1. Choose this when you only need group sizes.
+~~~text
+[Dune, Solaris]
+~~~
 
-[Summing Values with Java Stream reduce()](/en/category/it-tech/articles/java/reduce)
+## How many books need shelving?
+
+Replace the entire `Collectors.mapping(...)` expression with `Collectors.counting()`. The same lookup now returns `2`. This version keeps a running count per shelf, saving the space used by the title lists.
+
+If you need one total across all shelves, [combine values with reduce()](/en/category/it-tech/articles/java/reduce).

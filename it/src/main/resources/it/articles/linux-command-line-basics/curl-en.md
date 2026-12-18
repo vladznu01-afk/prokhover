@@ -4,9 +4,7 @@ When you open a page, your browser sends a request and receives a response. `cur
 
 ## Start the server in the first terminal
 
-You’ll need Python 3. Open Bash and run:
-
-If `cd` reports an error, stop at that line and check the path.
+Create a tiny JSON file in a dedicated directory. Check that `cd` succeeds before writing the file. The Python 3 server will return those exact bytes, so you can compare the response with the file you made.
 
 ```bash
 mkdir -p ~/linux-practice/http-demo

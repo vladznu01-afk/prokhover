@@ -1,33 +1,35 @@
 # Java Method References and Lambda Expressions
 
-When a Java method reference can replace a lambda and how to read the double colon syntax.
+How does Java know which object should receive a method call when you write `String::strip`? Expand the reference into a lambda and look for the value on the left of the dot.
 
-## Try the example in Java 17 or later
+## Compare a method on each code with a method on one list
 
 ~~~java
 import java.util.List;
 
-class Example {
+class TicketCodes {
     public static void main(String[] args) {
-        System.out.println(List.of("Ana", "Li").stream().map(String::length).toList());
+        var valid = List.of("A1", "B2");
+        var scanned = List.of(" A1 ", "C3", "B2 ");
+        scanned.stream()
+            .map(String::strip)
+            .filter(valid::contains)
+            .forEachOrdered(System.out::println);
     }
 }
 ~~~
 
-Expected output
-
-~~~text
-[3, 2]
-~~~
-
-## How the result is built
-
-The reference String::length takes its receiver from the stream. For Ana, Java calls length() on the string Ana. The equivalent lambda is s -> s.length().
-
 ![Java streams and lambdas](/it-assets/images/java/diagrams/lambda-functional.avif)
 
-## Change one thing
+First, `String::strip` means `code -> code.strip()`. Each code supplies the object that receives the call. Next, `valid::contains` means `code -> valid.contains(code)`. The same list receives every call and the code becomes its argument.
 
-To add one to each length, use s -> s.length() + 1. The result becomes [4, 3]. A lambda lets you add the extra step directly.
+~~~text
+A1
+B2
+~~~
 
-[How Java Stream map() Transforms Elements](/en/category/it-tech/articles/java/map)
+## Which reference can move?
+
+Try moving the membership check ahead of trimming. Both valid codes now fail because the scanner added spaces. A reference describes a single call. When a rule combines several calls, a lambda such as `code -> valid.contains(code.strip())` makes that combination visible.
+
+See how [a method reference changes the output of map()](/en/category/it-tech/articles/java/map) when a parcel becomes a city name.

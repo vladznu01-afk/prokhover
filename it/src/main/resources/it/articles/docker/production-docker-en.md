@@ -47,15 +47,15 @@ The registry is the bridge between CI and production. CI builds the image and pu
 
 For larger systems, Kubernetes or another orchestrator replaces manual `docker run` or Compose commands. The Docker concepts still matter: images are artifacts, containers are runtime processes, logs go to stdout/stderr, and persistent data must be handled deliberately.
 
-## Commands to run and inspect
+## Match the running release to a commit
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+Treat this sequence as a deployment example. Substitute your staging registry and set `GIT_SHA` to the commit being tested. Build and push from the checkout. On the staging host, verify that the resolved Compose image uses that exact tag before updating the service. Check the startup logs against the expected release.
 
 ```bash
 docker build -t registry.example.com/api:${GIT_SHA} .
 docker push registry.example.com/api:${GIT_SHA}
 docker compose pull && docker compose up -d
-docker logs -f api
+docker compose logs -f api
 ```
 
 ## Reference table

@@ -46,13 +46,13 @@ The build context is sent from your project directory to the Docker builder. Thi
 
 A Dockerfile is therefore not a script that modifies your laptop. It creates image layers inside Docker’s build environment. If a `RUN apt-get install ...` appears in a Dockerfile, it installs packages into the image layer, not into your macOS, Windows, or host Linux system.
 
-## Commands to run and inspect
+## Inspect the cost of a Dockerfile change
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+Build from the directory containing the Dockerfile. For a service listening on port 8080, open `http://localhost:8080` while the container runs. Stop it with Ctrl+C and examine the image history. Change one COPY instruction, rebuild and compare the size of that layer.
 
 ```bash
 docker build -t app:dev .
-docker run --rm -p 8080:8080 app:dev
+docker run --rm -p 127.0.0.1:8080:8080 app:dev
 docker history app:dev
 ```
 

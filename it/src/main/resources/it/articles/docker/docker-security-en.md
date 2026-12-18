@@ -46,9 +46,9 @@ Image scanning can run locally, in CI, or in a registry. The strongest workflow 
 
 Secrets also depend on the environment. Local development may use a `.env` file with fake values. Production should use the platform secret mechanism, because real secrets should not live in image layers, Git history, or casual local files.
 
-## Commands to run and inspect
+## Compare runtime identity with image contents
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+Use a local test build tagged `app:prod`. Check the first run for permission errors under user 10001, then stop it before inspecting the build history. The Scout command requires the Docker Scout plugin. Compare its dependency findings with the configured user in the image inspection output. These checks cover separate risks.
 
 ```bash
 docker run --user 10001:10001 app:prod

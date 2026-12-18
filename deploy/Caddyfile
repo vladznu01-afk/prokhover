@@ -4,11 +4,15 @@ prokhover.com {
 	reverse_proxy 127.0.0.1:8080
 }
 
-www.prokhover.com {
+www.prokhover.com, http://www.prokhover.com, http://prokhover.com {
 	header Strict-Transport-Security "max-age=31536000"
-	redir https://prokhover.com{uri} permanent
-}
 
-http://www.prokhover.com {
-	redir https://prokhover.com{uri} permanent
+	# Let the application resolve old slugs, language prefixes and pagination in one hop.
+	reverse_proxy 127.0.0.1:8080 {
+		header_down Location "^/en/" "https://prokhover.com/en/"
+		@canonical status 2xx 304
+		handle_response @canonical {
+			redir https://prokhover.com{path} permanent
+		}
+	}
 }

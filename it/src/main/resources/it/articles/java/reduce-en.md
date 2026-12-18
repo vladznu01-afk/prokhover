@@ -1,33 +1,33 @@
 # Summing Values with Java Stream reduce()
 
-How reduce() combines Java stream elements into one result and how the identity value and accumulator work together.
+A cyclist records the distance of each ride. How far did they travel this week? With `reduce`, each ride updates one running total. The starting value also answers the question for a week without rides.
 
-## Try the example in Java 17 or later
+## Follow the total in kilometres
 
 ~~~java
 import java.util.List;
 
-class Example {
+class TripDistance {
     public static void main(String[] args) {
-        System.out.println(List.of(4, 7, 2).stream().reduce(0, Integer::sum));
+        var rides = List.of(8, 12, 5);
+        int km = rides.stream().reduce(0, Integer::sum);
+        System.out.println(km + " km");
     }
 }
 ~~~
 
-Expected output
-
-~~~text
-13
-~~~
-
-## How the result is built
-
-The accumulator starts at zero. Adding 4, then 7, then 2 gives the successive totals 4, 11 and 13. Zero is the identity because adding it leaves a number unchanged.
-
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Change one thing
+Starting at zero, add eight to reach eight, then twelve to reach twenty. The last five kilometres bring the total to twenty-five.
 
-Use List.<Integer>of() as the source. No addition takes place and the result is 0. The overload without an identity returns an empty Optional for an empty stream.
+~~~text
+25 km
+~~~
 
-[How Java Optional Handles Missing Values](/en/category/it-tech/articles/java/optional)
+## Why the starting value matters
+
+Zero is the identity for addition because adding it preserves any distance. Try `List.<Integer>of()` for an empty week. The combining function never runs, so the answer is zero.
+
+If the cyclist had already ridden ten kilometres before recording started, add ten **after** the reduction. A parallel reduction can start several partial totals, each with its own identity. Starting each at ten could count the earlier ride several times.
+
+When no starting value makes sense, the single-argument call `rides.stream().reduce(Integer::sum)` returns an `Optional<Integer>`. Learn how to [handle an absent result](/en/category/it-tech/articles/java/optional).

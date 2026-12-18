@@ -50,9 +50,9 @@ On Linux, the daemon works directly with the Linux kernel. On macOS and Windows,
 
 Docker Hub or another registry is remote. It stores images. Your machine pulls an image from the registry, then the local Docker daemon creates a container from it. After that, the container runs locally unless you are connected to a remote Docker host.
 
-## Commands to run and inspect
+## Find the container after it exits
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+Check that Docker reports both a client and a server. Run the greeting image, then look for its row in the list of all containers. An exit code of zero means the greeting finished successfully. Replace `<container-id>` with the ID from that row before removing it.
 
 ```bash
 docker version

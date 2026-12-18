@@ -1,33 +1,34 @@
 # How Java Stream map() Transforms Elements
 
-How map() transforms each element of a Java stream and why the output type can differ from the input type.
+A parcel desk needs one printable label per tracking number. Two parcels have the same destination. Will the label printer still get two entries? Java’s `map()` applies a conversion once per input element as the pipeline is consumed.
 
-## Try the example in Java 17 or later
+## Turn parcel records into printable strings
 
 ~~~java
 import java.util.List;
 
-class Example {
+class ParcelLabels {
     public static void main(String[] args) {
-        System.out.println(List.of("Ada", "Lin", "Jo").stream().map(String::length).toList());
+        record Parcel(int id, String city) {}
+        var queue = List.of(new Parcel(41, "Brno"), new Parcel(42, "Brno"));
+        List<String> labels = queue.stream()
+            .map(p -> p.id() + " to " + p.city())
+            .toList();
+        System.out.println(labels);
     }
 }
 ~~~
 
-Expected output
-
-~~~text
-[3, 3, 2]
-~~~
-
-## How the result is built
-
-Each name becomes its length. Ada and Lin both produce 3 and both results stay in the list. The stream changes from strings to integers.
-
 ![Java streams and lambdas](/it-assets/images/java/diagrams/stream-pipeline.avif)
 
-## Change one thing
+Read the expression inside `map` for parcel 41. The two accessors supply a number and a city. Joining them with text produces a string, so the next stage receives strings and the original queue still holds parcels.
 
-Replace String::length with String::toUpperCase. The result is [ADA, LIN, JO]. The number of elements stays the same even though the result type now stays String.
+~~~text
+[41 to Brno, 42 to Brno]
+~~~
 
-[Java Stream filter() and Predicate Examples](/en/category/it-tech/articles/java/filter)
+## When different inputs give the same label
+
+Change the conversion to `Parcel::city`. The output becomes `[Brno, Brno]`. Each parcel still contributes a label. For a list of destinations served today, add `distinct()` after the conversion. Removing duplicates earlier would keep both records because their IDs differ.
+
+To leave parcels out of a print run, [apply a filter before generating labels](/en/category/it-tech/articles/java/filter).

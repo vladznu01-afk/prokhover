@@ -46,9 +46,9 @@ Compose is not a remote deployment system by itself. If you run it on your lapto
 
 This is why environment files and volume paths must be treated carefully. A bind mount path that exists on your laptop may not exist on the server. A `.env` file used locally may be inappropriate for production secrets.
 
-## Commands to run and inspect
+## Check the configuration before starting services
 
-Run these commands in a terminal on the machine where Docker is installed. For local learning, that is your laptop terminal. For a VPS, first connect to the server with SSH, then run the commands there. Do not paste commands blindly: run one command, inspect what changed, then run the next one.
+Open the project directory containing the Compose file. Look for services named `api` and `db` in the resolved configuration. Once the API logs show a successful connection, press Ctrl+C to stop following them. Both services keep running. Use the database prompt to check the connection, then type `\q` to leave it.
 
 ```bash
 docker compose config

@@ -123,7 +123,10 @@ def check_site(base):
     titles = {}
     fragments = set()
     for entry, loc in zip(entries, locations):
-        path = local_path(urlsplit(loc.text))
+        location = urlsplit(loc.text)
+        if location.query or location.fragment:
+            errors.append(f"Noncanonical sitemap URL: {loc.text}")
+        path = local_path(location)
         if not path.startswith("/en/") or entry.findall("{*}link"):
             errors.append(f"{path}: expected an English-only sitemap entry")
 
@@ -183,6 +186,8 @@ def check_site(base):
                 address = urlsplit(urljoin(site_origin + path, target))
                 if address.scheme in {"http", "https"} and address.hostname in site_hosts:
                     destination = local_path(address)
+                    if target in links.anchors and address.query:
+                        errors.append(f"{path}: internal link with parameters: {target}")
                     referrers.setdefault(destination, path)
                     if target in links.anchors and destination in pages:
                         navigation[path].add(destination)
