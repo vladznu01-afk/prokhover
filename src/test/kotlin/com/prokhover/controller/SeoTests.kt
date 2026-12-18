@@ -28,6 +28,13 @@ class SeoTests {
     private val laboratoryLessons get() = laboratory.experiments.keys
 
     @Test
+    fun `Cloudflare exclusion surrounds example email addresses in course code`() {
+        val html = get("/en/category/it-tech/articles/database-advanced-basics/join-optimization").body()
+        val example = html.substringAfter("<!--email_off-->", "").substringBefore("<!--/email_off-->", "")
+        assertTrue("a@example.com" in example)
+    }
+
+    @Test
     fun `IT catalogue titles describe the courses in the page language`() {
         val en = get("/en/category/it-tech").body()
         assertTrue("<title>Programming and Web Development Courses — Prokhover</title>" in en)
