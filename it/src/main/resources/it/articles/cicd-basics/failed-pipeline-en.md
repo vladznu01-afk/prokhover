@@ -1,48 +1,16 @@
 # Failed Pipeline: Finding the Problem
 
-## Why this matters
+A pipeline reports a failed test, a missing JAR and an empty deployment directory. Check the order of the jobs. The test failure may have stopped the build before a JAR could exist.
 
-Find the failed CI step and use its log to distinguish build problems from test failures and environment issues.
+## Which failure should you investigate first?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/docker/docker-course-cover.avif)
-
-## Key terms
-
-Article terms: pipeline logs, build failed, test failed, Docker failed, reproduce locally.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+Find the first failing step and its first useful error. Check out the failed revision in a separate working directory and match the runner’s Java version. Run the named test alone to shorten the feedback loop.
 
 ```bash
 ./mvnw test -Dtest=OrderServiceTest
 # reproduce the failing CI step locally
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+If the test passes alone, run the full suite. A failure only after another test suggests shared state. Try reversing their order and check for leftover rows, changed time zones or a clock that depends on the current date. Verify the fix with the original failing command.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Running Tests in CI](/en/category/it-tech/articles/cicd-basics/tests-in-ci)

@@ -63,12 +63,16 @@ class SeoTests {
     @Test
     fun `editorial revisions match the sitemap and preserve the original date`() {
         val sitemap = get("/sitemap.xml").body()
-        val path = "/en/article/northern-white-rhino"
-        val html = get(path).body()
-        val modified = Regex(""""dateModified":"([0-9-]+)"""").find(html)!!.groupValues[1]
-        assertTrue(""""datePublished":"2026-12-04"""" in html)
-        assertTrue("""<time datetime="$modified">""" in html)
-        assertTrue("<loc>$origin$path</loc><lastmod>$modified</lastmod>" in sitemap)
+        for (path in listOf(
+            "/en/article/northern-white-rhino",
+            "/en/category/it-tech/articles/database-advanced-basics/join-optimization"
+        )) {
+            val html = get(path).body()
+            val modified = Regex(""""dateModified":"([0-9-]+)"""").find(html)!!.groupValues[1]
+            assertTrue(""""datePublished":"2026-12-04"""" in html)
+            assertTrue("""<time datetime="$modified">""" in html)
+            assertTrue("<loc>$origin$path</loc><lastmod>$modified</lastmod>" in sitemap)
+        }
         assertTrue("dateModified" !in get("/en/article/static-electricity").body())
     }
 
@@ -101,6 +105,7 @@ class SeoTests {
 
         val images = xml.getElementsByTagNameNS("http://www.google.com/schemas/sitemap-image/1.1", "loc")
         val sources = (0 until images.length).map { images.item(it).textContent }
+        assertTrue("$origin/it-assets/images/architecture/yagni-principle.avif" in sources)
         assertTrue("$origin/images/graph-theory-cover.avif" in sources)
         assertTrue("$origin/images/learning/pendulum-theory.avif" in sources)
         assertTrue(sources.none { it in urls })

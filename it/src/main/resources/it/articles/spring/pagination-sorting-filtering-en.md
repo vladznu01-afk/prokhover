@@ -1,32 +1,16 @@
 # Stage 14 - Pagination, Sorting, and Filtering
 
-Backend code becomes hard to maintain when important behavior is hidden in random controller methods. This article focuses on Pageable, sorting, and filtering. The topic looks technical, but the real question is practical: what happens when a real client sends a real request and something is incomplete, too large, forbidden, slow, or inconsistent?
-
 Returning all rows works with ten records and fails with ten million. A backend list endpoint needs page size limits, stable sorting, and explicit filters that match indexed database access patterns.
+
+A dashboard promises the latest twenty paid orders. Loading twenty orders and then discarding unpaid rows can leave empty space even when many older paid orders exist.
 
 ![Stage 14 - Pagination, Sorting, and Filtering](/it-assets/images/spring/diagrams/spring-layered-application-flow.avif)
 
-## The picture to keep in your head
+## Why is the first page missing paid orders?
 
-Think about a small online shop. A user opens the frontend, clicks a button, and the browser calls the backend. The backend receives HTTP data, converts it into Java objects, checks rules, touches the database, and returns JSON. If each step has a clear owner, the system is understandable. If every step is mixed in one method, the first production incident becomes painful.
+The controller receives a status and a page request. The service must apply the status constraint in the database before limiting the rows. Sort by creation time and add a unique ID as a tie-breaker.
 
-For this topic the sequence is:
-
-1. Query params.
-2. validated filter.
-3. Pageable.
-4. repository query.
-
-| Part | Responsibility |
-| --- | --- |
-| Controller | Receives HTTP data and returns the public response. |
-| Service | Runs the business use case and protects business rules. |
-| Repository/adapter | Talks to persistence or external systems. |
-| DTO/contract | Defines what the outside world may send or receive. |
-
-## Concrete Spring example
-
-```
+```java
 @GetMapping("/api/orders")
 Page<OrderResponse> list(
     @RequestParam(required = false) OrderStatus status,
@@ -36,17 +20,6 @@ Page<OrderResponse> list(
 }
 ```
 
-The code is intentionally small because the important part is the boundary. The controller should not quietly decide business rules that belong in the service. The service should not depend on servlet objects. The repository should not know which JSON field name the frontend expects. When the boundary is clean, the same behavior can be documented, tested, and changed without touching every layer.
+Seed 25 paid orders and 10 newer unpaid ones. The first filtered page should contain 20 paid orders and the second five. Check that the total count is 25. An unfiltered count can create a misleading extra page.
 
-## Why it matters
-
-In a demo project, many shortcuts look harmless. Returning all records is fine when there are five rows. Returning an entity is fine until it contains a hidden field. Logging without a request id is fine until several users fail at the same time. Running against a manually created database is fine until staging has a different schema. Production work is mostly about removing these hidden assumptions before they become incidents.
-
-The simplest useful rule is this: make the behavior explicit at the edge, enforce it in the right layer, and keep the public contract stable. If the frontend knows the request format, response format, and error behavior, it can work confidently. If tests exercise the same contract, refactoring becomes safer. If logs and configuration reflect the same design, operations become less dependent on guesswork.
-
-## Common mistakes
-
-- Putting the whole use case into a controller method.
-- Letting persistence details leak into the API contract.
-- Handling the happy path but leaving failure behavior undefined.
-- Using a local shortcut that cannot work in staging or production.
+[Related lesson — Stage 3 - Pagination](/en/category/it-tech/articles/api-design/pagination)

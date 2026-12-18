@@ -70,7 +70,7 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
         model.addAttribute("glossary", catalog.glossary(language.code, key))
         model.addAttribute("seo", seo.page(
             language, path, article.title, article.description, article = true,
-            publishedOn = article.publishedOn,
+            publishedOn = article.publishedOn, modifiedOn = article.modifiedOn,
             breadcrumbs = listOf(
                 Breadcrumb("IT Tech", SiteRoutes.it),
                 Breadcrumb(course.title.en, SiteRoutes.course(course.slug)),

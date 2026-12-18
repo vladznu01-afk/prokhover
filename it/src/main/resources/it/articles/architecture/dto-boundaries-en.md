@@ -4,50 +4,15 @@ A DTO, or Data Transfer Object, is a model used to move data across a boundary. 
 
 ![Stage 9 - DTO Boundaries](/it-assets/images/architecture/dto-boundaries.avif)
 
-## Why This Matters
+## Can a customer change an internal flag?
 
-Architecture is the part of backend development that decides where code is allowed to live and what it is allowed to know. Without architecture, every feature becomes a direct path from HTTP to database to external service and back. That may work for a small demo, but in a real product the same shortcut creates fragile code. A change in the database leaks into the API. A validation rule appears in three services. A transaction starts in the wrong place. A class becomes impossible to test without starting the whole application.
-
-Good architecture is not about drawing impressive diagrams. It is about reducing the cost of change. A developer should be able to add a field, change a rule, replace an external provider, or test a use case without rewriting unrelated parts of the system. The design should make the common path obvious and the dangerous path difficult.
-
-## How To Think About It
-
-Start with responsibility. Ask what decision a piece of code owns. A controller owns HTTP details. A use case owns application flow. A repository owns persistence access. A mapper owns data conversion. A transaction boundary owns atomicity. When those responsibilities are mixed, bugs become harder to locate because one class is doing several jobs for several reasons.
-
-Then look at direction. Dependencies should usually point from outer details toward stable inner rules, or from high-level policy toward replaceable details through interfaces. If a domain rule imports a web controller, the dependency direction is wrong. If a service creates an HTTP client directly inside a method, the dependency is hidden. If a mapper loads lazy relations from the database by accident, the boundary is leaking.
-
-## Concrete Example
+The account editor lets a customer change a display name. The database row also contains an ID and a staff flag. Design the edit request around the one permitted operation.
 
 ```java
-@Service
-public class CreateOrderUseCase {
-  private final OrderRepository orders;
-  private final PaymentPort payments;
-
-  @Transactional
-  public OrderResult create(CreateOrderCommand command) {
-    Order order = Order.create(command.customerId(), command.items());
-    payments.reserve(order.total());
-    return OrderResult.from(orders.save(order));
-  }
-}
+record RenameRequest(String displayName) {}
+record ProfileView(long id, String displayName) {}
 ```
 
-This example is small, but it shows several architectural choices. The use case receives dependencies instead of constructing them. The payment system is represented by a port, not a concrete SDK class. The transaction boundary surrounds the business operation. The API layer can map a request DTO into `CreateOrderCommand` before this code runs, and the response DTO can be built after the use case returns.
+Resolve the account from the signed-in session and copy the new name into that account only. The view returns the stable ID and updated name. Send a test request with an extra staff field and verify that it cannot grant privileges, whether the JSON parser rejects or ignores unknown fields.
 
-## Useful Reference
-
-| Concept | Meaning |
-| --- | --- |
-| Controller | HTTP input and output |
-| Use case | Application flow |
-| Repository | Persistence access |
-| Boundary | Clear ownership line |
-
-## Common Mistakes
-
-- Treating folders as architecture while dependencies still point everywhere.
-- Adding abstractions before there is a real reason to change an implementation.
-- Letting controllers contain business rules because it is faster today.
-- Returning entities from API endpoints and calling that simple.
-- Placing transaction boundaries around helper methods instead of use cases.
+[Related lesson — Stage 10 - DTO vs Entity in Backend APIs](/en/category/it-tech/articles/jpa/dto-vs-entity)

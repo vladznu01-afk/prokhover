@@ -1,29 +1,12 @@
 # How Liquibase Applies Changesets from a Changelog
 
-## Why this matters
+A release adds a flag to existing accounts. Liquibase groups related changes into a changeset and records which changesets have already run.
 
-How Liquibase uses changelogs and changesets to describe database changes and track their execution.
+## How does Liquibase recognize an applied change?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+Place this XML fragment inside a databaseChangeLog. Liquibase identifies the changeset by its ID, author and file path, which can be set logically. It records the result in DATABASECHANGELOG. Keep that identity stable when reorganizing files.
 
-![Practical flow](/it-assets/images/sql/sql-course-cover.avif)
-
-## Key terms
-
-Article terms: Liquibase, changelog, changeset, Flyway comparison.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```sql
+```xml
 <changeSet id="2" author="team">
     <addColumn tableName="users">
         <column name="active" type="boolean"/>
@@ -31,21 +14,6 @@ Connect a term to observable behavior, not only to its translation. An endpoint 
 </changeSet>
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+After applying the change to a populated test table, inspect a preexisting row. The new column allows null, so an unknown state can differ from false. If the business rule requires a definite answer, define a backfill and constraint in a follow-up changeset.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — How Flyway Tracks SQL Migrations](/en/category/it-tech/articles/database-advanced-basics/flyway)

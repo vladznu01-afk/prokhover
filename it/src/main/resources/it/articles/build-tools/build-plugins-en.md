@@ -26,8 +26,6 @@ Custom plugins exist when build logic is reused across many projects. A team may
 4. execution.
 5. generated result.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```xml
@@ -55,11 +53,8 @@ This sequence is the mental model to keep while reading build files. The names a
 
 When a build does something surprising, look for plugin configuration first. Most build behavior is not magic; it comes from plugins and their executions.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## Where did the integration tests go?
 
-## Common mistakes
+A project has a unit test called PriceTest and an integration test called PriceIT. The team expects both to run, but the package job reports only one. Inspect which plugin owns each test and which phase runs its goal.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+In a project configured with Surefire and Failsafe, compare the reports after package and verify. Integration tests bound to later phases can be absent from the package run. Confirm that a failing PriceIT makes verify fail before depending on that job for release.

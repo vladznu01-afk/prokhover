@@ -26,8 +26,6 @@ Choose JAR for most standalone Spring Boot services and containerized deployment
 4. jar/war.
 5. runtime.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```bash
@@ -53,11 +51,8 @@ java -jar build/libs/orders.jar
 
 Packaging is not a cosmetic choice. It defines how the application is launched, where dependencies live, and what infrastructure is required.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## Why does java -jar fail after a successful build?
 
-## Common mistakes
+Compilation can succeed even when a JAR has no executable entry point. Inspect the manifest in the archive that the deployment job actually selected. A library may have no Main-Class at all.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+A missing main manifest attribute suggests the wrong packaging goal or artifact. A missing class after startup suggests an incomplete runtime classpath. Compare the ordinary archive and the executable archive in a Spring Boot build before changing the application code.

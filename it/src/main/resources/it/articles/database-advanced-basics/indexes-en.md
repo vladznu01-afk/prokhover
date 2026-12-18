@@ -1,48 +1,16 @@
-# Database Indexes
+# Choosing a Composite Index for Order Searches
 
-## Why this matters
+A customer opens a list of paid orders. Support staff also search across all orders by status. The same two columns appear in both screens, yet their lookup patterns differ.
 
-How a database index helps locate rows and why faster reads can make writes more expensive.
+## Which column should come first in an order index?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/sql/sql-course-cover.avif)
-
-## Key terms
-
-Article terms: index, foreign key index, composite index, selectivity, write cost.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+A composite B-tree orders entries by user and then by status within each user. With user 17 selected, the database can narrow the range to that user and then to paid rows. A search by status alone may have to visit many user groups.
 
 ```sql
 CREATE INDEX idx_orders_user_status
 ON orders(user_id, status);
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Compare plans for a single customer, a customer plus status, and status alone on representative data. A small table may still favor a scan. Before adding another index, measure its storage and the extra work on inserts. See [PostgreSQL’s multicolumn index guide](https://www.postgresql.org/docs/current/indexes-multicolumn.html).
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Stage 6. Indexes: Why One Query Is Fast and Another Is Slow](/en/category/it-tech/articles/sql/indexes)

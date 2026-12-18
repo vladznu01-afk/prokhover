@@ -34,11 +34,16 @@ class ItCatalogService(
             val description = generateSequence(document.firstChild) { it.next }
                 .filterIsInstance<Paragraph>().firstOrNull()?.let { plainText.render(it).trim() }.orEmpty()
             val publishedOn = properties.articlePublishedOn[key] ?: properties.defaultArticlePublishedOn
-            ItArticle(key, title, description.ifBlank { title }, renderer.render(document), publishedOn)
+            val modifiedOn = properties.articleModifiedOn[key]
+            require(modifiedOn == null || publishedOn == null || modifiedOn >= publishedOn) {
+                "Revision predates publication for $key"
+            }
+            ItArticle(key, title, description.ifBlank { title }, renderer.render(document), publishedOn, modifiedOn)
         }
     }
 
     init {
+        require(articlesToCourses.keys.containsAll(properties.articleModifiedOn.keys)) { "Unknown IT revision key" }
         require(coursesBySlug.size == courses.size) { "Duplicate IT course slug" }
         require(articlesToCourses.size == courses.sumOf { it.articles.size }) { "Duplicate IT article key" }
     }

@@ -26,8 +26,6 @@ A full build from the root should compile modules in the right order. Build tool
 4. module dependencies.
 5. full build.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```text
@@ -52,11 +50,8 @@ project
 
 Use modules to express real boundaries, not to create folders with extra ceremony. Good modules reduce coupling; bad modules only make the build slower.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## Can the service build without a previously installed library?
 
-## Common mistakes
+Suppose the service module depends on a sibling module called pricing. A local build may accidentally pick up an older pricing JAR from the developer’s repository. Test the dependency from the root of the Maven project.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+Run ./mvnw -pl service -am test. The also-make flag includes the required reactor projects. Confirm that pricing appears before service in the build order. If it is absent, compare the coordinates in the service dependency with those declared by pricing.

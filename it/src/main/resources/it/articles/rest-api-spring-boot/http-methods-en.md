@@ -1,48 +1,16 @@
 # Choosing HTTP Methods for a Spring REST Controller
 
-## Why this matters
+A client sends a replacement profile, loses the response and retries. With PUT, applying the same intended replacement twice should leave the profile in the same state as applying it once.
 
-How GET, POST, PUT, PATCH and DELETE describe operations on resources and how to pick the right method for a request.
+## What if a replacement request is sent twice?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/spring/diagrams/spring-mvc-validation-exception-flow.avif)
-
-## Key terms
-
-Article terms: GET, POST, PUT, PATCH, DELETE, idempotency.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+The path selects the resource. The body describes the replacement allowed by this contract. The service validates ownership and stores the supplied values. A handler that increments a counter on every retry would give that field a different meaning.
 
 ```java
 @PutMapping("/{id}")
 void replace(@PathVariable long id, @RequestBody UpdateUserRequest request) { service.replace(id, request); }
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Read the profile after one call and again after two identical calls. Compare the relevant fields. For a partial edit, document the chosen PATCH format and what an omitted field means. For creation with a server-assigned ID, consider POST to the collection.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Stage 1 - REST Best Practices](/en/category/it-tech/articles/api-design/rest-best-practices)

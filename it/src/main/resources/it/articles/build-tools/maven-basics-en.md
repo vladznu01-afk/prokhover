@@ -26,8 +26,6 @@ A goal is a concrete plugin action, such as `compiler:compile` or `dependency:tr
 4. plugin goals.
 5. artifact.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```xml
@@ -57,11 +55,8 @@ This sequence is the mental model to keep while reading build files. The names a
 
 Use Maven when you want a stable, widely understood Java build with strong conventions and predictable dependency management. Its XML can feel verbose, but the tradeoff is that most Java developers can open a Maven project and immediately understand the build.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## What changes between test and package?
 
-## Common mistakes
+Start in a practice project with an empty target directory. Run the Maven wrapper with test. Look for compiled classes and the test report. Then run package and inspect the new files in target.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+For a conventional JAR project, package includes the earlier phases and adds an archive. Running test separately beforehand can therefore run the same tests twice. Choose the latest phase required by the job and inspect any additional plugin executions.

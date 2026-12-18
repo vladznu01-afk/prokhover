@@ -8,6 +8,7 @@ data class ItProperties(
     val labels: Map<String, Labels>,
     val courses: List<Course>,
     val defaultArticlePublishedOn: LocalDate? = null,
+    val articleModifiedOn: Map<String, LocalDate> = emptyMap(),
     val articlePublishedOn: Map<String, LocalDate> = emptyMap()
 ) {
     data class Labels(

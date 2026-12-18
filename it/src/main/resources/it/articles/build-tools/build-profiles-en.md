@@ -25,8 +25,6 @@ Profiles are best for build-time differences: run integration tests or not, incl
 3. dependencies/plugins.
 4. selected build behavior.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```xml
@@ -52,11 +50,8 @@ This sequence is the mental model to keep while reading build files. The names a
 
 Use profiles sparingly and document them. A build that changes silently depending on a developer machine is a production incident waiting to happen.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## Which profile selected the staging endpoint?
 
-## Common mistakes
+A Maven build reads a profile from the project and another setting from a developer’s machine. Run the wrapper with help:active-profiles locally and in CI. Compare the active names and where each profile came from.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+Inspect the effective POM in a private environment, taking care to keep credentials out of build logs. If only a service URL changes between staging and production, consider supplying it at runtime so both environments can use the same tested artifact.

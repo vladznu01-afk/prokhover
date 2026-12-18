@@ -1,27 +1,10 @@
 # Primary Keys, Foreign Keys and Relationships
 
-## Why this matters
+An order has its own identity and a link to the customer who placed it. A primary key protects the first fact, while a foreign key checks the second.
 
-How primary keys identify rows and foreign keys connect records across database tables.
+## Can an order point to a missing customer?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/sql/sql-course-cover.avif)
-
-## Key terms
-
-Article terms: primary key, foreign key, one-to-one, one-to-many, many-to-many, referential integrity.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+Assume users already contains customer 7. Orders 101 and 102 can both refer to 7 because the order IDs differ. Reusing order ID 101 violates the primary key. Referring to missing user 99 violates the foreign key.
 
 ```sql
 CREATE TABLE orders (
@@ -30,21 +13,4 @@ CREATE TABLE orders (
 );
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
-
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+Try leaving user_id empty in a test insert. NOT NULL rejects the missing relationship even if no user ID was supplied. Now consider deleting customer 7. With the default constraint and dependent orders still present, the deletion cannot complete. Decide how historical orders should be retained before changing that rule.

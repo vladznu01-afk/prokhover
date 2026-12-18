@@ -1,47 +1,14 @@
 # Pagination with Pageable
 
-## Why this matters
+A directory contains 13 users and the client requests ten at a time. Spring Data’s default page numbering begins at zero, so page 1 starts after the first ten rows.
 
-How pagination divides a large result set into pages and how a client requests the next page.
+## Why does the second page contain only three users?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/spring/diagrams/spring-mvc-validation-exception-flow.avif)
-
-## Key terms
-
-Article terms: page, size, Page, Pageable, PageRequest.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+Supply a Pageable with page number 1, size 10 and a stable order by ID. The repository returns a Page containing the final three records. Mapping it to response objects preserves the page metadata.
 
 ```java
+Pageable pageable = PageRequest.of(1, 10, Sort.by("id"));
 Page<UserResponse> result = repository.findAll(pageable).map(mapper::toResponse);
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
-
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+Check that the content size is 3, totalElements is 13 and totalPages is 2. A Page may require a count query. If the interface only needs to know whether another batch exists, investigate a Slice and compare the SQL.

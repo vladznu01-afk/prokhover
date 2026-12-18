@@ -22,7 +22,7 @@ class SeoService(
 ) {
     private val origin = publicOrigin.trimEnd('/')
     private val standardImage = "$origin/images/prokhover-social.jpg"
-    private val publisher = mapOf("@type" to "Organization", "name" to "Prokhover", "url" to "$origin/")
+    private val publisher = mapOf("@type" to "Organization", "name" to "Prokhover", "url" to url(SiteLanguage.EN, "/"))
 
     init {
         val uri = URI.create(origin)
@@ -59,7 +59,11 @@ class SeoService(
     }
 
     // Only significant editorial revisions have a known modification date.
+    private val itArticles = itCatalog.courses.flatMap { itCatalog.courseArticles(SiteLanguage.EN.code, it) }
     private val articleRevisions = buildMap {
+        for (article in itArticles) {
+            article.modifiedOn?.let { put(SiteRoutes.itArticle(article.key), it) }
+        }
         for (category in content.site(SiteLanguage.EN).categories) {
             for (article in category.articles) {
                 article.entry.modifiedOn?.let { put(SiteRoutes.article(article.entry.slug), it) }
@@ -68,6 +72,10 @@ class SeoService(
     }
 
     private val imagesByPage = buildMap {
+        for (article in itArticles) {
+            val sources = inlineImage.findAll(article.html).map { it.groupValues[1] }.toSet()
+            if (sources.isNotEmpty()) put(SiteLanguage.EN.url(SiteRoutes.itArticle(article.key)), sources)
+        }
         for (language in SiteLanguage.entries) {
             for (category in content.site(language).categories) {
                 for (article in category.articles) {
@@ -201,7 +209,7 @@ class SeoService(
     )
 
     private companion object {
-        val inlineImage = Regex("""<img\s[^>]*?\bsrc=["'](/(?:images|articles)/[^"'\s]+)["']""")
+        val inlineImage = Regex("""<img\s[^>]*?\bsrc=["'](/(?:images|articles|it-assets)/[^"'\s]+)["']""")
         val whitespace = Regex("\\s+")
     }
 }

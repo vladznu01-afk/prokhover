@@ -25,8 +25,6 @@ Release artifacts are immutable versions like `1.2.0`. Snapshot artifacts like `
 3. proxy/hosted repository.
 4. release/snapshot artifacts.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```xml
@@ -53,11 +51,8 @@ This sequence is the mental model to keep while reading build files. The names a
 
 Treat repositories as part of the delivery chain. A clean build should be able to download dependencies from known repositories and publish artifacts with clear release or snapshot rules.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## Why does a dependency resolve on one laptop only?
 
-## Common mistakes
+A teammate can build an application with a private library, but a fresh runner cannot find it. Look up the exact group, artifact and version in the configured repository. A locally installed JAR can make an unpublished version appear available.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+Try the build with an isolated dependency cache. A missing artifact points to publication or repository selection. An access error points to the runner’s permissions. Verify both before changing a version that works elsewhere.

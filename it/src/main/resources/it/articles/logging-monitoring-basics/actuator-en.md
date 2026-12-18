@@ -1,47 +1,15 @@
-# Checking Spring Boot Health and Metrics with Actuator
+# Health Checks with Spring Boot Actuator
 
-## Why this matters
+Spring Boot Actuator exposes operational information. A load balancer checking whether traffic can reach an instance needs a small health response. An engineer investigating latency may also need measurements.
 
-What Spring Boot Actuator reveals about an application and how health checks differ from runtime metrics.
+## Can the service answer a health check?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+This configuration limits web exposure to health. With Actuator installed and default routing, check /actuator/health on the management interface. Endpoint exposure and access permissions are separate decisions. Keep detailed diagnostics restricted to authorized operators.
 
-![Practical flow](/it-assets/images/spring/diagrams/spring-layered-application-flow.avif)
-
-## Key terms
-
-Article terms: Actuator, health, info, metrics, /actuator/health.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```java
-management.endpoints.web.exposure.include=health,info,metrics
+```properties
+management.endpoints.web.exposure.include=health
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Test from the monitoring network and from an ordinary client. Confirm that the probe receives the intended response and that the client cannot read sensitive details. Check [Spring Boot’s endpoint documentation](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html) before exposing additional endpoints.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Stage 20 - Production Checklist for Spring Boot APIs](/en/category/it-tech/articles/spring/production-checklist)

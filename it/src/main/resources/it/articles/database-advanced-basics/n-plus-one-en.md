@@ -1,48 +1,17 @@
 # N+1 Problem
 
-## Why this matters
+The order list loads in one query. Printing each receipt then reads its line items. With ten unloaded collections and a separate query per collection, the printer makes eleven trips to the database.
 
-Why loading a list can trigger an extra query for each record and how to recognize the N+1 query problem.
+## How many queries print ten receipts?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+This JPQL example requests the lines with their orders. A left fetch join includes an empty order. The database still produces a row for each matching line, so fewer queries can mean more data per query.
 
-![Practical flow](/it-assets/images/java/diagrams/stream-pipeline.avif)
-
-## Key terms
-
-Article terms: N+1, Hibernate SQL logs, JOIN FETCH, EntityGraph.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```sql
-@Query("select o from Order o join fetch o.items where o.userId = :userId")
-List<Order> findWithItems(long userId);
+```java
+@Query("select distinct o from PurchaseOrder o " +
+       "left join fetch o.items where o.user.id = :userId")
+List<PurchaseOrder> findWithItems(@Param("userId") long userId);
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Record the SQL count for one order and then for ten in fresh sessions. Include a receipt with no items and another with five. Confirm that both appear once. For a paged list, consider paging order IDs first and fetching lines for only those IDs.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Lazy vs Eager Loading in JPA](/en/category/it-tech/articles/database-advanced-basics/lazy-eager)

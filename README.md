@@ -47,6 +47,8 @@ Keep public assets under `src/main/resources/static/articles/<slug>/`. The page 
 
 The homepage features the article with the latest publication date and uses `position` to break ties. IT articles use the default publication date in `it/catalog.yml` or an entry such as `"[svg/svg-introduction]": "2026-12-04"` under `article-published-on`.
 
+For a substantial IT lesson revision, set its date in `article-modified-on` in the IT catalog. The lesson, structured data and sitemap use this date. Run `python3 scripts/check-duplicates.py --csv /tmp/similarity.csv` to review shared five-word sequences before publication.
+
 Describe the cover in the `image-alt` field. After adding or replacing a magazine cover, run `python3 scripts/build-cover-previews.py` with ImageMagick installed and commit the resulting previews and manifest. Pages can fall back to the original cover.
 
 ### Explore lessons
@@ -64,6 +66,7 @@ Add a lesson directory under `explore-mode/src/main/resources/explore/`. Follow 
 
 ```sh
 ./gradlew check bootJar
+python3 scripts/check-duplicates.py
 python3 scripts/check-site.py build/libs/prokhover.jar --browser
 ```
 

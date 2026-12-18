@@ -1,48 +1,15 @@
-# What Is a REST API
+# How a REST API Returns a Resource
 
-## Why this matters
+A profile page and a mobile app both need user 15. They can request a representation of the same resource using its URL without knowing how the server stores it.
 
-How a client addresses a resource over HTTP and how URLs, request methods and JSON responses fit together in a REST API.
+## What does a resource look like over HTTP?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+The request line selects a resource and uses GET to read it. Accept expresses a preference for JSON. If the user exists and access is allowed, a typical reply is 200 with Content-Type application/json and a body containing the user’s public fields.
 
-![Practical flow](/it-assets/images/spring/diagrams/spring-mvc-validation-exception-flow.avif)
-
-## Key terms
-
-Article terms: client/server, HTTP, resource, endpoint, request, response, JSON.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```java
+```http
 GET /api/users/15 HTTP/1.1
+Host: api.example
 Accept: application/json
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
-
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+Change only the last segment to another permitted ID. The response should describe that user while keeping the agreed shape. Now compare a missing ID with a successful lookup. A client should be able to choose between rendering a profile and a missing-user message by reading the status.

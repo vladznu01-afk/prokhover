@@ -110,6 +110,8 @@ def check_site(base):
               for loc, entry in zip(locations, entries)}
     canonical_by_path = {local_path(urlsplit(entry.text)): entry.text for entry in locations}
     pages = set(canonical_by_path)
+    if len(pages) != len(locations):
+        raise ValueError("Duplicate page location in sitemap")
     if not pages:
         raise ValueError("The sitemap contains no pages")
     site_hosts = {urlsplit(entry.text).hostname for entry in locations}

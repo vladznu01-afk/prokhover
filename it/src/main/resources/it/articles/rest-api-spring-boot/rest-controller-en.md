@@ -1,52 +1,23 @@
 # @RestController and Mappings
 
-## Why this matters
+A browser requests one user as JSON. Spring MVC combines a controller’s base path with a method mapping to decide where the request goes.
 
-How Spring Boot maps an HTTP request to a REST controller method and turns the returned object into a response.
+## How does a URL reach a Java method?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/spring/diagrams/spring-mvc-validation-exception-flow.avif)
-
-## Key terms
-
-Article terms: @RestController, @RequestMapping, @GetMapping, @PostMapping, @PutMapping, @PatchMapping, @DeleteMapping.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+For GET /api/users/15 the class contributes /api/users and the method captures 15. Spring converts the path segment to a long. The injected service returns a UserDto, and a configured JSON converter writes it to the response body.
 
 ```java
 @RestController
 @RequestMapping("/api/users")
 class UserController {
+    private final UserService service;
+    UserController(UserService service) { this.service = service; }
+
     @GetMapping("/{id}")
     UserDto find(@PathVariable long id) { return service.find(id); }
 }
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Try the same URL with a nonnumeric final segment. The conversion fails before a lookup. Now try a valid number that has no matching user. That reaches the service and needs a missing-resource response. The two failures belong to different stages.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Stage 10 - Spring Boot REST API Architecture](/en/category/it-tech/articles/spring/rest-api-architecture)

@@ -1,51 +1,25 @@
 # How GitHub Actions Runs a Workflow on Push
 
-## Why this matters
+A workflow can listen for both pushes and pull requests. A commit to a branch with an open pull request may satisfy both triggers. The event name in each run tells you which rule fired.
 
-How events, workflows, jobs and steps fit together in GitHub Actions and where the commands in a YAML file run.
+## Why did one change start two runs?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+This workflow checks proposed changes on pull requests and checks the integrated revision when it reaches main. Each job gets a runner. Steps inside one job share its workspace, while separate jobs need an explicit way to exchange files.
 
-![Practical flow](/it-assets/images/docker/docker-course-cover.avif)
-
-## Key terms
-
-Article terms: workflow, YAML, job, step, runner, trigger.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```bash
-name: CI
-on: [push, pull_request]
+```yaml
+name: Verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
 jobs:
-  test:
+  verify:
     runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./mvnw verify
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
-
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+Trace a feature branch through three events. A push before opening a pull request does not match the main filter. Opening the request schedules a check. Merging into main schedules another check against the resulting branch revision.

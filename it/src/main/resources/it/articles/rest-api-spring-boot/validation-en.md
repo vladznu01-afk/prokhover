@@ -1,27 +1,10 @@
 # Request Validation
 
-## Why this matters
+A field can be optional and still have a format rule. If registration requires an email, express both presence and format so that a missing value cannot slip through.
 
-How Spring Boot validates incoming request fields and reports constraint violations to the API client.
+## Why did a blank address pass an email check?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/spring/diagrams/spring-mvc-validation-exception-flow.avif)
-
-## Key terms
-
-Article terms: @Valid, @NotNull, @NotBlank, @Size, @Email, @Min, @Max.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+NotBlank rejects missing or whitespace-only strings. Email checks the supplied address format. Size limits the name length. Enable Bean Validation and annotate the controller’s request body with @Valid so these constraints run during request handling.
 
 ```java
 record CreateUserRequest(
@@ -30,21 +13,6 @@ record CreateUserRequest(
 ) {}
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Keep the name valid and try a missing address, spaces, a malformed address and a well-formed one. Only the last should reach the registration service. A valid format cannot tell you whether the user controls that mailbox.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Stage 11 - Request Validation with Bean Validation](/en/category/it-tech/articles/spring/request-validation)

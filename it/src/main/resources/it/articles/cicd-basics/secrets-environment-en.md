@@ -1,49 +1,18 @@
 # Secrets and Environment Variables
 
-## Why this matters
+A database integration test needs a connection string. A formatter in the same workflow has no reason to receive it. Limit the lifetime and scope of the value by attaching it to the step that opens the connection.
 
-Which build settings belong in environment variables and how a CI pipeline uses secrets.
+## Which step needs the credential?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+Configure a dedicated test database credential in the repository or environment secret store. The runner resolves the expression when it prepares the step. The application reads DATABASE_URL from its environment. Keep real credentials out of workflow files and output.
 
-![Practical flow](/it-assets/images/docker/docker-course-cover.avif)
-
-## Key terms
-
-Article terms: GitHub Secrets, environment variables, DB credentials, API keys, JWT secrets.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```bash
-env:
-  DATABASE_URL: ${{ secrets.DATABASE_URL }}
-  JWT_SECRET: ${{ secrets.JWT_SECRET }}
+```yaml
+- name: Test database integration
+  env:
+    DATABASE_URL: ${{ secrets.TEST_DATABASE_URL }}
+  run: |
+    test -n "$DATABASE_URL"
+    ./mvnw verify
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
-
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+To diagnose a missing value, test whether the variable is empty without printing it. Untrusted fork runs may lack repository secrets. Keep ordinary tests independent of credentials and run privileged checks only in a trusted context. See [GitHub’s guidance on secrets](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).

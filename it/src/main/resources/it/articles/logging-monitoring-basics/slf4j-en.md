@@ -1,48 +1,14 @@
 # How SLF4J Connects Java Code to a Logger
 
-## Why this matters
+SLF4J gives application code a logging interface. A provider such as Logback decides how enabled messages are formatted and where they go. This separation lets a library log an event without choosing the host application’s file layout.
 
-How the SLF4J facade connects Java code to a logging implementation and accepts message parameters.
+## How does a Java message reach the console?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/spring/diagrams/spring-mvc-validation-exception-flow.avif)
-
-## Key terms
-
-Article terms: SLF4J, Logger, info, debug, warn, error.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+The logger name comes from UserService. The placeholder receives the ID when the message is formatted. With user 42, the message reads “User created id=42”. Keep the event text stable so operators can search across requests.
 
 ```java
 private static final Logger log = LoggerFactory.getLogger(UserService.class);
 log.info("User created id={}", user.getId());
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
-
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+Temporarily set the effective level to WARN. The INFO line disappears, but Java still evaluates the argument before the method call. Avoid expensive lookups inside logging arguments. If no events appear at any level, inspect the runtime provider and startup diagnostics.

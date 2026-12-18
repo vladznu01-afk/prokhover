@@ -1,51 +1,23 @@
 # Running Tests in CI
 
-## Why this matters
+A failing test stops the normal sequence of steps. If report upload runs only after success, the very run you need to inspect has no downloadable results.
 
-Why a CI pipeline runs tests on code changes and how the results affect later stages.
+## Where did the failed assertion go?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+In this Maven job, Surefire writes XML reports under target/surefire-reports. The upload step runs even after a test failure. A compile error can occur before any report exists, which explains the warning in that case.
 
-![Practical flow](/it-assets/images/docker/docker-course-cover.avif)
-
-## Key terms
-
-Article terms: JUnit, mvn test, gradle test, failed build, test reports.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```bash
-- name: Run tests
+```yaml
+- name: Run unit tests
   run: ./mvnw test
-- name: Publish report
+- name: Publish test reports
   if: always()
   uses: actions/upload-artifact@v4
+  with:
+    name: surefire
+    path: target/surefire-reports/*.xml
+    retention-days: 3
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Open the XML file for the failing class and compare the expected and actual values. The workflow should still be marked as failed. Check reports for sensitive test data and set a short retention period before enabling uploads.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Failed Pipeline: Finding the Problem](/en/category/it-tech/articles/cicd-basics/failed-pipeline)

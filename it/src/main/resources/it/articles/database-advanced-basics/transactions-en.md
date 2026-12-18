@@ -1,29 +1,12 @@
 # Database Transactions
 
-## Why this matters
+A checkout writes an order and reduces stock. Either both changes must survive or neither should. First establish whether both operations share one database transaction.
 
-How a database transaction groups changes and what happens when an application commits or rolls them back.
+## What happens if inventory runs out after an order is saved?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
+Assume an external caller enters this Spring-managed method through its proxy. The reservation writes to the same database and throws an unchecked exception on insufficient stock. If the exception escapes, Spring’s default rollback rules undo the order write too.
 
-![Practical flow](/it-assets/images/sql/sql-course-cover.avif)
-
-## Key terms
-
-Article terms: transaction, BEGIN, COMMIT, ROLLBACK, boundary, @Transactional.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
-
-```sql
+```java
 @Transactional
 public void placeOrder(Order order) {
     orderRepository.save(order);
@@ -31,21 +14,6 @@ public void placeOrder(Order order) {
 }
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Test the failure using a separate read after the transaction ends. Catching and swallowing the exception can change the outcome. A remote warehouse API also needs its own recovery protocol because a local rollback cannot reverse a remote reservation. See [Spring’s rollback rules](https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/rolling-back.html).
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — Stage 12 - Transaction Boundaries](/en/category/it-tech/articles/architecture/transaction-boundaries)

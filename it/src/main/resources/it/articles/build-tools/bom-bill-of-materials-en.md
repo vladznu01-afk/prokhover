@@ -24,8 +24,6 @@ A BOM does not add dependencies by itself. It manages versions. You still decide
 2. dependencies omit versions.
 3. build resolves compatible set.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```xml
@@ -55,11 +53,8 @@ This sequence is the mental model to keep while reading build files. The names a
 
 Use a BOM when many related dependencies must move together. Avoid mixing random explicit versions into a BOM-managed project unless you know why the override is needed.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## Did importing a BOM add a library?
 
-## Common mistakes
+Import a bill of materials that manages two related modules. Declare a dependency on only the first module. Inspect the resolved graph before writing code that imports classes from the second.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+The BOM supplies version constraints. A module still needs a dependency path into the application. Add the second module explicitly if the application imports it directly, then compare the resolved versions with the managed pair.

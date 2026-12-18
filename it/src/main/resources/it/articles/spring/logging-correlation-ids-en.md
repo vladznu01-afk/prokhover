@@ -1,36 +1,20 @@
 # Stage 17 - Logging and Correlation IDs
 
-Backend code becomes hard to maintain when important behavior is hidden in random controller methods. This article focuses on correlation id and structured logs. The topic looks technical, but the real question is practical: what happens when a real client sends a real request and something is incomplete, too large, forbidden, slow, or inconsistent?
-
 When a user says “checkout failed at 14:03”, you need to find all log lines for that one request. A correlation id connects controller, service, repository, and downstream calls.
+
+Two checkout requests can produce interleaved messages. Give each request a distinct identifier and include it in both the response and the logging context.
 
 ![Stage 17 - Logging and Correlation IDs](/it-assets/images/spring/diagrams/spring-mvc-flow.avif)
 
-## The picture to keep in your head
+## Which log line belongs to this request?
 
-Think about a small online shop. A user opens the frontend, clicks a button, and the browser calls the backend. The backend receives HTTP data, converts it into Java objects, checks rules, touches the database, and returns JSON. If each step has a clear owner, the system is understandable. If every step is mixed in one method, the first production incident becomes painful.
+This servlet filter creates an identifier and places it in the mapped diagnostic context, or MDC. Configure the logging layout to include requestId. The finally block removes it even when the controller throws.
 
-For this topic the sequence is:
-
-1. Filter creates request id.
-2. MDC stores it.
-3. every log line includes it.
-4. response returns it.
-
-| Part | Responsibility |
-| --- | --- |
-| Controller | Receives HTTP data and returns the public response. |
-| Service | Runs the business use case and protects business rules. |
-| Repository/adapter | Talks to persistence or external systems. |
-| DTO/contract | Defines what the outside world may send or receive. |
-
-## Concrete Spring example
-
-```
+```java
 class RequestIdFilter extends OncePerRequestFilter {
     protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response, FilterChain chain)
             throws IOException, ServletException {
-        String id = Optional.ofNullable(request.getHeader("X-Request-Id")).orElse(UUID.randomUUID().toString());
+        String id = UUID.randomUUID().toString();
         MDC.put("requestId", id);
         response.setHeader("X-Request-Id", id);
         try { chain.doFilter(request, response); }
@@ -39,17 +23,6 @@ class RequestIdFilter extends OncePerRequestFilter {
 }
 ```
 
-The code is intentionally small because the important part is the boundary. The controller should not quietly decide business rules that belong in the service. The service should not depend on servlet objects. The repository should not know which JSON field name the frontend expects. When the boundary is clean, the same behavior can be documented, tested, and changed without touching every layer.
+Send two requests through the same worker pool. Check that each response ID selects only its own events. A separate executor does not automatically inherit every logging context. Propagate the required fields explicitly and clear them when the task ends.
 
-## Why it matters
-
-In a demo project, many shortcuts look harmless. Returning all records is fine when there are five rows. Returning an entity is fine until it contains a hidden field. Logging without a request id is fine until several users fail at the same time. Running against a manually created database is fine until staging has a different schema. Production work is mostly about removing these hidden assumptions before they become incidents.
-
-The simplest useful rule is this: make the behavior explicit at the edge, enforce it in the right layer, and keep the public contract stable. If the frontend knows the request format, response format, and error behavior, it can work confidently. If tests exercise the same contract, refactoring becomes safer. If logs and configuration reflect the same design, operations become less dependent on guesswork.
-
-## Common mistakes
-
-- Putting the whole use case into a controller method.
-- Letting persistence details leak into the API contract.
-- Handling the happy path but leaving failure behavior undefined.
-- Using a local shortcut that cannot work in staging or production.
+[Related lesson — Why Logging Matters](/en/category/it-tech/articles/logging-monitoring-basics/why-logging)

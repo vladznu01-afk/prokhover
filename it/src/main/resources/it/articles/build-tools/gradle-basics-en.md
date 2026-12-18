@@ -26,8 +26,6 @@ Incremental build is one of Gradle's main strengths. If inputs and outputs did n
 4. incremental build.
 5. artifact.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```groovy
@@ -59,11 +57,8 @@ dependencies {
 
 Choose Gradle when build performance, custom automation, and flexible multi-project builds matter. Choose Maven when convention, simplicity, and team familiarity matter more.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## Why did the second build skip compilation?
 
-## Common mistakes
+Run the same wrapper task twice without editing the project. With correctly declared inputs and outputs, Gradle can mark an unchanged compilation task UP-TO-DATE. The previous output still satisfies the task.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+Change a Java method body and run the task again. Compilation should respond to the source change. If a custom generator ignores a changed template, inspect whether the template is registered as an input. Cleaning every build can hide this mistake.

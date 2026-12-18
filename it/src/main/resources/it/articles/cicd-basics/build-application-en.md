@@ -1,48 +1,14 @@
-# Build Application
+# Packaging a Java Application with Maven
 
-## Why this matters
+The tests passed, but the release job cannot find a file to deploy. Check the output of the module that contains the application. In a Maven project with JAR packaging, the package phase runs earlier lifecycle phases, including unit tests, before assembling the archive.
 
-Follow source code through a CI build and identify the application artifact passed to the next stage.
+## What did Maven actually build?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/docker/docker-course-cover.avif)
-
-## Key terms
-
-Article terms: mvn package, gradle build, JAR, artifacts, environment variables.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+The wrapper selects the Maven version configured by the project. Look for the application JAR under that module’s target directory. A multi-module project may also produce libraries, source archives and test fixtures. Picking the first matching file can ship the wrong one.
 
 ```bash
 ./mvnw package
 ls -lh target/*.jar
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
-
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+Record the expected filename and its checksum in the build job. After downloading the artifact in the next job, compare the checksum before running a smoke test. A mismatch tells you to investigate the handoff before debugging startup.

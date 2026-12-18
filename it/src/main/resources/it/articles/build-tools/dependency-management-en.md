@@ -26,8 +26,6 @@ Exclusions remove unwanted transitive dependencies. Version ranges allow flexibl
 4. conflict resolution.
 5. dependency tree.
 
-This sequence is the mental model to keep while reading build files. The names are different in Maven and Gradle, but the practical question is the same: what input is used, what task runs, what output is produced, and where that output is stored.
-
 ## Concrete example
 
 ```xml
@@ -53,11 +51,8 @@ This sequence is the mental model to keep while reading build files. The names a
 
 The best habit is to inspect the dependency tree before guessing. In Maven use `mvn dependency:tree`; in Gradle use `./gradlew dependencies` or `dependencyInsight`.
 
-In a team setting, build knowledge is not optional theory. It affects local development, CI time, dependency upgrades, release stability, and debugging. When a Spring service fails to start after a dependency change, when CI downloads a different library version, or when an artifact cannot be deployed, the answer is usually in the build configuration, dependency graph, packaging step, or repository setup.
+## Which dependency selected this version?
 
-## Common mistakes
+Imagine that two libraries bring different versions of the same JSON parser. The build succeeds, but a method expected by one library is missing at runtime. Start from the resolved graph and find every path to the parser.
 
-- Copying configuration without understanding which layer of the build it affects.
-- Treating a local successful build as proof that CI and production delivery will work.
-- Ignoring dependency trees, generated output, and repository rules until a release fails.
-- Mixing application runtime configuration with build-time configuration.
+In Maven, inspect dependency:tree with a filter for the parser. In Gradle, use dependencyInsight for the runtime classpath. After aligning versions, run a test that exercises the affected method. A successful compile alone may miss a runtime mismatch.

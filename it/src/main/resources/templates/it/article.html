@@ -11,7 +11,7 @@
          th:text="${course.title.en}">Course</a>
     </nav>
     <h1 th:text="${itArticle.title}">Article</h1>
-    <div class="article-meta" th:replace="~{fragments/article-meta :: meta(${itArticle.publishedOn}, ${null}, ${null})}"></div>
+    <div class="article-meta" th:replace="~{fragments/article-meta :: meta(${itArticle.publishedOn}, ${null}, ${itArticle.modifiedOn})}"></div>
     <!--email_off-->
     <div class="markdown-content it-prose" th:utext="${itArticle.html}"></div>
     <!--/email_off-->

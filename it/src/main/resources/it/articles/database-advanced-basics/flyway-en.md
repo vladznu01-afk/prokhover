@@ -1,48 +1,16 @@
 # How Flyway Tracks SQL Migrations
 
-## Why this matters
+Two developers start with empty databases. They need the same table definition and a record of how it arrived. A versioned Flyway migration ties a SQL change to a position in the database’s history.
 
-How Flyway tracks applied SQL migrations and decides which database changes still need to run.
+## Why keep the first migration unchanged?
 
-Treat the example as a small real workflow: a request or command arrives, the application validates input, performs the operation, records the result, and reports failures clearly.
-
-![Practical flow](/it-assets/images/sql/sql-course-cover.avif)
-
-## Key terms
-
-Article terms: Flyway, V1__init.sql, V2__add_users.sql, schema history.
-
-Connect a term to observable behavior, not only to its translation. An endpoint can be tested with an HTTP request, a transaction with commit and rollback, a log with contextual output, and a CI step with a command executed by a runner.
-
-| Concept | Practical meaning |
-|---|---|
-| Boundary | Boundary receiving data or a request |
-| Operation | Rule performing the main operation |
-| Result | Result that can be verified |
-| Failure | Situation that must be diagnosed and handled |
-
-## Worked example
+The file V1__init.sql creates users. After a successful run, inspect Flyway’s schema history for the version and checksum. Running migrate again with the same files leaves this version in place.
 
 ```sql
 -- V1__init.sql
 CREATE TABLE users (id BIGINT PRIMARY KEY, email VARCHAR(255) NOT NULL);
 ```
 
-Copy the example into a small learning project or run the command in a safe local environment. Change one parameter and predict the result before executing it. Compare the prediction with what actually happened. This loop is more valuable than copying: it reveals which part handles input, which performs the operation, and which produces the result.
+Suppose the next feature needs a display name. Add V2__add_display_name.sql with an ALTER TABLE statement. Test a fresh installation and an upgrade from V1. Editing an applied V1 can cause checksum validation to fail and leaves existing installations without the intended upgrade.
 
-## Design considerations
-
-Separate transport from application logic. An HTTP controller should not contain SQL, shell commands, or complex business rules. A service chooses the scenario, a repository or external tool performs technical work, and a DTO, log, or status code forms the contract. Linux and CI follow the same idea: a command should be reproducible, and secrets should come from the environment rather than source code.
-
-Check edge cases: empty results, wrong parameters, missing files, unavailable ports, repeated pipeline runs, invalid JSON, or unauthorized requests. Good practice explicitly defines what happens in each case. Do not silence failures, return secrets to clients, or change production data manually when migrations or deployment processes exist for that purpose.
-
-## Steps
-
-1. Define the operation and its input.
-2. Choose the appropriate tool or Spring component.
-3. Run the action on a small real example.
-4. Verify the result, failure case, and edge case.
-
-## Summary
-
-A good solution is not merely the shortest one; it is a predictable flow from input to result with clear boundaries, diagnostics, and safe failure handling.
+[Related lesson — How Liquibase Applies Changesets from a Changelog](/en/category/it-tech/articles/database-advanced-basics/liquibase)

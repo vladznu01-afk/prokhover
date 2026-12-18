@@ -7,5 +7,6 @@ data class ItArticle(
     val title: String,
     val description: String,
     val html: String,
-    val publishedOn: LocalDate? = null
+    val publishedOn: LocalDate? = null,
+    val modifiedOn: LocalDate? = null
 )
