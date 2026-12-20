@@ -35,8 +35,7 @@ class AccountController(
     fun profile(auth: Authentication, model: Model): String {
         val user = accounts.current(auth)
         model.addAttribute("displayName", user.displayName)
-        model.addAttribute("loginName", user.username ?: user.email)
-        model.addAttribute("provider", if (user.googleSubject == null) "Username" else "Google account")
+        model.addAttribute("profileRole", if (Role.WRITER in user.role.grants()) "Writer" else "Reader")
         return "account/profile"
     }
 

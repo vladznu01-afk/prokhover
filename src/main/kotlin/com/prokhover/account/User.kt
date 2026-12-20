@@ -2,18 +2,39 @@ package com.prokhover.account
 
 import jakarta.persistence.Column
 import jakarta.persistence.Entity
+import jakarta.persistence.EnumType
+import jakarta.persistence.Enumerated
 import jakarta.persistence.GeneratedValue
+import org.hibernate.annotations.ColumnDefault
+import org.springframework.security.core.authority.SimpleGrantedAuthority
 import jakarta.persistence.Id
 import jakarta.persistence.Table
 import org.springframework.data.jpa.repository.JpaRepository
 import java.time.Instant
 import java.util.UUID
 
+enum class Role {
+    READER, WRITER, MODERATOR, ADMIN;
+
+    fun grants() = when (this) {
+        ADMIN -> entries.toSet()
+        else -> setOf(READER, this)
+    }
+
+    fun authorities() = grants().map { SimpleGrantedAuthority("ROLE_$it") }
+}
+
 @Entity
 @Table(name = "site_users")
 open class User protected constructor() {
     @Id @GeneratedValue
     open var id: UUID? = null
+        protected set
+
+    @Enumerated(EnumType.STRING)
+    @ColumnDefault("'READER'")
+    @Column(name = "account_role", nullable = false, length = 16)
+    open var role: Role = Role.READER
         protected set
 
     @Column(nullable = false, length = 80)

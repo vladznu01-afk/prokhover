@@ -45,3 +45,47 @@ button:hover { background: #103f35; }
 [role=alert] { color: #97331f; }
 [role=status] { color: #116141; }
 :focus-visible { outline: 3px solid #187174; outline-offset: 3px; }
+
+.google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-color: #747775;
+  color: #1f1f1f;
+  font: 500 14px/1.4 system-ui, sans-serif;
+}
+.google img { flex: none; }
+main:has(.profile) {
+  background: linear-gradient(165deg, #def2eb, #edf6e9 110px, white 111px);
+  box-shadow: 0 12px 36px #193e3010;
+  border-radius: 24px;
+  padding-top: 52px;
+  padding-bottom: 42px;
+}
+.profile { text-align: center; }
+.avatar {
+  display: block;
+  margin: 0 auto 18px;
+  background: white;
+  padding: 5px;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px #193e301a;
+}
+.profile summary { list-style: none; cursor: pointer; }
+.profile summary::-webkit-details-marker { display: none; }
+.profile h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2rem); text-wrap: balance; }
+.profile summary:hover h1 { color: #147361; }
+.profile form { text-align: left; margin-top: 20px; }
+.profile-role {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 5px 16px;
+  background: #e6f4ee;
+  color: #155945;
+  border-radius: 24px;
+  font-size: .875rem;
+  font-weight: 600;
+}
+footer form { justify-items: center; }
+footer .sign-out { width: auto; font-weight: 500; margin: 4px 0 0; }
