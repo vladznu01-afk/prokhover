@@ -1,3 +1,4 @@
+import { verifySupport } from './support.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright-core';
@@ -115,6 +116,8 @@ try {
       assert.deepEqual(errors, []);
       console.log(language, slug, tasks.length);
     }
+    await verifySupport(page, origin);
+    assert.deepEqual(errors, []);
     await page.close();
   }
 } finally {
