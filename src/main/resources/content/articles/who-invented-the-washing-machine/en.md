@@ -111,6 +111,4 @@ The washing machine didn’t just make washing easier – it changed lifestyles,
 
 The washing machine didn’t come from a single accidental invention. It was created gradually – from simple wooden mechanisms of the XVIII century to electric and automatic devices of the XX century.
 
-If you’re interested in the history of home appliances, visit a museum of science or technology – there are often early models of washing machines such as Thor.
-
-More detailed information can be found on the website https://vkurse.ua/ru/hto-vynajshov-pralnu-mashynu/
+The [Science Museum Group’s 1932 Riby twin-tub machine](https://collection.sciencemuseumgroup.org.uk/objects/co48480/riby-twin-tub-washing-machine-1932) shows an intermediate step. Gas heated the water in one tub and an electric motor spun the clothes in the other. The person doing the washing still had to move the wet clothes between tubs.

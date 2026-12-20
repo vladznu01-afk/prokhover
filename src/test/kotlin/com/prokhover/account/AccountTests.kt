@@ -41,6 +41,20 @@ class AccountTests {
     }
 
     @Test
+    fun `public pages omit tracking and link to payment and software notices`() {
+        val page = request("/").body()
+        assertFalse("googletagmanager.com" in page || "doubleclick.net" in page)
+        assertTrue("""href="/terms#payments"""" in page && """name="adult"""" in page)
+        val terms = request("/terms").body()
+        assertTrue("""id="payments"""" in terms)
+        for (name in listOf("react", "react-dom", "scheduler")) {
+            val path = "/lab-assets/licenses/$name.txt"
+            assertTrue(path in terms)
+            assertTrue("Permission is hereby granted" in request(path).body())
+        }
+    }
+
+    @Test
     fun `only the signed-in user can edit their own private profile`() {
         assertEquals(302, request("/profile").statusCode())
         val password = "test-passphrase-01234"
