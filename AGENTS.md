@@ -10,7 +10,7 @@
 ## Learning Mode
 
 - Store lessons under `explore-mode/src/main/resources/explore/`. Use the shared `templates/explore/lesson.html` and `static/css/learning.css` in that module. Choose headings and layouts for the topic.
-- Use a white reading surface, dark text, restrained green accents and a readable text width (about 70–76ch). Keep the compact Contents, chapter and Sections navigation. Avoid duplicate link bars and decorative covers.
+- Use a white reading surface, dark text, restrained green accents and a readable text width (about 70–76ch). Keep Contents and the chapter link in the lesson header. Omit the Sections dropdown. Avoid duplicate link bars and decorative covers.
 - Keep illustrations large, stationary and proportional. Show the whole subject. Place short explanations beside the relevant drawing and keep the caption with it. For comparisons, pair each panel with its own explanation. On narrow screens stack each image with its text in reading order.
 - Keep instructions and sources in the text column. Group steps with the relevant illustration to avoid empty rows. Use a single column for long prose. Check that captions, links and labels stay clear at the start, middle and end of scrolling.
 - Match labels, landmarks, angles, directions, quantities and units across prose, images, animation and tasks. Explain how each highlighted part affects the outcome. Connect close-ups to the full view.

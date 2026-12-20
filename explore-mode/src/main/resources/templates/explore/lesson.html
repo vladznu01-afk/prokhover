@@ -8,22 +8,6 @@
   <nav class="reader-nav" aria-label="Lesson navigation">
     <a th:href="@{${language.url('/learning-mode')}}">Contents</a>
     <a class="reader-chapter" th:href="@{${language.url(topicCatalogPath)}}" th:text="${chapter.title[language.code]}">Chapter</a>
-    <details class="reader-sections">
-      <summary>Sections</summary>
-      <div>
-        <th:block th:each="spread : ${lessonSpreads}">
-          <a th:href="|#lesson-${spread.key}|" th:text="${spread.value.title}">Section</a>
-          <a th:if="${lessonSpreads.size() == 1}" th:each="note : ${spread.value.notes}"
-             th:href="|#lesson-note-${note.id}|" th:text="${note.section.title}">Detail</a>
-          <a th:each="section, item : ${spread.value.sections}"
-             th:href="|#summary-${spread.key}-${item.count}|" th:text="${section.title}">Summary</a>
-        </th:block>
-        <th:block th:if="${laboratoryExperiment != null}">
-          <a th:href="|#${topic.urlSlug}-animation|">Animation</a>
-          <a href="#laboratory" th:text="${laboratoryLabel}">Laboratory</a>
-        </th:block>
-      </div>
-    </details>
   </nav>
   <article class="lesson-book" aria-labelledby="lesson-title"
            th:data-laboratory-topic="${laboratoryExperiment != null ? topic.urlSlug : null}">
@@ -105,7 +89,6 @@
     </a>
   </nav>
 </main>
-<script th:src="@{/js/reader-navigation.js}" type="module"></script>
 <script th:src="@{/js/lesson-terms.js}" type="module"></script>
 <footer th:replace="~{fragments/footer :: footer}"></footer>
 </body>

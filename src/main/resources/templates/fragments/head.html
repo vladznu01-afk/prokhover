@@ -26,7 +26,7 @@
   <meta name="twitter:image" th:content="${seo.standardImage}">
   <script type="application/ld+json" th:if="${seo.structuredData != null}" th:utext="${seo.structuredData}"></script>
   <link rel="icon" type="image/png" sizes="96x96" th:href="@{/favicon-96.png}">
-  <link rel="stylesheet" th:href="@{/css/prokhover.css(v='10')}">
+  <link rel="stylesheet" th:href="@{/css/prokhover.css(v='12')}">
   <script defer th:src="@{/js/category-menu.js}"></script>
   <th:block th:if="${laboratoryUi != null}">
     <link rel="stylesheet" th:href="@{${laboratoryUi.stylesheet}}">
@@ -37,7 +37,7 @@
     <link rel="stylesheet" th:if="${article.stylesheet != null}" th:href="@{${article.stylesheet}}">
     <script defer th:if="${article.entry.script != null}" th:src="@{${article.entry.script}}"></script>
   </th:block>
-  <link rel="stylesheet" th:href="@{/css/learning.css(v=19)}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
+  <link rel="stylesheet" th:href="@{/css/learning.css(v=20)}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
   <link rel="stylesheet" th:href="@{/css/explore-pagination.css(v=2)}" th:if="${catalogPage != null}">
   <script defer th:src="@{/js/explore-pagination.js(v=4)}" th:if="${catalogPage != null}"></script>
   <link rel="stylesheet" th:href="@{/css/it.css(v=3)}" th:if="${#strings.startsWith(localizedPath, '/category/it-tech')}">

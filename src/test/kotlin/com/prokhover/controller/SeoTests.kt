@@ -37,6 +37,10 @@ class SeoTests {
     @Test
     fun `IT catalogue titles describe the courses in the page language`() {
         val en = get("/category/it-tech").body()
+        val header = en.substringBefore("</header>")
+        assertTrue("""href="/category/it-tech"""" in header)
+        assertTrue("/category/it-tech/courses/" !in header)
+        assertTrue("/category/it-tech/courses/svg" in en.substringAfter("</header>"))
         assertTrue("<title>Programming and Web Development Courses — Prokhover</title>" in en)
     }
 
@@ -162,6 +166,7 @@ class SeoTests {
             val laboratory = experiment.body().indexOf("""id="laboratory"""")
             assertTrue(theory >= 0 && theory < animation && animation < laboratory)
             assertTrue("lesson-stages" !in experiment.body())
+            assertTrue("reader-sections" !in experiment.body())
             assertTrue("data-laboratory-demo" in experiment.body())
             assertTrue("""data-laboratory-topic="$slug"""" in experiment.body())
             assertTrue("""id="laboratory"""" in experiment.body())

@@ -13,8 +13,7 @@ const browser = await chromium.launch({ channel: 'chrome' });
 async function verify(page, slug, tasks, language) {
   const lab = page.locator('[data-laboratory-mount]');
   const demo = page.locator('[data-laboratory-demo]');
-  await page.locator('.reader-sections summary').click();
-  await page.locator('.reader-sections a[href="#' + slug + '-animation"]').click();
+  await page.locator('#' + slug + '-animation').scrollIntoViewIfNeeded();
   await demo.locator('svg').first().waitFor();
   assert.equal(await demo.locator('button, input').count(), 0, slug);
   assert.doesNotMatch(await demo.innerText(), /undefined|NaN/);
@@ -27,8 +26,7 @@ async function verify(page, slug, tasks, language) {
   await page.waitForFunction(html => document.querySelector('[data-laboratory-demo]').innerHTML !== html, moving);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   assert.equal(await lab.locator('[data-result]').count(), 0, slug);
-  await page.locator('.reader-sections summary').click();
-  await page.locator('.reader-sections a[href="#laboratory"]').click();
+  await page.locator('#laboratory').scrollIntoViewIfNeeded();
   const inputs = lab.locator('input[type=range]');
   const feedback = lab.locator('[data-result]');
   async function setValue(value) {
