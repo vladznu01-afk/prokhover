@@ -37,7 +37,7 @@
 <a data-support th:fragment="support(inFooter)" th:class="${inFooter ? 'footer-support' : null}"
    href="https://whop.com/prokhover/exp_AnpQHo34hIBQb5/app/"
    target="_blank" rel="noopener noreferrer" aria-label="Support the author on Whop (opens in a new tab)">
-  <span th:if="${inFooter}" aria-hidden="true">♥</span> Support the author
+  <span aria-hidden="true">♥</span> Support the author
 </a>
 <p th:fragment="articleSupport" class="article-support">
   Enjoyed this article? <a th:replace="~{fragments/footer :: support(false)}"></a>

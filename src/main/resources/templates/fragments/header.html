@@ -15,7 +15,7 @@
           <svg th:replace="~{fragments/header :: categoryIcon(${item.slug})}"></svg>
           <span th:text="${item.shortName}">Category</span>
         </a>
-        <div class="dropdown" th:classappend="${item.slug == 'it-tech' ? 'course-dropdown' : null}" th:if="${!item.links.empty}">
+        <div class="dropdown" th:if="${!item.links.empty}">
           <a th:each="sub : ${item.links}"
              th:href="@{${language.url(sub.path)}}"
              th:text="${sub.name}">Subcategory</a>

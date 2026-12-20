@@ -62,7 +62,7 @@ body.learning-layout {
   min-height: 56px;
 }
 
-.reader-nav > a, .reader-sections summary {
+.reader-nav > a {
   display: flex;
   align-items: center;
   min-height: 44px;
@@ -84,47 +84,6 @@ body.learning-layout {
   margin-right: clamp(.6rem, 2vw, 1.25rem);
 }
 
-.reader-sections { margin-left: auto; }
-.reader-sections summary {
-  list-style: none;
-  gap: .65rem;
-  padding: 0 .75rem;
-  cursor: pointer;
-  border-radius: 6px;
-}
-.reader-sections summary::-webkit-details-marker { display: none; }
-.reader-sections summary::after {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border: solid currentColor;
-  border-width: 0 2px 2px 0;
-  transform: translateY(-2px) rotate(45deg);
-}
-.reader-sections[open] summary::after { transform: translateY(2px) rotate(225deg); }
-.reader-sections > div {
-  position: absolute;
-  top: 100%;
-  right: 0;
-  width: min(100%, 24rem);
-  max-height: 65dvh;
-  overflow: auto;
-  overscroll-behavior: contain;
-  background: white;
-  border: 1px solid var(--lesson-line);
-  box-shadow: 0 12px 30px #153d3520;
-  border-radius: 10px;
-  padding: .4rem;
-}
-.reader-sections a {
-  display: block;
-  padding: .8rem;
-  color: var(--lesson-ink);
-  border-radius: 5px;
-}
-.reader-sections :is(a:hover, summary:hover, [aria-current], summary:focus-visible),
-.reader-sections[open] summary { background: #edf6f3; color: var(--lesson-link); }
-.reader-sections a[aria-current] { box-shadow: inset 3px 0 var(--lesson-link); }
 .reader-nav > a:hover, .reader-neighbors a:hover strong { text-decoration: underline; }
 :is(.reader-nav, .reader-neighbors) :focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
 .reader-neighbors { padding-block: 1.5rem 2rem; align-items: start; }
@@ -134,7 +93,6 @@ body.learning-layout {
 
 @media (max-width: 600px) {
   .reader-nav, .reader-neighbors { font-size: .81rem; }
-  .reader-sections summary { padding-inline: .35rem; }
   .reader-neighbors strong { font-size: 1rem; }
 }
 
