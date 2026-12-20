@@ -1,0 +1,13 @@
+article:
+  category: science
+  subcategory: biology
+  accent: teal
+  image: memory-cover.avif
+  position: 86
+  published-on: '2026-12-20'
+  translations:
+    en:
+      title: How Memory Works and Why We Forget
+      excerpt: Why can you recognize a face and still forget the name? Follow a memory from a first meeting to the moment a small clue brings it back.
+      read-time: 7 min read
+      image-alt: Branching turquoise neurons with violet nuclei and golden points of contact against a deep blue background.

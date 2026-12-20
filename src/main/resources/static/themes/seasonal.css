@@ -19,12 +19,8 @@ body .site-header {
   background: var(--season-paper);
   border-color: var(--season-line);
 }
-body .site-header :is(.brand, .learning-link) { color: var(--season-accent); }
-body .site-header .learning-icon {
-  background: var(--season-tint);
-  border-color: var(--season-line);
-}
-body .site-header :is(.nav-link, .learning-link):is(:hover, [aria-current]) {
+body .site-header .brand { color: var(--season-accent); }
+body .site-header .nav-link:is(:hover, [aria-current]) {
   color: var(--season-accent);
   background: var(--season-tint);
 }

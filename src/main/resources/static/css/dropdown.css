@@ -210,34 +210,53 @@
   text-underline-offset: .2em;
 }
 
-.learning-link {
-  display: flex;
+.site-header .learning-link {
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
-  min-width: 44px;
+  justify-content: center;
+  gap: 9px;
   min-height: 44px;
-  padding-inline: 5px;
-  border-radius: 5px;
-  color: #285446;
+  padding: 6px 16px;
+  border-radius: 12px;
+  color: #fff;
+  background: linear-gradient(115deg, #123f54, #08635d);
+  box-shadow: inset 0 1px 0 #ffffff38, 0 3px 8px #103c5026;
   font: 650 14px/1.2 system-ui, sans-serif;
   white-space: nowrap;
+  position: relative;
+  overflow: hidden;
 }
-
-.learning-link:hover,
-.learning-link[aria-current] { background: #e9f1ec; }
 
 .learning-icon {
   display: grid;
-  flex: 0 0 34px;
-  height: 34px;
-  place-items: center;
-  border: 1px solid #bad2c4;
-  border-radius: 8px;
-  background: #e9f1ec;
+  color: #ffdf91;
 }
 
+.site-header .learning-link:is(:hover, [aria-current]) {
+  background: linear-gradient(115deg, #12374a, #075149);
+  box-shadow: inset 0 -3px #ecbc60, 0 3px 8px #103c5026;
+}
 
+.site-header a.learning-link:focus-visible {
+  outline: 3px solid #08635d;
+  outline-offset: 3px;
+}
 
+@media (prefers-reduced-motion: no-preference) {
+  .learning-link:not([aria-current])::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(110deg, transparent 26%, #ffefbf40 50%, transparent 74%);
+    animation: learning-glint 1.4s ease-in-out .65s both;
+  }
+}
+
+@keyframes learning-glint {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
 
 .site-header :is(a, summary):focus-visible {
   outline: 2px solid #187174;
@@ -278,9 +297,13 @@
   .category-menu { display: none; }
 }
 
-@media (max-width: 680px) {
-  .learning-label { display: none; }
-  .learning-link { justify-content: center; }
+@media (max-width: 560px) {
+  .site-header .learning-link { padding-inline: 10px; gap: 6px; font-size: 13px; }
+  .learning-label { width: min-content; white-space: normal; text-align: left; }
+}
+
+@media (max-width: 359px) {
+  .site-header .brand-mark { display: none; }
 }
 
 @media (max-width: 420px) {
