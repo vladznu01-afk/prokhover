@@ -26,7 +26,7 @@ Blood contains a large amount of water, so water is necessary for normal blood v
 
 With the help of body fluids, metabolic products are also removed. A particularly important role here is played by the kidneys, which filter the blood and regulate the amount of water and electrolytes excreted in the urine.
 
-### She's involved in chemical reactions.
+### Water is involved in chemical reactions.
 
 Many biochemical processes in cells occur in the aquatic environment. Therefore, without enough water, normal cell function is impossible.
 
@@ -62,7 +62,7 @@ Especially quickly dehydration can develop in hot weather, with intense physical
 
 This is where the fun starts.
 
-The popular rule of “every person needs exactly 2 liters of water a day” makes things much easier.
+The familiar advice to drink exactly two litres a day oversimplifies the question.
 
 The need for water depends on age, gender, nutrition, physical activity, ambient temperature and humidity and other conditions. In addition, a person receives water not only from ordinary drinking water.
 
@@ -75,6 +75,8 @@ This does not mean that a woman should force herself to drink 2.7 liters of pure
 These values are guidelines for groups of the population, not a personal mandatory norm. Even the guidelines themselves emphasize that a wide range of intake can be compatible with normal hydration.
 
 ---
+
+The [NHS hydration guide](https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/) gives everyday examples of drinks that count towards fluid intake and situations in which you may need more.
 
 ## 5. How do you know if your body has enough water?
 

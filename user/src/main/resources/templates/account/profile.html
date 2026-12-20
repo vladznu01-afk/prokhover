@@ -21,7 +21,7 @@
         <small th:if="${own}" th:text="|Member since ${#temporals.format(joined, 'd MMM yyyy')}|"></small>
       </div>
       <th:block th:if="${articleCount > 0}">
-        <a th:replace="~{fragments/footer :: support('donate', 'Donate')}"></a>
+        <a th:replace="~{fragments/footer :: support('donate')}"></a>
       </th:block>
     </div>
     <div th:if="${own}" class="actions">
@@ -88,7 +88,7 @@
     <h2>Explore</h2>
     <nav><a href="/categories">Browse articles →</a><a href="/learning-mode">Explore lessons →</a></nav>
   </section>
-  <footer><a href="/privacy">Privacy</a> · <a href="/contact">Contact</a></footer>
+  <footer><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a></footer>
 </main>
 <th:block th:if="${articleCount > 0}"><th:block th:replace="~{fragments/footer :: checkout}"></th:block></th:block>
 <script src="/js/profile.js" defer></script>

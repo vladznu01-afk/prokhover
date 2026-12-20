@@ -18,17 +18,17 @@ For example, before the earthquake in Japan of magnitude 9.1 in 2011 for two day
 
 Stories about the unusual behavior of animals before earthquakes have been known for a long time. However, scientists have not yet found a reliable way to use animals to predict disasters.
 
-There is a simpler explanation for why animals sometimes react seconds before humans. The first of the earthquake is a faster P-wave. Some animals can feel it before humans notice a stronger wave that follows.
+There is a simpler explanation for why animals sometimes react seconds before humans. The first seismic wave to arrive is the fast-moving P-wave. Some animals can feel it before humans notice a stronger wave that follows.
 
 The ability of animals to predict earthquakes in a few days or weeks has not yet been scientifically proven.
 
-## 4. The Earth sometimes literally turns into a liquid.
+## 4. How saturated soil can lose its strength
 
-![The Earth sometimes literally turns into a liquid.](/images/what-do-you-know-about-earthquakes-point-4.avif)
+![How saturated soil can lose its strength](/images/what-do-you-know-about-earthquakes-point-4.avif)
 
 During a strong earthquake, water-saturated loose soil can lose strength and begin to behave almost like a liquid. This phenomenon is called soil liquefaction.
 
-As a result, buildings can settle or tilt, roads can deform, and the surface of the earth can literally “swim”.
+As a result, buildings can settle or tilt, roads can deform, and the ground can spread sideways.
 
 This phenomenon was observed, for example, during the Loma Prieta earthquake in California in 1989.
 
@@ -60,6 +60,4 @@ Scientists are already able to detect tremors almost all over the world and stud
 
 That is why the most important role is not an attempt to guess the date of the disaster, but earthquake-resistant construction, early warning systems and public training.
 
-Information from the United States Geological Survey (USGS).
-
-https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy?utm_source=chatgpt.com
+The [US Geological Survey’s guide to earthquake facts and myths](https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy) explains the limits of earthquake prediction.

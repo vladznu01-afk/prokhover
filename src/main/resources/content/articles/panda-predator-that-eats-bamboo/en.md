@@ -48,6 +48,8 @@ Depending on the type of bamboo and its parts, an adult panda can eat about 12-4
 
 It turns out a kind of vicious circle: bamboo contains little energy, so you need to eat it in huge quantities, and for this you have almost all day to look for and chew food.
 
+The [Smithsonian’s giant panda guide](https://nationalzoo.si.edu/animals/giant-panda-faqs) explains how long pandas spend eating to meet their energy needs.
+
 ## 5. A panda has a sixth finger.
 
 ![A panda has a sixth finger.](/images/panda-predator-that-eats-bamboo-point-5-side-right.avif)

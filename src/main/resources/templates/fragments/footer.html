@@ -13,8 +13,10 @@
       <a th:href="@{${language.url('/contact')}}" th:aria-current="${localizedPath == '/contact' ? 'page' : null}"
          th:text="${site.pages.contact.title}">Contact us</a>
       <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms of use</a>
+      <a href="/terms#payments">Payments and refunds</a>
     </nav>
-    <a th:replace="~{fragments/footer :: support('footer-support', 'Support the author')}"></a>
+    <a th:replace="~{fragments/footer :: support('footer-support')}"></a>
     <span class="footer-copyright">© 2026 Prokhover</span>
   </div>
   <th:block th:replace="~{fragments/footer :: checkout}"></th:block>
@@ -22,9 +24,11 @@
 <th:block th:fragment="checkout">
   <dialog id="author-support" aria-labelledby="support-title" data-plan="plan_uDRqwDMFxusLL">
     <form method="dialog"><button class="support-close" aria-label="Close">×</button></form>
-    <h2 id="support-title">Support the author</h2>
+    <h2 id="support-title">Support Prokhover</h2>
     <form id="support-amount">
       <p>Your one-time contribution goes to Prokhover to support articles and interactive lessons. Whop shows the total with any applicable tax before you pay.</p>
+      <p>Support is optional and gives no extra access. <a href="/terms#payments">Payment and refund terms</a></p>
+      <label class="age-check"><input type="checkbox" required name="adult"> I am 18 or older.</label>
       <label for="support-usd">Whole US dollars, before tax</label>
       <div class="support-row">
         <input id="support-usd" type="number" inputmode="numeric" min="1" step="1" required value="5">
@@ -34,17 +38,16 @@
     <button type="button" class="support-edit" hidden>Change amount</button>
     <div role="status"></div>
     <div id="support-checkout"></div>
-    <a class="support-fallback" target="_blank" rel="noopener noreferrer">Open Whop Tips in a new tab</a>
+    <a class="support-fallback" hidden href="https://whop.com/prokhover/exp_AnpQHo34hIBQb5/app/" target="_blank" rel="noopener noreferrer">Open Whop Tips in a new tab</a>
   </dialog>
-  <script type="module" th:src="@{/js/author-support.js(v=2)}"></script>
+  <script type="module" th:src="@{/js/author-support.js(v=3)}"></script>
 </th:block>
-<a data-support th:fragment="support(style, label)" th:class="${style}"
-   href="https://whop.com/prokhover/exp_AnpQHo34hIBQb5/app/"
-   target="_blank" rel="noopener noreferrer" th:aria-label="|${label} on Whop (opens in a new tab)|">
-  <span aria-hidden="true">♥</span> <span th:text="${label}">Support the author</span>
+<a data-support th:fragment="support(style)" th:class="${style}"
+   href="/terms#payments">
+  <span aria-hidden="true">♥</span> <span>Support Prokhover</span>
 </a>
 <p th:fragment="articleSupport" class="article-support">
-  Enjoyed this article? <a th:replace="~{fragments/footer :: support(null, 'Support the author')}"></a>
+  Enjoyed this article? <a th:replace="~{fragments/footer :: support(null)}"></a>
 </p>
 </body>
 </html>

@@ -12,6 +12,8 @@ In the 1830s, other prototypes appeared. In Scotland, Robert Anderson created an
 
 The main problem was the batteries. Early batteries were heavy, expensive and often prevented them from being recharged. The first electric machines were experiments.
 
+The [US Department of Energy timeline](https://www.energy.gov/timeline-history-electric-car) distinguishes early experimental vehicles from practical electric cars.
+
 ## 2. When the real electric car came along
 
 The situation changed in the second half of the XIX century. After the appearance of more advanced batteries, engineers were able to create not just models, but vehicles suitable for movement.

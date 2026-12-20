@@ -100,18 +100,18 @@ This technology is still in its early, preclinical stage. However, the results s
 
 **Main scientific research:**
 
-[ACS Applied Bio Materials — Epidermal Growth Factor-Derived Thermoresponsive Nanocomposite Hydrogel for Accelerating Tissue Regeneration and Cutaneous Wound Healing](https://pubs.acs.org/doi/10.1021/acsabm.6c00723?utm_source=chatgpt.com)
+[ACS Applied Bio Materials — Epidermal Growth Factor-Derived Thermoresponsive Nanocomposite Hydrogel for Accelerating Tissue Regeneration and Cutaneous Wound Healing](https://pubs.acs.org/doi/10.1021/acsabm.6c00723)
 
 **Scientific basis of publication:**
 
-[PubMed – study record and bibliographic data](https://pubmed.ncbi.nlm.nih.gov/42294878/?utm_source=chatgpt.com)
+[PubMed – study record and bibliographic data](https://pubmed.ncbi.nlm.nih.gov/42294878/)
 
 **Research on a similar technology to reduce scarring:**
 
-[Nature Communications — A dynamically phase-adaptive regulating hydrogel promotes ultrafast anti-fibrotic wound healing](https://www.nature.com/articles/s41467-025-58987-w?utm_source=chatgpt.com)
+[Nature Communications — A dynamically phase-adaptive regulating hydrogel promotes ultrafast anti-fibrotic wound healing](https://www.nature.com/articles/s41467-025-58987-w)
 
 **Additional modern studies of hydrogels for complex wounds:**
 
-[Chemical Engineering Journal — thermosensitive hydrogel for diabetic wound healing](https://www.sciencedirect.com/science/article/pii/S1385894726012076?utm_source=chatgpt.com)
+[Chemical Engineering Journal — thermosensitive hydrogel for diabetic wound healing](https://www.sciencedirect.com/science/article/pii/S1385894726012076)
 
-[RSC Advances — collagen and hyaluronic acid dressing with EGF and bFGF](https://pubs.rsc.org/en/content/articlehtml/2026/ra/d5ra09378c?utm_source=chatgpt.com)
+[RSC Advances — collagen and hyaluronic acid dressing with EGF and bFGF](https://pubs.rsc.org/en/content/articlehtml/2026/ra/d5ra09378c)

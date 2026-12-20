@@ -22,6 +22,8 @@ The air directly above the hot surface becomes much warmer than the air above. T
 
 It is this atmospheric structure that can turn a normal stretch of road or desert into an optical system.
 
+In this [photograph of a highway mirage](https://epod.usra.edu/blog/2010/03/highway-mirage.html), the apparent pool lies where light passes through layers of air heated by the road.
+
 ## 3. A lake in the desert that doesn't exist
 
 ![A lake in the desert that doesn't exist](/images/how-mirages-form-point-3.avif)
@@ -66,11 +68,9 @@ Vertical towers, walls, arches and structures reminiscent of a huge city or medi
 
 The name "fata Morgana" is associated with the image of the fairy Morgana from the legends of King Arthur. In the past, such mysterious paintings could indeed seem to people a manifestation of magic.
 
-One of the most famous examples is the Frozen City and the William Mountains mirage. In 1889, residents of Porcupien in Alaska watched a clear image of a large city with houses, church spires and streets on the horizon for several days. Newspapers dubbed him "The Frozen Seattle."
+## 6. Why ships can appear to float
 
-The most famous example of Fata Morgana is the Flying Dutchman. According to folklore, this ghost ship will never be able to return home and is destined to perpetuate the seven seas. 
-
-Therefore, a mirage is not a “desert phenomenon,” but the result of a certain state of the atmosphere.
+A layer of warmer air above colder air can bend light from a ship towards the observer. The ship’s image can then appear above the horizon, with a strip of sky beneath it. The ship itself stays in the water.
 
 ## 7. Is it possible to photograph a mirage?
 
@@ -112,7 +112,7 @@ The image begins to tremble, deform, disintegrate into parts or completely disap
 
 This is why mirages seem so elusive.
 
-## 10. Not an illusion, but an unusual physics.
+## 10. The physics behind the illusion
 
 Despite their mystery, mirages obey the laws of optics and atmospheric physics.
 

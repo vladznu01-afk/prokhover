@@ -4,13 +4,15 @@ But this phenomenon has one unusual feature - it is not associated with rain or 
 
 ## 1. What is a fire rainbow?
 
-"Fire rainbow" is called circumhorizontal arc - a rare optical phenomenon that occurs in high cirrus clouds.
+The optical effect nicknamed a “fire rainbow” is a circumhorizontal arc. It can appear in high, thin clouds.
 
 At high altitude in such clouds are tiny flat ice crystals. When sunlight passes through them, it refracts and splits into different colors, as if in a giant natural prism.
 
 That is why the cloud suddenly begins to shine a bright band of colors.
 
-## 2. Why don't you get to see her often?
+The [World Meteorological Organization’s cloud atlas](https://cloudatlas.wmo.int/en/circumhorizontal-arc.html) shows where to look for the arc in relation to the Sun.
+
+## 2. Why is it so hard to spot?
 
 For the appearance of a fire rainbow, several conditions must coincide at once.
 

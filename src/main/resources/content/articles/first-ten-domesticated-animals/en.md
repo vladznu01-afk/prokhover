@@ -24,7 +24,9 @@ So from a wild predator appeared the first home companion of man.
 
 Interestingly, the dog was domesticated long before cows, sheep and goats. Therefore, we can say that the history of pets began not with a farm, but with a hunter’s fire.
 
-## 2. Goat - one of the first domestic "farmers"
+The exact time and place remain debated. The [Smithsonian’s overview of dog domestication](https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-when-did-people-start-keeping-pets-180960616/) explains what researchers can infer from bones and DNA.
+
+## 2. Goats were among the earliest livestock
 
 ![Goat is one of the first domestic “farmers”](/images/first-ten-domesticated-animals-point-2.avif)
 
@@ -98,7 +100,7 @@ It turns out that the cow became not just a source of food for humans, but a rea
 
 And the tour eventually disappeared. The last representatives of this species lived in Europe already in historical times.
 
-## 6. Horse - from mining to transport
+## 6. Horses as a means of transport
 
 ![The horse - from mining to transport](/images/first-ten-domesticated-animals-point-6.avif)
 

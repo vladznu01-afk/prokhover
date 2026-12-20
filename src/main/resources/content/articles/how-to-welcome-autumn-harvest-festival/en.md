@@ -16,6 +16,8 @@ The peculiarity of the holiday is that some products are traditionally tried to 
 
 But if in Britain the harvest became an occasion primarily for gratitude and help to others, then in Germany it was already celebrated as a real national holiday.
 
+The [Church of England’s harvest service](https://www.churchofengland.org/liturgy/common-worship/time-creation/time-creation-agricultural-year) gives an example of how a congregation gives thanks for food and remembers the people who produce it.
+
 ## 2. Germany: Erntedankfest
 
 ![German Erntedankfest](/images/how-to-welcome-autumn-harvest-festival-germany.avif)

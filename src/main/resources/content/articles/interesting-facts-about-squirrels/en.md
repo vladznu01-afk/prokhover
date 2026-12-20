@@ -4,27 +4,29 @@ Some squirrels are able to trick thieves, communicate with complex signals and e
 
 ## 1. Squirrels are much more diverse than they seem
 
-The squirrel family unites more than 280 species and dozens of genera. It includes not only the usual wood squirrels, but also chipmunks, marmots, meadow dogs and flying slugs.
+The squirrel family unites more than 280 species and dozens of genera. It includes not only the usual wood squirrels, but also chipmunks, marmots, prairie dogs and flying squirrels.
 
 They live in a variety of places, from the Arctic tundra to tropical forests, urban parks and farmland. The exceptions are Australia and Antarctica, where local squirrels do not exist.
 
-## 2. The largest protein is seven times larger than the smallest.
+Compare the tree-dwelling [eastern gray squirrel described by the National Park Service](https://www.nps.gov/bith/learn/nature/eastern-gray-squirrel.htm) with its ground-dwelling relatives.
 
-![Protein size comparison](/images/interesting-facts-about-squirrels-size-comparison.avif)
+## 2. Squirrels vary enormously in size
+
+![Squirrel size comparison](/images/interesting-facts-about-squirrels-size-comparison.avif)
 
 The African dwarf squirrel grows to about 13 centimeters. For comparison, the Indian giant squirrel together with its tail can reach almost a meter.
 
 The difference between them is huge, although both belong to the same family. Some species fit easily in the palm of your hand, others look almost like small forest animals.
 
-## 3. Front teeth squirrels grow throughout life
+## 3. Squirrels’ front teeth grow throughout life
 
 Squirrels have four front teeth that never stop growing. This is necessary because animals are constantly chewing nuts, bark and hard seeds.
 
-Regular exercise grinds teeth and prevents them from growing too long. Without this feature, protein would quickly lose the ability to eat normally.
+Gnawing wears down the teeth and prevents them from growing too long. Without this feature, a squirrel would quickly lose the ability to eat normally.
 
-## 4. Proteins sometimes cause power outages
+## 4. Squirrels sometimes cause power outages
 
-![Protein on electrical equipment](/images/interesting-facts-about-squirrels-power-outages.avif)
+![Squirrel on electrical equipment](/images/interesting-facts-about-squirrels-power-outages.avif)
 
 Sharp teeth and a love of wires can create problems not only for homeowners, but also for entire cities. In the US, squirrel has been repeatedly blamed for power grid accidents, including outages that affected the NASDAQ exchange.
 
@@ -36,13 +38,13 @@ The squirrel doesn’t try to create chaos – it just uses wires as convenient 
 
 Adult tree squirrels are usually kept alone. But during extreme cold, they can come together and nest together to keep warm.
 
-This group of proteins is called scurry or dray. This is a temporary neighborhood: when the weather improves, animals disperse again.
+This group of squirrels is called scurry or dray. This is a temporary neighborhood: when the weather improves, animals disperse again.
 
-## 6. Dogs are building real “cities”
+## 6. Prairie dogs build underground towns
 
-![Meadow Dog Colony](/images/interesting-facts-about-squirrels-prairie-dog-town.avif)
+![Prairie dog Colony](/images/interesting-facts-about-squirrels-prairie-dog-town.avif)
 
-Meadow dogs are relatives of squirrels and one of the most social species of the family. They live in large colonies called cities, maintain a complex system of burrows and actively communicate with each other.
+Prairie dogs are relatives of squirrels and one of the most social species of the family. They live in large colonies called cities, maintain a complex system of burrows and actively communicate with each other.
 
 Some such settlements occupy huge areas and number millions of animals. It is more of an underground metropolis than a regular burrow.
 
@@ -68,27 +70,27 @@ This is not a random movement, but a kind of deception. The squirrel pretends to
 
 Many species survive the winter due to food supplies. Squirrels hide nuts in hundreds and thousands of places, then find them from memory and smell.
 
-This method is called dispersed storage. It takes a lot of time, but it reduces the risk of losing all food at once. Protein can return a significant part of the stock, but some nuts still remain in the ground.
+This method is called scatter hoarding. It takes a lot of time, but it reduces the risk of losing all food at once. A squirrel can return a significant part of the stock, but some nuts still remain in the ground.
 
-## 11. Some squirrels use "spirits" from the skin of a rattlesnake
+## 11. Some squirrels disguise their scent with shed rattlesnake skin
 
 Some land squirrels collect the skin of rattlesnakes, chew it and rub their hair. The smell of the snake helps to mask its own odor and confuse predators that focus on smell.
 
-For a protein, this is an unusual but quite practical way of protecting. In nature, strange habits are often the result of very precise adaptations.
+For a squirrel, this is an unusual but quite practical way of protecting. In nature, strange habits are often the result of very precise adaptations.
 
 ## 12. Black and white squirrels are not separate species.
 
-If an all-black or white squirrel is found in North America, it is most often an unusual color of gray or fox protein.
+If an all-black or white squirrel is found in North America, it is most often an unusual color of gray or fox squirrel.
 
 Dark coat is associated with an excess of pigment, and white may be the result of albinism or leucism. With leucism, the coat is light, but the eyes usually retain their normal color.
 
-## 13. Flyers don't fly, they plan.
+## 13. Flying squirrels glide between trees
 
-![Flying Plans Between Trees](/images/interesting-facts-about-squirrels-flying-squirrel-gliding.avif)
+![Flying squirrel gliding between trees](/images/interesting-facts-about-squirrels-flying-squirrel-gliding.avif)
 
-Flying squirrels have no wings. Between their front and hind legs, they have a skin fold that turns the jump into controlled planning.
+Flying squirrels have no wings. Between their front and hind legs, they have a skin fold that turns the jump into a controlled glide.
 
-Some species can fly between trees about 45 meters, and the largest - almost 90. The tail helps to brake when landing, and the paws set the direction.
+Some species can glide between trees about 45 meters, and the largest - almost 90. The tail helps to brake when landing, and the paws set the direction.
 
 ## 14. Squirrels help to grow forests
 
@@ -98,8 +100,8 @@ Squirrels bury many more nuts than they can find. Some stocks are stolen by othe
 
 From the remaining nuts in the ground grow new trees. It turns out that the squirrels accidentally disperse the seeds and help the forest to recover.
 
-## Protein is better to observe, not feed
+## Watch squirrels from a distance
 
 Squirrels are smart, agile and curious neighbors, but they remain wild animals. It is better to watch them live than to teach them to receive food from people.
 
-The more often the protein receives food from the hands, the stronger it binds a person to food and the bolder it begins to behave. Respecting distance is the best way to keep an interesting neighborhood safe for both sides.
+Feeding wild squirrels teaches them to approach people for food. Leave them space to forage on their own.

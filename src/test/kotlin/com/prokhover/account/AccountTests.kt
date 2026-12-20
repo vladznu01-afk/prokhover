@@ -41,11 +41,30 @@ class AccountTests {
     }
 
     @Test
+    fun `public pages omit tracking and link to payment and software notices`() {
+        val page = request("/").body()
+        assertFalse("googletagmanager.com" in page || "doubleclick.net" in page)
+        assertTrue("""href="/terms#payments"""" in page && """name="adult"""" in page)
+        val terms = request("/terms").body()
+        assertTrue("""id="payments"""" in terms)
+        for (name in listOf("react", "react-dom", "scheduler")) {
+            val path = "/lab-assets/licenses/$name.txt"
+            assertTrue(path in terms)
+            assertTrue("Permission is hereby granted" in request(path).body())
+        }
+    }
+
+    @Test
     fun `only the signed-in user can edit their own private profile`() {
         assertEquals(302, request("/profile").statusCode())
         val password = "test-passphrase-01234"
-        val data = "username=TestReader&password=$password&role=ADMIN"
+        val data = "username=TestReader&password=$password&role=ADMIN&eligible=yes"
         assertEquals(403, request("/register", data).statusCode())
+        val underage = "username=young&password=$password&_csrf=${csrf("/register")}"
+        assertTrue(request("/register", underage).headers().firstValue("location").orElseThrow().endsWith("/register?age"))
+        assertEquals(null, users.findByUsername("young"))
+        assertTrue(request("/login", underage).headers().firstValue("location").orElseThrow().endsWith("/login?age"))
+        assertTrue(request("/oauth2/authorization/google").headers().firstValue("location").orElseThrow().endsWith("/login?age"))
         assertEquals(302, request("/register", "$data&_csrf=${csrf("/register")}").statusCode())
         val reader = assertNotNull(users.findByUsername("testreader"))
         assertEquals(Role.READER, reader.role)
@@ -100,9 +119,9 @@ class AccountTests {
             assertTrue(page.indexOf("article-byline") < page.indexOf("article-meta"))
             assertFalse("Private Name" in page || "private@example.org" in page)
             assertTrue("""href="/authors/${author.id}"""" in page)
-            assertTrue("Support the author" in page)
+            assertTrue("Support Prokhover" in page)
             val publicPage = request("/authors/${author.id}").body()
-            assertTrue("Public Writer" in publicPage && "Donate" in publicPage && "Published work" in publicPage)
+            assertTrue("Public Writer" in publicPage && "Support Prokhover" in publicPage && "Published work" in publicPage)
             assertTrue("/article/$slug" in publicPage && "/logo.svg" !in publicPage)
             for (privateText in listOf("private@example.org", "Private Name", "Edit name", "My activity", "Sign out", " views")) {
                 assertFalse(privateText in publicPage)
@@ -111,7 +130,7 @@ class AccountTests {
             assertEquals(0L, authors.findById(slug).orElseThrow().views)
             val password = "activity-test-password"
             assertTrue(accounts.register("activityreader", password))
-            request("/login", "username=activityreader&password=$password&_csrf=${csrf("/login")}")
+            request("/login", "username=activityreader&password=$password&eligible=yes&_csrf=${csrf("/login")}")
             request("/article/$slug")
             request("/learning-mode/lever")
             val reader = assertNotNull(users.findByUsername("activityreader"))
@@ -132,7 +151,7 @@ class AccountTests {
         val slug = "bear-hibernation"
         try {
             authors.saveAndFlush(ArticleAuthor(slug, author, "Writer"))
-            request("/login", "username=testwriter&password=$password&_csrf=${csrf("/login")}")
+            request("/login", "username=testwriter&password=$password&eligible=yes&_csrf=${csrf("/login")}")
             request("/article/$slug")
             val profile = request("/profile").body()
             assertTrue("Views of my work" in profile && "0 views" in profile && "View public profile" in profile)

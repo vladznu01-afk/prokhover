@@ -40,7 +40,7 @@ button, .google { text-align: center; font-weight: 600; cursor: pointer; text-de
 .google:hover { background: #eff7f3; }
 button { background: #185849; color: white; border: 0; }
 button:hover { background: #103f35; }
-.divider { margin: 16px 0; text-align: center; color: #536960; }
+.divider { margin: 0; text-align: center; color: #536960; }
 [role=alert] { color: #97331f; }
 [role=status] { color: #116141; }
 :focus-visible { outline: 3px solid #187174; outline-offset: 3px; }
@@ -52,6 +52,13 @@ button:hover { background: #103f35; }
   gap: 12px;
   border-color: #747775;
   color: #1f1f1f;
+  background: white;
   font: 500 14px/1.4 system-ui, sans-serif;
 }
 .google img { flex: none; }
+
+.age-check { display: flex; align-items: flex-start; gap: 10px; font-size: .9rem; font-weight: 400; }
+.age-check input { flex: 0 0 18px; min-height: 18px; margin: 2px 0; padding: 0; accent-color: #185849; }
+main:has(.legal) { max-width: 720px; }
+.legal { line-height: 1.65; }
+.legal h2 { scroll-margin-top: 24px; }

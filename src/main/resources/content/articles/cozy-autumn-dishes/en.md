@@ -24,6 +24,8 @@ It can be vegetable cream soups, mushroom soups, lentil soups or thick meat stew
 
 In Hungary, one of the famous hot dishes is goulash. In the Czech Republic and other countries of Central Europe in autumn, dishes from potatoes, cabbage, mushrooms and meat are especially popular. And in Italy, in the cool season, risotto with mushrooms or pumpkin is often prepared.
 
+For stews containing meat, use a food thermometer and check the [safe internal temperature for the ingredients](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Colour alone can be misleading.
+
 ## 4. Autumn smells like apples and cinnamon.
 
 ![Autumn smells like apples and cinnamon.](/images/cozy-autumn-dishes-point-4.avif)

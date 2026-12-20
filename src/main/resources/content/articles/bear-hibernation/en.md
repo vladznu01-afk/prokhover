@@ -10,6 +10,8 @@ At the same time, the bear does not fall into such a deep hibernation as, for ex
 
 Therefore, experts more often call the condition of the bear winter stupor, or torpor.
 
+In Yellowstone, [the National Park Service](https://www.nps.gov/yell/learn/nature/bear.htm) links winter denning to cold weather and seasonal food shortages.
+
 ## 2. What's going on with the bear in the den?
 
 ![What's going on with the bear in the den?](/images/bear-hibernation-point-2.avif)

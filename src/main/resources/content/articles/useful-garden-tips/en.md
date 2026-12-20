@@ -24,6 +24,8 @@ As the lower layers decompose, organic matter is formed, which gradually becomes
 
 And in all three cases, the gardener tries not to fight the soil but to work with the natural processes of decomposition.
 
+The [University of Minnesota Extension guide to mulching](https://extension.umn.edu/about/our-stories/news/mulching-and-perennial-overwintering) explains how mulch can protect perennial plants from winter temperature swings.
+
 ## 2. Irrigation methods
 
 ![Garden watering techniques](/images/useful-garden-tips-watering-methods.avif)

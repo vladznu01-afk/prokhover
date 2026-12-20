@@ -1,6 +1,6 @@
 const dialog = document.querySelector('#author-support');
 const form = dialog.querySelector('#support-amount');
-const amount = form.querySelector('input');
+const amount = form.querySelector('#support-usd');
 const edit = dialog.querySelector('.support-edit');
 const status = dialog.querySelector('[role=status]');
 const mount = dialog.querySelector('#support-checkout');
@@ -37,16 +37,15 @@ function reset() {
   dialog.scrollTop = 0;
   edit.hidden = true;
   status.textContent = '';
-  fallback.hidden = false;
+  form.elements.adult.checked = false;
+  fallback.hidden = true;
 }
 
 for (const link of document.querySelectorAll('[data-support]')) {
   if (!dialog.showModal) continue;
   link.setAttribute('aria-haspopup', 'dialog');
-  link.removeAttribute('aria-label');
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    fallback.href = link.href;
     dialog.showModal();
     event.preventDefault();
     amount.focus();
@@ -62,10 +61,12 @@ edit.addEventListener('click', () => {
 
 form.addEventListener('submit', async event => {
   event.preventDefault();
+  if (!form.reportValidity() || !form.elements.adult.checked) return;
   const quantity = amount.valueAsNumber;
   if (!Number.isSafeInteger(quantity) || quantity < 1 || form.hidden) return;
   const id = ++attempt;
   form.hidden = true;
+  fallback.hidden = false;
   edit.hidden = false;
   edit.textContent = 'Change amount ($' + quantity + ' USD)';
   edit.focus();

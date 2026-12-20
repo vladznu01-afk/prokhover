@@ -10,6 +10,8 @@ These three thin parts are the real saffron.
 
 This is important: saffron is not the petals of a crocus, nor is it the powder of an entire flower. After harvesting, the red stigmas are separated, dried - and only then they turn into that very expensive spice.
 
+[NC State’s botanical guide to Crocus sativus](https://plants.ces.ncsu.edu/plants/crocus-sativus/) shows where the red stigmas sit inside the flower.
+
 ## 2. Why is it so expensive?
 
 The main reason lies in the flower itself.

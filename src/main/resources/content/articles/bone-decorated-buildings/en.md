@@ -1,26 +1,22 @@
 Churches, chapels and underground rooms have been preserved in Europe where human remains have become part of the architecture. Skulls were embedded in the walls, long bones were folded into ornaments, and chandeliers, coats of arms and whole decorative compositions were created from the remains.
 
-## 1. Czech Republic: Two bones, tens of thousands dead
+## 1. Two ossuaries in Czechia
 
-![Bone in Sedlec](/images/bone-decorated-buildings-sedlec-ossuary.avif)
+![The Sedlec Ossuary](/images/bone-decorated-buildings-sedlec-ossuary.avif)
 
-The most famous bone of the Czech Republic is located in Sedlec, near the city of Kutna Hora. The lower chapel of the Church of All Saints was created to store the remains of people who had to be removed from the crowded cemetery. The temple itself appeared in the first half of the XIV century, and by that time the cemetery itself had already become one of the largest in the region.
+An ossuary is a place for storing human bones. In Sedlec, a district of Kutná Hora, the cemetery expanded during periods of famine and plague. When graves were cleared, bones were moved into the lower chapel of the cemetery church.
 
-The death toll here grew especially rapidly in the XIV and XV centuries. Famine, plague epidemics and war turned the cemetery into a huge burial place. According to the history of the bonfire, only during the famine of 1318 in Kutna Gore could have killed up to 20 thousand people, and about three decades later the plague claimed another 30 thousand lives.
+In the 19th century, woodcarver František Rint arranged bones into elaborate designs. Visitors can see a chandelier and the coat of arms of the Schwarzenberg family.
 
-When there was almost no free space left, the old graves began to be opened and the remains were transferred to an underground chapel. In the XIX century, wood carver František Rinth received the task of bringing the accumulated bones in order. The work was completed around 1870.
+Beneath the Church of St James in Brno, a second ossuary shows another approach. Bones are stacked in dense layers along the walls of underground chambers.
 
-It was then that the bone acquired its modern appearance. Here appeared a huge chandelier created from human bones, garlands, decorative compositions and the coat of arms of the Schwarzenberg family.
+The [Sedlec Ossuary’s history](https://www.sedlec.info/en/ossuary/history/) traces how the cemetery and chapel changed over the centuries.
 
-But in the Czech Republic, there is another large church - in Brno, under the Church of St. James. It was discovered only at the beginning of the XXI century during archaeological research. The remains of thousands of people buried over several centuries have been preserved underground.
-
-Unlike the Sedletskaya skeletal, here bones were not turned into complex decorative objects. They lie in dense layers along the walls and in underground rooms, giving the impression of a huge forgotten cemetery. That is why the bonfire in Brno looks especially cold: there are almost no decorations, only a space filled with human remains.
-
-## 2. Chapel of Bones in Évora: The Walls Behind Which Thousands Disappeared
+## 2. Chapel of Bones in Évora: A Chapel Lined with Human Remains
 
 ![Chapel of Bones at Évora](/images/bone-decorated-buildings-evora-chapel.avif)
 
-In the Portuguese city of Evora is one of the most famous bone chapels in Europe - Capela dos Ossos, or Chapel of Bones. It is located at the Church of St. Francis and was created in the XVII century.
+In the Portuguese city of Évora is one of the most famous bone chapels in Europe - Capela dos Ossos, or Chapel of Bones. It is located at the Church of St. Francis and was created in the XVII century.
 
 Its interior looks as if the walls of the building gradually disappeared under a layer of human remains. Skulls and bones are built into columns and walls, forming a repetitive ornament. Here, human remains are not hidden in crypts or graves: they are right before the eyes of visitors.
 
@@ -40,7 +36,7 @@ Such places did not appear by chance. In Europe of earlier centuries, cemeteries
 
 Sometimes it was just for practical reasons. But over time, the bones began to be used as a symbol. They reminded the living that wealth, position and age after death are no longer important.
 
-## 4. San Bernardino Alle Ossa: Milan's Church of the Dead
+## 4. San Bernardino alle Ossa: Milan's Church of the Dead
 
 ![San Bernardino alle Ossa](/images/bone-decorated-buildings-san-bernardino-alle-ossa.avif)
 
@@ -48,7 +44,7 @@ In the heart of Milan is the church of San Bernardino alle Ossa. Its history beg
 
 In 1210, a separate room was built to store bones recovered from old graves. Later, a church appeared nearby. But the history of the building turned out to be troubled: in 1642, the collapse of the bell tower of the neighboring basilica destroyed both the bone and the church.
 
-The bone had to be rebuilt. The work was completed in 1695, and its walls were almost completely covered with skulls and bones. Here are the remains of people who died in hospital, members of religious fraternities and other residents of the city.
+The ossuary had to be rebuilt. The work was completed in 1695, and its walls were almost completely covered with skulls and bones. Here are the remains of people who died in hospital, members of religious fraternities and other residents of the city.
 
 Among the bones, according to the history of this place, are the remains of people who died violent deaths, including executed criminals. Therefore, from the very beginning, the room became not just a storeroom for old burials, but a kind of collection of the dead, who came from completely different layers of society.
 
@@ -56,7 +52,7 @@ Among the bones, according to the history of this place, are the remains of peop
 
 ![The Capuchin crypt in Rome](/images/bone-decorated-buildings-capuchin-crypt-side-right.avif)
 
-In Rome, there is a crypt of capuchins - several small rooms under the church of Santa Maria della Concecione. Here, human bones are not only used to fill walls.
+In Rome, there is a crypt of capuchins - several small rooms under the church of Santa Maria della Concezione. Here, human bones are not only used to fill walls.
 
 From the remains were created complex ornaments, decorative arches, compositions and even elements resembling chandeliers. The skulls are neatly placed in niches, and the long bones fold into repetitive patterns.
 
@@ -66,7 +62,7 @@ Most of the remains belong to Capuchin monks. Unlike a conventional sanctuary, w
 
 ![Skull in Hallstatt](/images/bone-decorated-buildings-hallstatt-skulls.avif)
 
-In the Austrian Hallstatt there is a bonfire that looks different than most similar places. Here, human skulls are not just stacked on shelves.
+The Austrian village of Hallstatt has an ossuary that looks different than most similar places. Here, human skulls are not just stacked on shelves.
 
 Many of them are hand-painted. On the surface you can see the names of the dead, dates of death, flowers, crosses and other symbols. Some inscriptions were made years after the burial, when the remains were removed from the graves and transferred to the bone.
 

@@ -16,7 +16,7 @@ And the earliest known image of an hourglass came decades later. In a fresco by 
 
 This is particularly interesting: the device did not appear as a complex machine with gears, but as an entirely simple way to make time visible.
 
-## 2. Why the sand is so comfortable
+## 2. Why sand works well in a timer
 
 The working principle of the hourglass is very simple.
 
@@ -33,6 +33,8 @@ And inside really was not always ordinary sand. The ships used mixtures of crush
 It turned out a kind of mechanical device, in which there was no spring, no gears, no battery.
 
 Just gravity.
+
+Compare the shape of the bulbs and the narrow opening in [two surviving sand glasses in the Science Museum Group collection](https://collection.sciencemuseumgroup.org.uk/objects/co1312).
 
 ## 3. The most important work of the hourglass began at sea
 
@@ -60,7 +62,7 @@ And so on.
 
 When eight beats were played, four hours of watch were over and one team replaced another. Then the count started over.
 
-## 4. A small watch helped measure the speed of a ship.
+## 4. A small timer helped measure the speed of a ship.
 
 But the hourglass on the ship was used not only for watches.
 

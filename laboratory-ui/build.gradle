@@ -24,6 +24,12 @@ def bundleUi = tasks.register('bundleLaboratoryUi', com.github.gradle.node.npm.t
 tasks.register('packageLaboratoryUi', Sync) {
     dependsOn bundleUi
     into webResources
+    ['react', 'react-dom', 'scheduler'].each { dependency ->
+        from("node_modules/${dependency}/LICENSE") {
+            into 'static/lab-assets/licenses'
+            rename { "${dependency}.txt" }
+        }
+    }
     from(viteOutput.map { it.dir('assets') }) { into 'static/lab-assets/assets' }
 
     doLast {

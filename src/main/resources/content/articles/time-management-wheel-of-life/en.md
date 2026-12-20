@@ -20,6 +20,8 @@ Put meetings and commitments with fixed times on the calendar first. Add the act
 
 Reduce large tasks to their first step. Instead of writing “prepare the presentation,” try “draft three main points and choose one example.” Small tasks such as replies and confirmations can share a single block of time. That makes them less likely to interrupt work you have already set aside time for.
 
+The [NHS guide to tackling a to-do list](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-to-do-list/) suggests setting aside just five minutes to begin a task that feels difficult.
+
 ## Take the first step within 72 hours
 
 When you find an idea worth trying, take the first step within three days. A small start counts. Message someone you would like to see, book time for a walk, or open a draft and jot down an outline. Getting the full result can take longer.

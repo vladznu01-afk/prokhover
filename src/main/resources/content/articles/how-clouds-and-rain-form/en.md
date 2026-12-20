@@ -24,6 +24,8 @@ The air can rise for various reasons. For example, the sun heats the surface of 
 
 That is why clouds are constantly changing: they appear, grow, move, decay and turn into other forms.
 
+[NOAA’s explanation of cloud formation](https://www.noaa.gov/jetstream/clouds/how-clouds-form) follows a parcel of moist air as it rises and cools.
+
 ## 3. Why are clouds white or gray?
 
 A small cloud usually appears white because its many droplets scatter sunlight.

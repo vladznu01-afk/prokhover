@@ -24,25 +24,25 @@ The main problem was the ink. Relatively liquid ink was suitable for the pen, bu
 
 The new handle required a special substance – thick enough not to flow out on its own, but at the same time able to move along with the rotation of the ball. That is why several decades passed between the first Lauda design and a really comfortable ballpoint pen.
 
-## 5. Laszlo Biro found an important clue in the printing house
+## 5. László Bíró found an important clue in the printing house
 
-![Laszlo Biro found an important clue in the printing house](/images/history-of-ballpoint-pens-point-5.avif)
+![László Bíró found an important clue in the printing house](/images/history-of-ballpoint-pens-point-5.avif)
 
-In the 1930s, Hungarian journalist László Bíró drew attention to typographical paint. Newspaper pages after printing quickly dried up, and the paint was practically not smeared. For a journalist who had to write all the time, it was particularly interesting.
+In the 1930s, Hungarian journalist László Bíró drew attention to printing ink. Newspaper pages after printing quickly dried up, and the paint was practically not smeared. For a journalist who had to write all the time, it was particularly interesting.
 
-The problem was that the typographical paint was too thick for an ordinary pen. Biro then decided to use a rotating ball: he had to take the thick paint from the tank and transfer it to paper.
+The problem was that the printing ink was too thick for an ordinary pen. Bíró then decided to use a rotating ball: he had to take the thick paint from the tank and transfer it to paper.
 
-## 6. Chemist brother helped create the right ink
+## 6. How Bíró’s brother, a chemist, helped create the right ink
 
-Biro’s invention was helped by his brother George, a chemist. Together, they improved the ink composition and feeding mechanism.
+Bíró’s invention was helped by his brother George, a chemist. Together, they improved the ink composition and feeding mechanism.
 
 Instead of liquid ink, a more viscous paste was used for the new pen. It consisted of coloring components and a base that gave it the desired density. Such a paste did not flow freely, but when rotating the ball was gradually transferred to paper.
 
 It was the combination of thick ink and a rotating ball that became the main secret of the future ballpoint pen.
 
-## 7. Biro's patent and start of production
+## 7. Bíró's patent and start of production
 
-In 1938, the Biro brothers patented their design. László Bíro later moved to Argentina, where he continued his work on the invention. In 1943, he received an Argentine patent for the improved design.
+In 1938, the Bíró brothers patented their design. László Bíró later moved to Argentina, where he continued his work on the invention. In 1943, he received an Argentine patent for the improved design.
 
 The new pen turned out to be much more practical than a regular pen. It didn't have to be dipped in ink, it smeared less of what was written and could work in different positions.
 
@@ -53,6 +53,8 @@ The new pen turned out to be much more practical than a regular pen. It didn't h
 The ballpoint pen quickly became interested in the military and especially aviation. It was more convenient than pens in conditions where ordinary writing supplies could leak or work unstablely.
 
 After World War II, the mass production of ballpoint pens began. In 1950, French entrepreneur Marcel Beek began to produce his own version of the pen. Later, the famous BIC Cristal appeared, a simple and inexpensive design that helped turn a ballpoint pen into a mass object.
+
+The [Smithsonian account of ballpoint pens in the Royal Air Force](https://www.smithsonianmag.com/air-space-magazine/ballpoint-pens-RAF-180955537/) explains why reliable writing at altitude mattered to aircrews.
 
 ## 9. How does a modern ballpoint pen work?
 

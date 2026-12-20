@@ -42,6 +42,8 @@ Together with them, odorous compounds from the soil can enter the atmosphere.
 
 Studies have shown that under certain conditions, it is this process that helps spread the characteristic smell of rain. Moreover, heavy rainfall does not necessarily create the most noticeable aroma: small and slower drops are able to effectively form such aerosols.
 
+[High-speed footage from MIT](https://news.mit.edu/2015/rainfall-can-release-aerosols-0114) shows tiny bubbles forming beneath a falling drop and releasing a spray as they burst.
+
 ## 5. Why does the thunderstorm smell a little different?
 
 Sometimes the smell appears before it starts to rain. This is especially noticeable before a storm.
