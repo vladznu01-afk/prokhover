@@ -197,14 +197,23 @@ a { color: inherit; text-decoration: none; }
   font: .8125rem/1.4 system-ui, sans-serif;
 }
 
-.article-byline:hover { text-decoration: underline; }
 .article-byline {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-weight: 600;
-  color: #155945;
+  margin: 20px 0 0;
+  color: #546962;
+  font: 1rem/1.45 system-ui, sans-serif;
+  overflow-wrap: anywhere;
 }
+.article-byline a {
+  color: #105a47;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #83b7a7;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+.article-byline a:hover, .article-byline a:focus-visible { text-decoration-color: currentColor; }
+.article-byline + .article-meta { margin-top: 6px; }
 
 .it-article-page > .article-meta {
   max-width: 760px;
