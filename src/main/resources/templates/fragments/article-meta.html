@@ -2,11 +2,6 @@
 <html xmlns:th="http://www.thymeleaf.org">
 <body>
 <div class="article-meta" th:fragment="meta(publishedOn, readTime, modifiedOn)" th:if="${publishedOn != null or readTime != null}">
-  <a class="article-byline" rel="author" th:href="@{/authors/{id}(id=${articleByline.id})}" th:if="${articleByline != null}">
-    <img src="/icons/roles/writer.svg" width="16" height="16" alt="">
-    <span th:text="${articleByline.name}"></span>
-  </a>
-  <span th:if="${articleByline != null}" aria-hidden="true">·</span>
   <time th:if="${publishedOn != null}" th:attr="datetime=${publishedOn.toString()}"
         th:text="${language.formatDate(publishedOn)}">4 December 2026</time>
   <span th:if="${modifiedOn != null}">
