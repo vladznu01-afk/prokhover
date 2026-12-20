@@ -13,10 +13,11 @@ prokhover:
           - slug: making-fire
             title: { en: "Making Fire" }
             lesson: making-fire
-            follow-up-lessons: [friction, campfire]
+            follow-up-lessons: [fire-layouts, friction, campfire]
           - slug: finding-water
             title: { en: "How to Find Water" }
             lesson: finding-water
+            follow-up-lessons: [water-collection, water-treatment]
           - slug: edible-plants
             title: { en: "Edible and Inedible Plants" }
             lesson: edible-plants

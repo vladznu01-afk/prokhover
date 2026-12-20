@@ -280,7 +280,7 @@
 <details>
 <summary>explore-mode/src/main/resources/static (1)</summary>
 
-- `images/learning/fire-methane-molecules.avif`
+- `images/learning/fire-methane-molecules.avif` — removed from the project with the atomic model section.
 
 </details>
 
@@ -714,3 +714,15 @@
 ### Staircase comparison, 2026-12-19
 
 - [step-length.svg](../src/main/resources/static/articles/mathematical-paradoxes/diagrams/step-length.svg) — original hand-coded SVG. The published file is the source. Two 240-unit squares use equal horizontal and vertical increments of 120 and 30 respectively. No third-party artwork or uploaded references.
+
+### Making Fire — campfire layouts
+
+- [fire-layouts.avif](../explore-mode/src/main/resources/static/images/learning/fire-layouts.avif) — ImageGen source `exec-2596247c-9dca-4ace-92d7-00d65ad9d725.png`, no reference uploads. Cropped vertical padding and exported with alpha. Reviewed for recognizable borrowed characters, marks and watermarks. None seen.
+- Prompt — Transparent wide landscape 3:2 educational plate for a vintage outdoor field guide. Three separate small UNLIT campfire wood arrangements side by side in a single horizontal row, equal width and separate clear gaps, aligned along the same baseline centered vertically. Each fully visible. Same slightly elevated three quarter view. LEFT a tall open teepee of thin dry branches leaning together meeting at their tips, with a triangular entrance showing curled wood shavings inside. CENTER a very low square log cabin of short round bark-covered logs, two parallel logs per layer alternating at right angles, hollow center with loose twigs and shavings inside. RIGHT a solid stepped pyramid stack of split firewood, four thick split logs side by side on bottom, a full layer of smaller pieces running crosswise above, small twigs and curled tinder on top. Clearly show the difference between hollow square and full stack. Hand-colored engraving with intricate dark brown ink hatching, warm honey ochre wood grain, russet bark and cream cut ends. Only isolated wood arrangements on genuine transparent alpha. No fire, no smoke, no scenery, no stones, no text, no labels, no border, no ground or background.
+
+### How to Find Water — field illustrations
+
+ImageGen originals without uploaded references. Resized to 1296 × 864 and exported as transparent AVIF. Visual review found no watermarks, recognizable characters or branding.
+
+- [water-collection.avif](../explore-mode/src/main/resources/static/images/learning/water-collection.avif) — `exec-7f51346c-a6c1-48df-a3dd-5330b61a1e80.png`. Prompt — Draw one miniature landscape vignette from a high oblique birds-eye view. A clear narrow blue mountain brook winds from upper left distant pine woods down to lower right foreground, ripples around rounded granite stones. In the middle, on the right, a low flat dry pebble bank accessible by a woodland path borders the moving water. Farther downstream at bottom right a single small ochre canvas tent on grassy land well away from the water. Tell a geography story of choosing a collection point upstream of camp. No human figures, no equipment in water. Isolated floating vignette with natural feathered irregular edges. Wide landscape 3:2 transparent educational illustration in a vintage wilderness field guide. Hand-colored engraving, crisp dark brown hatching, muted ochre and sage washes and cool blue water, readable at a small size. True transparent background with clear margins. No lettering, numbers, arrows, borders, paper, logos or labels.
+- [water-treatment.avif](../explore-mode/src/main/resources/static/images/learning/water-treatment.avif) — `exec-080ab565-a0ff-4f0a-a733-022d82402eda.png`. Prompt — Three separate evenly spaced objects in a single horizontal row with aligned bases. LEFT a transparent glass jar of pale faintly cloudy water with a clearly visible thin layer of dark sediment settled on the bottom. CENTER an open stainless steel camping pot with two short handles, seen from above at an angle to show vigorously bubbling rolling water across the entire surface, wisps of steam, no lid or stove. RIGHT a clean closed silver metal hiking water bottle with dark green screw cap, upright. Show every object completely, with generous clear gaps. This is a sequence illustrating settling, boiling and storing drinking water. Wide landscape 3:2 transparent educational illustration in a vintage wilderness field guide. Hand-colored engraving, crisp dark brown hatching, muted ochre and sage washes and cool blue water, readable at a small size. True transparent background with clear margins. No lettering, numbers, arrows, borders, paper, logos or labels.

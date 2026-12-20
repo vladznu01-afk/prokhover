@@ -10,6 +10,15 @@ prokhover:
           height: 864
           alt:
             en: Flames above split logs with red embers glowing underneath.
+      fire-layouts:
+        markdown: { en: explore/making-fire/layouts-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/fire-layouts.avif
+          width: 1536
+          height: 680
+          alt:
+            en: From left to right, sticks lean over shavings in a cone, logs frame a hollow square, and layers of split wood support twigs on top.
       friction:
         markdown: { en: explore/making-fire/friction-en.md }
         layout: diagram

@@ -10,6 +10,24 @@ prokhover:
           height: 796
           alt:
             en: A hillside cross-section. Water seeps through sand, follows a less permeable layer, and emerges into a stream.
+      water-collection:
+        markdown: { en: explore/finding-water/collection-en.md }
+        layout: feature
+        illustration:
+          src: /images/learning/water-collection.avif
+          width: 1296
+          height: 864
+          alt:
+            en: A stream flows from the mountains past a gravel bank at the end of a path, then past a tent farther downstream.
+      water-treatment:
+        markdown: { en: explore/finding-water/treatment-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/water-treatment.avif
+          width: 1296
+          height: 864
+          alt:
+            en: Sediment settles in a jar, bubbles break across the surface of a boiling pot, and a screw cap seals a drinking bottle.
       simple-tools:
         markdown: { en: explore/simple-tools/en.md }
         layout: sequence
