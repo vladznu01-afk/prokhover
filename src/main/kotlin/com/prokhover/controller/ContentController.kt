@@ -1,5 +1,6 @@
 package com.prokhover.controller
 
+import com.prokhover.account.ArticleAuthors
 import com.prokhover.config.ContentProperties.InfoPage
 import com.prokhover.explore.service.LearningLessonService
 import com.prokhover.laboratory.LaboratoryCatalog
@@ -22,6 +23,7 @@ import org.springframework.web.servlet.view.RedirectView
 @Controller
 @RequestMapping("", "/en", "/ru")
 class ContentController(
+    private val authors: ArticleAuthors,
     private val content: ContentService,
     private val learning: LearningLessonService,
     private val laboratory: LaboratoryCatalog,
@@ -269,6 +271,8 @@ class ContentController(
         val site = content.site(language)
         val article = site.article(slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
         val path = SiteRoutes.article(slug)
+        val byline = authors.findById(slug).orElse(null)?.byline
+        model.addAttribute("articleByline", byline)
         model.addAttribute("article", article)
         model.addAttribute("relatedArticles", site.relatedArticles(article))
         model.addAttribute("activeCategory", article.category)
@@ -276,6 +280,7 @@ class ContentController(
         model.addAttribute("seo", seo.page(
             language, path, article.entry.title, article.entry.excerpt,
             article.entry.image.takeIf { it.isNotBlank() }?.let { "/images/$it" }, article = true,
+            author = byline,
             publishedOn = article.entry.publishedOn,
             modifiedOn = article.entry.modifiedOn,
             breadcrumbs = listOf(Breadcrumb(article.categoryName, SiteRoutes.category(article.category)), Breadcrumb(article.entry.title, path))

@@ -110,7 +110,8 @@ class SeoService(
         noIndex: Boolean = false,
         breadcrumbs: List<Breadcrumb> = emptyList(),
         publishedOn: LocalDate? = null,
-        modifiedOn: LocalDate? = null
+        modifiedOn: LocalDate? = null,
+        author: String? = null
     ): Page {
         val canonical = url(language, path)
         val image = imagePath?.takeIf { it.startsWith("/") && !it.startsWith("//") }?.let { origin + it }
@@ -128,6 +129,7 @@ class SeoService(
                     "mainEntityOfPage" to canonical, "image" to (image ?: standardImage),
                     "inLanguage" to language.code, "publisher" to publisher
                 ) + listOfNotNull(
+                    author?.let { "author" to mapOf("@type" to "Person", "name" to it) },
                     publishedOn?.let { "datePublished" to it.toString() },
                     modifiedOn?.let { "dateModified" to it.toString() }
                 ))

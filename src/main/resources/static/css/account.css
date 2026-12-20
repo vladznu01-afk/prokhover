@@ -78,7 +78,9 @@ main:has(.profile) {
 .profile summary:hover h1 { color: #147361; }
 .profile form { text-align: left; margin-top: 20px; }
 .profile-role {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   margin-top: 14px;
   padding: 5px 16px;
   background: #e6f4ee;
