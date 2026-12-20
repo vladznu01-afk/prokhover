@@ -16,8 +16,25 @@
     <a th:replace="~{fragments/footer :: support(true)}"></a>
     <span class="footer-copyright">© 2026 Prokhover</span>
   </div>
+  <dialog id="author-support" aria-labelledby="support-title" data-plan="plan_uDRqwDMFxusLL">
+    <form method="dialog"><button class="support-close" aria-label="Close">×</button></form>
+    <h2 id="support-title">Support the author</h2>
+    <form id="support-amount">
+      <p>Your one-time contribution helps me write new articles and build interactive lessons. Whop shows the total with any applicable tax before you pay.</p>
+      <label for="support-usd">Whole US dollars, before tax</label>
+      <div class="support-row">
+        <input id="support-usd" type="number" inputmode="numeric" min="1" step="1" required value="5">
+        <button>Continue</button>
+      </div>
+    </form>
+    <button type="button" class="support-edit" hidden>Change amount</button>
+    <div role="status"></div>
+    <div id="support-checkout"></div>
+    <a class="support-fallback" target="_blank" rel="noopener noreferrer">Open Whop Tips in a new tab</a>
+  </dialog>
+  <script type="module" th:src="@{/js/author-support.js}"></script>
 </footer>
-<a th:fragment="support(inFooter)" th:class="${inFooter ? 'footer-support' : null}"
+<a data-support th:fragment="support(inFooter)" th:class="${inFooter ? 'footer-support' : null}"
    href="https://whop.com/prokhover/exp_AnpQHo34hIBQb5/app/"
    target="_blank" rel="noopener noreferrer" aria-label="Support the author on Whop (opens in a new tab)">
   <span th:if="${inFooter}" aria-hidden="true">♥</span> Support the author
