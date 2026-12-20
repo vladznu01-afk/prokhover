@@ -43,7 +43,7 @@ class AccountSecurity {
             http.oauth2Login {
                 it.loginPage("/login").defaultSuccessUrl("/profile", true).failureUrl("/login?googleError")
                 it.userInfoEndpoint { endpoint ->
-                    endpoint.oidcUserService { request -> google.loadUser(request).also(accounts::signInWithGoogle) }
+                    endpoint.oidcUserService { request -> google.loadUser(request).let(accounts::signInWithGoogle) }
                 }
             }
         }

@@ -12,9 +12,11 @@
 <body>
   <a class="brand" href="/"><img src="/logo.svg" width="180" height="40" alt="Prokhover"></a>
   <main>
-    <h1 th:text="${title}"></h1>
+    <h1 th:unless="${profileRole != null}" th:text="${title}"></h1>
     <th:block th:replace="${content}"></th:block>
   </main>
-  <footer><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/contact">Contact</a></footer>
+  <footer><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/contact">Contact</a>
+    <form th:if="${profileRole != null}" th:action="@{/logout}" method="post"><button class="sign-out">Sign out</button></form>
+  </footer>
 </body>
 </html>

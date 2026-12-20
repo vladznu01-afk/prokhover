@@ -43,10 +43,12 @@ class AccountTests {
     fun `only the signed-in user can edit their own private profile`() {
         assertEquals(302, request("/profile").statusCode())
         val password = "test-passphrase-01234"
-        val data = "username=TestReader&password=$password"
+        val data = "username=TestReader&password=$password&role=ADMIN"
         assertEquals(403, request("/register", data).statusCode())
         assertEquals(302, request("/register", "$data&_csrf=${csrf("/register")}").statusCode())
         val reader = assertNotNull(users.findByUsername("testreader"))
+        assertEquals(Role.READER, reader.role)
+        assertEquals(listOf("ROLE_READER"), accounts.loadUserByUsername("testreader").authorities.map { it.authority })
         assertFalse(reader.passwordHash == password)
         assertFalse(accounts.register("TESTREADER", password))
         assertFalse(accounts.register("another", "short"))
@@ -55,7 +57,9 @@ class AccountTests {
         assertEquals(403, request("/profile", "displayName=Blocked").statusCode())
         request("/profile", "displayName=Alice&_csrf=${csrf("/profile")}")
         assertEquals("Alice", users.findByUsername("testreader")?.displayName)
-        assertTrue("Alice" in request("/profile").body())
+        val profile = request("/profile").body()
+        assertTrue("Alice" in profile && ">Reader<" in profile)
+        assertFalse("testreader" in profile)
         request("/logout", "_csrf=${csrf("/profile")}")
         assertEquals(302, request("/profile").statusCode())
     }
@@ -68,12 +72,21 @@ class AccountTests {
                 .claim("email", "reader@example.org").claim("email_verified", verified).build()
         )
         assertFailsWith<OAuth2AuthenticationException> { accounts.signInWithGoogle(identity("unverified", false)) }
-        accounts.signInWithGoogle(identity("subject1"))
+        val login = accounts.signInWithGoogle(identity("subject1"))
+        assertTrue(login.authorities.any { it.authority == "ROLE_READER" })
         val first = assertNotNull(users.findByGoogleSubject("subject1"))
         accounts.signInWithGoogle(identity("subject1"))
         assertEquals(first.id, users.findByGoogleSubject("subject1")?.id)
         accounts.signInWithGoogle(identity("subject2"))
         assertTrue(first.id != users.findByGoogleSubject("subject2")?.id)
         assertEquals(null, first.passwordHash)
+    }
+
+    @Test
+    fun `admin inherits all permissions while placeholders stay separate`() {
+        assertEquals(setOf("ROLE_ADMIN", "ROLE_MODERATOR", "ROLE_WRITER", "ROLE_READER"),
+            Role.ADMIN.authorities().map { it.authority }.toSet())
+        assertEquals(setOf(Role.READER, Role.WRITER), Role.WRITER.grants())
+        assertEquals(setOf(Role.READER, Role.MODERATOR), Role.MODERATOR.grants())
     }
 }

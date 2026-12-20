@@ -4,6 +4,8 @@
 
 ## Материалы, добавленные после проверки
 
+- [google-sign-in.svg](../src/main/resources/static/google-sign-in.svg) — Google, [Sign in with Google kit](https://developers.google.com/static/identity/images/signin-assets.zip), Android + Web/SVG/Light, Show text=No, Shape=Pill. The original multicolor G is isolated from the button frame for use only on the custom sign-in button under [Google branding guidelines](https://developers.google.com/identity/branding-guidelines).
+
 - Сезонные темы, 16 декабря 2026 года. [Ночная деревня](../src/main/resources/static/themes/new-year/village.svg), [рождественская гирлянда](../src/main/resources/static/themes/christmas/garland.svg) и [ночной пейзаж с тыквами](../src/main/resources/static/themes/halloween/midnight.svg) нарисованы программно из векторных примитивов без сторонних материалов. Опубликованные SVG служат исходниками. Для снега использованы текстовые символы в [snow.js](../src/main/resources/static/themes/snow.js) и [snow.css](../src/main/resources/static/themes/snow.css).
 
 - Для статьи «Теория графов» 12 декабря 2026 года создана [обложка](../src/main/resources/static/images/graph-theory-cover.avif) встроенным ImageGen без загруженных референсов. Это вымышленный вид города, а не реконструкция Кёнигсберга. Исходник `exec-dd88dad3-933b-492a-8b6c-962e09d36414.png` переведён в AVIF с помощью ImageMagick. Превью в `src/main/resources/static/images/previews/` — `graph-theory-cover-320.avif`, `graph-theory-cover-640.avif`, `graph-theory-cover-960.avif` (scripts/build-cover-previews.py). При просмотре водяных знаков и узнаваемых заимствований не обнаружено.

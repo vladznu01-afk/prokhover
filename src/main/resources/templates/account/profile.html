@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="~{account/page :: page('Your profile', ~{::section})}">
-<section>
-  <p><span th:text="${provider}"></span><br><strong th:text="${loginName}"></strong></p>
-  <p role="status" th:if="${saved == true}">Your display name has been saved.</p>
-  <p role="alert" th:if="${saved == false}">Enter a display name between 1 and 80 characters.</p>
-  <form th:action="@{/profile}" method="post">
-    <label>Display name<input name="displayName" autocomplete="nickname" required maxlength="80" th:value="${displayName}"></label>
-    <button>Save changes</button>
-  </form>
-  <form th:action="@{/logout}" method="post"><button class="sign-out">Sign out</button></form>
+<section class="profile">
+  <img class="avatar" src="/favicon.svg" width="112" height="112" alt="">
+  <details th:open="${saved == false}">
+    <summary title="Edit display name"><h1 th:text="${displayName}"></h1></summary>
+    <p role="alert" th:if="${saved == false}">Enter a display name between 1 and 80 characters.</p>
+    <form th:action="@{/profile}" method="post">
+      <label>Display name<input name="displayName" autocomplete="nickname" required maxlength="80" th:value="${displayName}"></label>
+      <button>Save changes</button>
+    </form>
+  </details>
+  <span class="profile-role" th:text="${profileRole}"></span>
 </section>
 </html>

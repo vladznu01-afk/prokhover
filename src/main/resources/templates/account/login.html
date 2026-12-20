@@ -5,7 +5,9 @@
   <p role="alert" th:if="${param.error != null}">Check your username and password and try again.</p>
   <p role="alert" th:if="${param.googleError != null}">Google sign-in could not be completed. Try again with a verified Google account.</p>
   <th:block th:if="${googleEnabled}">
-    <a class="google" href="/oauth2/authorization/google">Continue with Google</a>
+    <a class="google" href="/oauth2/authorization/google">
+      <img src="/google-sign-in.svg" width="20" height="20" alt="">Continue with Google
+    </a>
     <div class="divider">or</div>
   </th:block>
   <form th:action="@{/login}" method="post">

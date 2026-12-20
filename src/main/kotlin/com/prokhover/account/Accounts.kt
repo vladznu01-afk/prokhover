@@ -7,6 +7,7 @@ import org.springframework.security.core.userdetails.UsernameNotFoundException
 import org.springframework.security.core.userdetails.User as Login
 import org.springframework.security.crypto.password.PasswordEncoder
 import org.springframework.security.oauth2.core.OAuth2AuthenticationException
+import org.springframework.security.oauth2.core.oidc.user.DefaultOidcUser
 import org.springframework.security.oauth2.core.oidc.user.OidcUser
 import org.springframework.stereotype.Service
 import org.springframework.transaction.annotation.Transactional
@@ -15,7 +16,7 @@ import org.springframework.transaction.annotation.Transactional
 class Accounts(private val users: Users, private val encoder: PasswordEncoder) : UserDetailsService {
     override fun loadUserByUsername(username: String): Login {
         val user = users.findByUsername(username.lowercase()) ?: throw UsernameNotFoundException("Unknown account")
-        return Login(user.username!!, user.passwordHash!!, emptyList())
+        return Login(user.username!!, user.passwordHash!!, user.role.authorities())
     }
 
     fun register(username: String, password: String): Boolean {
@@ -29,21 +30,23 @@ class Accounts(private val users: Users, private val encoder: PasswordEncoder) :
         }
     }
 
-    fun signInWithGoogle(identity: OidcUser) {
+    fun signInWithGoogle(identity: OidcUser): OidcUser {
         val subject = identity.subject?.takeIf { it.isNotBlank() } ?: throw OAuth2AuthenticationException("missing_subject")
         val email = identity.email
         if (identity.emailVerified != true || email.isNullOrBlank()) {
             throw OAuth2AuthenticationException("unverified_email")
         }
         // A Google subject identifies a user even when the contact address changes.
-        if (users.findByGoogleSubject(subject) == null) {
+        val account = users.findByGoogleSubject(subject) ?: run {
             val name = identity.fullName?.trim()?.takeIf { it.isNotBlank() } ?: "Reader"
             try {
                 users.saveAndFlush(User.google(subject, email, name.take(80)))
             } catch (e: DataIntegrityViolationException) {
-                if (users.findByGoogleSubject(subject) == null) throw e
+                users.findByGoogleSubject(subject) ?: throw e
             }
         }
+        val authorities = identity.authorities + account.role.authorities()
+        return DefaultOidcUser(authorities, identity.idToken, identity.userInfo)
     }
 
     fun current(auth: Authentication): User = requireNotNull(when (val identity = auth.principal) {
