@@ -29,13 +29,13 @@
   justify-content: center;
   min-height: 44px;
   padding: 8px 18px;
-  border: 1px solid #a88a65;
-  background: #fff8e8;
+  border: 1px solid var(--lesson-link);
+  background: #fff;
   color: var(--lesson-accent);
   font: 650 .9375rem/1.25 system-ui, sans-serif;
 }
 
-.explore-pager a:hover { background: #f1e4c6; }
+.explore-pager a:hover { background: #edf7f3; }
 
 .explore-pager-previous {
   grid-column: 1;
@@ -58,7 +58,7 @@
 }
 
 @media (max-width: 540px) {
-  .explore-catalog { padding: 16px; }
+  .explore-catalog { padding: 16px 0; }
 
   .explore-masthead {
     margin-bottom: 14px;

@@ -14,7 +14,9 @@ type AnimationProps<Settings, State> = {
 export function Animation<Settings, State>({ defaults, simulate, speed = 1, scene, copy }: AnimationProps<Settings, State>) {
   const container = useRef<HTMLDivElement>(null);
   const [simulation] = useState(() => simulate(defaults));
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(() =>
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ? simulation.frames.length - 1 : 0
+  );
 
   useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');

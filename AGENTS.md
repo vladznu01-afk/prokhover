@@ -1,49 +1,30 @@
 # Prokhover
 
-## Как объяснять тему в статье или уроке
+## Writing
 
-- Начните с вопроса или знакомой ситуации, которую читатель сможет объяснить после чтения. Определите минимальный набор знаний для ответа. Выбирайте разделы и заголовки по смыслу конкретной темы. Эти принципы не задают шаблон оглавления.
-- Рассчитывайте на человека без специальной подготовки. Сначала покажите целое и назначение его частей. Затем проследите один пример от исходных условий до результата. На каждом шаге объясните, что меняется, почему и как это приводит к следующему шагу. Усложняйте пример, когда основная идея уже ясна.
-- В начале покажите, какое решение читатель сможет принять или какое наблюдение объяснить. Каждая подпись к детали должна помогать ответить на исходный вопрос. Если вместо неё можно оставить одно название без потери смысла, покажите связь с результатом или уберите подпись. В первом сравнении меняйте только одно условие и объясняйте, что остаётся равным.
-- Вводите термин там, где он впервые нужен. Для детали покажите, где её найти, с чем она соединена и что делает. На схеме обозначьте ориентиры для расстояний и углов. Свяжите увеличенный фрагмент с его местом на общем виде. Сверьте подписи, направления движения, числа и единицы в тексте, рисунке, анимации и задании.
-- В статьях и уроках отдавайте больше места наблюдениям из повседневной жизни. Покажите, где читатель встречает явление, что может заметить сам и чем знание пригодится на практике. Выбирайте интересные факты, которые помогают объяснить причину или предсказать результат.
-- Сокращайте количество чисел и вычислений. Если закономерность понятна из сравнения или рисунка, этого достаточно. Сохраняйте точные значения, когда от них зависят смысл, безопасность или практическое решение. Подробный расчёт можно вынести в отдельный пример для желающих.
-- Если формула нужна для ответа на главный вопрос, сначала объясните закономерность словами. Разберите каждую величину, её единицу, происхождение чисел и условия применимости закона. Покажите вычисление на понятном примере, истолкуйте результат и объясните, что изменится при изменении одного условия.
-- Если подробное объяснение уводит от вопроса, дайте необходимую для понимания суть и ссылку на подходящий опубликованный урок курса. Удалите отступления и повторы, которые не помогают понять тему.
-- Проверяйте композицию на широком и узком экране. Если пояснения заметно выше соседнего рисунка, увеличьте рисунок и разместите короткие подписи под ним или выберите другую раскладку по смыслу. Метки должны указывать на детали, оставляя их видимыми. Не дублируйте в подписях целые абзацы урока.
-- Проверьте текст глазами новичка. Сможет ли он своими словами объяснить весь процесс, найти нужные детали на рисунке и предсказать результат в похожем случае? Если для ответа нужен факт, которого в тексте нет, восполните пробел до публикации.
+- Follow [the editorial guide](docs/article-writing-core.md). Open with a familiar question or decision. Show the whole system, introduce parts and terms where needed, then trace one example from cause to result. Change one condition in the first comparison.
+- Explain what a beginner can observe, predict or do. Keep essential measurements, units and safety limits. Explain any formula in words before calculating and interpret the result. Link to published lessons for background.
+- For history, identify people, places and institutions on first mention. Date events, explain consequences and cite reliable sources next to the claims they support.
+- Keep article metadata and unique position in `src/main/resources/content/articles/<slug>/article.yml`. The directory defines the URL. Keep existing translations in sync. Publish English at the default URL without language prefixes or parameters.
 
-## Написание статей
+## Learning Mode
 
-- Для новых статей и содержательных правок используйте [редакционные принципы](docs/article-writing-core.md). Читатель должен после статьи объяснить тему своими словами, назвать ключевые события по порядку и привести конкретный пример.
-- При первом значимом упоминании человека, группы, учреждения, места или предмета дайте читателю опору. Скажите, кто это или что это, к какой стороне или системе относится и какую роль играет в событии. В короткой статье хватит приложения или одного предложения. Если без дополнительного контекста непонятно, кто что сделал и зачем, объясните это в тексте рядом с упоминанием.
-- В историческом тексте привязывайте разделы к датам и объясняйте, что изменилось после каждого важного события. Проверяйте яркие детали по источникам и ставьте визуально выделенные ссылки рядом с утверждениями, которые они подтверждают.
-- Обновляйте русскую и английскую версии вместе. Сохраняйте в обеих хронологию, проверенные детали, источники и ссылки на связанные статьи.
+- Store lessons under `explore-mode/src/main/resources/explore/`. Use the shared `templates/explore/lesson.html` and `static/css/learning.css` in that module. Choose headings and layouts for the topic.
+- Use a white reading surface, dark text, restrained green accents and a readable text width (about 70–76ch). Keep the compact Contents, chapter and Sections navigation. Avoid duplicate link bars and decorative covers.
+- Keep illustrations large, stationary and proportional. Show the whole subject. Place short explanations beside the relevant drawing and keep the caption with it. For comparisons, pair each panel with its own explanation. On narrow screens stack each image with its text in reading order.
+- Keep instructions and sources in the text column. Group steps with the relevant illustration to avoid empty rows. Use a single column for long prose. Check that captions, links and labels stay clear at the start, middle and end of scrolling.
+- Match labels, landmarks, angles, directions, quantities and units across prose, images, animation and tasks. Explain how each highlighted part affects the outcome. Connect close-ups to the full view.
+- Preserve theory, looping animation and laboratory where available. Keep lazy loading and reduced-motion behavior. Verify section targets, keyboard navigation, adjacent lessons and image loading on desktop, tablet and phone, including 320px and layout breakpoints.
 
-- Храните общие метаданные и переводы заголовков в `src/main/resources/content/articles/<slug>/article.yml`, тексты рядом в `ru.md` и `en.md`. Порядок задаёт уникальное поле `position`. Имя папки определяет публичный адрес.
+## Assets
 
-## Ресурсы отдельных статей
+- Keep article-specific `article.css`, scripts, `diagrams/` and `images/` in `src/main/resources/static/articles/<slug>/`. CSS loads automatically. Declare `script` and `shared-style` in article.yml. Put reused assets in `static/articles/shared/`, covers in `static/images/` and thumbnails in its `previews/`. Update references when moving files.
+- Verify rights before publishing any visual, including SVGs, icons and previews. Record paths, source IDs, creation method and evidence in [the image register](docs/image-rights-audit.md). For generated images include the prompt or task and reference provenance. Check for copied elements, characters and watermarks.
+- Verify third-party publication, commercial and modification rights on the original file page or with the rights holder. Credit author, title, source, license/version and changes visibly in each locale. Follow share-alike terms. Record owner confirmations with scope and mark unverifiable origins as unconfirmed.
 
-- Стили, скрипты и схемы, нужные только одной статье, храните вместе в `src/main/resources/static/articles/<slug>/`. Используйте общий для обеих языковых версий `slug` из каталога статей.
-- Пример — [graph-theory](src/main/resources/static/articles/graph-theory/). Стили лежат в `article.css`, скрипт назван по задаче (`bridge-game.js`), схемы собраны в `diagrams/`. При запуске сайта ContentService находит `article.css` и подключает его только для соответствующей статьи. Имя скрипта укажите в поле `script` файла `article.yml`, имя общего стиля — в `shared-style`.
-- Иллюстрации статьи с собственной папкой храните в `images/` внутри неё. Общие для нескольких статей файлы кладите в `static/articles/shared/` и называйте по назначению, например `money-diagram.css`. При переносе файлов обновляйте обе локализации и ссылки в реестре изображений.
-- Обложки и их превью оставляйте в `static/images/` и `static/images/previews/`, где их ожидает сборка обложек.
+## Laboratories
 
-## Происхождение изображений
-
-- Правила распространяются на фотографии, иллюстрации, обложки, схемы, SVG, иконки и изображения для предпросмотра ссылок. Проверяйте происхождение материала до добавления в публичные ресурсы.
-- Для собственной работы или генерации записывайте путь к опубликованному файлу, способ создания и идентификатор исходника в [реестре изображений](docs/image-rights-audit.md). Для генерации сохраняйте запрос или ссылку на задачу и сведения о загруженных референсах. Используйте собственные, лицензированные или находящиеся в общественном достоянии референсы с подходящими условиями использования. Проверяйте результат на узнаваемые заимствования, чужих персонажей и водяные знаки.
-- Для стороннего материала сверяйте разрешение со страницей конкретного файла или с разрешением правообладателя. Учитывайте публикацию на сайте, коммерческое использование и планируемые изменения. При отсутствии подтверждения выбирайте другой материал. Книги и статьи можно использовать как источники фактов. Их иллюстрации и сканы требуют отдельной проверки.
-- Для материала с обязательной атрибуцией указывайте автора, название при наличии, ссылку на оригинал, лицензию с версией и сделанные изменения. Размещайте подпись рядом с изображением или в легко доступном блоке на той же странице во всех её локализациях. Визуально выделяйте ссылки. Для изменённых материалов под CC BY-SA выполняйте условия ShareAlike соответствующей версии.
-- При аудите существующих файлов фиксируйте, чем подтверждён каждый вывод. Устное подтверждение автора можно записать для конкретных файлов или явно очерченной группы. При отсутствии подтверждения помечайте происхождение как неподтверждённое. Формат файла и внешний вид сами по себе источник не устанавливают.
-
-## Интерактивные лаборатории
-
-- Начните с навыка, ради которого читают урок. В лаборатории читатель должен применить показанную закономерность, чтобы предсказать результат, объяснить наблюдение или выбрать настройку в понятной ситуации. Задайте исходные условия и проверяемую цель. Простого совпадения ползунка с числом из текста недостаточно.
-- Стройте серию от наблюдения к самостоятельному решению. Например, сначала сравните два состояния, затем предложите решить обратную задачу или получить тот же результат другим способом. Каждое задание проверяет отдельный вывод. До опыта дайте достаточно данных для рассуждения, при ошибке направьте внимание на связь величин, после успеха объясните причину и практическое следствие. Сверяйте числа, единицы, доступный шаг и выводы с работающей моделью.
-- В лабораториях чаще предлагайте предсказать видимое изменение, проверить догадку и объяснить результат. Например, предложите изменить яркость лампы и проследить за уровнем воды в баке. Числовую цель можно оставить внутри модели для автоматической проверки, а читателю показать отметку на баке и описать результат словами.
-- Для новой темы подготовьте задание с измеримой целью. Показывайте задания по порядку, без выбора режима и задания. Читатель меняет один параметр, остальные фиксированы. Проверяйте ответ автоматически после отпускания ползунка или паузы при вводе с клавиатуры. После успеха переходите к следующему заданию, сохраняя объяснение до новой попытки.
-- Размещайте `index.tsx` с экспортом `Lab`, модель, сцены и тестовые примеры `scenario.mjs` в `laboratory-ui/src/experiments/<дисциплина>/<slug>/`. Регистрация автоматическая. Для механики используйте `MechanicsLab`. Проверяйте показание модели после завершения опыта с точностью прибора.
-- Держите расчёты в чистых TypeScript-моделях, отрисовку в компонентах темы, общую логику задания в лаборатории. Не добавляйте условия отдельных экспериментов в контроллеры сайта и шаблоны уроков.
-- В `mechanics-laboratory/src/main/resources/laboratory/experiments/<slug>.yml` укажите раздел `chapter` и список `challenges`. Для каждого задания задайте `id`, `control`, `metric`, `target` и при необходимости допуск или верхний предел. Добавьте на русском и английском название, вопрос (`question`), подсказку без готового ответа (`hint`), объяснение закономерности (`explanation`). Для числовой цели с единицей используйте `{target}` в вопросе.
-- В `laboratory-ui/test/` проверьте на модели неудачную попытку и достижимость цели с доступным шагом регулятора. В браузере проверьте обе локализации, повторную попытку, автоматический переход, повтор всей серии, узкий экран и режим уменьшенного движения.
+- Teach one observable skill per challenge. Start with a comparison, then ask for a prediction or practical decision. Give initial conditions and a reachable goal. Vary one control, check after release or a keyboard pause, give a useful hint on failure and advance automatically on success. Keep the explanation visible until the next attempt.
+- Put `index.tsx` exporting `Lab`, a pure TypeScript model, scenes and `scenario.mjs` under `laboratory-ui/src/experiments/<discipline>/<slug>/`. Registration is automatic. Use `MechanicsLab` for mechanics. Keep topic logic out of site controllers and templates.
+- Define `chapter` and ordered `challenges` in `mechanics-laboratory/src/main/resources/laboratory/experiments/<slug>.yml`. Include id, control, metric, target, optional tolerance or upper bound, localized title, question, hint and explanation. Use `{target}` for numeric goals with units.
+- In `laboratory-ui/test/`, verify failure and success with the actual step size and final instrument precision. In the browser test supported locales, retries, automatic progression, replay, mobile and reduced motion.

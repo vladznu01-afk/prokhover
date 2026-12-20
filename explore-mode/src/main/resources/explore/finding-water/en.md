@@ -2,12 +2,6 @@
 
 A stream marked on a map may be dry by late summer, yet a spring halfway up the hillside may still be flowing. **Why does water emerge so far above the valley floor?** The cutaway shows one route rainwater can take through a hill.
 
-<nav class="lesson-section-links" aria-label="Lesson sections">
-  <a href="#lesson-finding-water">Reading the landscape</a>
-  <a href="#lesson-water-collection">Collecting water</a>
-  <a href="#lesson-water-treatment">Treating water</a>
-</nav>
-
 ## Rain enters the soil {#rain}
 
 Some rain runs downhill along the surface. The rest can seep into tiny connected spaces between grains of sand. These spaces are called **pores**.

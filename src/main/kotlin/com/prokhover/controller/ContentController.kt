@@ -140,6 +140,10 @@ class ContentController(
         }
         val spreads = (listOf(firstLesson) + topic.followUpLessons).associateWith { learning.lesson(it, language.code) }
         val lesson = spreads.getValue(firstLesson)
+        val published = chapter.topics.filter { it.availableLesson != null }
+        val index = published.indexOf(topic)
+        model.addAttribute("previousLesson", published.getOrNull(index - 1))
+        model.addAttribute("nextLesson", published.getOrNull(index + 1))
         model.addAttribute("lessonSpreads", spreads)
         laboratory.experiment(topic.urlSlug, language.code)?.let { experiment ->
             val config = laboratory.experiments.getValue(topic.urlSlug)

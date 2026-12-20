@@ -41,6 +41,10 @@ prokhover:
         layout: sequence
         illustration:
           src: /images/learning/fire-smoke.avif
+          panels:
+            wet-wood: { left: 0, width: 447, alt: "Droplets bead on the end of a smoking log." }
+            airflow: { left: 447, width: 359, alt: "Smoke curls up through a tightly packed bundle of sticks." }
+            heat-loss: { left: 806, width: 490, alt: "A small flame from thin kindling barely touches a thick log." }
           width: 1296
           height: 864
           alt:
