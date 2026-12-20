@@ -4,9 +4,11 @@
 
 ## Материалы, добавленные после проверки
 
-- [icons/roles](../src/main/resources/static/icons/roles/) — original SVG paths drawn directly in code for Prokhover, source `codex/article-authors`. Files `reader.svg` (open book), `writer.svg` (pencil), `moderator.svg` (shield and check) and `admin.svg` (crown). No third-party artwork.
+- [Header profile icon](../src/main/resources/templates/fragments/header.html) — original inline SVG drawn directly in code for Prokhover, source `codex/user-profiles`. Circle and shoulder arc, no external artwork.
 
-- [google-sign-in.svg](../src/main/resources/static/google-sign-in.svg) — Google, [Sign in with Google kit](https://developers.google.com/static/identity/images/signin-assets.zip), Android + Web/SVG/Light, Show text=No, Shape=Pill. The original multicolor G is isolated from the button frame for use only on the custom sign-in button under [Google branding guidelines](https://developers.google.com/identity/branding-guidelines).
+- [icons/roles](../user/src/main/resources/static/icons/roles/) — original SVG paths drawn directly in code for Prokhover, source `codex/article-authors`. Files `reader.svg` (open book), `writer.svg` (pencil), `moderator.svg` (shield and check) and `admin.svg` (crown). No third-party artwork.
+
+- [google-sign-in.svg](../user/src/main/resources/static/google-sign-in.svg) — Google, [Sign in with Google kit](https://developers.google.com/static/identity/images/signin-assets.zip), Android + Web/SVG/Light, Show text=No, Shape=Pill. The original multicolor G is isolated from the button frame for use only on the custom sign-in button under [Google branding guidelines](https://developers.google.com/identity/branding-guidelines).
 
 - Сезонные темы, 16 декабря 2026 года. [Ночная деревня](../src/main/resources/static/themes/new-year/village.svg), [рождественская гирлянда](../src/main/resources/static/themes/christmas/garland.svg) и [ночной пейзаж с тыквами](../src/main/resources/static/themes/halloween/midnight.svg) нарисованы программно из векторных примитивов без сторонних материалов. Опубликованные SVG служат исходниками. Для снега использованы текстовые символы в [snow.js](../src/main/resources/static/themes/snow.js) и [snow.css](../src/main/resources/static/themes/snow.css).
 

@@ -12,6 +12,19 @@ import org.springframework.boot.test.context.SpringBootTest
 class ContentServiceTests @Autowired constructor(private val content: ContentService) {
 
     @Test
+    fun `related articles keep circular topic order for every article`() {
+        val site = content.site(SiteLanguage.EN)
+        for (category in site.categories) {
+            for (article in category.articles) {
+                val group = category.articles.filter { it.entry.subcategory == article.entry.subcategory }
+                val index = group.indexOf(article)
+                val expected = (group.drop(index + 1) + group.take(index)).take(3)
+                assertEquals(expected, site.relatedArticles(article), article.entry.slug)
+            }
+        }
+    }
+
+    @Test
     fun `home features the newest article and lists the next eight once`() {
         for (language in SiteLanguage.entries) {
             val site = content.site(language)

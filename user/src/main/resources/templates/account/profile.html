@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{account/page :: head(${own ? 'Your profile' : displayName})}"></head>
+<body>
+<main>
+  <nav class="toolbar" aria-label="Profile">
+    <a class="back" href="/"><span aria-hidden="true">←</span> Back</a>
+    <form th:if="${own}" th:action="@{/logout}" method="post"><button>Sign out</button></form>
+    <a th:unless="${own}" href="/profile">My profile</a>
+  </nav>
+
+  <header>
+    <div class="identity">
+      <span class="avatar" aria-hidden="true" th:text="${initials}"></span>
+      <div>
+        <span class="role">
+          <img th:src="@{/icons/roles/{role}.svg(role=${#strings.toLowerCase(profileRole)})}" width="17" height="17" alt="">
+          <span th:text="${profileRole}"></span>
+        </span>
+        <h1 th:text="${displayName}"></h1>
+        <small th:if="${own}" th:text="|Member since ${#temporals.format(joined, 'd MMM yyyy')}|"></small>
+      </div>
+      <th:block th:if="${articleCount > 0}">
+        <a th:replace="~{fragments/footer :: support('donate', 'Donate')}"></a>
+      </th:block>
+    </div>
+    <div th:if="${own}" class="actions">
+      <details th:open="${saved == false}">
+        <summary>Edit name</summary>
+        <form th:action="@{/profile}" method="post">
+          <label>Private display name
+            <input name="displayName" autocomplete="nickname" required maxlength="80" th:pattern="${namePattern}"
+                   th:value="${displayName}" aria-describedby="name-help">
+          </label>
+          <button class="save">Save</button>
+          <small id="name-help" th:role="${saved == false ? 'alert' : null}">Use English letters with spaces, hyphens or apostrophes between words.</small>
+        </form>
+      </details>
+      <a th:if="${publicId != null}" th:href="@{/authors/{id}(id=${publicId})}">View public profile ↗</a>
+      <span role="status" th:if="${saved == true}">Name saved</span>
+    </div>
+  </header>
+
+  <section th:if="${own}">
+    <h2>My activity <small>Private</small></h2>
+    <dl>
+      <div><dt>Article opens</dt><dd th:text="${articleOpens}"></dd></div>
+      <div><dt>Lesson opens</dt><dd th:text="${lessonOpens}"></dd></div>
+      <div th:if="${articleCount > 0}"><dt>Views of my work</dt><dd th:text="${views}"></dd></div>
+    </dl>
+    <p>Counts include repeat visits while signed in.<span th:if="${articleCount > 0}"> Views of your work exclude your own visits.</span></p>
+  </section>
+
+  <section th:if="${articleCount > 0}">
+    <h2>Published work</h2>
+    <dl>
+      <div><dt>Articles</dt><dd th:text="${articleCount}"></dd></div>
+      <div><dt>Categories</dt><dd th:text="${categories.size()}"></dd></div>
+      <div><dt>Reading time</dt><dd th:text="${minutes < 60 ? minutes + ' min' : (minutes / 60) + 'h ' + (minutes % 60) + 'm'}"></dd></div>
+    </dl>
+    <div class="breakdown" th:if="${own}">
+      <div th:each="category : ${categories}">
+        <span th:text="${category.key}"></span>
+        <meter min="0" th:max="${articleCount}" th:value="${category.value}" th:aria-label="${category.key}"></meter>
+        <strong th:text="${category.value}"></strong>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" th:if="${articleCount > 0}">
+    <h2>Articles <small th:text="|${page} / ${pages}|"></small></h2>
+    <a class="story" th:each="item : ${articles}" th:href="@{/article/{slug}(slug=${item.slug})}">
+      <img loading="lazy" th:src="${item.image}" width="108" height="76" alt="">
+      <div>
+        <small th:text="${item.category}"></small>
+        <h3 th:text="${item.title}"></h3>
+        <small><time th:text="${item.date}"></time> · <span th:text="|${item.minutes} min read|"></span>
+          <span th:if="${own}" th:text="| · ${item.views} views|"></span>
+        </small>
+      </div>
+    </a>
+    <nav th:if="${pages > 1}" aria-label="Article pages">
+      <a th:if="${page > 1}" rel="prev" th:href="|?page=${page - 1}#articles|">← Newer</a>
+      <a th:if="${page < pages}" rel="next" th:href="|?page=${page + 1}#articles|">Older →</a>
+    </nav>
+  </section>
+  <section th:if="${articleCount == 0}">
+    <h2>Explore</h2>
+    <nav><a href="/categories">Browse articles →</a><a href="/learning-mode">Explore lessons →</a></nav>
+  </section>
+  <footer><a href="/privacy">Privacy</a> · <a href="/contact">Contact</a></footer>
+</main>
+<th:block th:if="${articleCount > 0}"><th:block th:replace="~{fragments/footer :: checkout}"></th:block></th:block>
+<script src="/js/profile.js" defer></script>
+</body>
+</html>

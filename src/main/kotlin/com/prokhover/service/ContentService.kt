@@ -1,5 +1,7 @@
 package com.prokhover.service
 
+import com.prokhover.account.Publication
+import com.prokhover.account.PublicationCatalog
 import com.prokhover.config.ContentProperties
 import com.prokhover.model.Article
 import com.prokhover.model.Category
@@ -20,7 +22,7 @@ class ContentService(
     catalog: ArticleCatalog,
     parser: Parser,
     renderer: HtmlRenderer
-) {
+) : PublicationCatalog {
     val lifeWheelAreas = properties.lifeWheelAreas
     private val logger = LoggerFactory.getLogger(javaClass)
     private val coverDimensions = PropertiesLoaderUtils.loadAllProperties("cover-previews.properties")
@@ -41,12 +43,14 @@ class ContentService(
                 require(article.image in covers && ClassPathResource("static/images/${article.image}").exists()) {
                     "Missing cover or preview manifest entry for ${article.slug}: ${article.image}"
                 }
-                require(article.body.isNotBlank()) { "Empty article in ${language.code}: ${article.slug}" }
+                val body = ClassPathResource("content/articles/${article.slug}/${language.code}.md")
+                    .getContentAsString(Charsets.UTF_8)
+                require(body.isNotBlank()) { "Empty article in ${language.code}: ${article.slug}" }
                 require(article.subcategory in subcategorySlugs ||
                     (subcategorySlugs.isEmpty() && article.subcategory.isEmpty())) {
                     "Invalid subcategory for ${article.slug} in ${language.code}/$slug"
                 }
-                val document = parser.parse(article.body)
+                val document = parser.parse(body)
                 // The article template provides the page title.
                 (document.firstChild as? Heading)?.takeIf { it.level == 1 }?.unlink()
                 val stylesheet = "/articles/${article.slug}/article.css".takeIf {
@@ -80,6 +84,14 @@ class ContentService(
             }
         }) { "The Life Wheel needs eight areas with translated advice" }
     }
+
+    private val publications = site(SiteLanguage.EN).categories.flatMap { it.articles }.associate { article ->
+        val entry = article.entry
+        entry.slug to Publication(entry.slug, entry.title, article.categoryName, entry.readTime.substringBefore(' ').toInt(),
+            requireNotNull(entry.publishedOn), article.cover?.srcset?.substringBefore(' ') ?: "/images/${entry.image}")
+    }
+
+    override fun publication(slug: String) = publications[slug]
 
     fun site(language: SiteLanguage): Site = sites.getValue(language)
 }

@@ -3,19 +3,10 @@ plugins {
     id 'org.jetbrains.kotlin.plugin.spring'
 }
 
-repositories {
-    mavenCentral()
-}
+apply from: rootProject.file('gradle/kotlin-module.gradle')
 
 dependencies {
     implementation platform(org.springframework.boot.gradle.plugin.SpringBootPlugin.BOM_COORDINATES)
     implementation 'org.springframework.boot:spring-boot'
     implementation "org.commonmark:commonmark:${rootProject.commonmarkVersion}"
-}
-
-kotlin {
-    jvmToolchain(17)
-    compilerOptions {
-        freeCompilerArgs.addAll '-Xjsr305=strict', '-Xannotation-default-target=param-property'
-    }
 }

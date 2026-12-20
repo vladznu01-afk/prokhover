@@ -14,7 +14,11 @@ Open [the home page](http://localhost:8080/). On Windows, run `gradlew.bat bootR
 
 ## User accounts
 
-Open `/login` to sign in or create a username and password. A private profile at `/profile` lets users edit their display name. Local runs and CI default to an in-memory H2 database that resets on restart. Hibernate creates or updates the mapped `site_users` table at startup.
+Open `/login` to sign in or create a username and password. A private profile at `/profile` lets users edit their display name. Local runs and CI default to an in-memory H2 database that resets on restart. The [user module](user/) contains Spring Security, Google sign-in, profile views and persistence. Hibernate updates `site_users` and `article_authors` at startup.
+
+Public profiles at `/authors/{id}` exist only for published authors. They use the independent public credit on the article assignment. The private display name accepts English letters with spaces, hyphens and apostrophes. Changing it leaves published credits intact. Profile donations and article support use the same Prokhover Whop checkout.
+
+Counters start at zero. Signed-in article and lesson GET requests reaching the site increment personal totals. The article counter for authors excludes their own visits. Repeat visits count. These figures do not measure unique readers, completed lessons or anonymous traffic. No individual reading history is stored.
 
 Production uses a dedicated PostgreSQL schema. Provide `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD` and `SERVER_SERVLET_SESSION_COOKIE_SECURE=true` through the root-only systemd environment file `/etc/prokhover/database.env`. Back up the database before schema changes.
 

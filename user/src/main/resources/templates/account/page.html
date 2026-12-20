@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html lang="en" xmlns:th="http://www.thymeleaf.org" th:fragment="page(title, content)">
-<head>
+<head th:fragment="head(title)">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,follow">
   <meta name="referrer" content="no-referrer">
   <title th:text="|${title} — Prokhover|"></title>
+  <link th:if="${articleCount != null and articleCount > 0}" rel="stylesheet" href="/css/support.css">
   <link rel="icon" href="/favicon.svg">
-  <link rel="stylesheet" href="/css/account.css">
+  <link rel="stylesheet" th:href="${profileRole == null ? '/css/account.css?v=2' : '/css/profile.css'}">
 </head>
 <body>
   <a class="brand" href="/"><img src="/logo.svg" width="180" height="40" alt="Prokhover"></a>
   <main>
-    <h1 th:unless="${profileRole != null}" th:text="${title}"></h1>
+    <h1 th:text="${title}"></h1>
     <th:block th:replace="${content}"></th:block>
   </main>
   <footer><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/contact">Contact</a>
-    <form th:if="${profileRole != null}" th:action="@{/logout}" method="post"><button class="sign-out">Sign out</button></form>
   </footer>
 </body>
 </html>

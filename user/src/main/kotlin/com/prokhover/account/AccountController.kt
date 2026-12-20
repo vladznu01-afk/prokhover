@@ -8,7 +8,6 @@ import org.springframework.ui.Model
 import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.PostMapping
 import org.springframework.web.bind.annotation.RequestParam
-import org.springframework.web.servlet.mvc.support.RedirectAttributes
 
 @Controller
 class AccountController(
@@ -29,20 +28,6 @@ class AccountController(
     fun register(@RequestParam username: String, @RequestParam password: String, auth: Authentication?): String {
         if (auth != null) return "redirect:/profile"
         return if (accounts.register(username, password)) "redirect:/login?registered" else "redirect:/register?error"
-    }
-
-    @GetMapping("/profile")
-    fun profile(auth: Authentication, model: Model): String {
-        val user = accounts.current(auth)
-        model.addAttribute("displayName", user.displayName)
-        model.addAttribute("profileRole", user.role.name.lowercase().replaceFirstChar { it.uppercase() })
-        return "account/profile"
-    }
-
-    @PostMapping("/profile")
-    fun profile(auth: Authentication, @RequestParam displayName: String, flash: RedirectAttributes): String {
-        flash.addFlashAttribute("saved", accounts.rename(auth, displayName))
-        return "redirect:/profile"
     }
 
     @GetMapping("/privacy")

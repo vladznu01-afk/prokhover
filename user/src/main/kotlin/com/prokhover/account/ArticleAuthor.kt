@@ -7,7 +7,11 @@ import jakarta.persistence.Id
 import jakarta.persistence.JoinColumn
 import jakarta.persistence.ManyToOne
 import jakarta.persistence.Table
+import org.hibernate.annotations.ColumnDefault
 import org.springframework.data.jpa.repository.JpaRepository
+import org.springframework.data.jpa.repository.Modifying
+import org.springframework.data.jpa.repository.Query
+import java.util.UUID
 
 /** The same article slug identifies all translations. Keep public credit separate from private account data. */
 @Entity
@@ -26,6 +30,11 @@ open class ArticleAuthor protected constructor() {
     open lateinit var byline: String
         protected set
 
+    @ColumnDefault("0")
+    @Column(nullable = false)
+    open var views: Long = 0
+        protected set
+
     constructor(slug: String, author: User, byline: String) : this() {
         this.slug = slug
         this.author = author
@@ -33,4 +42,17 @@ open class ArticleAuthor protected constructor() {
     }
 }
 
-interface ArticleAuthors : JpaRepository<ArticleAuthor, String>
+data class Credit(val id: UUID, val name: String)
+data class PublishedWork(val slug: String, val byline: String, val views: Long)
+
+interface ArticleAuthors : JpaRepository<ArticleAuthor, String> {
+    @Query("select new com.prokhover.account.Credit(a.author.id, a.byline) from ArticleAuthor a where a.slug = :slug")
+    fun credit(slug: String): Credit?
+
+    @Query("select new com.prokhover.account.PublishedWork(a.slug, a.byline, a.views) from ArticleAuthor a where a.author.id = :id order by a.slug")
+    fun publishedBy(id: UUID): List<PublishedWork>
+
+    @Modifying
+    @Query("update ArticleAuthor a set a.views = a.views + 1 where a.slug = :slug and a.author.id <> :reader")
+    fun recordView(slug: String, reader: UUID)
+}

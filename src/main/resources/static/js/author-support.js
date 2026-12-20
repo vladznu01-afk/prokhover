@@ -43,7 +43,7 @@ function reset() {
 for (const link of document.querySelectorAll('[data-support]')) {
   if (!dialog.showModal) continue;
   link.setAttribute('aria-haspopup', 'dialog');
-  link.setAttribute('aria-label', 'Support the author on Whop');
+  link.removeAttribute('aria-label');
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     fallback.href = link.href;

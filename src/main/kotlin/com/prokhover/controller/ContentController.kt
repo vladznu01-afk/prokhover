@@ -271,7 +271,7 @@ class ContentController(
         val site = content.site(language)
         val article = site.article(slug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
         val path = SiteRoutes.article(slug)
-        val byline = authors.findById(slug).orElse(null)?.byline
+        val byline = authors.credit(slug)
         model.addAttribute("articleByline", byline)
         model.addAttribute("article", article)
         model.addAttribute("relatedArticles", site.relatedArticles(article))
@@ -280,7 +280,7 @@ class ContentController(
         model.addAttribute("seo", seo.page(
             language, path, article.entry.title, article.entry.excerpt,
             article.entry.image.takeIf { it.isNotBlank() }?.let { "/images/$it" }, article = true,
-            author = byline,
+            author = byline?.name,
             publishedOn = article.entry.publishedOn,
             modifiedOn = article.entry.modifiedOn,
             breadcrumbs = listOf(Breadcrumb(article.categoryName, SiteRoutes.category(article.category)), Breadcrumb(article.entry.title, path))

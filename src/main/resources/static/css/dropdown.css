@@ -322,6 +322,7 @@
 
 .account-link {
   display: inline-flex;
+  gap: 5px;
   align-items: center;
   min-height: 44px;
   padding-inline: 5px;
