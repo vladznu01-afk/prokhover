@@ -477,56 +477,78 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
 
 #lesson-tools-axe .lesson-figure { width: min(100%, 610px); }
 
-#lesson-edible-plants { --plant-wash: #e6edda; --plant-accent: #607347; }
-#lesson-plant-safety { --plant-wash: #f5e4d7; --plant-accent: #a46142; }
-#lesson-plant-preparation { --plant-wash: #f3ead0; --plant-accent: #94712e; }
-
-:is(#lesson-edible-plants, #lesson-plant-safety, #lesson-plant-preparation) {
-  border-block-start: 4px solid var(--plant-accent);
-  background: linear-gradient(145deg, var(--plant-wash), #fff 42%, #faf4e5);
-}
-
-:is(#lesson-edible-plants, #lesson-plant-preparation) .lesson-figure { width: min(100%, 680px); }
+/* Keep the complete botanical plates at their natural proportions. */
 :is(#lesson-edible-plants, #lesson-plant-preparation) .lesson-figure img { aspect-ratio: auto; }
+#lesson-plant-preparation .lesson-figure { width: min(100%, 760px); }
+#lesson-plant-safety .lesson-figure { width: min(100%, 620px); margin-inline: auto; }
+
+@media (min-width: 821px) {
+  #lesson-edible-plants .lesson-body {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: center;
+  }
+  #lesson-edible-plants .lesson-notes {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  #lesson-edible-plants .lesson-note:first-child { border: 0; padding: 0; }
+
+  /* Only the first two notes share a row group with the rhubarb plate. */
+  #lesson-plant-safety .lesson-body { row-gap: 0; }
+  #lesson-plant-safety .lesson-notes { display: contents; }
+  #lesson-plant-safety .lesson-figure { grid-row: 1 / span 2; }
+  #lesson-plant-safety .lesson-note { grid-column: 1; }
+  #lesson-plant-safety .lesson-note:last-child {
+    grid-column: 1 / -1;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--lesson-line);
+  }
+  #lesson-plant-safety .lesson-note:last-child p { max-width: 76ch; }
+  #lesson-plant-safety .lesson-summary:has(.plant-photos) > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: clamp(24px, 3vw, 40px);
+    align-items: start;
+  }
+}
 
 .plant-comparison {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: clamp(8px, 1.5vw, 16px);
-  margin-block-start: 14px;
+  gap: clamp(12px, 2vw, 22px);
 }
 
-.plant-comparison figure {
-  margin: 0;
-  border: 1px solid #c9d4b8;
-  border-radius: .4rem;
-  overflow: hidden;
-  background: #e7eddc;
-}
-
-.plant-comparison .plant-comparison-toxic {
-  border-color: #dfb4a1;
-  background: #f5e4d7;
-}
-
+.plant-comparison figure { margin: 0; }
 .plant-comparison img { display: block; width: 100%; height: auto; }
-
 .plant-comparison figcaption {
   display: grid;
-  gap: 3px;
-  padding: .55rem;
-  font: .875rem/1.35 system-ui, sans-serif;
+  gap: .25rem;
+  padding-top: .65rem;
+  font: 1rem/1.45 system-ui, sans-serif;
 }
-
-.plant-comparison figcaption span { display: block; color: #873a25; }
+.plant-comparison figcaption i { color: var(--lesson-muted); }
+.plant-comparison figcaption span { display: block; color: #983d22; }
 .plant-photo-credits {
-  margin-block-start: 8px;
   color: var(--lesson-muted);
-  font: .8125rem/1.5 system-ui, sans-serif;
+  font: .9375rem/1.6 system-ui, sans-serif;
 }
-
-.plant-photo-credits summary { cursor: pointer; }
+.plant-photo-credits summary { cursor: pointer; padding-block: .6rem; }
+.plant-photos { margin-bottom: 1rem; }
+#lesson-plant-safety .lesson-summary:has(.plant-photos),
+#lesson-plant-safety .lesson-summary:has(.plant-photos) > div {
+  max-width: none;
+  margin-inline: 0;
+}
+#lesson-plant-safety .lesson-summary ul {
+  margin: 0;
+  padding-inline-start: 1.25em;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+@media (max-width: 540px) {
+  .plant-comparison { grid-template-columns: 1fr; gap: 1.5rem; }
+}
 
 .lesson-spread--sequence .lesson-notes {
   display: grid;

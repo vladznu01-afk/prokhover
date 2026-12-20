@@ -14,6 +14,9 @@ Light can make a potato turn green. Chlorophyll gives it that color, while other
 
 Leaves are often all you can see on young plants that haven’t flowered. Wild garlic and poisonous autumn crocus have similar-looking leaves. A single photo or an app result cannot confirm that a plant is safe to eat. Leave it where it is whenever you are unsure of the species. [ANSES on plant lookalikes](https://www.anses.fr/en/news/edible-and-toxic-plants-avoid-confusion-when-picking)
 
+## General rules before picking or cooking
+
+<div class="plant-photos">
 <div class="plant-comparison">
   <figure>
     <img src="/images/learning/wild-garlic-leaves.avif" width="465" height="620" alt="A close view of wild garlic leaves without flowers." loading="lazy" decoding="async">
@@ -37,8 +40,7 @@ Leaves are often all you can see on young plants that haven’t flowered. Wild g
   <div><i lang="la">Colchicum autumnale</i> · <a href="https://commons.wikimedia.org/wiki/File:Colchicum_autumnale_(fruit).jpg">Nefronus</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></div>
   <div>Resized and converted to AVIF.</div>
 </details>
-
-## General rules before picking or cooking
+</div>
 
 - **Identify the species first.** If you are unsure, leave the plant where it is or show it to an expert. Keep each confidently identified species separate when collecting so a lookalike is easier to spot. [ANSES guidance](https://www.anses.fr/en/news/beware-confusion-between-edible-and-toxic-plants)
 - **Check which part is eaten.** Apricot flesh is edible, while the raw kernel inside the stone can cause poisoning. The safety of one part tells you nothing about the others. [EFSA on apricot kernels](https://www.efsa.europa.eu/en/press/news/160427)
