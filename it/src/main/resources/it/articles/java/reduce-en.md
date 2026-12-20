@@ -30,4 +30,4 @@ Zero is the identity for addition because adding it preserves any distance. Try 
 
 If the cyclist had already ridden ten kilometres before recording started, add ten **after** the reduction. A parallel reduction can start several partial totals, each with its own identity. Starting each at ten could count the earlier ride several times.
 
-When no starting value makes sense, the single-argument call `rides.stream().reduce(Integer::sum)` returns an `Optional<Integer>`. Learn how to [handle an absent result](/en/category/it-tech/articles/java/optional).
+When no starting value makes sense, the single-argument call `rides.stream().reduce(Integer::sum)` returns an `Optional<Integer>`. Learn how to [handle an absent result](/category/it-tech/articles/java/optional).

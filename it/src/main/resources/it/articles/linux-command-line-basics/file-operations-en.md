@@ -84,4 +84,4 @@ Make another copy of the configuration as `config/app.env.bak`, write `PORT=7070
 
 </details>
 
-[GNU manual on basic file operations](https://www.gnu.org/software/coreutils/manual/html_node/Basic-operations.html) · [Next: find lines with grep](/en/category/it-tech/articles/linux-command-line-basics/grep-search)
+[GNU manual on basic file operations](https://www.gnu.org/software/coreutils/manual/html_node/Basic-operations.html) · [Next: find lines with grep](/category/it-tech/articles/linux-command-line-basics/grep-search)

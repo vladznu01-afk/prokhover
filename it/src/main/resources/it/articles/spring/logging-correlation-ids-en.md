@@ -25,4 +25,4 @@ class RequestIdFilter extends OncePerRequestFilter {
 
 Send two requests through the same worker pool. Check that each response ID selects only its own events. A separate executor does not automatically inherit every logging context. Propagate the required fields explicitly and clear them when the task ends.
 
-[Related lesson — Why Logging Matters](/en/category/it-tech/articles/logging-monitoring-basics/why-logging)
+[Related lesson — Why Logging Matters](/category/it-tech/articles/logging-monitoring-basics/why-logging)

@@ -66,4 +66,4 @@ For part of each day, **three calendar dates can be in use at once on Earth: yes
 
 The International Date Line helps explain why, on one planet and at the same instant, different places can be on different calendar days.
 
-**Read also:** [How Different Time Zones Welcome the New Year](/en/article/how-different-time-zones-welcome-the-new-year).
+**Read also:** [How Different Time Zones Welcome the New Year](/article/how-different-time-zones-welcome-the-new-year).

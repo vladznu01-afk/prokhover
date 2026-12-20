@@ -26,4 +26,4 @@ The client uses the field path to locate the first row and the code to choose tr
 | error code | Stable machine-readable reason |
 | correlation id | Identifier used to trace one request |
 
-[Related lesson — Global Error Handling](/en/category/it-tech/articles/rest-api-spring-boot/global-error-handling)
+[Related lesson — Global Error Handling](/category/it-tech/articles/rest-api-spring-boot/global-error-handling)

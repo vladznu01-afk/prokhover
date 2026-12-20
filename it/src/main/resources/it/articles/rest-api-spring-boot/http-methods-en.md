@@ -13,4 +13,4 @@ void replace(@PathVariable long id, @RequestBody UpdateUserRequest request) { se
 
 Read the profile after one call and again after two identical calls. Compare the relevant fields. For a partial edit, document the chosen PATCH format and what an omitted field means. For creation with a server-assigned ID, consider POST to the collection.
 
-[Related lesson — Stage 1 - REST Best Practices](/en/category/it-tech/articles/api-design/rest-best-practices)
+[Related lesson — Stage 1 - REST Best Practices](/category/it-tech/articles/api-design/rest-best-practices)

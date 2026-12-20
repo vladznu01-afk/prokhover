@@ -29,34 +29,34 @@ class SeoTests {
 
     @Test
     fun `Cloudflare exclusion surrounds example email addresses in course code`() {
-        val html = get("/en/category/it-tech/articles/database-advanced-basics/join-optimization").body()
+        val html = get("/category/it-tech/articles/database-advanced-basics/join-optimization").body()
         val example = html.substringAfter("<!--email_off-->", "").substringBefore("<!--/email_off-->", "")
         assertTrue("a@example.com" in example)
     }
 
     @Test
     fun `IT catalogue titles describe the courses in the page language`() {
-        val en = get("/en/category/it-tech").body()
+        val en = get("/category/it-tech").body()
         assertTrue("<title>Programming and Web Development Courses — Prokhover</title>" in en)
     }
 
     @Test
     fun `article assets load only on the pages that use them`() {
-        val paradoxes = get("/en/article/mathematical-paradoxes").body()
+        val paradoxes = get("/article/mathematical-paradoxes").body()
         assertTrue("/articles/mathematical-paradoxes/article.css" in paradoxes)
         assertTrue("/articles/mathematical-paradoxes/intervals.js" !in paradoxes)
         assertTrue("data-root-zoom" !in paradoxes && "data-steps" !in paradoxes)
         assertTrue("paradox-proof" !in paradoxes && "diagonal.svg" in paradoxes)
-        val graph = get("/en/article/graph-theory").body()
+        val graph = get("/article/graph-theory").body()
         assertTrue("/articles/graph-theory/article.css" in graph)
         assertTrue("/articles/graph-theory/bridge-game.js" in graph)
         assertTrue("/articles/shared/" !in graph)
         assertTrue("/articles/mathematical-paradoxes/" !in graph)
-        val fees = get("/en/article/where-card-payment-fees-go").body()
+        val fees = get("/article/where-card-payment-fees-go").body()
         assertTrue("/articles/shared/money-diagram.css" in fees)
         assertTrue("/articles/where-card-payment-fees-go/article.css" in fees)
         assertTrue("/articles/graph-theory/" !in fees)
-        val plain = get("/en/article/static-electricity").body()
+        val plain = get("/article/static-electricity").body()
         assertTrue("/articles/" !in plain)
     }
 
@@ -64,8 +64,8 @@ class SeoTests {
     fun `editorial revisions match the sitemap and preserve the original date`() {
         val sitemap = get("/sitemap.xml").body()
         for (path in listOf(
-            "/en/article/northern-white-rhino",
-            "/en/category/it-tech/articles/database-advanced-basics/join-optimization"
+            "/article/northern-white-rhino",
+            "/category/it-tech/articles/database-advanced-basics/join-optimization"
         )) {
             val html = get(path).body()
             val modified = Regex(""""dateModified":"([0-9-]+)"""").find(html)!!.groupValues[1]
@@ -73,7 +73,7 @@ class SeoTests {
             assertTrue("""<time datetime="$modified">""" in html)
             assertTrue("<loc>$origin$path</loc><lastmod>$modified</lastmod>" in sitemap)
         }
-        assertTrue("dateModified" !in get("/en/article/static-electricity").body())
+        assertTrue("dateModified" !in get("/article/static-electricity").body())
     }
 
     @Test
@@ -85,22 +85,22 @@ class SeoTests {
         val locations = xml.getElementsByTagNameNS("http://www.sitemaps.org/schemas/sitemap/0.9", "loc")
         val urls = (0 until locations.length).map { locations.item(it).textContent }
         assertEquals(urls.size, urls.distinct().size)
-        assertTrue(urls.all { it.startsWith("$origin/en/") })
-        assertTrue("$origin/en/learning-mode/making-fire" in urls)
-        assertTrue("$origin/en/learning-mode/rope" in urls)
-        assertTrue("$origin/en/article/rhino-species" in urls)
-        assertTrue("$origin/en/article/static-electricity" in urls)
+        assertTrue(urls.all { it.startsWith("$origin/") && !it.startsWith("$origin/en/") && !it.startsWith("$origin/ru/") })
+        assertTrue("$origin/learning-mode/making-fire" in urls)
+        assertTrue("$origin/learning-mode/rope" in urls)
+        assertTrue("$origin/article/rhino-species" in urls)
+        assertTrue("$origin/article/static-electricity" in urls)
         for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap") + laboratoryLessons) {
-            assertTrue("$origin/en/learning-mode/$slug" in urls)
+            assertTrue("$origin/learning-mode/$slug" in urls)
         }
-        assertTrue("$origin/en/learning-mode/lenses-and-refraction" !in urls)
-        assertTrue("$origin/en/learning-mode/newtons-laws" !in urls)
-        assertTrue("$origin/en/category/it-tech" in urls)
+        assertTrue("$origin/learning-mode/lenses-and-refraction" !in urls)
+        assertTrue("$origin/learning-mode/newtons-laws" !in urls)
+        assertTrue("$origin/category/it-tech" in urls)
         assertTrue(urls.none { '?' in it || '#' in it })
-        assertTrue("$origin/en/laboratory" !in urls)
+        assertTrue("$origin/laboratory" !in urls)
         assertTrue("$origin/learning-mode/first-things/making-fire" !in urls)
         assertTrue(urls.none { "?topic=" in it })
-        assertTrue("$origin/en/learning-mode/page/7" in urls)
+        assertTrue("$origin/learning-mode/page/7" in urls)
         assertEquals(0, xml.getElementsByTagNameNS("http://www.w3.org/1999/xhtml", "link").length)
 
         val images = xml.getElementsByTagNameNS("http://www.google.com/schemas/sitemap-image/1.1", "loc")
@@ -117,7 +117,7 @@ class SeoTests {
 
     @Test
     fun `IT article navigation follows course order`() {
-        val base = "/en/category/it-tech/articles/svg"
+        val base = "/category/it-tech/articles/svg"
         val first = get("$base/svg-introduction").body().substringAfter("it-neighbors")
         assertTrue("""rel="prev"""" !in first)
         assertTrue("""href="$base/tag-svg-and-svg-basics"""" in first)
@@ -134,7 +134,7 @@ class SeoTests {
         )
         val spreadId = Regex("""<section[^>]*\bid="lesson-([a-z-]+)"""")
         for ((slug, ids) in expected) {
-            val response = get("/en/learning-mode/$slug")
+            val response = get("/learning-mode/$slug")
             assertEquals(200, response.statusCode())
             assertEquals(ids, spreadId.findAll(response.body()).map { it.groupValues[1] }.toList())
         }
@@ -142,8 +142,8 @@ class SeoTests {
 
     @Test
     fun `mechanics laboratory is embedded in the lever lesson`() {
-        val lessonPath = "/en/learning-mode/lever"
-        val oldPage = get("/en/laboratory")
+        val lessonPath = "/learning-mode/lever"
+        val oldPage = get("/laboratory")
         assertEquals(301, oldPage.statusCode())
         val target = URI.create(oldPage.headers().firstValue("location").orElseThrow())
         assertEquals(lessonPath, target.path)
@@ -155,7 +155,7 @@ class SeoTests {
         assertTrue("""src="/lab-assets/""" in lesson.body())
 
         for (slug in laboratoryLessons) {
-            val experiment = get("/en/learning-mode/$slug")
+            val experiment = get("/learning-mode/$slug")
             assertEquals(200, experiment.statusCode())
             val theory = experiment.body().indexOf("""id="theory"""")
             val animation = experiment.body().indexOf("""id="$slug-animation"""")
@@ -167,7 +167,7 @@ class SeoTests {
             assertTrue("""id="laboratory"""" in experiment.body())
         }
 
-        val unrelatedLesson = get("/en/learning-mode/rope")
+        val unrelatedLesson = get("/learning-mode/rope")
         assertEquals(200, unrelatedLesson.statusCode())
         assertTrue("""id="laboratory"""" !in unrelatedLesson.body())
         assertTrue("data-laboratory-demo" !in unrelatedLesson.body())
@@ -184,7 +184,7 @@ class SeoTests {
             "timepieces", "flywheel", "perpetual-motion"
         )
         val topicId = Regex("""id="topic-mechanics/([a-z-]+)"""")
-        val base = "/en/learning-mode"
+        val base = "/learning-mode"
         val catalog = get("$base/page/4")
         assertEquals(200, catalog.statusCode())
         val visibleCatalog = catalog.body().substringBefore("""<template id="explore-all-chapters">""")
@@ -210,14 +210,14 @@ class SeoTests {
     @Test
     fun `first page uses its clean URL in pagination and redirects duplicates`() {
         for (route in listOf("/category/culture", "/category/science", "/learning-mode")) {
-            val canonical = "/en$route"
+            val canonical = route
             val duplicate = get("$canonical?page=1")
             assertEquals(301, duplicate.statusCode(), canonical)
             assertEquals(canonical, duplicate.headers().firstValue("location").orElseThrow())
             assertEquals(200, get(canonical).statusCode())
         }
 
-        val category = "/en/category/science"
+        val category = "/category/science"
         val secondPage = get("$category/page/2")
         assertEquals(200, secondPage.statusCode())
         val pagination = secondPage.body().substringAfter("""<nav class="pagination"""").substringBefore("</nav>")
@@ -228,7 +228,7 @@ class SeoTests {
 
     @Test
     fun `legacy topic queries lead to published lessons or catalog cards`() {
-        val base = "/en/learning-mode"
+        val base = "/learning-mode"
         val published = get("$base?topic=mechanics%2Fgearbox-and-rolling-mill")
         assertEquals(301, published.statusCode())
         assertEquals("$base/gearbox-and-rolling-mill", published.headers().firstValue("location").orElseThrow())
@@ -251,8 +251,8 @@ class SeoTests {
     fun `magazine and IT articles expose a localized machine readable publication date`() {
         val dateElement = Regex("""<time datetime="(\d{4}-\d{2}-\d{2})">([^<]+)</time>""")
         for (route in listOf(
-            "/en/article/static-electricity",
-            "/en/category/it-tech/articles/svg/svg-introduction"
+            "/article/static-electricity",
+            "/category/it-tech/articles/svg/svg-introduction"
         )) {
             val response = get(route)
             assertEquals(200, response.statusCode(), route)
@@ -265,12 +265,12 @@ class SeoTests {
 
     @Test
     fun `rendered metadata follows the canonical route and availability`() {
-        val lesson = get("/en/learning-mode/making-fire").body()
-        assertTrue("""rel="canonical" href="$origin/en/learning-mode/making-fire"""" in lesson)
+        val lesson = get("/learning-mode/making-fire").body()
+        assertTrue("""rel="canonical" href="$origin/learning-mode/making-fire"""" in lesson)
         assertTrue("hreflang" !in lesson && "language-switch" !in lesson)
         assertTrue("application/ld+json" in lesson && """"@type":"Article"""" in lesson)
-        assertTrue("""name="robots" content="noindex,follow"""" in get("/en/learning-mode/lenses-and-refraction").body())
-        val secondPage = "/en/category/geography-nature/page/2"
+        assertTrue("""name="robots" content="noindex,follow"""" in get("/learning-mode/lenses-and-refraction").body())
+        val secondPage = "/category/geography-nature/page/2"
         val secondCategoryPage = get(secondPage).body()
         assertTrue("""rel="canonical" href="$origin$secondPage"""" in secondCategoryPage)
         assertTrue("· Page 2 — Prokhover</title>" in secondCategoryPage)
@@ -285,7 +285,7 @@ class SeoTests {
             val page = response.body()
             val heading = "Page not found"
             assertTrue("<h1>$heading</h1>" in page)
-            assertTrue("""href="/en/categories"""" in page)
+            assertTrue("""href="/categories"""" in page)
             assertTrue("""name="robots" content="noindex,follow"""" in page)
         }
     }
@@ -294,14 +294,14 @@ class SeoTests {
     fun `canonical English home drops campaign parameters and articles link to localized siblings`() {
         val alias = get("/en?utm_source=example")
         assertEquals(301, alias.statusCode())
-        assertEquals("/en/", alias.headers().firstValue("location").orElseThrow())
+        assertEquals("/", alias.headers().firstValue("location").orElseThrow())
         for (route in listOf("/", "/learning-mode/lever", "/article/california-gold-rush")) {
-            val response = get("/en" + route)
+            val response = get(route)
             assertEquals(200, response.statusCode())
             assertEquals("en", response.headers().firstValue("Content-Language").orElseThrow())
             if (route.startsWith("/article/")) {
                 val related = response.body().substringAfter("""class="related-articles"""", "").substringBefore("</nav>")
-                assertTrue("""href="/en/article/""" in related)
+                assertTrue("""href="/article/""" in related)
                 assertTrue(route !in related)
             }
         }
@@ -310,17 +310,22 @@ class SeoTests {
     @Test
     fun `legacy pages redirect directly to their English equivalents`() {
         for ((path, target) in mapOf(
-            "/" to "/en/",
-            "/article/static-electricity?utm_source=test" to "/en/article/static-electricity",
-            "/ru/learning-mode?page=2&lang=ru" to "/en/learning-mode/page/2",
-            "/en/category/geography-nature?page=2" to "/en/category/geography-nature/page/2",
-            "/en/learning-mode/page/1" to "/en/learning-mode",
-            "/en/article/static-electricity?lang=ru" to "/en/article/static-electricity",
-            "/learning-mode?page=2" to "/en/learning-mode/page/2",
-            "/category/it-tech" to "/en/category/it-tech",
-            "/category/home-garden/garden" to "/en/category/geography-nature/garden",
-            "/en/category/home-garden/food" to "/en/category/culture/food",
-            "/category/medicine/human-body" to "/en/category/science/human-body"
+            "/en" to "/",
+            "/en/" to "/",
+            "/ru/" to "/",
+            "/en/article/static-electricity" to "/article/static-electricity",
+            "/en/learning-mode/lever" to "/learning-mode/lever",
+            "/en/category/it-tech/articles/svg/svg-introduction" to "/category/it-tech/articles/svg/svg-introduction",
+            "/article/static-electricity?utm_source=test" to "/article/static-electricity",
+            "/ru/learning-mode?page=2&lang=ru" to "/learning-mode/page/2",
+            "/en/category/geography-nature?page=2" to "/category/geography-nature/page/2",
+            "/en/learning-mode/page/1" to "/learning-mode",
+            "/en/article/static-electricity?lang=ru" to "/article/static-electricity",
+            "/learning-mode?page=2" to "/learning-mode/page/2",
+            "/en/category/it-tech" to "/category/it-tech",
+            "/category/home-garden/garden" to "/category/geography-nature/garden",
+            "/en/category/home-garden/food" to "/category/culture/food",
+            "/category/medicine/human-body" to "/category/science/human-body"
         )) {
             val response = get(path)
             assertEquals(301, response.statusCode(), path)

@@ -33,4 +33,4 @@ Try `seats > guests` with the same party. Only the five-seat table qualifies. Te
 
 To count suitable tables, use `available.stream().filter(fits).count()`. For a single yes-or-no availability check, `available.stream().anyMatch(fits)` can stop on the first suitable table.
 
-Once you have the tables that fit, [convert each table to a display label with map()](/en/category/it-tech/articles/java/map).
+Once you have the tables that fit, [convert each table to a display label with map()](/category/it-tech/articles/java/map).

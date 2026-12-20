@@ -20,4 +20,4 @@ In both surveys, people who enjoyed the occasion and thought about the passage o
 
 If December feels short, recall one particular day from morning to evening. Then try to say what made the four weeks of the month distinct from one another. The first question brings back the details of a single day. The second asks you to reconstruct a month from memory. It’s possible, in the very same December, to spend what feels like ages waiting for a train and still be genuinely surprised by the arrival of the 31st.
 
-[Why Do We Make New Year’s Resolutions — and Why Do We Break Them?](/en/article/why-we-make-and-break-new-years-resolutions)
+[Why Do We Make New Year’s Resolutions — and Why Do We Break Them?](/article/why-we-make-and-break-new-years-resolutions)

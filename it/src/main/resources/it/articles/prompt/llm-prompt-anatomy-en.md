@@ -43,4 +43,4 @@ The 11:00 class now fits. If the reply still recommends 14:00, look for a stray 
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/role-context-and-constraints">Lesson 3 · What can a photo tell you about a mug? →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/role-context-and-constraints">Lesson 3 · What can a photo tell you about a mug? →</a></p>

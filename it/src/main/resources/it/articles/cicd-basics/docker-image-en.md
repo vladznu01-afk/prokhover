@@ -13,4 +13,4 @@ docker push ghcr.io/acme/orders:${GITHUB_SHA}
 
 A tag can be reassigned. Save the digest returned by the push and deploy the image by digest. If two builds of one commit resolve different base images, their tags may match while their digests reveal the difference.
 
-[Related lesson — Deployment Basics](/en/category/it-tech/articles/cicd-basics/deployment-basics)
+[Related lesson — Deployment Basics](/category/it-tech/articles/cicd-basics/deployment-basics)

@@ -12,7 +12,7 @@ One thread is difficult to see. Many together can form white fans or cords under
 
 Imagine following a growing tip into a fallen branch. The molecules that give the wood its strength are too large to pass through the cell membrane. The fungus releases enzymes into the wood. They break large molecules into smaller ones that the hypha can absorb.
 
-This explains why decaying wood becomes soft enough to crumble between your fingers. A fungus that feeds on dead material this way is called a **decomposer**. To see why the size of the molecules matters, look at [how a cell membrane controls what enters a cell](/en/article/what-is-a-cell).
+This explains why decaying wood becomes soft enough to crumble between your fingers. A fungus that feeds on dead material this way is called a **decomposer**. To see why the size of the molecules matters, look at [how a cell membrane controls what enters a cell](/article/what-is-a-cell).
 
 ## What happens when fungal threads meet living roots?
 

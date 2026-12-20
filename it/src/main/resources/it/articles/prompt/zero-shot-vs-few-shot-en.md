@@ -38,4 +38,4 @@ Expect “question”. The visitor explicitly declines a hold and asks about a d
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/prompt-patterns-and-templates">Lesson 5 · Turn a message into a booking record →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/prompt-patterns-and-templates">Lesson 5 · Turn a message into a booking record →</a></p>

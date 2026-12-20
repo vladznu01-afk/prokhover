@@ -36,4 +36,4 @@ The first midnight on this timeline comes at 10:00 UTC on December 31. Exactly a
 
 Take **11:00 UTC on December 31**. It’s already 1 a.m. on January 1 on Kiritimati. On the UTC clock, it’s still the morning of December 31. At that very moment, the UTC−12 zone is at 11 p.m. on December 30. Three dates fit into one instant because the outermost offsets are more than a day apart. The International Date Line runs through the Pacific and bends around countries and island groups that choose which calendar date to observe. [NOAA’s guide to the International Date Line](https://oceanservice.noaa.gov/facts/international-date-line.html)
 
-[How three calendar dates can coexist on Earth](/en/article/three-calendar-dates).
+[How three calendar dates can coexist on Earth](/article/three-calendar-dates).

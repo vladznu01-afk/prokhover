@@ -34,4 +34,4 @@ Removing the tie and ordering the scores produces `[90, 80, 70, 60]`. Page one t
 
 Move `distinct()` just after `skip(...)`. The first two raw entries in sorted order are both 90, so the second page now starts at 80. Page one also displays 80 because it removes the tie before taking two rows. Apply the same grouping and ordering rules to the complete input before cutting any page.
 
-Trace [when a stream starts processing entries](/en/category/it-tech/articles/java/stream-api) to see why a terminal operation matters.
+Trace [when a stream starts processing entries](/category/it-tech/articles/java/stream-api) to see why a terminal operation matters.

@@ -1,6 +1,6 @@
 Imagine you spend **$100** at a shop. That’s the amount on your statement. In our example the shop keeps **$98** after fees. The other two dollars pay for several services. Some goes to the bank that issued your card, some to the card network, and some to the company that helps the shop accept card payments. A marketplace or point-of-sale platform can take a share too.
 
-In [What Is Money?](/en/article/what-is-money), we looked at a bank balance as an entry in a bank’s records. Now let’s follow the entries behind one purchase and see who gets paid along the way.
+In [What Is Money?](/article/what-is-money), we looked at a bank balance as an entry in a bank’s records. Now let’s follow the entries behind one purchase and see who gets paid along the way.
 
 ## What happens when you tap your card?
 

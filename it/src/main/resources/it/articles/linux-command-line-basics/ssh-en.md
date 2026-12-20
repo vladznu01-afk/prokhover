@@ -86,4 +86,4 @@ If the contents match, `cmp` prints nothing and returns `0`. If they differ, it 
 
 </details>
 
-[OpenSSH login manual](https://man.openbsd.org/ssh) · [scp manual](https://man.openbsd.org/scp) · [Back to the course](/en/category/it-tech/courses/linux-command-line)
+[OpenSSH login manual](https://man.openbsd.org/ssh) · [scp manual](https://man.openbsd.org/scp) · [Back to the course](/category/it-tech/courses/linux-command-line)

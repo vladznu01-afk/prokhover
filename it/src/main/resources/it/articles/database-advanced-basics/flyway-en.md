@@ -13,4 +13,4 @@ CREATE TABLE users (id BIGINT PRIMARY KEY, email VARCHAR(255) NOT NULL);
 
 Suppose the next feature needs a display name. Add V2__add_display_name.sql with an ALTER TABLE statement. Test a fresh installation and an upgrade from V1. Editing an applied V1 can cause checksum validation to fail and leaves existing installations without the intended upgrade.
 
-[Related lesson — How Liquibase Applies Changesets from a Changelog](/en/category/it-tech/articles/database-advanced-basics/liquibase)
+[Related lesson — How Liquibase Applies Changesets from a Changelog](/category/it-tech/articles/database-advanced-basics/liquibase)

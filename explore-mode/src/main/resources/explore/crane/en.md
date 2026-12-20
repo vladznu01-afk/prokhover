@@ -45,7 +45,7 @@ The hook was already five metres from the axis at the start. The green line abov
 
 ## Why is the same crate harder to hold farther out?
 
-Think of holding a bag at arm’s length. Pull it close to your body and your shoulder has less work to do. Your arm acts as a [lever](/en/learning-mode/lever).
+Think of holding a bag at arm’s length. Pull it close to your body and your shoulder has less work to do. Your arm acts as a [lever](/learning-mode/lever).
 
 The crate’s weight tends to tip the crane. The measure of this turning effect is the **moment of a force**. The weight acts straight down, so we multiply it by the horizontal distance to the hook when the crate hangs still.
 

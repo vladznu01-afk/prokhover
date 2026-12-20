@@ -46,4 +46,4 @@ Set both `people` and `date` to `null`. You can keep “A group of us” in `not
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/chain-of-thought-control">Lesson 6 · How to check a convincing price quote →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/chain-of-thought-control">Lesson 6 · How to check a convincing price quote →</a></p>

@@ -13,4 +13,4 @@ ON orders(user_id, status);
 
 Compare plans for a single customer, a customer plus status, and status alone on representative data. A small table may still favor a scan. Before adding another index, measure its storage and the extra work on inserts. See [PostgreSQL’s multicolumn index guide](https://www.postgresql.org/docs/current/indexes-multicolumn.html).
 
-[Related lesson — Stage 6. Indexes: Why One Query Is Fast and Another Is Slow](/en/category/it-tech/articles/sql/indexes)
+[Related lesson — Stage 6. Indexes: Why One Query Is Fast and Another Is Slow](/category/it-tech/articles/sql/indexes)

@@ -18,7 +18,7 @@ On **April 12, 1861**, Confederate forces opened fire on **Fort Sumter**. The fo
 
 [![Map of 1861 showing Fort Sumter in South Carolina, the U.S. capital at Washington, and the move of the Confederate capital from Montgomery to Richmond.](/images/yankees-civil-war-1861.avif)](/images/yankees-civil-war-1861.avif "Open the full-size map")
 
-[Causes of the American Civil War](/en/article/causes-of-us-civil-war) · [Who were the Confederates and why did they fight the Yankees?](/en/article/who-were-the-confederates)
+[Causes of the American Civil War](/article/causes-of-us-civil-war) · [Who were the Confederates and why did they fight the Yankees?](/article/who-were-the-confederates)
 
 ## 1863. Two fronts and one decisive week
 
@@ -52,4 +52,4 @@ The word stayed in use after the war. Its geographic meaning still depends on th
 
 If you meet the word *Yankee* in an 1863 letter from a Confederate, look for a reference to the Union army. If you hear it in a baseball broadcast from New York, it means the team. The nickname survived a revolution and a civil war, and the circumstances still tell you what it means.
 
-[How writers and eyewitnesses described the Civil War](/en/article/civil-war-through-writers-and-eyewitnesses)
+[How writers and eyewitnesses described the Civil War](/article/civil-war-through-writers-and-eyewitnesses)

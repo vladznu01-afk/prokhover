@@ -28,4 +28,4 @@ OrderResponse toResponse(OrderEntity entity) {
 
 Capture both the JSON and the SQL for two orders with different line counts. Confirm that internalComment never appears, and count the queries triggered by calculating the totals. A small response can still be expensive to construct.
 
-[Related lesson — Stage 9 - DTO Boundaries](/en/category/it-tech/articles/architecture/dto-boundaries)
+[Related lesson — Stage 9 - DTO Boundaries](/category/it-tech/articles/architecture/dto-boundaries)

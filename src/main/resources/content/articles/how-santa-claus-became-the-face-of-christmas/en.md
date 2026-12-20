@@ -22,4 +22,4 @@ In 1931, Coca-Cola commissioned American illustrator Haddon Sundblom to paint Sa
 
 Three familiar details of today’s Santa come from different sources: the name recalls the Dutch Sinterklaas, the sleigh and chimney recall American verse, and the familiar silhouette comes from illustrators and mass publishing.
 
-[How modern Christmas took shape](/en/article/who-invented-christmas) · [Where the Christmas tree tradition came from](/en/article/christmas-tree-tradition-history)
+[How modern Christmas took shape](/article/who-invented-christmas) · [Where the Christmas tree tradition came from](/article/christmas-tree-tradition-history)

@@ -79,4 +79,4 @@ The first line shows what Bash would invoke for `curl` if it’s installed. For 
 
 </details>
 
-[Bash manual on exit status](https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html) · [Next: navigate directories and read paths](/en/category/it-tech/articles/linux-command-line-basics/navigation)
+[Bash manual on exit status](https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html) · [Next: navigate directories and read paths](/category/it-tech/articles/linux-command-line-basics/navigation)

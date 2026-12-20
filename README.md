@@ -10,7 +10,7 @@ Use JDK 17 and the Gradle wrapper included in the repository.
 ./gradlew bootRun
 ```
 
-Open [the home page](http://localhost:8080/en/). On Windows, run `gradlew.bat bootRun`.
+Open [the home page](http://localhost:8080/). On Windows, run `gradlew.bat bootRun`.
 
 ## Seasonal themes
 

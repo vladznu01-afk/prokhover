@@ -14,4 +14,4 @@ Page<UserResponse> find(Pageable pageable) { return service.find(pageable); }
 
 Create two users named Sam with the same timestamp and IDs 8 and 12. With the final ascending key, 8 comes first. Check that the service accepts only supported public sort fields and that a missing sort still produces a stable default.
 
-[Related lesson — Stage 4 - Sorting](/en/category/it-tech/articles/api-design/sorting)
+[Related lesson — Stage 4 - Sorting](/category/it-tech/articles/api-design/sorting)

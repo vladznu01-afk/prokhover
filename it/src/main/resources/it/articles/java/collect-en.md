@@ -32,4 +32,4 @@ The first book starts a group for A. Emma starts another group for B. Solaris jo
 
 Replace the entire `Collectors.mapping(...)` expression with `Collectors.counting()`. The same lookup now returns `2`. This version keeps a running count per shelf, saving the space used by the title lists.
 
-If you need one total across all shelves, [combine values with reduce()](/en/category/it-tech/articles/java/reduce).
+If you need one total across all shelves, [combine values with reduce()](/category/it-tech/articles/java/reduce).

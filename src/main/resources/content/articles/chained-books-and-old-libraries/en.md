@@ -8,7 +8,7 @@ A metal rod runs along the bottom of each shelf. One end of a chain slides onto 
 
 Imagine shelving the same book spine out. To open it in front of you, you would have to turn the whole volume around, taking the chain with it. With the pages facing you, you can skip that turn. [Hereford Cathedral explains the mechanism](https://www.herefordcathedral.org/chained-library).
 
-Hereford still has its seventeenth-century rods, locks and chains. Some of its books are much older. A scribe copied the Hereford Gospels in the eighth century. Losing a manuscript would mean losing the marks of the people who made it. Such details have helped researchers distinguish [five hands in the Voynich manuscript](/en/article/voynich-manuscript-unreadable-book).
+Hereford still has its seventeenth-century rods, locks and chains. Some of its books are much older. A scribe copied the Hereford Gospels in the eighth century. Losing a manuscript would mean losing the marks of the people who made it. Such details have helped researchers distinguish [five hands in the Voynich manuscript](/article/voynich-manuscript-unreadable-book).
 
 ## Who could read for free at Wimborne Minster?
 

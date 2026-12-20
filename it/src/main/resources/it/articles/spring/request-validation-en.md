@@ -25,4 +25,4 @@ OrderResponse create(@Valid @RequestBody CreateOrderRequest request) {
 
 Verify that a zero quantity never reaches the service. Then send a well-formed request against insufficient stock and verify that no order is committed. Return distinct public errors so the client knows whether to edit the input or refresh availability.
 
-[Related lesson — Request Validation](/en/category/it-tech/articles/rest-api-spring-boot/validation)
+[Related lesson — Request Validation](/category/it-tech/articles/rest-api-spring-boot/validation)

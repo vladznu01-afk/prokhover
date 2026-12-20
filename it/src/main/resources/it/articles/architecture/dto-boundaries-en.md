@@ -15,4 +15,4 @@ record ProfileView(long id, String displayName) {}
 
 Resolve the account from the signed-in session and copy the new name into that account only. The view returns the stable ID and updated name. Send a test request with an extra staff field and verify that it cannot grant privileges, whether the JSON parser rejects or ignores unknown fields.
 
-[Related lesson — Stage 10 - DTO vs Entity in Backend APIs](/en/category/it-tech/articles/jpa/dto-vs-entity)
+[Related lesson — Stage 10 - DTO vs Entity in Backend APIs](/category/it-tech/articles/jpa/dto-vs-entity)

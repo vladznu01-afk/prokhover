@@ -28,6 +28,6 @@ In 1881, American artist Thomas Nast depicted a bearded Santa in his engraving *
 
 The familiar Christmas brings together a feast date from late antiquity, a medieval Nativity scene, a domestic tree and nineteenth-century print culture, followed by twentieth-century advertising. Different families still put different parts of that history at the center of the day.
 
-[How much the world spends on Christmas and New Year](/en/article/christmas-holiday-spending) · [Why December feels so short](/en/article/why-time-feels-faster-during-the-holidays)
+[How much the world spends on Christmas and New Year](/article/christmas-holiday-spending) · [Why December feels so short](/article/why-time-feels-faster-during-the-holidays)
 
-[Where the Christmas tree tradition came from](/en/article/christmas-tree-tradition-history) · [How Santa Claus became the face of Christmas](/en/article/how-santa-claus-became-the-face-of-christmas)
+[Where the Christmas tree tradition came from](/article/christmas-tree-tradition-history) · [How Santa Claus became the face of Christmas](/article/how-santa-claus-became-the-face-of-christmas)

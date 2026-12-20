@@ -40,7 +40,7 @@ Both changes halve the distance per pedal turn. [Choosing climbing gears, Shiman
 
 ## Reading the lab instruments
 
-The turning effect of a force is called **torque**. Think of the door and the [lever principle](/en/learning-mode/lever). Divide rear teeth by front teeth to find the wheel torque relative to pedal torque. With equal tooth counts the instrument reads **1 ×**.
+The turning effect of a force is called **torque**. Think of the door and the [lever principle](/learning-mode/lever). Divide rear teeth by front teeth to find the wheel torque relative to pedal torque. With equal tooth counts the instrument reads **1 ×**.
 
 To calculate speed you also need **cadence**, the number of pedal turns per minute. Here is an example with equal tooth counts.
 

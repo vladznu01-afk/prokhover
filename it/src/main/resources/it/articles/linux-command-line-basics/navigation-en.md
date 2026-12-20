@@ -86,4 +86,4 @@ From `"$lab/service/logs"`, run `cd ../..`. The first `..` goes up from `logs` t
 
 </details>
 
-[GNU manual on `ls`](https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html) · [Next: create and copy files](/en/category/it-tech/articles/linux-command-line-basics/file-operations)
+[GNU manual on `ls`](https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html) · [Next: create and copy files](/category/it-tech/articles/linux-command-line-basics/file-operations)

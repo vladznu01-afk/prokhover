@@ -28,7 +28,7 @@ In experiments that compared east-facing heads with heads turned west, the east-
 
 The sunflower head is a cluster of small flowers. The yellow blades around the edge belong to **ray florets**. Look closely at the centre and you will see many tiny **disc florets**. Each fertile disc floret can develop into a dry fruit containing one seed. What we crack between our fingers is the fruit wall. The kernel inside is the seed. [Stages of sunflower flowering and seed development](https://www.aciar.gov.au/sites/default/files/legacy/sunflower_171_lr.pdf#page=28)
 
-Watch a [bee collecting pollen](/en/article/bees-small-part-of-huge-system) walk across the centre. It can visit many flowers without leaving the same head.
+Watch a [bee collecting pollen](/article/bees-small-part-of-huge-system) walk across the centre. It can visit many flowers without leaving the same head.
 
 ## What to look for in your garden
 

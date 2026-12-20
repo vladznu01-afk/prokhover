@@ -32,4 +32,4 @@ This fragment belongs under paths in an OpenAPI document. Validate the document,
 | schema | Shape of data |
 | example | Concrete sample payload |
 
-[Related lesson — Stage 13 - API Contracts and OpenAPI](/en/category/it-tech/articles/spring/api-contracts-openapi)
+[Related lesson — Stage 13 - API Contracts and OpenAPI](/category/it-tech/articles/spring/api-contracts-openapi)

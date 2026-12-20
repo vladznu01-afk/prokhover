@@ -22,4 +22,4 @@ interface OrderMapper {
 
 Compare a single receipt and a list of twenty receipts in fresh persistence contexts. Count customer lookups during mapping. If they scale with the number of orders, fetch the needed association or select the two display fields in the query.
 
-[Related lesson — Stage 10 - Mapper Strategies](/en/category/it-tech/articles/architecture/mapper-strategies)
+[Related lesson — Stage 10 - Mapper Strategies](/category/it-tech/articles/architecture/mapper-strategies)

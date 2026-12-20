@@ -36,7 +36,7 @@ Look back at the first diagram. The blue folds to the left of the nucleus, dotte
 
 Notice where the nucleus is now. The large blue compartment in the middle has pushed the nucleus to the left. This **vacuole** contains water and dissolved substances. As water enters the cell, its contents press against a sturdy **cell wall**, the pale green band outside the thin turquoise membrane. That pressure helps the leaf hold its shape. When the leaf loses water, the pressure drops and the leaf wilts.
 
-Green **chloroplasts** capture light energy that the cell uses to make sugars from carbon dioxide and water. Can you spot the mitochondria? Plants use them too, making ATP as they break down nutrients, even at night. [Inside a plant cell](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells) · [Why leaves change color in autumn](/en/article/chemistry-of-leaves-fall-colors)
+Green **chloroplasts** capture light energy that the cell uses to make sugars from carbon dioxide and water. Can you spot the mitochondria? Plants use them too, making ATP as they break down nutrients, even at night. [Inside a plant cell](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells) · [Why leaves change color in autumn](/article/chemistry-of-leaves-fall-colors)
 
 ## How 46 chromosomes become two sets of 46
 
@@ -73,4 +73,4 @@ In an animal cell, a ring of protein fibers contracts beneath the membrane. The 
 
 In bacteria, DNA sits directly in the cytoplasm. Many bacteria have a circular main chromosome. As the cell copies it, the cell elongates, the copies move apart and a partition grows between them. This process, called **binary fission**, turns one bacterium into two independent organisms without mitosis. [How bacteria divide](https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division)
 
-Back to your scraped knee. Why does each new skin cell have 46 chromosomes? The original cell copied each of its 46 chromosomes before division. Mitosis then distributed the copies between two nuclei. Both cells now have a full set of instructions for making proteins and rebuilding the protective layer of skin. [How cells help wounds heal](/en/article/hydrogel-tissue-regeneration)
+Back to your scraped knee. Why does each new skin cell have 46 chromosomes? The original cell copied each of its 46 chromosomes before division. Mitosis then distributed the copies between two nuclei. Both cells now have a full set of instructions for making proteins and rebuilding the protective layer of skin. [How cells help wounds heal](/article/hydrogel-tissue-regeneration)

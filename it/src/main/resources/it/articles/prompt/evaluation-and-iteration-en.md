@@ -57,4 +57,4 @@ At zero, only availability changes. Price and experience requirements stay the s
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/courses/prompt-engineering">Back to the course →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/courses/prompt-engineering">Back to the course →</a></p>

@@ -24,4 +24,4 @@ The first key orders by price. The next key resolves a tie using the smaller ID.
 | tie-breaker | Extra field that makes order stable |
 | default sort | Server choice when client omits sorting |
 
-[Related lesson — Sorting REST Results with Spring Pageable](/en/category/it-tech/articles/rest-api-spring-boot/sorting)
+[Related lesson — Sorting REST Results with Spring Pageable](/category/it-tech/articles/rest-api-spring-boot/sorting)

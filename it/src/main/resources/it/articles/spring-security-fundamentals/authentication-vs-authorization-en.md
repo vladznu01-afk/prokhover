@@ -15,4 +15,4 @@ public void editTitle(long id, String title) {
 
 Test an anonymous session, a signed-in reader and an editor. The first may be prompted to authenticate. The second must be denied. The editor can proceed if the remaining checks pass. For a document shared with only one team, check membership as well.
 
-[Related lesson — Stage 19 - API Security in Practice](/en/category/it-tech/articles/spring/api-security-practice)
+[Related lesson — Stage 19 - API Security in Practice](/category/it-tech/articles/spring/api-security-practice)

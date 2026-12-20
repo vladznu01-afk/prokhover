@@ -14,4 +14,4 @@ List<PurchaseOrder> findWithItems(@Param("userId") long userId);
 
 Record the SQL count for one order and then for ten in fresh sessions. Include a receipt with no items and another with five. Confirm that both appear once. For a paged list, consider paging order IDs first and fetching lines for only those IDs.
 
-[Related lesson — Lazy vs Eager Loading in JPA](/en/category/it-tech/articles/database-advanced-basics/lazy-eager)
+[Related lesson — Lazy vs Eager Loading in JPA](/category/it-tech/articles/database-advanced-basics/lazy-eager)

@@ -35,4 +35,4 @@ The ownership check needs the original record. Once that check passes, construct
 
 Set the customer to 9. The result should be an empty list. In a real service, obtain the customer identity from the authenticated session and enforce access when querying the database. Fetch only the required fields for that customer. Filtering an already loaded list here illustrates the order of operations.
 
-Practice [writing a predicate that keeps only matching records](/en/category/it-tech/articles/java/filter) before constructing the response.
+Practice [writing a predicate that keeps only matching records](/category/it-tech/articles/java/filter) before constructing the response.

@@ -37,4 +37,4 @@ Building the pipeline prints nothing. The call to `findFirst()` starts pulling n
 
 Replace the last line with `System.out.println(photos.toList());`. Both photos appear because building the list requires finishing the search. Choose one ending per run. A terminal operation consumes the stream, and a second search needs a fresh call to `files.stream()`.
 
-Try a [boundary test for a filter](/en/category/it-tech/articles/java/filter) to see exactly which entries qualify.
+Try a [boundary test for a filter](/category/it-tech/articles/java/filter) to see exactly which entries qualify.

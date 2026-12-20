@@ -4,7 +4,7 @@ To strip bark, you need a cutting edge. An axe can shape a thick branch, and a d
 
 ## Stone with a cutting edge
 
-The illustration shows three objects. On the left is a **hammerstone**, a rounded stone with impact marks. In the middle is a **core**, the stone from which pieces were removed. On the right is a **flake**, one of those pieces. Where the surfaces of the flake meet at a narrow angle, they form a cutting edge. That edge can trim bark or cut the fibres used to twist [cord](/en/learning-mode/rope).
+The illustration shows three objects. On the left is a **hammerstone**, a rounded stone with impact marks. In the middle is a **core**, the stone from which pieces were removed. On the right is a **flake**, one of those pieces. Where the surfaces of the flake meet at a narrow angle, they form a cutting edge. That edge can trim bark or cut the fibres used to twist [cord](/learning-mode/rope).
 
 Toolkits like this have been found in Africa dating to around 2.6 million years ago. A hammerstone bears pits from repeated blows, while a core bears scars where flakes came away. These marks help archaeologists distinguish deliberately worked stone from fragments that broke naturally. [Hammerstones, cores and flakes, Smithsonian Institution](https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools)
 

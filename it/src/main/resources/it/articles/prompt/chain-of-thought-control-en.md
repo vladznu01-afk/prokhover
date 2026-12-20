@@ -51,4 +51,4 @@ Show the expected bill, the actual result and a corrected line.
 
 For one visitor both formulas give €15. For two, the code charges €30 instead of €27. The fix `total = people * 12 + 3` moves the shared charge outside the multiplication. Testing only single tickets would have missed the bug.
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/rag-grounding-and-citations">Lesson 7 · Which price list should you cite? →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/rag-grounding-and-citations">Lesson 7 · Which price list should you cite? →</a></p>

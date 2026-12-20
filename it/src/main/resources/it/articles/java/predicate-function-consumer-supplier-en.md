@@ -33,4 +33,4 @@ Print invoice
 
 Make the supplier return a single space. The predicate still runs, but the condition prevents both formatting and printing. If you later need a character count, declare `Function<String, Integer> size = String::length;`. A function can change the type of its input as well as its value.
 
-Explore how [method references supply callbacks](/en/category/it-tech/articles/java/method-references) for checking and printing ticket codes.
+Explore how [method references supply callbacks](/category/it-tech/articles/java/method-references) for checking and printing ticket codes.

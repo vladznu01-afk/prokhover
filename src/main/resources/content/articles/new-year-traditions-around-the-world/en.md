@@ -66,4 +66,4 @@ Around Urnäsch in northeastern Switzerland, groups called *Silvesterkläuse* go
 
 Songkran, the traditional Thai New Year, takes place in mid-April. People splash water in the streets. In family and temple ceremonies, water expresses respect for elders and is used to bathe Buddha images. UNESCO describes it as a symbol of cleansing and good fortune. [Songkran in UNESCO’s heritage register](https://ich.unesco.org/en/RL/songkran-in-thailand-traditional-thai-new-year-festival-01719)
 
-Even the shared date of January 1 has many local midnights. [Follow the New Year around the planet over 26 hours](/en/article/how-different-time-zones-welcome-the-new-year).
+Even the shared date of January 1 has many local midnights. [Follow the New Year around the planet over 26 hours](/article/how-different-time-zones-welcome-the-new-year).

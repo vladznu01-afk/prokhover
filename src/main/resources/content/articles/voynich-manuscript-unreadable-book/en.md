@@ -4,7 +4,7 @@ Suppose you find a drawing of a plant with a single word beside it. Is that the 
 
 In 1912 rare book dealer Wilfrid Voynich acquired the illustrated volume that now bears his name. Its author remains unknown. Yale University’s Beinecke Library keeps it under the shelf mark [Beinecke MS 408](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript). That number identifies the volume even when catalogues use different titles.
 
-Like many [books in early European libraries](/en/article/chained-books-and-old-libraries), the manuscript was written by hand. Its pages are parchment, made from animal skin. [Radiocarbon dating places the parchment in the early 1400s](https://statemuseum.arizona.edu/online-exhibit/curators-choice/ciphers). That tells us when the animal lived. The page could have been written on later.
+Like many [books in early European libraries](/article/chained-books-and-old-libraries), the manuscript was written by hand. Its pages are parchment, made from animal skin. [Radiocarbon dating places the parchment in the early 1400s](https://statemuseum.arizona.edu/online-exhibit/curators-choice/ciphers). That tells us when the animal lived. The page could have been written on later.
 
 ## What the drawings tell us
 

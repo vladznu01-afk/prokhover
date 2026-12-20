@@ -12,7 +12,7 @@ The large wheel under the table stores energy as it speeds up. When the rod can 
 
 ## Belt and pulley {#upper-wheel}
 
-A belt carries rotation to a smaller grooved wheel called a pulley. This turns the shaft of the machine. The [needle mechanism](/en/learning-mode/loom-and-sewing-machine) converts the rotation to up-and-down motion.
+A belt carries rotation to a smaller grooved wheel called a pulley. This turns the shaft of the machine. The [needle mechanism](/learning-mode/loom-and-sewing-machine) converts the rotation to up-and-down motion.
 
 ## What if you lift your foot?
 

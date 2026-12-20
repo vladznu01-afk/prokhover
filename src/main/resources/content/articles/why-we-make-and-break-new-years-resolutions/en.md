@@ -90,4 +90,4 @@ Psychologist Peter Gollwitzer described **if–then plans**: pick a situation yo
   <figcaption>An example with a familiar cue, an action you can start right away, and a fallback.</figcaption>
 </figure>
 
-[Why does December feel so short?](/en/article/why-time-feels-faster-during-the-holidays)
+[Why does December feel so short?](/article/why-time-feels-faster-during-the-holidays)

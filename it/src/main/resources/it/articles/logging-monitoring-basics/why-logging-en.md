@@ -14,4 +14,4 @@ log.info("Registration complete requestId={}", requestId);
 
 Look for the two attempts separately. A start without a finish might mean a crash, lost log records or a request still running. Check the stored account before retrying. You can reconstruct this sequence without including the customer’s email or password.
 
-[Related lesson — Stage 17 - Logging and Correlation IDs](/en/category/it-tech/articles/spring/logging-correlation-ids)
+[Related lesson — Stage 17 - Logging and Correlation IDs](/category/it-tech/articles/spring/logging-correlation-ids)

@@ -39,4 +39,4 @@ The potter sends a note. “White 280 ml, blue 320 ml.” Can you now tell the c
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/zero-shot-vs-few-shot">Lesson 4 · When two examples teach more than a longer rule →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/zero-shot-vs-few-shot">Lesson 4 · When two examples teach more than a longer rule →</a></p>

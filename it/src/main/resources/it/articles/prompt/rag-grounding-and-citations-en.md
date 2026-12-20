@@ -48,4 +48,4 @@ The old rate has expired. We know the class time but lack a January price. If th
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/tool-calling-and-function-prompts">Lesson 8 · How many places are left right now? →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/tool-calling-and-function-prompts">Lesson 8 · How many places are left right now? →</a></p>

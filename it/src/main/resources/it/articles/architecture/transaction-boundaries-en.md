@@ -18,4 +18,4 @@ public void place(Order order) {
 
 Here the order already has an ID. The order and pending notification share one database transaction. A separate worker delivers committed notifications. If delivery succeeds but recording success fails, the worker may retry. Give the notification a stable key and arrange deduplication at the delivery boundary.
 
-[Related lesson — Database Transactions](/en/category/it-tech/articles/database-advanced-basics/transactions)
+[Related lesson — Database Transactions](/category/it-tech/articles/database-advanced-basics/transactions)

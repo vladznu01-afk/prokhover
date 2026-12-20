@@ -84,7 +84,7 @@ try {
       if (url.pathname.startsWith('/lab-assets/')) loaded.add(url.pathname);
       return route.continue();
     });
-    const base = origin + '/en/learning-mode/';
+    const base = origin + '/learning-mode/';
     await page.goto(base + 'finding-water');
     assert.equal(loaded.size, 0);
     // A long lesson should load only the bootstrap while the reader is at the top.

@@ -36,4 +36,4 @@ For `null`, the optional starts empty and skips both operations. For spaces, tri
 
 A literal like `"Front desk"` costs little. If you need a store lookup, `orElseGet(store::pickupPoint)` calls the lookup only when the optional is empty. With `orElse(store.pickupPoint())`, Java evaluates the argument even when the customer supplied a note.
 
-Compare trimming one optional note with [transforming every element of a stream](/en/category/it-tech/articles/java/map).
+Compare trimming one optional note with [transforming every element of a stream](/category/it-tech/articles/java/map).

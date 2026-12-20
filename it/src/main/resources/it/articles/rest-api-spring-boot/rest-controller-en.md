@@ -20,4 +20,4 @@ class UserController {
 
 Try the same URL with a nonnumeric final segment. The conversion fails before a lookup. Now try a valid number that has no matching user. That reaches the service and needs a missing-resource response. The two failures belong to different stages.
 
-[Related lesson — Stage 10 - Spring Boot REST API Architecture](/en/category/it-tech/articles/spring/rest-api-architecture)
+[Related lesson — Stage 10 - Spring Boot REST API Architecture](/category/it-tech/articles/spring/rest-api-architecture)

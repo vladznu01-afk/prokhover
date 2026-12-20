@@ -16,4 +16,4 @@ public void placeOrder(Order order) {
 
 Test the failure using a separate read after the transaction ends. Catching and swallowing the exception can change the outcome. A remote warehouse API also needs its own recovery protocol because a local rollback cannot reverse a remote reservation. See [Spring’s rollback rules](https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/rolling-back.html).
 
-[Related lesson — Stage 12 - Transaction Boundaries](/en/category/it-tech/articles/architecture/transaction-boundaries)
+[Related lesson — Stage 12 - Transaction Boundaries](/category/it-tech/articles/architecture/transaction-boundaries)

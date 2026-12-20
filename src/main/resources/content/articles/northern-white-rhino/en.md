@@ -2,7 +2,7 @@ Only **two northern white rhinos** remain. Najin and her daughter Fatu live at O
 
 ## Two subspecies of white rhino
 
-The northern and southern white rhinos are two subspecies of the [white rhino, one of five living rhino species](/en/article/rhino-species). That close relationship matters. Scientists have already tried transferring an embryo created from a northern white rhino egg and sperm to a **southern white rhino**. She would carry the calf, while both genetic parents would be northern white rhinos.
+The northern and southern white rhinos are two subspecies of the [white rhino, one of five living rhino species](/article/rhino-species). That close relationship matters. Scientists have already tried transferring an embryo created from a northern white rhino egg and sperm to a **southern white rhino**. She would carry the calf, while both genetic parents would be northern white rhinos.
 
 ## Why did thousands of rhinos disappear?
 

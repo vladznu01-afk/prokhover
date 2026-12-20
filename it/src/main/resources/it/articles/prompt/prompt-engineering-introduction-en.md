@@ -49,4 +49,4 @@ The visitors add, “What would it cost for both of us?” The poster has no pri
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/llm-prompt-anatomy">Lesson 2 · Separate the task from the customer’s message →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/llm-prompt-anatomy">Lesson 2 · Separate the task from the customer’s message →</a></p>

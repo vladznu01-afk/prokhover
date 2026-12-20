@@ -18,4 +18,4 @@ CREATE INDEX idx_orders_status_created_at ON orders(status, created_at);
 
 Run an upgrade test with one shipped order and one pending order. Read both through the updated entity mapping. If their states collapse into NEW, plan a backfill from the shipment history before relying on the new filter.
 
-[Related lesson — Database Migrations](/en/category/it-tech/articles/database-advanced-basics/database-migrations)
+[Related lesson — Database Migrations](/category/it-tech/articles/database-advanced-basics/database-migrations)

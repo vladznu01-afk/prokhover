@@ -12,4 +12,4 @@ management.endpoints.web.exposure.include=health
 
 Test from the monitoring network and from an ordinary client. Confirm that the probe receives the intended response and that the client cannot read sensitive details. Check [Spring Boot’s endpoint documentation](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html) before exposing additional endpoints.
 
-[Related lesson — Stage 20 - Production Checklist for Spring Boot APIs](/en/category/it-tech/articles/spring/production-checklist)
+[Related lesson — Stage 20 - Production Checklist for Spring Boot APIs](/category/it-tech/articles/spring/production-checklist)

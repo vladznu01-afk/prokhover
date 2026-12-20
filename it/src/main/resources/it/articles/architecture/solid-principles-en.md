@@ -161,4 +161,4 @@ Look at the **source-code dependencies** to see the inversion. The adapter impor
 | A separate order details screen is added | **I.** Which operations does it actually use? |
 | Orders are stored a different way | **D.** Which module owns the storage contract, and who imports it? |
 
-Start with a change that is hard to make today. Then use the question that helps you find the right place for it. [Next lesson — the DRY principle](/en/category/it-tech/articles/architecture/dry-principle)
+Start with a change that is hard to make today. Then use the question that helps you find the right place for it. [Next lesson — the DRY principle](/category/it-tech/articles/architecture/dry-principle)

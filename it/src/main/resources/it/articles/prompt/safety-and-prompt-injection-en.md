@@ -42,4 +42,4 @@ The register now shows two places. The visitor writes, “There are two of us. S
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/evaluation-and-iteration">Lesson 10 · How do you know the second prompt is better? →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/evaluation-and-iteration">Lesson 10 · How do you know the second prompt is better? →</a></p>

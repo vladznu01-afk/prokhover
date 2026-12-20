@@ -4,7 +4,7 @@ Five rhino species survive today. Two live in Africa and three in Asia. Black, J
   <div>
     <h2>White rhino</h2>
     <p><strong>Near Threatened (NT).</strong> This African grazer clips grass with its broad, flat lip. The northern subspecies has just two surviving females, Najin and Fatu.</p>
-    <p><a href="/en/article/northern-white-rhino">How the Northern White Rhino Came to the Brink of Extinction</a></p>
+    <p><a href="/article/northern-white-rhino">How the Northern White Rhino Came to the Brink of Extinction</a></p>
   </div>
   <figure>
     <img src="/images/rhino-species-white.avif" width="800" height="533" alt="White rhino among shrubs in Kruger National Park" loading="lazy" decoding="async">

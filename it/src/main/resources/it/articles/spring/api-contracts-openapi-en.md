@@ -26,4 +26,4 @@ OrderResponse create(@Valid @RequestBody CreateOrderRequest request) {
 
 Run three requests against a test product. Create a valid order, omit a required field and then request more units than remain. Compare each actual status and body with the generated operation. A missing conflict handler can turn a documented 409 into a server error.
 
-[Related lesson — Stage 7 - OpenAPI Contracts](/en/category/it-tech/articles/api-design/openapi-contracts)
+[Related lesson — Stage 7 - OpenAPI Contracts](/category/it-tech/articles/api-design/openapi-contracts)

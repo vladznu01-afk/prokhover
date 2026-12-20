@@ -32,4 +32,4 @@ B2
 
 Try moving the membership check ahead of trimming. Both valid codes now fail because the scanner added spaces. A reference describes a single call. When a rule combines several calls, a lambda such as `code -> valid.contains(code.strip())` makes that combination visible.
 
-See how [a method reference changes the output of map()](/en/category/it-tech/articles/java/map) when a parcel becomes a city name.
+See how [a method reference changes the output of map()](/category/it-tech/articles/java/map) when a parcel becomes a city name.

@@ -127,7 +127,7 @@ def check_site(base):
         if location.query or location.fragment:
             errors.append(f"Noncanonical sitemap URL: {loc.text}")
         path = local_path(location)
-        if not path.startswith("/en/") or entry.findall("{*}link"):
+        if path.split("/")[1] in {"en", "ru"} or entry.findall("{*}link"):
             errors.append(f"{path}: expected an English-only sitemap entry")
 
     def check(path, collect_links=False):
@@ -203,7 +203,7 @@ def check_site(base):
                 errors.append(f"{path} (linked from {referrers[path]}): {error}")
 
     if not errors:
-        home = "/en/"
+        home = "/"
         reached = set()
         pending = {home}
         while pending:

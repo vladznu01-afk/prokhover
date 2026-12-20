@@ -28,4 +28,4 @@ The first request targets the collection and the second targets an individual me
 | Method | HTTP action such as GET or POST |
 | Status code | Result category understood by clients |
 
-[Related lesson — Choosing HTTP Methods for a Spring REST Controller](/en/category/it-tech/articles/rest-api-spring-boot/http-methods)
+[Related lesson — Choosing HTTP Methods for a Spring REST Controller](/category/it-tech/articles/rest-api-spring-boot/http-methods)

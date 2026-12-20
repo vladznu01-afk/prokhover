@@ -13,4 +13,4 @@ Find the first failing step and its first useful error. Check out the failed rev
 
 If the test passes alone, run the full suite. A failure only after another test suggests shared state. Try reversing their order and check for leftover rows, changed time zones or a clock that depends on the current date. Verify the fix with the original failing command.
 
-[Related lesson — Running Tests in CI](/en/category/it-tech/articles/cicd-basics/tests-in-ci)
+[Related lesson — Running Tests in CI](/category/it-tech/articles/cicd-basics/tests-in-ci)

@@ -102,4 +102,4 @@ The recursive search finds one error in `app.log` and one in `worker.log`. The l
 
 </details>
 
-[GNU grep manual](https://www.gnu.org/software/grep/manual/grep.html) · [Next: make HTTP requests with curl](/en/category/it-tech/articles/linux-command-line-basics/curl)
+[GNU grep manual](https://www.gnu.org/software/grep/manual/grep.html) · [Next: make HTTP requests with curl](/category/it-tech/articles/linux-command-line-basics/curl)

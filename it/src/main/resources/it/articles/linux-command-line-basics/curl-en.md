@@ -95,4 +95,4 @@ First you received a file, then an HTTP `404` from a working server. With the se
 
 </details>
 
-[curl option reference](https://curl.se/docs/manpage.html) · [Next: environment variables](/en/category/it-tech/articles/linux-command-line-basics/environment-variables)
+[curl option reference](https://curl.se/docs/manpage.html) · [Next: environment variables](/category/it-tech/articles/linux-command-line-basics/environment-variables)

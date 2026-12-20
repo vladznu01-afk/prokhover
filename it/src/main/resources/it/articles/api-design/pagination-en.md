@@ -24,4 +24,4 @@ With monotonically increasing IDs sorted descending, the second request selects 
 | totalElements | Number of matching records when known |
 | next | Link or cursor for the next page |
 
-[Related lesson — Stage 14 - Pagination, Sorting, and Filtering](/en/category/it-tech/articles/spring/pagination-sorting-filtering)
+[Related lesson — Stage 14 - Pagination, Sorting, and Filtering](/category/it-tech/articles/spring/pagination-sorting-filtering)

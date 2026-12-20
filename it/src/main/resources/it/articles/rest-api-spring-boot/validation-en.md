@@ -15,4 +15,4 @@ record CreateUserRequest(
 
 Keep the name valid and try a missing address, spaces, a malformed address and a well-formed one. Only the last should reach the registration service. A valid format cannot tell you whether the user controls that mailbox.
 
-[Related lesson — Stage 11 - Request Validation with Bean Validation](/en/category/it-tech/articles/spring/request-validation)
+[Related lesson — Stage 11 - Request Validation with Bean Validation](/category/it-tech/articles/spring/request-validation)

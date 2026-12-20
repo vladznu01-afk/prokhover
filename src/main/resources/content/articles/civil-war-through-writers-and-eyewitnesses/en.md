@@ -2,7 +2,7 @@ In Louisa May Alcott’s *Hospital Sketches*, a nurse is handed a letter from ho
 
 <small>Cover photograph of a Union field hospital at Savage Station, Virginia, 1862, by James F. Gibson. Public domain. Cropped and converted to AVIF. <a href="https://www.loc.gov/resource/cwpb.01063/">Original in the Library of Congress</a>.</small>
 
-In 1861 eleven Southern states formed the Confederacy. Preserving slavery was one of their leaders’ chief aims. The Union fought to keep the United States together, and as the war went on, freeing enslaved people became one of its aims. When a Confederate called someone a *Yankee*, the word generally meant a Northerner or a Union soldier. [Why the war began](/en/article/causes-of-us-civil-war) · [Who were the Yankees?](/en/article/who-are-yankees) · [Who were the Confederates?](/en/article/who-were-the-confederates) · [Emancipation Proclamation — National Archives](https://www.archives.gov/milestone-documents/emancipation-proclamation)
+In 1861 eleven Southern states formed the Confederacy. Preserving slavery was one of their leaders’ chief aims. The Union fought to keep the United States together, and as the war went on, freeing enslaved people became one of its aims. When a Confederate called someone a *Yankee*, the word generally meant a Northerner or a Union soldier. [Why the war began](/article/causes-of-us-civil-war) · [Who were the Yankees?](/article/who-are-yankees) · [Who were the Confederates?](/article/who-were-the-confederates) · [Emancipation Proclamation — National Archives](https://www.archives.gov/milestone-documents/emancipation-proclamation)
 
 ## 1862. War away from the front in Mary Chesnut’s diary
 
@@ -23,7 +23,7 @@ Alcott herself fell seriously ill and returned home. The cover shows a different
 
 ## July 1863. Gettysburg in Michael Shaara’s *The Killer Angels*
 
-**Michael Shaara’s** novel was published in 1974. He drew on the events of July 1–3, 1863, and imagined the conversations and thoughts of participants. Among them is **Joshua Lawrence Chamberlain**, then a Union colonel in command of the 20th Maine Infantry. On July 2, his men defended the left edge of the Union line at Little Round Top. On the third day, the novel follows a Confederate attack across open ground. For the commanders it is an attempt to break the opposing line. For the soldiers it is a field they have to cross under fire. [Chamberlain at Gettysburg — NPS](https://www.nps.gov/people/joshua-chamberlain.htm) · [*The Killer Angels* — publisher](https://www.penguinrandomhouse.com/books/164558/the-killer-angels-by-michael-shaara/9780679643241/) · [Map and events of 1863](/en/article/who-are-yankees)
+**Michael Shaara’s** novel was published in 1974. He drew on the events of July 1–3, 1863, and imagined the conversations and thoughts of participants. Among them is **Joshua Lawrence Chamberlain**, then a Union colonel in command of the 20th Maine Infantry. On July 2, his men defended the left edge of the Union line at Little Round Top. On the third day, the novel follows a Confederate attack across open ground. For the commanders it is an attempt to break the opposing line. For the soldiers it is a field they have to cross under fire. [Chamberlain at Gettysburg — NPS](https://www.nps.gov/people/joshua-chamberlain.htm) · [*The Killer Angels* — publisher](https://www.penguinrandomhouse.com/books/164558/the-killer-angels-by-michael-shaara/9780679643241/) · [Map and events of 1863](/article/who-are-yankees)
 
 <figure class="article-figure">
   <img src="/images/civil-war-witnesses-round-top.avif" alt="Stone breastworks on Little Round Top with a wooded hill in the distance." width="1024" height="837" loading="lazy" decoding="async">
@@ -45,7 +45,7 @@ In **Margaret Mitchell’s** 1936 novel, we see the war through **Scarlett O’H
   <figcaption>Ruins of the depot after Sherman’s departure, 1864. Photograph by George N. Barnard. <a href="https://www.loc.gov/resource/cwpb.02226/">Archive original</a>.</figcaption>
 </figure>
 
-In 1864, Atlanta was a Confederate railroad hub. Confederate troops left on September 1, 1864. The next day, Union forces under **William T. Sherman** entered the city. In November his army began its march from Atlanta to the sea. The novel shows fear and ruin through the eyes of a white Southern woman from a plantation-owning family. Asking what the collapse of that system meant for enslaved people brings out another story in the same events. [Sherman’s campaign — Library of Congress](https://www.loc.gov/item/today-in-history/september-01/) · [The causes of the war and the role of slavery](/en/article/causes-of-us-civil-war)
+In 1864, Atlanta was a Confederate railroad hub. Confederate troops left on September 1, 1864. The next day, Union forces under **William T. Sherman** entered the city. In November his army began its march from Atlanta to the sea. The novel shows fear and ruin through the eyes of a white Southern woman from a plantation-owning family. Asking what the collapse of that system meant for enslaved people brings out another story in the same events. [Sherman’s campaign — Library of Congress](https://www.loc.gov/item/today-in-history/september-01/) · [The causes of the war and the role of slavery](/article/causes-of-us-civil-war)
 
 ## The end of the war. The road home in Charles Frazier’s *Cold Mountain*
 

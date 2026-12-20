@@ -12,7 +12,7 @@ Imagine snipping off each corner by taking the red shortcut across its little sq
 
 The tempting mistake is to assume that when two paths get close everywhere, their lengths must also get close. Every finite staircase keeps turning at right angles. The limiting path runs diagonally the whole way. Measuring that line gives a different answer from taking the limit of the staircase lengths. [MathWorld’s explanation of the diagonal paradox](https://mathworld.wolfram.com/DiagonalParadox.html)
 
-A similar question comes up on city maps. In the [article on graph theory](/en/article/graph-theory) you can compare routes when roads and bridges constrain your choice of path.
+A similar question comes up on city maps. In the [article on graph theory](/article/graph-theory) you can compare routes when roads and bridges constrain your choice of path.
 
 ## Why is the diagonal √2 units long?
 

@@ -22,4 +22,4 @@ In New York, Edward Johnson, a business associate of inventor Thomas Edison, wir
 
 In the late 1920s, Soviet authorities campaigned against religious holidays. On December 28, 1935, Communist Party official Pavel Postyshev called for children’s New Year trees in the newspaper *Pravda*. Schools and clubs could hold public celebrations, and in January 1937 a large children’s party took place at Moscow’s House of the Unions. The tree and presents became part of a secular celebration featuring Ded Moroz, or Grandfather Frost. The same kind of tree thus came to mark two dates: Christmas in many countries and New Year in the Soviet tradition. [The return of the New Year tree](https://www.prlib.ru/history/2074168)
 
-[How modern Christmas took shape](/en/article/who-invented-christmas) · [How Santa Claus became the face of Christmas](/en/article/how-santa-claus-became-the-face-of-christmas)
+[How modern Christmas took shape](/article/who-invented-christmas) · [How Santa Claus became the face of Christmas](/article/how-santa-claus-became-the-face-of-christmas)

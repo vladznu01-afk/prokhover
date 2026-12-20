@@ -9,7 +9,7 @@ www.prokhover.com, http://www.prokhover.com, http://prokhover.com {
 
 	# Let the application resolve old slugs, language prefixes and pagination in one hop.
 	reverse_proxy 127.0.0.1:8080 {
-		header_down Location "^/en/" "https://prokhover.com/en/"
+		header_down Location "^/" "https://prokhover.com/"
 		@canonical status 2xx 304
 		handle_response @canonical {
 			redir https://prokhover.com{path} permanent

@@ -20,4 +20,4 @@ In this Maven job, Surefire writes XML reports under target/surefire-reports. Th
 
 Open the XML file for the failing class and compare the expected and actual values. The workflow should still be marked as failed. Check reports for sensitive test data and set a short retention period before enabling uploads.
 
-[Related lesson — Failed Pipeline: Finding the Problem](/en/category/it-tech/articles/cicd-basics/failed-pipeline)
+[Related lesson — Failed Pipeline: Finding the Problem](/category/it-tech/articles/cicd-basics/failed-pipeline)

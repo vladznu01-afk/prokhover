@@ -92,4 +92,4 @@ You’ll get `8000` and `9000`. `${DEMO_PORT:-8000}` uses the fallback when the 
 
 </details>
 
-[Bash manual on the environment](https://www.gnu.org/software/bash/manual/html_node/Environment.html) · [Next: processes and PIDs](/en/category/it-tech/articles/linux-command-line-basics/processes)
+[Bash manual on the environment](https://www.gnu.org/software/bash/manual/html_node/Environment.html) · [Next: processes and PIDs](/category/it-tech/articles/linux-command-line-basics/processes)

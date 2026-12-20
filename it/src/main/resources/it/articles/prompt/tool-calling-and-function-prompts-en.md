@@ -47,4 +47,4 @@ Zero means the class is full. A timeout leaves availability unknown. Try “We c
 
 </details>
 
-<p class="prompt-nav"><a href="/en/category/it-tech/articles/prompt/safety-and-prompt-injection">Lesson 9 · When a customer message contains an instruction →</a></p>
+<p class="prompt-nav"><a href="/category/it-tech/articles/prompt/safety-and-prompt-injection">Lesson 9 · When a customer message contains an instruction →</a></p>

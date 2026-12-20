@@ -17,4 +17,4 @@ PriceView usd(long cents) {
 
 For 105 cents the output is 1.05 USD. Check 1, 100 and 105 cents. Integer division by 100 would silently discard the fraction. A generated mapper can handle fields with identical meanings, while an explicit conversion keeps the monetary assumption easy to test.
 
-[Related lesson — Stage 13 - Mapping Strategies and Lazy Loading](/en/category/it-tech/articles/jpa/mapping-strategies)
+[Related lesson — Stage 13 - Mapping Strategies and Lazy Loading](/category/it-tech/articles/jpa/mapping-strategies)

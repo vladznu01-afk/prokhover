@@ -13,4 +13,4 @@ A serves traffic → build B → test B → start B
 
 Request a known test order through the public route. If B fails, route traffic back to A and confirm that the order reappears. Rehearse this with compatible schema changes in staging first. Switching the binary cannot undo lost data.
 
-[Related lesson — Docker Image in CI](/en/category/it-tech/articles/cicd-basics/docker-image)
+[Related lesson — Docker Image in CI](/category/it-tech/articles/cicd-basics/docker-image)

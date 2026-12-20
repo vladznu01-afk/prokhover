@@ -19,4 +19,4 @@ spring.lifecycle.timeout-per-shutdown-phase=30s
 
 In staging, start a slow request, withdraw the instance from new traffic and request shutdown. Observe the response and process exit time. Repeat with a request longer than the timeout and verify that a retry cannot create a duplicate order.
 
-[Related lesson — Health Checks with Spring Boot Actuator](/en/category/it-tech/articles/logging-monitoring-basics/actuator)
+[Related lesson — Health Checks with Spring Boot Actuator](/category/it-tech/articles/logging-monitoring-basics/actuator)

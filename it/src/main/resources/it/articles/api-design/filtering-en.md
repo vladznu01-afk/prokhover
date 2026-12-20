@@ -23,4 +23,4 @@ An order paid exactly at the second midnight belongs to Tuesday. A pending order
 | search filter | Text query over selected fields |
 | empty result | Valid response with no items |
 
-[Related lesson — Filtering Spring Boot REST Results by Status](/en/category/it-tech/articles/rest-api-spring-boot/filtering)
+[Related lesson — Filtering Spring Boot REST Results by Status](/category/it-tech/articles/rest-api-spring-boot/filtering)

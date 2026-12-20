@@ -18,4 +18,4 @@ record VoucherService(Clock clock) {
 
 Production can supply Clock.systemUTC(). A test can pass Clock.fixed with a known instant. Set the clock one second before expiry and then exactly at expiry. The second call returns false because the comparison is strict. Both calls use the same voucher code.
 
-[Related lesson — Stage 2 — Spring Core: Bean First, Then IoC and DI](/en/category/it-tech/articles/spring/ioc-and-di-container)
+[Related lesson — Stage 2 — Spring Core: Bean First, Then IoC and DI](/category/it-tech/articles/spring/ioc-and-di-container)

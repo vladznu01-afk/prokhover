@@ -19,4 +19,4 @@ class ApiErrors {
 
 Call two routes with the same missing ID. Compare the status, content type and error code. Verify that neither body includes stack traces or database text. A temporary database outage needs a different response because retrying it may succeed.
 
-[Related lesson — Stage 9 - Validation and Error Handling](/en/category/it-tech/articles/api-design/validation-error-handling)
+[Related lesson — Stage 9 - Validation and Error Handling](/category/it-tech/articles/api-design/validation-error-handling)

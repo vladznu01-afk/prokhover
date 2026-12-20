@@ -31,4 +31,4 @@ class OrderService {
 
 Test the controller with a stub service to check the status and JSON shape. Then test the real service with a failing repository. A persistence failure must prevent a success response. These two tests point to different owners when the behavior changes.
 
-[Related lesson — @RestController and Mappings](/en/category/it-tech/articles/rest-api-spring-boot/rest-controller)
+[Related lesson — @RestController and Mappings](/category/it-tech/articles/rest-api-spring-boot/rest-controller)

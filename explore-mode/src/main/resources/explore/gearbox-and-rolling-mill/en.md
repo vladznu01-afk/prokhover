@@ -20,7 +20,7 @@ Follow the dark dot on the orange gear around a full circle. Twenty teeth pass t
 <div><strong>40 ÷ 20 = 2</strong><span>The factor by which output torque increases.</span></div>
 </figure>
 
-**Torque** measures how strongly a force tends to turn the shaft. With twice as many teeth of the same size, the larger gear has twice the distance from the axis to the contact point. The same force at twice the distance produces twice the torque. As with a [lever](/en/learning-mode/lever), the gain comes with less movement. This calculation assumes no losses. [Power in rotation, OpenStax](https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion)
+**Torque** measures how strongly a force tends to turn the shaft. With twice as many teeth of the same size, the larger gear has twice the distance from the axis to the contact point. The same force at twice the distance produces twice the torque. As with a [lever](/learning-mode/lever), the gain comes with less movement. This calculation assumes no losses. [Power in rotation, OpenStax](https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion)
 
 ## Where does the metal go?
 

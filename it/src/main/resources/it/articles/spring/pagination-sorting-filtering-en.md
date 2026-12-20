@@ -22,4 +22,4 @@ Page<OrderResponse> list(
 
 Seed 25 paid orders and 10 newer unpaid ones. The first filtered page should contain 20 paid orders and the second five. Check that the total count is 25. An unfiltered count can create a misleading extra page.
 
-[Related lesson — Stage 3 - Pagination](/en/category/it-tech/articles/api-design/pagination)
+[Related lesson — Stage 3 - Pagination](/category/it-tech/articles/api-design/pagination)

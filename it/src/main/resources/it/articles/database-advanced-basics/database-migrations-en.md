@@ -13,4 +13,4 @@ ALTER TABLE users ADD COLUMN created_at TIMESTAMP;
 
 Count rows where created_at is null after the backfill. If some dates cannot be recovered, decide how the product should represent an unknown date. Enforce NOT NULL in a later migration only when all writers and stored rows meet the rule.
 
-[Related lesson — Stage 11 - Database Migrations with Flyway and Liquibase](/en/category/it-tech/articles/jpa/database-migrations)
+[Related lesson — Stage 11 - Database Migrations with Flyway and Liquibase](/category/it-tech/articles/jpa/database-migrations)

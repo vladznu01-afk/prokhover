@@ -23,4 +23,4 @@ OrderResponse getOrder(Long orderId, CurrentUser user) {
 
 Create two test customers with separate orders. Verify that each can read their own receipt and receives no receipt data for the other. Apply the same rule to downloads and list queries. Keep denial responses consistent with your resource-disclosure policy.
 
-[Related lesson — Authentication and Authorization in Spring Security](/en/category/it-tech/articles/spring-security-fundamentals/authentication-vs-authorization)
+[Related lesson — Authentication and Authorization in Spring Security](/category/it-tech/articles/spring-security-fundamentals/authentication-vs-authorization)

@@ -31,4 +31,4 @@ Read the expression inside `map` for parcel 41. The two accessors supply a numbe
 
 Change the conversion to `Parcel::city`. The output becomes `[Brno, Brno]`. Each parcel still contributes a label. For a list of destinations served today, add `distinct()` after the conversion. Removing duplicates earlier would keep both records because their IDs differ.
 
-To leave parcels out of a print run, [apply a filter before generating labels](/en/category/it-tech/articles/java/filter).
+To leave parcels out of a print run, [apply a filter before generating labels](/category/it-tech/articles/java/filter).
