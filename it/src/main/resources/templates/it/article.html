@@ -24,6 +24,7 @@
         </th:block>
       </dl>
     </details>
+    <p th:replace="~{fragments/footer :: articleSupport}"></p>
     <nav class="related-articles it-neighbors" th:if="${previousArticle != null or nextArticle != null}"
          th:aria-label="${course.title.en}">
       <a th:if="${previousArticle != null}" rel="prev"
