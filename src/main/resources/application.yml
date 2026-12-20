@@ -1,4 +1,12 @@
 spring:
+  datasource:
+    hikari:
+      maximum-pool-size: 4
+      minimum-idle: 1
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
   application:
     name: prokhover
   main:
@@ -16,6 +24,12 @@ spring:
       - classpath:content/en/geography-nature.yml
 server:
   port: 8080
+  servlet:
+    session:
+      tracking-modes: cookie
+      cookie:
+        http-only: true
+        same-site: lax
 prokhover:
   theme: new-year
   seo:

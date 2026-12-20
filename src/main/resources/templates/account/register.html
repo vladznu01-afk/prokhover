@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="~{account/page :: page('Create an account', ~{::section})}">
+<section>
+  <p role="alert" th:if="${param.error != null}">We couldn't create your account. Check the requirements or choose another username.</p>
+  <form th:action="@{/register}" method="post">
+    <label>Username<input name="username" autocomplete="username" autocapitalize="none" required pattern="[a-zA-Z0-9_]{3,32}" maxlength="32" aria-describedby="username-help"></label>
+    <small id="username-help">Use 3–32 letters (A–Z), digits or underscores.</small>
+    <label>Password<input type="password" name="password" autocomplete="new-password" minlength="15" maxlength="128" required aria-describedby="password-help"></label>
+    <small id="password-help">Use 15–128 characters. Save your password because password recovery is unavailable.</small>
+    <button>Create account</button>
+  </form>
+  <p>Already have an account? <a href="/login">Sign in</a></p>
+</section>
+</html>

@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: clamp(24px, 7vh, 80px) 16px;
+  background: #f7f8f4;
+  color: #1b352b;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+.brand, footer { display: block; text-align: center; }
+main {
+  max-width: 460px;
+  margin: 24px auto;
+  padding: clamp(22px, 5vw, 40px);
+  border: 1px solid #d5e0dc;
+  border-radius: 16px;
+  background: white;
+  overflow-wrap: anywhere;
+}
+h1, h2 { font: bold 2rem/1.2 Georgia, serif; margin: 0 0 24px; }
+h2 { font-size: 1.25rem; margin: 24px 0 8px; }
+a { color: #105e54; text-underline-offset: .18em; }
+footer, small, p { font-size: .925rem; color: #465e58; }
+section > p:last-child { margin-bottom: 0; }
+form { display: grid; gap: 18px; }
+label { font-weight: 600; }
+small { margin-top: -12px; }
+input, button, .google {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #91aba3;
+  border-radius: 8px;
+  font: inherit;
+  color: inherit;
+}
+input { margin-top: 6px; font-weight: 400; }
+button, .google { text-align: center; font-weight: 600; cursor: pointer; text-decoration: none; }
+.google:hover, .sign-out:hover { background: #eff7f3; }
+button { background: #185849; color: white; border: 0; }
+button:hover { background: #103f35; }
+.sign-out { color: #185849; background: transparent; margin-top: 12px; }
+.divider { margin: 16px 0; text-align: center; color: #536960; }
+[role=alert] { color: #97331f; }
+[role=status] { color: #116141; }
+:focus-visible { outline: 3px solid #187174; outline-offset: 3px; }

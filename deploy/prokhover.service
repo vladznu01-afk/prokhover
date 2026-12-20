@@ -5,6 +5,8 @@ After=network.target
 [Service]
 Type=exec
 DynamicUser=yes
+EnvironmentFile=/etc/prokhover/database.env
+EnvironmentFile=-/etc/prokhover/google.env
 WorkingDirectory=/opt/prokhover/releases
 ExecStart=/usr/bin/java -Xms96m -Xmx384m -jar /opt/prokhover/releases/app.jar --server.address=127.0.0.1 --server.forward-headers-strategy=framework
 Restart=on-failure
