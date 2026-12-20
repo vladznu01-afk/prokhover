@@ -35,7 +35,7 @@ class AccountController(
     fun profile(auth: Authentication, model: Model): String {
         val user = accounts.current(auth)
         model.addAttribute("displayName", user.displayName)
-        model.addAttribute("profileRole", if (Role.WRITER in user.role.grants()) "Writer" else "Reader")
+        model.addAttribute("profileRole", user.role.name.lowercase().replaceFirstChar { it.uppercase() })
         return "account/profile"
     }
 

@@ -10,6 +10,9 @@
       <button>Save changes</button>
     </form>
   </details>
-  <span class="profile-role" th:text="${profileRole}"></span>
+  <span class="profile-role">
+    <img th:src="@{/icons/roles/{role}.svg(role=${#strings.toLowerCase(profileRole)})}" width="18" height="18" alt="">
+    <span th:text="${profileRole}"></span>
+  </span>
 </section>
 </html>

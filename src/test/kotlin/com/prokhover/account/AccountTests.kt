@@ -22,6 +22,7 @@ import kotlin.test.assertTrue
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 class AccountTests {
     @Autowired private lateinit var accounts: Accounts
+    @Autowired private lateinit var authors: ArticleAuthors
     @Autowired private lateinit var users: Users
     @LocalServerPort private var port: Int = 0
 
@@ -59,6 +60,7 @@ class AccountTests {
         assertEquals("Alice", users.findByUsername("testreader")?.displayName)
         val profile = request("/profile").body()
         assertTrue("Alice" in profile && ">Reader<" in profile)
+        assertTrue("/icons/roles/reader.svg" in profile)
         assertFalse("testreader" in profile)
         request("/logout", "_csrf=${csrf("/profile")}")
         assertEquals(302, request("/profile").statusCode())
@@ -80,6 +82,22 @@ class AccountTests {
         accounts.signInWithGoogle(identity("subject2"))
         assertTrue(first.id != users.findByGoogleSubject("subject2")?.id)
         assertEquals(null, first.passwordHash)
+    }
+
+    @Test
+    fun `public credit is linked to the account without exposing private data`() {
+        val author = users.saveAndFlush(User.google("author-subject", "private@example.org", "Private Name"))
+        val slug = "graph-theory"
+        try {
+            authors.saveAndFlush(ArticleAuthor(slug, author, "Public Writer"))
+            assertEquals(author.id, authors.findById(slug).orElseThrow().author.id)
+            val page = request("/article/$slug").body()
+            assertTrue(">Public Writer<" in page && "/icons/roles/writer.svg" in page)
+            assertFalse("Private Name" in page || "private@example.org" in page)
+        } finally {
+            authors.deleteById(slug)
+        }
+        assertFalse("Public Writer" in request("/article/$slug").body())
     }
 
     @Test
