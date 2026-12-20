@@ -18,6 +18,7 @@
     <th:block th:if="${article.entry.lifeWheel}">
       <section th:replace="~{fragments/life-wheel :: wheel}"></section>
     </th:block>
+    <p th:replace="~{fragments/footer :: articleSupport}"></p>
     <nav class="related-articles" th:unless="${relatedArticles.empty}" aria-labelledby="related-title">
       <h2 id="related-title">Related articles</h2>
       <a th:each="other : ${relatedArticles}" th:href="@{${language.url('/article/' + other.entry.slug)}}"
