@@ -161,7 +161,7 @@ class SeoTests {
             val animation = experiment.body().indexOf("""id="$slug-animation"""")
             val laboratory = experiment.body().indexOf("""id="laboratory"""")
             assertTrue(theory >= 0 && theory < animation && animation < laboratory)
-            assertTrue("""href="#$slug-animation"""" in experiment.body())
+            assertTrue("lesson-stages" !in experiment.body())
             assertTrue("data-laboratory-demo" in experiment.body())
             assertTrue("""data-laboratory-topic="$slug"""" in experiment.body())
             assertTrue("""id="laboratory"""" in experiment.body())

@@ -2,13 +2,6 @@
 
 **Fire is what we see and feel when fuel burns, releasing heat and light.** Look closely at a campfire. Why do flames dance above the logs while the wood underneath glows red?
 
-<nav class="lesson-section-links" aria-label="Lesson sections">
-  <a href="#lesson-making-fire">What burns</a>
-  <a href="#lesson-fire-layouts">Campfire types</a>
-  <a href="#lesson-friction">Fire by friction</a>
-  <a href="#lesson-campfire">Why fires smoke</a>
-</nav>
-
 ## Flame {#flame}
 
 As wood heats up, it gives off gases. When those gases get hot enough and mix with oxygen in the air, they burn. The flame is the part you can see. It stretches upward as hot gases rise and fresh air flows in from the sides.

@@ -5,14 +5,29 @@
 <header th:replace="~{fragments/header :: header('')}"></header>
 <main class="lesson-page lesson-reader"
       th:classappend="${chapter.slug == 'introduction' ? 'lesson-reader-introduction' : null}">
+  <nav class="reader-nav" aria-label="Lesson navigation">
+    <a th:href="@{${language.url('/learning-mode')}}">Contents</a>
+    <a class="reader-chapter" th:href="@{${language.url(topicCatalogPath)}}" th:text="${chapter.title[language.code]}">Chapter</a>
+    <details class="reader-sections">
+      <summary>Sections</summary>
+      <div>
+        <th:block th:each="spread : ${lessonSpreads}">
+          <a th:href="|#lesson-${spread.key}|" th:text="${spread.value.title}">Section</a>
+          <a th:if="${lessonSpreads.size() == 1}" th:each="note : ${spread.value.notes}"
+             th:href="|#lesson-note-${note.id}|" th:text="${note.section.title}">Detail</a>
+          <a th:each="section, item : ${spread.value.sections}"
+             th:href="|#summary-${spread.key}-${item.count}|" th:text="${section.title}">Summary</a>
+        </th:block>
+        <th:block th:if="${laboratoryExperiment != null}">
+          <a th:href="|#${topic.urlSlug}-animation|">Animation</a>
+          <a href="#laboratory" th:text="${laboratoryLabel}">Laboratory</a>
+        </th:block>
+      </div>
+    </details>
+  </nav>
   <article class="lesson-book" aria-labelledby="lesson-title"
            th:data-laboratory-topic="${laboratoryExperiment != null ? topic.urlSlug : null}">
     <th:block th:if="${laboratoryExperiment != null}">
-      <nav class="lesson-stages" aria-label="Lesson sections">
-        <a href="#theory">Theory</a>
-        <a th:href="|#${topic.urlSlug}-animation|">Animation</a>
-        <a href="#laboratory" th:text="${laboratoryLabel}">Laboratory</a>
-      </nav>
       <template th:replace="~{laboratory/experiment :: labels}"></template>
       <template th:replace="~{laboratory/experiment :: challenges}"></template>
     </th:block>
@@ -24,7 +39,6 @@
              th:id="|lesson-${spread.key}|" th:aria-labelledby="${titleId}"
              th:classappend="${lesson.layout.cssClass}">
       <th:block th:if="${status.first}">
-        <nav th:replace="~{explore/fragments/breadcrumb :: breadcrumb}"></nav>
         <p id="theory" class="lesson-stage-label" th:if="${laboratoryExperiment != null}">Theory</p>
       </th:block>
 
@@ -70,7 +84,8 @@
         </ul>
       </div>
 
-      <section class="lesson-summary" th:each="section : ${lesson.sections}">
+      <section class="lesson-summary" th:each="section, item : ${lesson.sections}"
+               th:id="|summary-${spread.key}-${item.count}|">
         <h2 class="lesson-subheading" th:if="${status.first}" th:text="${section.title}">More about the topic</h2>
         <h3 class="lesson-subheading" th:unless="${status.first}" th:text="${section.title}">More about the topic</h3>
         <div th:utext="${section.html}"></div>
@@ -81,7 +96,16 @@
       <div th:replace="~{laboratory/experiment :: experiment}"></div>
     </th:block>
   </article>
+  <nav class="reader-neighbors" aria-label="More lessons in this chapter" th:if="${previousLesson != null or nextLesson != null}">
+    <a th:if="${previousLesson != null}" th:href="@{${language.url(previousLesson.path)}}">
+      <span>← Previous lesson</span><strong th:text="${previousLesson.title[language.code]}"></strong>
+    </a>
+    <a class="reader-next" th:if="${nextLesson != null}" th:href="@{${language.url(nextLesson.path)}}">
+      <span>Next lesson →</span><strong th:text="${nextLesson.title[language.code]}"></strong>
+    </a>
+  </nav>
 </main>
+<script th:src="@{/js/reader-navigation.js}" type="module"></script>
 <script th:src="@{/js/lesson-terms.js}" type="module"></script>
 <footer th:replace="~{fragments/footer :: footer}"></footer>
 </body>

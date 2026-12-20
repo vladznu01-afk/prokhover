@@ -23,7 +23,7 @@ The ember forms in a pile of wood dust that falls through the notch onto the sup
   <figcaption>The bark catches the wood dust. This small pile is what gets transferred to the tinder once it keeps smoldering on its own.</figcaption>
 </figure>
 
-## The sequence
+#### The sequence
 
 Demonstrate outdoors only where fire is allowed and a place for a small campfire is already prepared. Have water, tinder, and fine kindling ready.
 
