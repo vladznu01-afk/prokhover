@@ -49,7 +49,13 @@
       <span class="learning-label" th:text="${site.labels.learningMode}">Learning mode</span>
     </a>
     <a class="account-link" href="/login" th:href="${signedIn == true ? '/profile' : '/login'}"
-       th:text="${signedIn == true ? 'Profile' : 'Sign in'}">Sign in</a>
+       th:aria-label="${signedIn == true ? 'Profile' : 'Sign in'}">
+      <svg th:if="${signedIn == true}" width="18" height="18" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/>
+      </svg>
+      <span th:text="${signedIn == true ? 'Profile' : 'Sign in'}">Sign in</span>
+    </a>
   </div>
 </header>
 <svg th:fragment="categoryIcon(slug)" class="nav-category-icon" width="18" height="18"

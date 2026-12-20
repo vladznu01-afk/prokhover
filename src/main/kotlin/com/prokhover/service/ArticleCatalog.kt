@@ -34,8 +34,8 @@ class ArticleCatalog {
 
     init {
         require(entries.isNotEmpty()) { "No article directories found" }
-        require(entries.distinctBy { it.first }.size == entries.size) { "Duplicate article slug" }
-        val slugs = entries.map { it.first }.toSet()
+        val slugs = entries.mapTo(mutableSetOf()) { it.first }
+        require(slugs.size == entries.size) { "Duplicate article slug" }
         for (markdown in resolver.getResources("classpath*:content/articles/*/*.md")) {
             val slug = markdown.url.path.substringBeforeLast('/').substringAfterLast('/')
             require(slug in slugs && markdown.filename?.removeSuffix(".md") in languages) {
@@ -54,11 +54,10 @@ class ArticleCatalog {
             require(listOf(text.title, text.excerpt, text.readTime, text.imageAlt).none { it.isBlank() }) {
                 "Missing translation for $slug/$language"
             }
-            val body = ClassPathResource("content/articles/$slug/$language.md").getContentAsString(Charsets.UTF_8)
             Article(
                 slug = slug, title = text.title, excerpt = text.excerpt, readTime = text.readTime,
                 position = metadata.position, accent = metadata.accent, subcategory = metadata.subcategory,
-                image = metadata.image, body = body, lifeWheel = metadata.lifeWheel,
+                image = metadata.image, lifeWheel = metadata.lifeWheel,
                 publishedOn = metadata.publishedOn, modifiedOn = metadata.modifiedOn, imageAlt = text.imageAlt,
                 script = metadata.script?.let { asset(slug, it, "js") },
                 sharedStyle = metadata.sharedStyle?.let { asset("shared", it, "css") }

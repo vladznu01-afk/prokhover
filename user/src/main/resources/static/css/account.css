@@ -37,10 +37,9 @@ input, button, .google {
 }
 input { margin-top: 6px; font-weight: 400; }
 button, .google { text-align: center; font-weight: 600; cursor: pointer; text-decoration: none; }
-.google:hover, .sign-out:hover { background: #eff7f3; }
+.google:hover { background: #eff7f3; }
 button { background: #185849; color: white; border: 0; }
 button:hover { background: #103f35; }
-.sign-out { color: #185849; background: transparent; margin-top: 12px; }
 .divider { margin: 16px 0; text-align: center; color: #536960; }
 [role=alert] { color: #97331f; }
 [role=status] { color: #116141; }
@@ -56,38 +55,3 @@ button:hover { background: #103f35; }
   font: 500 14px/1.4 system-ui, sans-serif;
 }
 .google img { flex: none; }
-main:has(.profile) {
-  background: linear-gradient(165deg, #def2eb, #edf6e9 110px, white 111px);
-  box-shadow: 0 12px 36px #193e3010;
-  border-radius: 24px;
-  padding-top: 52px;
-  padding-bottom: 42px;
-}
-.profile { text-align: center; }
-.avatar {
-  display: block;
-  margin: 0 auto 18px;
-  background: white;
-  padding: 5px;
-  border-radius: 50%;
-  box-shadow: 0 4px 14px #193e301a;
-}
-.profile summary { list-style: none; cursor: pointer; }
-.profile summary::-webkit-details-marker { display: none; }
-.profile h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2rem); text-wrap: balance; }
-.profile summary:hover h1 { color: #147361; }
-.profile form { text-align: left; margin-top: 20px; }
-.profile-role {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 14px;
-  padding: 5px 16px;
-  background: #e6f4ee;
-  color: #155945;
-  border-radius: 24px;
-  font-size: .875rem;
-  font-weight: 600;
-}
-footer form { justify-items: center; }
-footer .sign-out { width: auto; font-weight: 500; margin: 4px 0 0; }

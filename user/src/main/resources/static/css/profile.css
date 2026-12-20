@@ -1,0 +1,112 @@
+:root {
+  --ink: #143b34;
+  --muted: #526e65;
+  --line: #dce7df;
+  --green: #165c4d;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: var(--ink);
+  background: #f5f7f2;
+}
+* { box-sizing: border-box; }
+body, h1, h2, h3, dl, dd, p { margin: 0; }
+main { width: min(760px, 100% - 32px); margin: 18px auto 44px; }
+a, button, summary {
+  font: 600 .9rem/1.5 system-ui, sans-serif;
+  color: var(--green);
+  text-decoration: none;
+  cursor: pointer;
+}
+button { background: none; border: 0; padding: 0; }
+a:hover, summary:hover, button:hover { text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #22867c; outline-offset: 4px; }
+nav, .identity, .actions, h2, .story, .role, .back {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+nav, h2 { justify-content: space-between; }
+nav { flex-wrap: wrap; }
+nav a, nav button { padding: 10px 0; }
+[rel=next] { margin-left: auto; }
+.back, .role { gap: 6px; }
+.back span { font-size: 1.4rem; }
+header, section {
+  --pad: clamp(18px, 4vw, 32px);
+  margin: 14px 0;
+  padding: var(--pad);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: 0 4px 18px #18352b04;
+}
+header {
+  background: radial-gradient(ellipse at 92% -50%, #f8efc5, transparent 63%),
+              linear-gradient(120deg, #dcf2ea, #f3f8e9);
+}
+.identity { flex-wrap: wrap; gap: 20px; }
+.identity > div { flex: 1 1 180px; min-width: 0; }
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  aspect-ratio: 1;
+  background: linear-gradient(145deg, #268377, #104038);
+  color: white;
+  border: 4px solid white;
+  border-radius: 50%;
+  font: 600 2rem Georgia, serif;
+  box-shadow: 0 3px 12px #163c341a;
+}
+.role { font-size: .86rem; font-weight: 650; color: var(--green); }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.17; overflow-wrap: anywhere; }
+h1 { margin: 5px 0; font-size: clamp(1.7rem, 5vw, 2.45rem); }
+h2 { font-size: 1.45rem; }
+h3 { font-size: 1.15rem; margin-block: 4px; }
+small, section p, footer { font: 400 .84rem/1.5 system-ui, sans-serif; color: var(--muted); }
+.donate, .save {
+  display: inline-flex;
+  justify-content: center;
+  gap: 8px;
+  background: var(--green);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 24px;
+}
+.donate:hover, .save:hover { background: #103f35; text-decoration: none; }
+.actions { margin-top: 20px; padding-top: 16px; border-top: 1px solid #c6ded3; flex-wrap: wrap; }
+details[open] { width: 100%; }
+details form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin-top: 14px; }
+label { flex: 1 1 220px; font-size: .9rem; }
+input { font: inherit; display: block; width: 100%; padding: 12px; border: 1px solid #809d94; border-radius: 10px; margin-top: 4px; }
+#name-help { width: 100%; }
+[role=alert] { color: #983d26; }
+dl { display: flex; margin-top: 22px; }
+dl div { display: flex; flex: 1; flex-direction: column-reverse; justify-content: flex-end; gap: 4px; }
+dl div + div { border-left: 1px solid var(--line); padding-left: 5%; }
+dt { color: var(--muted); font-size: .875rem; }
+dd { font: 600 1.8rem/1.1 Georgia, serif; }
+section p, .breakdown { margin-top: 18px; }
+.breakdown div { display: grid; grid-template-columns: 35% 1fr 30px; gap: 10px; align-items: center; font-size: .84rem; padding: 4px 0; }
+meter { width: 100%; accent-color: var(--green); }
+.breakdown strong { text-align: right; }
+.story { padding-block: 18px; color: var(--ink); }
+.story + .story { border-top: 1px solid var(--line); }
+.story:last-child { padding-bottom: 0; }
+.story img { object-fit: cover; border-radius: 10px; }
+.story:hover { text-decoration: none; }
+.story:hover h3 { color: #167468; text-decoration: underline; }
+.story small:first-child { font-weight: 600; color: var(--green); }
+footer { margin-top: 24px; text-align: center; }
+@media (max-width: 540px) {
+  .identity { gap: 12px; }
+  .identity > div { flex-basis: 130px; }
+  .avatar { width: 64px; font-size: 1.45rem; }
+  .donate { width: 100%; }
+  dl div + div { padding-left: 8px; }
+  dt { font-size: .76rem; }
+  dd { font-size: 1.26rem; }
+  .story { align-items: start; gap: 12px; }
+  .story img { width: 64px; height: 64px; margin-top: 4px; }
+  h3 { font-size: 1rem; }
+  small { font-size: .78rem; }
+}

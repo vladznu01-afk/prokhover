@@ -75,7 +75,6 @@ data class ContentProperties(
         val accent: String = "mint",
         val subcategory: String = "",
         val image: String = "",
-        val body: String,
         val lifeWheel: Boolean = false,
         val publishedOn: LocalDate? = null,
         val modifiedOn: LocalDate? = null,

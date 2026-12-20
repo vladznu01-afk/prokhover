@@ -10,7 +10,7 @@ activate_release() {
 app_is_healthy() {
     systemctl is-active --quiet prokhover.service || return 1
     local path status
-    for path in / /login /privacy /sitemap.xml /learning-mode/lever /css/prokhover.css; do
+    for path in / /login /privacy /sitemap.xml /learning-mode/lever /css/prokhover.css /css/profile.css /article/graph-theory; do
         status=$(curl --fail --silent --max-time 2 --output /dev/null --write-out '%{http_code}' \
             "http://127.0.0.1:8080$path") || return 1
         [[ $status == 200 ]] || return 1

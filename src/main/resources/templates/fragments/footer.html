@@ -14,9 +14,12 @@
          th:text="${site.pages.contact.title}">Contact us</a>
       <a href="/privacy">Privacy</a>
     </nav>
-    <a th:replace="~{fragments/footer :: support(true)}"></a>
+    <a th:replace="~{fragments/footer :: support('footer-support', 'Support the author')}"></a>
     <span class="footer-copyright">© 2026 Prokhover</span>
   </div>
+  <th:block th:replace="~{fragments/footer :: checkout}"></th:block>
+</footer>
+<th:block th:fragment="checkout">
   <dialog id="author-support" aria-labelledby="support-title" data-plan="plan_uDRqwDMFxusLL">
     <form method="dialog"><button class="support-close" aria-label="Close">×</button></form>
     <h2 id="support-title">Support the author</h2>
@@ -33,15 +36,15 @@
     <div id="support-checkout"></div>
     <a class="support-fallback" target="_blank" rel="noopener noreferrer">Open Whop Tips in a new tab</a>
   </dialog>
-  <script type="module" th:src="@{/js/author-support.js}"></script>
-</footer>
-<a data-support th:fragment="support(inFooter)" th:class="${inFooter ? 'footer-support' : null}"
+  <script type="module" th:src="@{/js/author-support.js(v=2)}"></script>
+</th:block>
+<a data-support th:fragment="support(style, label)" th:class="${style}"
    href="https://whop.com/prokhover/exp_AnpQHo34hIBQb5/app/"
-   target="_blank" rel="noopener noreferrer" aria-label="Support the author on Whop (opens in a new tab)">
-  <span aria-hidden="true">♥</span> Support the author
+   target="_blank" rel="noopener noreferrer" th:aria-label="|${label} on Whop (opens in a new tab)|">
+  <span aria-hidden="true">♥</span> <span th:text="${label}">Support the author</span>
 </a>
 <p th:fragment="articleSupport" class="article-support">
-  Enjoyed this article? <a th:replace="~{fragments/footer :: support(false)}"></a>
+  Enjoyed this article? <a th:replace="~{fragments/footer :: support(null, 'Support the author')}"></a>
 </p>
 </body>
 </html>

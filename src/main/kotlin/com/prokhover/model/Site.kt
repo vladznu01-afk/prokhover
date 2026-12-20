@@ -36,10 +36,16 @@ class Site(
     fun category(slug: String): Category? = categoriesBySlug[slug]
     fun article(slug: String): Article? = articlesBySlug[slug]
 
-    fun relatedArticles(article: Article): List<Article> {
-        val siblings = categoriesBySlug.getValue(article.category).articles
-            .filter { it.entry.subcategory == article.entry.subcategory }
-        val current = siblings.indexOf(article)
-        return (1..minOf(3, siblings.lastIndex)).map { siblings[(current + it) % siblings.size] }
+    private val relatedBySlug = buildMap {
+        for (category in categories) {
+            val topics = category.subcategories.map { it.articles }.ifEmpty { listOf(category.articles) }
+            for (siblings in topics) {
+                siblings.forEachIndexed { index, article ->
+                    put(article.entry.slug, (1..minOf(3, siblings.lastIndex)).map { siblings[(index + it) % siblings.size] })
+                }
+            }
+        }
     }
+
+    fun relatedArticles(article: Article) = relatedBySlug.getValue(article.entry.slug)
 }

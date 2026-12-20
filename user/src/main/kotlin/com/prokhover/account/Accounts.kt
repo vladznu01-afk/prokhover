@@ -13,7 +13,7 @@ import org.springframework.stereotype.Service
 import org.springframework.transaction.annotation.Transactional
 
 @Service
-class Accounts(private val users: Users, private val encoder: PasswordEncoder) : UserDetailsService {
+class Accounts(private val users: Users, private val encoder: PasswordEncoder, private val authors: ArticleAuthors) : UserDetailsService {
     override fun loadUserByUsername(username: String): Login {
         val user = users.findByUsername(username.lowercase()) ?: throw UsernameNotFoundException("Unknown account")
         return Login(user.username!!, user.passwordHash!!, user.role.authorities())
@@ -38,9 +38,9 @@ class Accounts(private val users: Users, private val encoder: PasswordEncoder) :
         }
         // A Google subject identifies a user even when the contact address changes.
         val account = users.findByGoogleSubject(subject) ?: run {
-            val name = identity.fullName?.trim()?.takeIf { it.isNotBlank() } ?: "Reader"
+            val name = identity.fullName?.trim()?.takeIf(User::validName) ?: "Reader"
             try {
-                users.saveAndFlush(User.google(subject, email, name.take(80)))
+                users.saveAndFlush(User.google(subject, email, name))
             } catch (e: DataIntegrityViolationException) {
                 users.findByGoogleSubject(subject) ?: throw e
             }
@@ -54,10 +54,22 @@ class Accounts(private val users: Users, private val encoder: PasswordEncoder) :
         else -> users.findByUsername(auth.name)
     })
 
+    // Only totals are stored. No user-to-article reading history is kept.
+    @Transactional
+    fun recordOpen(auth: Authentication, articleSlug: String?) {
+        val id = requireNotNull(current(auth).id)
+        if (articleSlug == null) {
+            users.recordOpens(id, 0, 1)
+        } else {
+            users.recordOpens(id, 1, 0)
+            authors.recordView(articleSlug, id)
+        }
+    }
+
     @Transactional
     fun rename(auth: Authentication, name: String): Boolean {
         val trimmed = name.trim()
-        if (trimmed.length !in 1..80 || trimmed.any { it.isISOControl() }) return false
+        if (!User.validName(trimmed)) return false
         current(auth).displayName = trimmed
         return true
     }

@@ -10,15 +10,7 @@ version = '0.0.1-SNAPSHOT'
 description = 'prokhover'
 ext.commonmarkVersion = '0.24.0'
 
-java {
-    toolchain {
-        languageVersion = JavaLanguageVersion.of(17)
-    }
-}
-
-repositories {
-    mavenCentral()
-}
+apply from: rootProject.file('gradle/kotlin-module.gradle')
 
 dependencies {
     implementation project(':explore-mode')
@@ -26,11 +18,8 @@ dependencies {
     implementation project(':mechanics-laboratory')
     implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
-    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
-    implementation 'org.springframework.boot:spring-boot-starter-security'
-    implementation 'org.springframework.boot:spring-boot-starter-security-oauth2-client'
-    runtimeOnly 'org.postgresql:postgresql'
-    runtimeOnly 'com.h2database:h2'
+    implementation project(':user')
+    testImplementation 'org.springframework.boot:spring-boot-starter-security-oauth2-client'
     implementation "org.commonmark:commonmark:$commonmarkVersion"
     implementation "org.commonmark:commonmark-ext-gfm-tables:$commonmarkVersion"
     implementation 'org.jetbrains.kotlin:kotlin-reflect'
@@ -40,17 +29,11 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
-kotlin {
-    compilerOptions {
-        freeCompilerArgs.addAll '-Xjsr305=strict', '-Xannotation-default-target=param-property'
-    }
-}
-
 tasks.named('test') {
     useJUnitPlatform()
 }
 
-def stylesheetSources = files(['site.css', 'dropdown.css', 'landing.css'].collect {
+def stylesheetSources = files(['site.css', 'dropdown.css', 'landing.css', 'support.css'].collect {
     layout.projectDirectory.file("src/main/resources/static/css/${it}")
 })
 def stylesheetBundle = layout.buildDirectory.file('generated/site-css/prokhover.css')
