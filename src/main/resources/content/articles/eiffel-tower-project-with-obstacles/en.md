@@ -2,6 +2,8 @@ Today, the Eiffel Tower seems to be such a natural part of Paris that it is hard
 
 The tower was criticized by artists and writers, its appearance was mocked, and the project itself competed with a completely different structure even before construction began. Why did you choose the Gustave Eiffel Tower?
 
+*The images below are AI-generated illustrations of the tower’s history. They are not archival photographs.*
+
 ## 1. Why did Paris need a tower 300 meters high?
 
 ![Why did Paris need a tower 300 meters high?](/images/eiffel-tower-project-with-obstacles-point-1-side-left.avif)
@@ -14,13 +16,15 @@ Engineers Maurice Koechlin and Emil Nougier, who worked in the company of Gustav
 
 Initially, the project looked pretty rough. Later, architect Stefan Sovester reworked its appearance: added arches at the base, decorative elements and made the structure more harmonious.
 
-## 2. Why you chose the Field of Mars
+## 2. Why was the Champ de Mars chosen?
 
-The tower required a large and visible space. The choice fell on the Champ de Mars, a large square next to the Military School.
+The tower required a large and visible space. The choice fell on the Champ de Mars, an open area next to the Military School.
 
 This place has already been associated with major public events and exhibitions. The tower was supposed to be located at the entrance to the World Exhibition and actually serve as its giant gate.
 
 In addition, the open space allowed you to see the structure from different parts of Paris.
+
+The [Eiffel Tower’s official history](https://www.toureiffel.paris/en/the-monument/history) describes the competition for the 1889 World’s Fair and the proposed site on the Champ de Mars.
 
 ## 3. How Eiffel's project defeated competitors
 

@@ -47,6 +47,8 @@ The International Date Line is often pictured as a line running roughly along th
 
 Its route reflects countries’ decisions about which time and date to use. For example, in 2011 Samoa and Tokelau moved to the other side of the line and **skipped December 30**. The 31st came immediately after the 29th. This helped bring their working week into line with partners in Australia and New Zealand.
 
+Compare the bends in [this map of the International Date Line](https://www.timeanddate.com/time/dateline.html) with the straight line of longitude at 180 degrees.
+
 ## 5. Where similar times are used
 
 Time zones help people coordinate daily life with work, school, transport, and their neighbors. Their boundaries therefore do not always match geographic location or solar time precisely.

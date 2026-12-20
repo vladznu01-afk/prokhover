@@ -4,6 +4,8 @@ Of course, no single product is able to provide the body with everything necessa
 
 Here are ten products that can really claim the title of record holders.
 
+The [World Health Organization’s healthy diet guidance](https://www.who.int/en/news-room/fact-sheets/detail/healthy-diet) emphasises variety. No single food supplies everything the body needs.
+
 ## 1. Avocado - champion in healthy fats
 
 ![Avocado - champion in healthy fats](/images/ten-nutrient-rich-foods-point-1.avif)
@@ -80,9 +82,9 @@ What to replace: mackerel, sardines, herring or trout.
 
 ---
 
-## 4. Cale - record holder for vitamin K
+## 4. Kale - record holder for vitamin K
 
-![Cale - record holder for vitamin K](/images/ten-nutrient-rich-foods-point-4.avif)
+![Kale - record holder for vitamin K](/images/ten-nutrient-rich-foods-point-4.avif)
 
 Cauli leaf looks modest, but the content of some vitamins can compete with many popular vegetables.
 
@@ -96,7 +98,7 @@ In 100 g of raw keil contains approximately:
 
 Vitamin K is involved in blood clotting processes and maintaining bone health.
 
-Cale also contains carotenoids — including lutein and zeaxanthin, which accumulate in the tissues of the eye.
+Kale also contains carotenoids — including lutein and zeaxanthin, which accumulate in the tissues of the eye.
 
 **Optimal serving: * * 50-100 g**.
 
@@ -229,9 +231,9 @@ What to replace: cottage cheese, fish, poultry or other sources of complete prot
 
 ---
 
-## 10. Oatflakes - champion beta-glucan
+## 10. Rolled oats - champion beta-glucan
 
-![Oatflakes - champion beta-glucan](/images/ten-nutrient-rich-foods-point-10.avif)
+![Rolled oats - champion beta-glucan](/images/ten-nutrient-rich-foods-point-10.avif)
 
 Oats stand out among other grains due to the content of a special type of soluble fiber - beta-glucan.
 
@@ -255,7 +257,7 @@ What to replace: barley, whole grain cereals or legumes.
 
 ## The main thing is not to look for one perfect superfood.
 
-Avocados contain healthy fats, chia seeds are rich in fiber, salmon is omega-3, cale is vitamin K, and lentils help increase the amount of plant protein.
+Avocados contain healthy fats, chia seeds are rich in fiber, salmon is omega-3, kale is vitamin K, and lentils help increase the amount of plant protein.
 
 But the real power is not in one product, but in their combination.
 

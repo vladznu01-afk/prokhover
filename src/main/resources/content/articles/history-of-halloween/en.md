@@ -14,6 +14,8 @@ The date of the holiday is usually associated with a period approximately betwee
 
 Historians are wary of the claim that modern Halloween is entirely descended from Samhain. There are indeed cultural ties between the two, but the history of the holiday has been shaped over many centuries and includes a host of other influences.
 
+The [Library of Congress Halloween guide](https://guides.loc.gov/halloween) collects historical accounts that show how customs have changed over time.
+
 ## The night when the boundary between the worlds became thinner
 
 During this transition period, the boundary between the living and supernatural worlds was thought to become less certain. Spirits of the dead and various creatures from folklore could appear among people.

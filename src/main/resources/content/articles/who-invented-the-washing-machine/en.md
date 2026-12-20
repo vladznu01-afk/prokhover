@@ -4,6 +4,8 @@ People washed clothes in rivers, rubbed cloth against stones, used wooden boards
 
 But who actually invented the washing machine? This question does not have one simple answer. The modern washing machine is the result of several generations of inventors.
 
+*The machines shown here are AI-generated reconstructions. Details may differ from the original designs.*
+
 ## 1. First attempts to ease laundry
 
 The history of mechanical washing began long before the appearance of familiar machines. One of the earliest known patents related to washing devices was registered in England in 1691.
@@ -22,7 +24,7 @@ In 1767 he published a description and drawings of his washing machine. The devi
 
 Schaeffer was not only known as an inventor. He was engaged in botany, natural sciences and the study of nature. But it was his design in 1767 that became one of the most important milestones in the history of washing devices.
 
-Interestingly, Schaeffer's car has not become a common household appliance. In the eighteenth century, such mechanisms remained rare, and most people were still washed by hand.
+Interestingly, Schaeffer's washing machine has not become a common household appliance. In the eighteenth century, such mechanisms remained rare, and most people still washed clothes by hand.
 
 ## 3. James King and the appearance of the drum
 
@@ -32,7 +34,7 @@ The next important step took place almost a century later.
 
 In 1851, American inventor James King created and patented a washing machine with a rotating drum. This idea is especially important because the drum has become one of the main parts of modern washing machines.
 
-Of course, King's car wasn't powered by electricity yet. The drum had to be rotated manually. Nevertheless, the design itself was already significantly different from simple containers and wooden devices of the past.
+Of course, King's washing machine wasn't powered by electricity yet. The drum had to be rotated manually. Nevertheless, the design itself was already significantly different from simple containers and wooden devices of the past.
 
 In many ways, it was James King’s machine that became a kind of “great grandmother” of the modern washing machine. It is already possible to see a principle that decades later will be used in household appliances around the world.
 
@@ -44,7 +46,7 @@ Its principle was based on the rotation of the mechanism inside the device. This
 
 In the second half of the XIX century, such inventions became more and more. Each new machine tried to solve the same problem: how to make washing faster and save a person from having to rub and rinse clothes by hand for hours.
 
-## 5. William Blackstone and a car made for the home
+## 5. William Blackstone and a washing machine made for the home
 
 In 1874, American entrepreneur William Blackstone created another famous washing machine.
 
@@ -76,7 +78,7 @@ But the story here is a little more complicated. Various inventors and companies
 
 However, it was the Thor that became one of the first known models to show what the future of home appliances could be.
 
-## 8. Why the first electric car wasn’t completely safe
+## 8. Why the first electric washing machine wasn’t completely safe
 
 Early electric washing machines were very different from modern ones.
 

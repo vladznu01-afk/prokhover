@@ -2,6 +2,14 @@
 
 Проверка от 5 декабря 2026 года по состоянию проекта на `5896f3a`.
 
+## Update of 20 December 2026
+
+The operator confirmed in the site compliance review that they generated all 403 surviving files from the historical list below at commit `6829485`. This replaces the earlier unknown-origin classification for the 154 IT assets and 249 main-site assets, including both ant images. The removed methane image is excluded. The paths in the list identify the outputs. Original prompts, generation IDs, reference uploads and provider terms were not supplied for this group. The declaration records provenance and does not establish clearance of every reference or likeness.
+
+The articles on North Sentinel Island, the Niesen, the Eiffel Tower, the Voynich manuscript and washing machines now identify synthetic illustrations. The historical review and inventory below describe the earlier versions.
+
+The former masked character on `images/history-of-friday-the-13th-cover.avif` was replaced with an original [calendar drawing](friday-calendar.svg) for this review. Source `codex/site-compliance`, authored directly as SVG without reference images, rendered in Chromium and converted to AVIF with ImageMagick. Corresponding files in `images/previews/` are `history-of-friday-the-13th-cover-320.avif`, `history-of-friday-the-13th-cover-640.avif` and `history-of-friday-the-13th-cover-960.avif`.
+
 ## Материалы, добавленные после проверки
 
 - [Header profile icon](../src/main/resources/templates/fragments/header.html) — original inline SVG drawn directly in code for Prokhover, source `codex/user-profiles`. Circle and shoulder arc, no external artwork.

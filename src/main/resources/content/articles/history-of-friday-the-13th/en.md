@@ -10,7 +10,7 @@ Thirteen violates this system and looks like an “extra” unit. This doesn’t
 
 There is also a biblical association: at the Last Supper there were 13 people, and the thirteenth guest is traditionally considered to be Judas - a future traitor. This is one of the cultural versions, not the proven birthplace of superstition.
 
-## Why did you get a bad reputation on Friday?
+## How did Friday acquire a bad reputation?
 
 Friday has its own story. In the Christian tradition, Jesus’ crucifixion is associated with Friday, so the day received a dark symbolism. In English culture, it was also called “Hanging Day”.
 
@@ -20,13 +20,15 @@ The stories of Freya and Frigg are often cited as the source of superstition, bu
 
 Friday the 13th doesn't have one author and one birth date. At first, there were separate ideas about an unlucky number and an unfavorable Friday, and later they merged. Written evidence of this combination appears much later than the superstitions themselves.
 
+[History’s overview of Friday the 13th](https://www.history.com/articles/friday-the-13th) separates documented references to the date from later attempts to explain its origins.
+
 ## What's with the Templars?
 
 The most famous legend claims that Friday the 13th became cursed after the arrests of the Templars. On October 13, 1307, on Friday, in France, on the orders of King Philip IV, mass detentions of members of the order began. The Templars were accused of heresy and other crimes, and the order was later dissolved.
 
 The date looks like it was invented by a writer. But there is no evidence that it was the arrests that gave rise to superstition. Communication became popular much later, thanks to literature and popular culture.
 
-## XIX century: superstition comes to light
+## The superstition in the 19th century
 
 In the nineteenth century, fear of the number 13 became a public topic. The Thirteen Club was founded in New York City, where 13 people gathered to make fun of the superstition. Paradoxically, the newspapers made these meetings another way to popularize the sign.
 

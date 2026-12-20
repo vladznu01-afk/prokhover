@@ -16,11 +16,15 @@ Goats are able to distinguish between human emotions. The researchers showed the
 
 The animals avoided angry expression and approached the smiling face more willingly, examining it with their muzzle. Goats were previously thought to be mindful of body language, but this experiment showed that they could not only distinguish between emotions, but also choose pleasant ones.
 
+In [one experiment with photographs of human faces](https://pubmed.ncbi.nlm.nih.gov/30225038/), researchers compared how goats approached happy and angry expressions.
+
 ## 3. Goats don't eat everything.
 
 The myth of a goat that can eat a can has nothing to do with reality. Goats are quite picky, they just know how to find nutritious food in the most difficult conditions.
 
 They can eat tree bark, shrubs and plants that other herbivores bypass. Thanks to this, goats survive even in areas with very scant vegetation. They are much worse adapted to the tundra, deserts and aquatic environment.
+
+The [Smithsonian’s goat profile](https://nationalzoo.si.edu/animals/goat) describes the variety of plants goats browse.
 
 ## 4. Goats were domesticated about ten thousand years ago
 

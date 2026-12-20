@@ -2,7 +2,7 @@ There are legends that become especially scary in the autumn. When it gets dark 
 
 Its homeland is considered a small valley near the Hudson River in New York state. Today, this place is known as Sleepy Hollow. In the XVIII century, the events of the American War of Independence took place here, and local residents years later told a story about the ghost of a dead soldier.
 
-According to legend, he was a Hesse soldier - one of the German mercenaries who fought on the side of Great Britain. During one of the battles, a cannonball ripped off his head. The body of the deceased was buried, but the head could not be found. It was believed that his spirit could not find peace, and after his death he continued to return to the places where he had once fought.
+According to legend, he was a Hessian soldier - one of the German mercenaries who fought on the side of Great Britain. During one of the battles, a cannonball ripped off his head. The body of the deceased was buried, but the head could not be found. It was believed that his spirit could not find peace, and after his death he continued to return to the places where he had once fought.
 
 At night, people allegedly saw a rider who was racing at great speed on dark roads. Sometimes it just seemed like the wind was blowing by. But there was another, much more frightening version: the ghost would return to the place of his death every night in search of his own head and had time to return to the grave before dawn.
 
@@ -33,3 +33,5 @@ But if one late night you find yourself on an empty road and hear the measured k
 Don't turn around.
 
 Because we don't know who is going to jump next.
+
+Read [Washington Irving’s original story, The Legend of Sleepy Hollow](https://www.gutenberg.org/ebooks/41), to see which details come from the narrator and which come from village gossip.

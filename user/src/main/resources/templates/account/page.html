@@ -6,9 +6,9 @@
   <meta name="robots" content="noindex,follow">
   <meta name="referrer" content="no-referrer">
   <title th:text="|${title} — Prokhover|"></title>
-  <link th:if="${articleCount != null and articleCount > 0}" rel="stylesheet" href="/css/support.css">
+  <link th:if="${articleCount != null and articleCount > 0}" rel="stylesheet" href="/css/support.css?v=2">
   <link rel="icon" href="/favicon.svg">
-  <link rel="stylesheet" th:href="${profileRole == null ? '/css/account.css?v=2' : '/css/profile.css'}">
+  <link rel="stylesheet" th:href="${profileRole == null ? '/css/account.css?v=3' : '/css/profile.css'}">
 </head>
 <body>
   <a class="brand" href="/"><img src="/logo.svg" width="180" height="40" alt="Prokhover"></a>
@@ -16,7 +16,7 @@
     <h1 th:text="${title}"></h1>
     <th:block th:replace="${content}"></th:block>
   </main>
-  <footer><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/contact">Contact</a>
+  <footer><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a>
   </footer>
 </body>
 </html>

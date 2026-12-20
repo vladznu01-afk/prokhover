@@ -48,6 +48,8 @@ In the twenty-first century, Tuvalu has become a symbol of sea level rise. Durin
 
 In 2023, Tuvalu and Australia signed an agreement providing for the possibility of resettling some residents of Tuvalu to Australia. This was one of the most famous examples of preparations for a possible climatic relocation of the population of an entire island country.
 
+A [NASA satellite view of Funafuti Atoll](https://science.nasa.gov/earth/earth-observatory/funafuti-atoll-tuvalu-153047/) shows how little space separates the ocean from the lagoon in parts of Tuvalu.
+
 ## 7. Vanuatu - islands in the path of storms and cyclones
 
 ![vanuatu](/images/islands-that-are-gradually-disappearing-vanuatu.avif)

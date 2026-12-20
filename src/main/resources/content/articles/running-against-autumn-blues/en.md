@@ -96,6 +96,8 @@ Seasonal affective disorder is a form of depression with a seasonal nature, not 
 
 Running can be a useful part of your lifestyle, but should not replace professional help.
 
+If low mood persists or affects daily life, speak with a healthcare professional. The [National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder) explains how seasonal affective disorder is assessed and treated.
+
 ## 9 Sometimes it’s enough to just leave the house.
 
 In autumn, it is easy to wait for the right moment: when the sun looks out, it becomes warmer or the mood to play sports appears.

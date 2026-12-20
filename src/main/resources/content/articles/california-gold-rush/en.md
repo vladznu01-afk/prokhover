@@ -24,23 +24,25 @@ But this finding was of little interest to anyone. There was no mass fever.
 
 By the mid-1840s, California was undergoing major changes. After the war between the United States and Mexico, these lands came under US control.
 
-One of the people involved in the development of California was John Sutter, a Swiss by birth and owner of large land holdings.
+One of the people involved in the development of California was John Sutter, a Swiss settler and owner of large land holdings.
 
 Sutter built his own farm, developed a settlement and dreamed of creating a prosperous enterprise. He needed a sawmill to do that.
 
-Work on it was conducted near modern Sacramento. One of the people who worked there was James Marshall.
+The mill was built at Coloma on the South Fork of the American River. One of the people who worked there was James Marshall.
 
 No one could have imagined then that the usual work at a sawmill would lead to an event that would completely destroy Sutter's previous plans.
 
 ## 3. First find.
 
-On a January day in 1848, James Marshall was working at the sawmill, widening and clearing the ditch bed.
+On 24 January 1848, James Marshall was working at the sawmill, widening and clearing the ditch bed.
 
 It was then that he noticed a few grains of unusual yellow metal.
 
 The find was checked, and gradually the doubts became less and less: it was gold.
 
 This moment will go down in history as the beginning of the California Gold Rush.
+
+[California State Parks](https://www.parks.ca.gov/?page_id=23741) identifies the discovery site as Sutter’s Mill in Coloma.
 
 ## 4. Trying to keep a secret
 
@@ -58,7 +60,7 @@ One of Sutter's men spoke about the find at a market in San Francisco. After tha
 
 And it was impossible to stop him.
 
-## 5. The hearing has become a sensation.
+## 5. News of the discovery spreads
 
 ![Rumors of Gold in California](/images/california-gold-rush-news-spreads.avif)
 
@@ -82,9 +84,11 @@ Ships came to the harbor, but their crews often went almost immediately to searc
 
 According to contemporaries, about 200 abandoned ships gradually appeared in the harbor.
 
-In the summer of 1848, San Francisco was left without its own newspaper for a while: editors, publishers and typewriters also went on gold placers.
+In the summer of 1848, San Francisco was left without its own newspaper for a while: editors, publishers and typesetters also left for the goldfields.
 
 Officials, policemen, workers – it seemed that everyone wanted one thing: to get to the gold before others.
+
+The [National Park Service account of the Gold Rush](https://www.nps.gov/cali/learn/historyculture/california-gold-rush.htm) follows the rush west as news travelled beyond California.
 
 ## 7. Why 1849 was the most legendary year
 

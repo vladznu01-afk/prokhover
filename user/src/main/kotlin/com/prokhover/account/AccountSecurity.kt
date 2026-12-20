@@ -1,5 +1,10 @@
 package com.prokhover.account
 
+import jakarta.servlet.FilterChain
+import jakarta.servlet.http.HttpServletRequest
+import jakarta.servlet.http.HttpServletResponse
+import org.springframework.security.oauth2.client.web.OAuth2AuthorizationRequestRedirectFilter
+import org.springframework.web.filter.OncePerRequestFilter
 import org.springframework.beans.factory.ObjectProvider
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty
@@ -34,6 +39,7 @@ class AccountSecurity {
         http.authorizeHttpRequests {
             it.requestMatchers("/profile", "/profile/**").authenticated().anyRequest().permitAll()
         }
+        http.addFilterBefore(AccountEligibility(), OAuth2AuthorizationRequestRedirectFilter::class.java)
         http.formLogin {
             it.loginPage("/login").defaultSuccessUrl("/profile", true).failureUrl("/login?error")
         }
@@ -48,5 +54,17 @@ class AccountSecurity {
             }
         }
         return http.build()
+    }
+}
+
+// Require an age declaration before either sign-in flow, without collecting birth dates.
+private class AccountEligibility : OncePerRequestFilter() {
+    override fun shouldNotFilter(request: HttpServletRequest): Boolean =
+        !(request.servletPath == "/login" && request.method == "POST" ||
+            request.servletPath == "/oauth2/authorization/google")
+
+    override fun doFilterInternal(request: HttpServletRequest, response: HttpServletResponse, chain: FilterChain) {
+        if (request.getParameter("eligible") == "yes") chain.doFilter(request, response)
+        else response.sendRedirect("/login?age")
     }
 }

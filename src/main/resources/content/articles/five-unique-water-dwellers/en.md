@@ -32,6 +32,8 @@ His suckers aren't just Velcros. Each of them is able to feel touch and chemical
 
 Some octopuses can use objects. For example, they may carry shells or other suitable objects with them and use them as shelter. For an animal without a skeleton, this is almost a portable house.
 
+For a closer look at how suckers work, see the [Monterey Bay Aquarium’s giant Pacific octopus profile](https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus).
+
 ## 3. Axolotl is an animal that can grow lost things.
 
 ![Axolotl in the water](/images/five-unique-water-dwellers-axolotl.avif)
@@ -48,7 +50,7 @@ His natural home is Mexico. In nature, axolotls are primarily associated with th
 
 The most amazing thing is that his body doesn’t just close the wound. At the site of damage, a complex tissue repair process is started. That is why the axolotl has become an important object of scientific research related to regeneration.
 
-## 4. Shrimp Clicking: A Small Animal With a Gun Louder Than a Shot
+## 4. Snapping Shrimp: A Small Animal With a Gun Louder Than a Shot
 
 ![Clicking shrimp](/images/five-unique-water-dwellers-snapping-shrimp.avif)
 
@@ -64,7 +66,7 @@ The click is so loud that colonies of such shrimp create real underwater noise. 
 
 Shrimp doesn't just use their weapons for hunting. Such a click helps her defend the territory and scare off opponents who are much larger than herself.
 
-## 5. Archer Fish: A Hunter Who Shoots Water
+## 5. Archerfish: A Hunter Who Shoots Water
 
 ![Archer fish shoots a stream of water](/images/five-unique-water-dwellers-archerfish.avif)
 

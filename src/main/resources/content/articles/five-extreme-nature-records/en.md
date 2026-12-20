@@ -14,7 +14,7 @@ There is another feature: at night, the heat does not always have time to quickl
 
 An interesting fact: the name Death Valley appeared in the time of the first settlers, faced with extremely difficult desert conditions.
 
-## 2. Station Vostok, Antarctica - the coldest place
+## 2. Vostok Station, Antarctica - the coldest place
 
 ![Vostok Station in Antarctica](/images/five-extreme-nature-records-vostok-station.avif)
 
@@ -29,6 +29,8 @@ In winter, the sun does not heat the surface, the sky can remain clear, and snow
 In such conditions, the surface of the Earth literally loses heat.
 
 It is interesting to imagine the scale: the difference between official heat and cold records is almost 146 °C.
+
+The [World Meteorological Organization’s table of extremes (PDF)](https://wmo.int/sites/default/files/2024-01/Table_Extreme_Records_30Jan2024.pdf#page=1) lists the stations, dates and measured air temperatures for these records.
 
 ## 3. Cherrapunji, India - a place of incredible rains
 

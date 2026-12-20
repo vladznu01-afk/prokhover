@@ -18,6 +18,8 @@ Instead of each bee being able to do everything, the colony operates as a system
 
 This is why researchers often view the bee family not just as a group of insects, but as a complex social system.
 
+Compare a honey bee colony with the bumble bee colonies in [Penn State’s guide to social bees](https://extension.psu.edu/common-social-bees-and-wasps-of-pennsylvania-behavior-lifecycle-and-management). Colony size and the way bees survive winter vary by species.
+
 ## 2. An amazing way to transmit information
 
 One of the most famous features of honey bees is the so-called wagging dance.

@@ -1,5 +1,7 @@
 Suppose you find a drawing of a plant with a single word beside it. Is that the plant’s name, a description of its colour or an instruction to use its roots? In the **Voynich manuscript**, even the most detailed illustration leaves that question open. A picture offers clues, but several readings can fit the same picture.
 
+*The illustrations here are AI-generated examples. For the actual manuscript pages, see the Yale collection linked below.*
+
 ## Why the book bears a bookseller’s name
 
 In 1912 rare book dealer Wilfrid Voynich acquired the illustrated volume that now bears his name. Its author remains unknown. Yale University’s Beinecke Library keeps it under the shelf mark [Beinecke MS 408](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript). That number identifies the volume even when catalogues use different titles.
@@ -22,7 +24,7 @@ Researchers compare the way individual writers form the same sign across many pa
 
 ## Why a pattern can fall short of a translation
 
-![A closer look at the manuscript’s signs](/images/voynich-manuscript-unreadable-book-point-6-side-right.avif)
+![Imagined examples of manuscript symbols](/images/voynich-manuscript-unreadable-book-point-6-side-right.avif)
 
 In 2013 Marcelo Montemurro and Damián Zanette examined how groups of signs were distributed through the book. Some clustered in particular sections. Their [study in PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0066344) found patterns consistent with meaningful organisation.
 

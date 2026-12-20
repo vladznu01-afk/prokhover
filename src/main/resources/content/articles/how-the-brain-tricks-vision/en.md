@@ -12,6 +12,8 @@ In this case, the brain constantly uses previous experience and assumes what is 
 
 But sometimes this assumption is wrong - and there is an illusion.
 
+The [National Eye Institute](https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work) traces the path from light entering the eye to nerve signals reaching the brain.
+
 ## 2. Why the Same Things May Look Different
 
 ![Why the Same Things May Look Different](/images/how-the-brain-tricks-vision-point-2-side-right.avif)

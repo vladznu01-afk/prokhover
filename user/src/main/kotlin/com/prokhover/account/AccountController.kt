@@ -25,10 +25,15 @@ class AccountController(
     fun register(auth: Authentication?) = if (auth == null) "account/register" else "redirect:/profile"
 
     @PostMapping("/register")
-    fun register(@RequestParam username: String, @RequestParam password: String, auth: Authentication?): String {
+    fun register(@RequestParam username: String, @RequestParam password: String,
+                 @RequestParam(required = false) eligible: String?, auth: Authentication?): String {
         if (auth != null) return "redirect:/profile"
+        if (eligible != "yes") return "redirect:/register?age"
         return if (accounts.register(username, password)) "redirect:/login?registered" else "redirect:/register?error"
     }
+
+    @GetMapping("/terms")
+    fun terms() = "account/terms"
 
     @GetMapping("/privacy")
     fun privacy() = "account/privacy"

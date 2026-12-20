@@ -16,6 +16,8 @@ Interestingly, algae can be not only an independent product.
 
 They produce substances that help to change the properties of other products.
 
+[NOAA’s guide to seaweed](https://oceanservice.noaa.gov/facts/seaweed.html) explains why the name covers many different kinds of marine algae.
+
 ## 2. From algae make jelly and thickeners
 
 Some algae literally turn into a kind of natural “thickener”.

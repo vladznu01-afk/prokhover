@@ -12,6 +12,8 @@ A small portion of the mass is converted into energy. It is this energy that eve
 
 Every second, hundreds of millions of tons of hydrogen are converted into helium in the Sun’s core. Through this process, the star has been emitting huge amounts of energy for billions of years.
 
+[NASA’s guide to the Sun](https://science.nasa.gov/sun/facts/) explains how fusion releases energy in the core and how that energy reaches the surface.
+
 ## 2. Why the sun doesn’t shine the same every day
 
 At first glance, it may seem that the sun is always the same. However, its surface is constantly changing.
@@ -55,6 +57,8 @@ This is clearly seen from the observations of recent months. In February 2026, f
 Strong outbreaks were observed later. NASA has reported powerful events in March, April, June and other months of 2026.
 
 That is, now the Sun is not "dying" and there is nothing unusual for a star of this age. It is experiencing a natural period of increased magnetic activity.
+
+The [October 2024 announcement by NASA and NOAA](https://science.nasa.gov/svs/nasa-noaa-announce-that-the-sun-has-reached-the-solar-maximum-period/) describes solar maximum as a period of elevated activity. The exact peak can only be identified later.
 
 ## 5. What is a solar flare?
 

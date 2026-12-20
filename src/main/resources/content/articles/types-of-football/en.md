@@ -1,8 +1,8 @@
 When we hear the word football, most people think of a large green field, two teams of 11 players and a goal. But football is a whole world of different sports games. Somewhere instead of grass sand, somewhere play indoors, and somewhere the ball can not only kick, but also throw with your hands.
 
-## 1. Classical football
+## 1. Association football
 
-![Classical football](/images/types-of-football-point-1.avif)
+![Association football](/images/types-of-football-point-1.avif)
 
 Modern football in its usual form was formed in England in the XIX century. In 1863, the Football Association was formed and began to establish uniform rules of the game. It was then that football gradually separated from other types of ball games, in which it was allowed, for example, to carry the ball with his hands.
 
@@ -11,6 +11,8 @@ Today, two teams of 11 people play classical football. The main goal is to score
 Football has become the most popular sport in the world. The main international competition is the FIFA World Cup, which has been held since 1930.
 
 Interestingly, there is no single mandatory field size in football. The rules allow for a certain range of length and width, so stadium sizes can vary.
+
+[The Football Association’s history](https://www.thefa.com/about-football-association/who-we-are/history) traces the effort to agree on a common set of rules in England in 1863.
 
 ## 2. Beach football
 
@@ -48,7 +50,7 @@ The Canadian version also uses a system of three tries to advance the ball, wher
 
 Both games share common roots, but have evolved independently over time. Today, Canadian football remains an important part of the country’s sports culture.
 
-## 5. futsal
+## 5. Futsal
 
 ![futsal](/images/types-of-football-point-5.avif)
 
@@ -60,7 +62,7 @@ Because of the small space, players are always close to each other. Therefore, t
 
 Futsal has become so popular that today the FIFA World Futsal Championship is being held.
 
-## 6. rugby
+## 6. Rugby union
 
 Rugby is often referred to as a relative of football and it has historical grounds.
 
@@ -88,15 +90,15 @@ Because of the huge field, players have to run a lot, so Australian football is 
 
 The main competition is the AFL, a professional Australian league.
 
-## 8. rugbilig
+## 8. Rugby league
 
 Rugby League is similar to rugby union but differs in rules and tactics.
 
 There are 13 players on the team. The game is built around a sequence of captures: the team receives a limited number of attempts to advance, after which it must transfer possession to an opponent.
 
-Because of this, rugbyl has a very high speed. Players are constantly trying to break through the defense, and after several clashes, teams quickly change the direction of attack.
+Because of this, rugby league is fast-paced. Players are constantly trying to break through the defense, and after several clashes, teams quickly change the direction of attack.
 
-Rugbiling is especially popular in Australia, England and some other countries.
+Rugby league is especially popular in Australia, England and some other countries.
 
 ## 9. Gaelic football
 
@@ -104,7 +106,7 @@ Gaelic football is a traditional Irish sport that combines elements of football,
 
 There are two teams of 15 players on the field. Players can move around with the ball in their hands, but there are limits on the number of steps. The ball can be struck with a foot or hand, and the hand transfer is performed by a special movement.
 
-The gates here are unusual: above the football gate there are also high racks, similar to a rugby gate.
+The posts extend above the crossbar, allowing players to score above or below it.
 
 There are two main ways to score points. If the ball hits the bottom of the goal, the team receives more points, and if it passes between the top racks - one point.
 

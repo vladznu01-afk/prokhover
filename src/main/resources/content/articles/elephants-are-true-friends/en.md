@@ -8,6 +8,8 @@ However, even within a larger family, elephants choose those with whom they spen
 
 Such relationships can resemble human friendship: among the many acquaintances there are those with whom the animal prefers to spend time over and over again.
 
+[WWF’s account of elephant social life](https://www.worldwildlife.org/species/elephant/) describes how females and their young live together in family groups.
+
 ## 2. Elephants recognize each other years later.
 
 ![Elephants recognize each other years later.](/images/elephants-are-true-friends-memory.avif)
@@ -25,6 +27,8 @@ One of the most unusual discoveries in recent years is the voice communication o
 Simply put, some elephant sounds can perform a function that is remotely similar to a name. When one elephant addresses a particular relative, it uses not just a general signal but an individual appeal.
 
 This is particularly interesting because the ability to use such voice tags is extremely rare in animals. It suggests that the social world of elephants requires much more complex communication than just warning about danger or finding herd members.
+
+Researchers are still studying which calls identify an individual. [Playback experiments with African elephants](https://www.smithsonianmag.com/smart-news/african-elephants-may-call-each-other-by-name-180984521/) tested how elephants responded to calls directed at them.
 
 ## 4. How elephants comfort each other
 
@@ -46,7 +50,7 @@ Shirley and Jenny immediately began to actively interact: they made sounds, reac
 
 It’s impossible to say with certainty how well they “remembered” their first meeting decades later. But their story has become one of the best-known examples of how strong relationships between elephants can be.
 
-## 6. A friend gets to know in trouble
+## 6. How elephants help each other in trouble
 
 ![Elephants help their relatives](/images/elephants-are-true-friends-helping.avif)
 

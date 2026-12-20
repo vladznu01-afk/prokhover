@@ -32,3 +32,7 @@
   text-underline-offset: .2em;
 }
 .support-fallback:not([hidden]) { display: inline-block; margin-top: 10px; }
+
+#author-support .age-check { display: flex; align-items: center; gap: 8px; margin-block: 16px; }
+#author-support .age-check input { width: 20px; height: 20px; accent-color: #185849; }
+#author-support a { color: #155945; text-decoration: underline; }

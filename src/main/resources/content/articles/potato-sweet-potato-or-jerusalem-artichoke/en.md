@@ -12,9 +12,9 @@ Potatoes are grown in many countries of the world, so it has long become a commo
 
 What is useful: it saturates well, gives the body carbohydrates and is a good source of potassium. Baked or boiled potatoes without a large amount of oil is a full-fledged version of the side dish.
 
-## 2. batat
+## 2. Sweet potato
 
-![batat](/images/potato-sweet-potato-or-jerusalem-artichoke-sweet-potato.avif)
+![Sweet potato](/images/potato-sweet-potato-or-jerusalem-artichoke-sweet-potato.avif)
 
 Sweet potatoes, or sweet potatoes, botanically has nothing to do with potatoes. It's a plant of the bunny family. It is grown mainly in the warm regions of Asia, Africa, America and Oceania.
 
@@ -24,17 +24,19 @@ Taste: noticeably sweeter than potatoes, especially after baking. It can resembl
 
 Sweet potatoes are especially well suited for baking: on the outside, they can be slightly caramelized, and inside it becomes very soft and sweet.
 
-## 3. Topinambur
+## 3. Jerusalem artichoke
 
-![Topinambur](/images/potato-sweet-potato-or-jerusalem-artichoke-jerusalem-artichoke.avif)
+![Jerusalem artichoke](/images/potato-sweet-potato-or-jerusalem-artichoke-jerusalem-artichoke.avif)
 
-Topinambur is an unusual tuber that looks more like the root of ginger. It is grown in many temperate regions, including Europe and North America.
+Jerusalem artichoke is an unusual tuber that looks more like the root of ginger. It is grown in many temperate regions, including Europe and North America.
 
 Its main difference from potatoes is a large amount of inulin, a dietary fiber that is not digested in the upper intestines and can serve as food for beneficial gut bacteria. Also, Jerusalem artichoke contains potassium, iron and other minerals.
 
 Taste: sweet, tender, with a slight nutty tint. After baking, it becomes especially soft and aromatic.
 
-Topinambur can be cooked, baked, fried and used to make puree. However, large amounts of inulin can cause bloating and gas formation in sensitive people, so it is best to start with a small portion.
+Jerusalem artichoke can be cooked, baked, fried and used to make puree. However, large amounts of inulin can cause bloating and gas formation in sensitive people, so it is best to start with a small portion.
+
+The [University of California guide to sunchokes](https://ucanr.edu/site/uc-marin-master-gardeners/document/sunchoke-or-jerusalem-artichoke) uses another common name for the Jerusalem artichoke.
 
 ## 4. Potatoes, sweet potatoes and Jerusalem artichoke - compare
 
@@ -62,11 +64,11 @@ The baked tubers become soft inside and acquire a pleasant nutty taste.
 
 ## 6. Cassava, taro and yams – “potatoes” of other countries
 
-![Cassava, tarot and yam.](/images/potato-sweet-potato-or-jerusalem-artichoke-other-root-crops.avif)
+![Cassava, taro and yam.](/images/potato-sweet-potato-or-jerusalem-artichoke-other-root-crops.avif)
 
 There are other starchy tubers, which in different countries use about the same as we potatoes.
 
-### manioc
+### Cassava
 
 Cassava, or cassava, is a large starchy root vegetable with white flesh. It is especially grown in Africa, South America and Southeast Asia.
 
@@ -74,13 +76,13 @@ To taste, cooked cassava resembles potatoes, but it is more dense and starchy. I
 
 Important: raw cassava can not be eaten - it must be properly cleaned and cooked.
 
-### tarot
+### Taro
 
-Tarot is a tuber with brown skin and light flesh, sometimes with purple streaks. It is grown in tropical and subtropical regions of Asia, Africa, Oceania and the Caribbean.
+The edible part of taro is a corm with brown skin and light flesh, sometimes with purple streaks. It is grown in tropical and subtropical regions of Asia, Africa, Oceania and the Caribbean.
 
-After cooking, the tarot becomes soft and starchy. Its taste is usually described as tender, slightly nutty and resembling potatoes.
+After cooking, the taro becomes soft and starchy. Its taste is usually described as tender, slightly nutty and resembling potatoes.
 
-Tarot is used for soups, mashed potatoes, side dishes and various desserts.
+Taro is used for soups, mashed potatoes, side dishes and various desserts.
 
 ### yams
 
