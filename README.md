@@ -12,6 +12,14 @@ Use JDK 17 and the Gradle wrapper included in the repository.
 
 Open [the home page](http://localhost:8080/). On Windows, run `gradlew.bat bootRun`.
 
+## User accounts
+
+Open `/login` to sign in or create a username and password. A private profile at `/profile` lets users edit their display name. Local runs and CI default to an in-memory H2 database that resets on restart. Hibernate creates or updates the mapped `site_users` table at startup.
+
+Production uses a dedicated PostgreSQL schema. Provide `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD` and `SERVER_SERVLET_SESSION_COOKIE_SECURE=true` through the root-only systemd environment file `/etc/prokhover/database.env`. Back up the database before schema changes.
+
+Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` together in `/etc/prokhover/google.env` for Google sign-in. The web client callback is `https://prokhover.com/login/oauth2/code/google`. Leave these variables unset locally. Never commit the Google client JSON. The service reads the files on restart. Google and password accounts are separate. No password recovery or account linking is provided.
+
 ## Seasonal themes
 
 Set `prokhover.theme` at startup to apply one theme across the site, including lessons and the 404 page. The default in `application.yml` is `new-year`. Set `prokhover.theme=none` for the standard design. Unknown names also use the standard design.

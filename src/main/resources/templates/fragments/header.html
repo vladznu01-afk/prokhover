@@ -48,6 +48,8 @@
       </span>
       <span class="learning-label" th:text="${site.labels.learningMode}">Learning mode</span>
     </a>
+    <a class="account-link" href="/login" th:href="${signedIn == true ? '/profile' : '/login'}"
+       th:text="${signedIn == true ? 'Profile' : 'Sign in'}">Sign in</a>
   </div>
 </header>
 <svg th:fragment="categoryIcon(slug)" class="nav-category-icon" width="18" height="18"

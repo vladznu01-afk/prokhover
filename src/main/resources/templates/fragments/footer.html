@@ -12,6 +12,7 @@
          th:text="${site.pages.about.title}">About us</a>
       <a th:href="@{${language.url('/contact')}}" th:aria-current="${localizedPath == '/contact' ? 'page' : null}"
          th:text="${site.pages.contact.title}">Contact us</a>
+      <a href="/privacy">Privacy</a>
     </nav>
     <a th:replace="~{fragments/footer :: support(true)}"></a>
     <span class="footer-copyright">© 2026 Prokhover</span>

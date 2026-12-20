@@ -1,0 +1,79 @@
+package com.prokhover.account
+
+import org.junit.jupiter.api.Test
+import org.springframework.beans.factory.annotation.Autowired
+import org.springframework.boot.test.context.SpringBootTest
+import org.springframework.boot.test.web.server.LocalServerPort
+import org.springframework.security.oauth2.core.OAuth2AuthenticationException
+import org.springframework.security.oauth2.core.oidc.OidcIdToken
+import org.springframework.security.oauth2.core.oidc.user.DefaultOidcUser
+import org.springframework.security.core.authority.SimpleGrantedAuthority
+import java.net.CookieManager
+import java.net.URI
+import java.net.http.HttpClient
+import java.net.http.HttpRequest
+import java.net.http.HttpResponse
+import kotlin.test.assertEquals
+import kotlin.test.assertFailsWith
+import kotlin.test.assertFalse
+import kotlin.test.assertNotNull
+import kotlin.test.assertTrue
+
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+class AccountTests {
+    @Autowired private lateinit var accounts: Accounts
+    @Autowired private lateinit var users: Users
+    @LocalServerPort private var port: Int = 0
+
+    private val browser = HttpClient.newBuilder().cookieHandler(CookieManager()).build()
+
+    private fun request(path: String, data: String? = null): HttpResponse<String> {
+        val builder = HttpRequest.newBuilder(URI.create("http://127.0.0.1:$port$path"))
+        if (data != null) builder.header("Content-Type", "application/x-www-form-urlencoded")
+            .POST(HttpRequest.BodyPublishers.ofString(data))
+        return browser.send(builder.build(), HttpResponse.BodyHandlers.ofString())
+    }
+
+    private fun csrf(path: String): String {
+        val page = request(path).body()
+        return assertNotNull(Regex("""name="_csrf" value="([^"]+)"""").find(page)).groupValues[1]
+    }
+
+    @Test
+    fun `only the signed-in user can edit their own private profile`() {
+        assertEquals(302, request("/profile").statusCode())
+        val password = "test-passphrase-01234"
+        val data = "username=TestReader&password=$password"
+        assertEquals(403, request("/register", data).statusCode())
+        assertEquals(302, request("/register", "$data&_csrf=${csrf("/register")}").statusCode())
+        val reader = assertNotNull(users.findByUsername("testreader"))
+        assertFalse(reader.passwordHash == password)
+        assertFalse(accounts.register("TESTREADER", password))
+        assertFalse(accounts.register("another", "short"))
+        val signedIn = request("/login", "$data&_csrf=${csrf("/login")}")
+        assertTrue(signedIn.headers().firstValue("location").orElseThrow().endsWith("/profile"))
+        assertEquals(403, request("/profile", "displayName=Blocked").statusCode())
+        request("/profile", "displayName=Alice&_csrf=${csrf("/profile")}")
+        assertEquals("Alice", users.findByUsername("testreader")?.displayName)
+        assertTrue("Alice" in request("/profile").body())
+        request("/logout", "_csrf=${csrf("/profile")}")
+        assertEquals(302, request("/profile").statusCode())
+    }
+
+    @Test
+    fun `Google accounts require verified email and are identified by subject`() {
+        fun identity(subject: String, verified: Boolean = true) = DefaultOidcUser(
+            listOf(SimpleGrantedAuthority("ROLE_USER")),
+            OidcIdToken.withTokenValue("fixture").subject(subject).claim("name", "Pat")
+                .claim("email", "reader@example.org").claim("email_verified", verified).build()
+        )
+        assertFailsWith<OAuth2AuthenticationException> { accounts.signInWithGoogle(identity("unverified", false)) }
+        accounts.signInWithGoogle(identity("subject1"))
+        val first = assertNotNull(users.findByGoogleSubject("subject1"))
+        accounts.signInWithGoogle(identity("subject1"))
+        assertEquals(first.id, users.findByGoogleSubject("subject1")?.id)
+        accounts.signInWithGoogle(identity("subject2"))
+        assertTrue(first.id != users.findByGoogleSubject("subject2")?.id)
+        assertEquals(null, first.passwordHash)
+    }
+}
