@@ -15,6 +15,10 @@ prokhover:
         layout: sequence
         illustration:
           src: /images/learning/fire-layouts.avif
+          panels:
+            teepee: { left: 0, width: 495, alt: "An opening between the leaning twigs exposes curls of tinder at the base." }
+            log-cabin: { left: 495, width: 502, alt: "Pairs of logs cross at the corners around a hollow center filled with tinder." }
+            top-down: { left: 997, width: 539, alt: "Twigs and shavings rest on alternating layers of split wood." }
           width: 1536
           height: 680
           alt:

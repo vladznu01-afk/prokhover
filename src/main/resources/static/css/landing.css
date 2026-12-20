@@ -238,7 +238,7 @@
 
 .landing-topics ul {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   column-gap: clamp(12px, 2.5vw, 32px);
 }
 
@@ -270,7 +270,7 @@
 @media (max-width: 900px) {
   .feature-link { grid-template-columns: minmax(0, 1fr); }
   .landing-stories { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .landing-topics ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .landing-topics ul, .directory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 680px) {
@@ -306,7 +306,7 @@
 
 .directory-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   column-gap: clamp(16px, 4vw, 44px);
 }
 
@@ -326,6 +326,10 @@
 
 .directory-card:nth-child(-n+2) { border-top: 1px solid #e1eaeb; }
 
+@media (min-width: 901px) {
+  .directory-card { border-top: 1px solid #e1eaeb; }
+}
+
 .directory-arrow { color: #557276; }
 .directory-card:hover .directory-arrow { color: #145e60; }
 
@@ -342,6 +346,7 @@
 .directory-card[data-category="science"] { --icon-bg: #e3effb; --icon-ink: #305f9e; }
 .directory-card[data-category="culture"] { --icon-bg: #f8e6f0; --icon-ink: #98406d; }
 .directory-card[data-category="geography-nature"] { --icon-bg: #def2ef; --icon-ink: #216c66; }
+.directory-card[data-category="it-tech"] { --icon-bg: #eee9fa; --icon-ink: #59458c; }
 
 .directory-name {
   font: 600 16px/1.2 system-ui, sans-serif;

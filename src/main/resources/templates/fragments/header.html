@@ -8,16 +8,16 @@
       <span class="brand-name">Prokhover</span>
     </a>
     <nav class="category-nav" th:aria-label="${site.labels.mainNavigation}">
-      <div class="nav-item" th:each="item : ${site.categories}">
+      <div class="nav-item" th:each="item : ${site.navigation}">
         <a class="nav-link" th:href="@{${language.url('/category/' + item.slug)}}"
            th:title="${item.name != item.shortName ? item.name : null}"
            th:aria-current="${item.slug == active ? 'true' : null}">
           <svg th:replace="~{fragments/header :: categoryIcon(${item.slug})}"></svg>
           <span th:text="${item.shortName}">Category</span>
         </a>
-        <div class="dropdown" th:if="${!item.subcategories.empty}">
-          <a th:each="sub : ${item.subcategories}"
-             th:href="@{${language.url('/category/' + item.slug + '/' + sub.slug)}}"
+        <div class="dropdown" th:classappend="${item.slug == 'it-tech' ? 'course-dropdown' : null}" th:if="${!item.links.empty}">
+          <a th:each="sub : ${item.links}"
+             th:href="@{${language.url(sub.path)}}"
              th:text="${sub.name}">Subcategory</a>
         </div>
       </div>
@@ -27,7 +27,7 @@
         <span th:text="${site.labels.mainNavigation}">Categories</span>
       </summary>
       <nav class="category-menu-links" th:aria-label="${site.labels.mainNavigation}">
-        <a class="category-menu-item" th:each="item : ${site.categories}"
+        <a class="category-menu-item" th:each="item : ${site.navigation}"
            th:href="@{${language.url('/category/' + item.slug)}}"
            th:aria-current="${item.slug == active ? 'true' : null}">
           <svg th:replace="~{fragments/header :: categoryIcon(${item.slug})}"></svg>

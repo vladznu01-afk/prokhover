@@ -24,6 +24,10 @@ prokhover:
         layout: sequence
         illustration:
           src: /images/learning/water-treatment.avif
+          panels:
+            sediment: { left: 0, width: 340, alt: "A layer of silt has settled at the bottom of the jar." }
+            boiling: { left: 340, width: 648, alt: "Large bubbles break across the entire surface of the water." }
+            storage: { left: 988, width: 308, alt: "A screw cap seals the clean bottle." }
           width: 1296
           height: 864
           alt:

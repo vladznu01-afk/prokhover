@@ -6,7 +6,7 @@
 <main class="directory-page shell">
   <h1 th:text="${site.labels.mainNavigation}">Categories</h1>
   <div class="directory-grid">
-    <a class="directory-card" th:each="category : ${site.categories}" th:attr="data-category=${category.slug}"
+    <a class="directory-card" th:each="category : ${site.navigation}" th:attr="data-category=${category.slug}"
        th:href="@{${language.url('/category/' + category.slug)}}">
       <span class="directory-icon" aria-hidden="true">
         <svg width="26" height="26" fill="none" stroke="currentColor"

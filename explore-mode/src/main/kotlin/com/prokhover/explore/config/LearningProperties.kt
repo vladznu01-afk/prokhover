@@ -39,12 +39,16 @@ data class LearningProperties(
         val src: String,
         val width: Int,
         val height: Int,
-        val alt: Map<String, String> = emptyMap()
+        val alt: Map<String, String> = emptyMap(),
+        val panels: Map<String, Panel> = emptyMap()
     ) {
         init {
             require(width > 0 && height > 0) { "Illustration dimensions must be positive" }
         }
     }
+
+    // Horizontal bounds in source pixels for illustrations shared by several notes.
+    data class Panel(val left: Int, val width: Int, val alt: String)
 
     data class Point(val x: Int, val y: Int) {
         init {

@@ -1,6 +1,8 @@
 package com.prokhover.service
 
 import com.prokhover.config.ContentProperties
+import com.prokhover.it.service.ItCatalogService
+import com.prokhover.model.SiteRoutes
 import com.prokhover.model.Article
 import com.prokhover.model.Category
 import com.prokhover.model.Site
@@ -18,6 +20,7 @@ import org.springframework.stereotype.Service
 class ContentService(
     properties: ContentProperties,
     catalog: ArticleCatalog,
+    itCatalog: ItCatalogService,
     parser: Parser,
     renderer: HtmlRenderer
 ) {
@@ -70,7 +73,9 @@ class ContentService(
             "Duplicate article slug in ${language.code}"
         }
         logger.info("Loaded {} categories and {} articles in {}", categories.size, articles.size, language.code)
-        Site(source.labels, source.pages, categories, articles, properties.editorPicks)
+        Site(source.labels, source.pages, categories, articles, properties.editorPicks, itCatalog.courses.map {
+            Site.NavigationLink(it.title.en, SiteRoutes.course(it.slug))
+        })
     }
 
     init {

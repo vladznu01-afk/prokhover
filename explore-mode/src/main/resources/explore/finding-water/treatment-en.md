@@ -14,13 +14,23 @@ Start timing when bubbles break continuously across the surface. Keep the water 
 
 Let the water cool in the covered pot. With clean hands, pour it into a clean, sanitized drinking bottle and close the cap. A rinse with untreated stream water would introduce germs again.
 
-## What if there is no stove?
+## Treating water without a stove
 
-The next best option is to **filter the water and then disinfect it**. A portable filter traps particles in small openings. Check the label for the organisms it removes. Many hiking filters can trap parasites while allowing viruses to pass through.
+#### 1. Filter the water
 
-| Method after filtration | What affects the result |
-| --- | --- |
-| Drinking-water disinfectant tablets | Match the dose to the volume of water and observe the full waiting time on the label. Iodine alone works poorly against some parasites. |
-| Portable ultraviolet water purifier | Suspended particles can shield germs from the light. Use clear, filtered water and complete the device’s treatment cycle for the specified volume. |
+Check which organisms your filter removes. Many hiking filters trap parasites but let viruses through. The filtered water still needs disinfection.
 
-For a comparison of filter ratings and disinfectants, see the [CDC guide to treating water on the trail](https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html).
+#### 2. Choose one disinfection method
+
+<dl class="lesson-options">
+  <div>
+    <dt>Drinking-water tablets</dt>
+    <dd>Use the dose specified for your volume of water. Wait the full time on the label before drinking. Iodine alone works poorly against some parasites.</dd>
+  </div>
+  <div>
+    <dt>Portable UV purifier</dt>
+    <dd>Use clear, filtered water. Particles can shield germs from ultraviolet light. Run the full treatment cycle for the volume your device specifies.</dd>
+  </div>
+</dl>
+
+[Compare filters and disinfectants in the CDC guide](https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html)

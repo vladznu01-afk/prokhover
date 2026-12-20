@@ -35,7 +35,7 @@
       </div>
 
       <div class="lesson-body">
-        <figure class="lesson-figure">
+        <figure class="lesson-figure" th:if="${lesson.illustration.panels.isEmpty()}">
           <img th:src="@{${lesson.illustration.src}}" th:width="${lesson.illustration.width}"
                th:height="${lesson.illustration.height}" th:alt="${lesson.illustration.alt[language.code] ?: ''}"
                th:loading="${status.first ? 'eager' : 'lazy'}" th:fetchpriority="${status.first ? 'high' : null}">
@@ -52,6 +52,14 @@
 
         <ul class="lesson-notes" role="list" th:unless="${lesson.notes.isEmpty()}">
           <li class="lesson-note" th:each="note, iter : ${lesson.notes}" th:id="|${notePrefix}${note.id}|" tabindex="-1">
+            <div class="lesson-panel" th:if="${!lesson.illustration.panels.isEmpty()}"
+                 th:with="art=${lesson.illustration}, panel=${art.panels[note.id]}">
+              <div th:style="|aspect-ratio: ${panel.width} / ${art.height}|">
+                <img th:src="@{${art.src}}" th:alt="${panel.alt}" loading="lazy" decoding="async"
+                     th:width="${art.width}" th:height="${art.height}"
+                     th:style="|width: ${100.0 * art.width / panel.width}%; left: -${100.0 * panel.left / panel.width}%;|">
+              </div>
+            </div>
             <span class="lesson-note-number" th:if="${numbered}" aria-hidden="true" th:text="${iter.count}">1</span>
             <div>
               <h2 class="lesson-subheading" th:if="${status.first}" th:text="${note.section.title}">Detail</h2>

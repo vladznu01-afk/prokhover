@@ -1,18 +1,30 @@
 # Which campfire should you build?
 
-Where would you put the first flame? Look for the curled wood shavings in each picture. These shavings are **tinder**, the material that catches first. Thin dry sticks called **kindling** carry the flame from the tinder to larger pieces of wood.
+Look for the curled wood shavings in each drawing. These are **tinder**, the first material to catch fire. Thin sticks called **kindling** carry the flame to the larger wood.
 
-## Teepee for a quick start {#teepee}
+## Teepee {#teepee}
 
-If you have a handful of dry twigs, lean them together over the tinder. Leave an opening at the base for air. The rising flame warms several twigs at once, so they catch quickly. Have a few slightly thicker sticks ready before the thin ones burn away.
+**For a quick start**
 
-## Log cabin for an open center {#log-cabin}
+Lean dry twigs together over the tinder. Leave an opening at the base so air can reach the flame.
 
-Choose this when you have short logs of similar length. Lay two parallel logs apart and rest two more across their ends. The corners support the wood, leaving room for air to reach the tinder and kindling in the middle. Keep the square low and the center loosely filled.
+The rising flame heats several twigs at once. Keep thicker sticks ready because the twigs burn quickly.
 
-## Top-down fire for less refueling {#top-down}
+## Log cabin {#log-cabin}
 
-If you have split wood in several sizes, put the thickest pieces side by side on the bottom. Cross smaller pieces over them and finish with kindling and tinder on top. As the upper layer burns, hot embers settle onto the wood below. The next layer is already in place.
+**For short logs of similar length**
+
+Set two logs parallel to each other. Lay a second pair across their ends to form a low square.
+
+The corners support the logs. Fill the center loosely with tinder and kindling so air can still flow through.
+
+## Top-down fire {#top-down}
+
+**For less frequent refueling**
+
+Lay thick pieces of split wood side by side. Stack smaller pieces across them and place kindling and tinder on top.
+
+As the top burns, embers fall onto the wood below and heat the next layer.
 
 ## Before you light a fire
 

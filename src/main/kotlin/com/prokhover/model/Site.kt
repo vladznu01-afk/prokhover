@@ -7,8 +7,23 @@ class Site(
     val pages: ContentProperties.InfoPages,
     val categories: List<Category>,
     articles: List<Article>,
-    editorPicks: List<String>
+    editorPicks: List<String>,
+    courseLinks: List<NavigationLink>
 ) {
+    data class NavigationLink(val name: String, val path: String)
+    data class NavigationCategory(
+        val slug: String,
+        val name: String,
+        val shortName: String,
+        val links: List<NavigationLink>
+    )
+
+    val navigation = categories.map { category ->
+        NavigationCategory(category.slug, category.name, category.shortName, category.subcategories.map {
+            NavigationLink(it.name, "${SiteRoutes.category(category.slug)}/${it.slug}")
+        })
+    } + NavigationCategory("it-tech", "IT Courses", "IT Courses", courseLinks)
+
     private val categoriesBySlug = categories.associateBy { it.slug }
     private val articlesBySlug = articles.associateBy { it.entry.slug }
     private val selectedArticles = editorPicks.map(articlesBySlug::getValue).distinct()

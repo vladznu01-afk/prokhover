@@ -64,14 +64,14 @@
     </ul>
   </section>
 
-  <section class="landing-section landing-topics" aria-labelledby="landing-topics" th:if="${!site.categories.empty}">
+  <section class="landing-section landing-topics" aria-labelledby="landing-topics" th:if="${!site.navigation.empty}">
     <div class="landing-section-head">
-      <h2 id="landing-topics" th:text="${site.labels.homeTopics}">Explore nature, science and culture</h2>
+      <h2 id="landing-topics" th:text="${site.labels.homeTopics}">Explore nature, science, culture and IT</h2>
       <a class="landing-directory-link" th:href="@{${language.url('/categories')}}"
          th:text="${site.labels.allCategories}">All categories</a>
     </div>
     <ul>
-      <li th:each="category : ${site.categories}">
+      <li th:each="category : ${site.navigation}">
         <a th:href="@{${language.url('/category/' + category.slug)}}" th:text="${category.name}">Category</a>
       </li>
     </ul>

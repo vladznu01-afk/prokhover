@@ -102,6 +102,18 @@
   white-space: nowrap;
 }
 
+.course-dropdown {
+  right: 0;
+  left: auto;
+  width: 340px;
+  max-height: min(65vh, 480px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  transform: translateY(-5px);
+}
+
+.site-header .course-dropdown a { white-space: normal; }
+
 .site-header .dropdown a:hover { background: #eff7f7; }
 
 .nav-item:hover .dropdown,
@@ -110,6 +122,9 @@
   visibility: visible;
   transform: translate(-50%, 0);
 }
+
+.nav-item:hover .course-dropdown,
+.nav-item:focus-within .course-dropdown { transform: translateY(0); }
 
 .category-menu > summary {
   display: flex;

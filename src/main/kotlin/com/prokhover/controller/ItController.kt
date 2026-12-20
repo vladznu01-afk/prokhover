@@ -42,7 +42,7 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
         model.addAttribute("localizedPath", path)
         model.addAttribute("seo", seo.page(
             language, path, title, course.description.en, course.image,
-            breadcrumbs = listOf(Breadcrumb("IT Tech", SiteRoutes.it), Breadcrumb(title, path))
+            breadcrumbs = listOf(Breadcrumb("IT Courses", SiteRoutes.it), Breadcrumb(title, path))
         ))
         model.addAttribute("course", course)
         model.addAttribute("articles", catalog.courseArticles(language.code, course))
@@ -72,7 +72,7 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
             language, path, article.title, article.description, article = true,
             publishedOn = article.publishedOn, modifiedOn = article.modifiedOn,
             breadcrumbs = listOf(
-                Breadcrumb("IT Tech", SiteRoutes.it),
+                Breadcrumb("IT Courses", SiteRoutes.it),
                 Breadcrumb(course.title.en, SiteRoutes.course(course.slug)),
                 Breadcrumb(article.title, path)
             )

@@ -351,18 +351,13 @@
 
 #lesson-making-fire .lesson-figure { max-width: 430px; }
 
-#lesson-making-fire .lesson-figure img {
-  aspect-ratio: 1.08;
-  object-fit: cover;
-}
-
 .lesson-spread--sequence .lesson-body { grid-template-columns: minmax(0, 1fr); }
 
 .lesson-spread--sequence .lesson-figure { width: min(100%, 880px); }
 
 .lesson-spread--sequence .lesson-figure img {
   aspect-ratio: 2 / 1;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 #lesson-campfire .lesson-figure { width: 100%; }
@@ -470,12 +465,15 @@
 .lesson-summary p { font-size: 1rem; line-height: 1.5; }
 
 .lesson-summary {
-  padding: clamp(12px, 1.5vw, 20px);
-  border-inline-start: 3px solid var(--lesson-accent);
-  background: #efe1c0;
+  max-width: 82ch;
+  margin-inline: auto;
+  padding-block: 1.25rem .25rem;
+  border-top: 1px solid var(--lesson-line);
 }
 
-.lesson-summary > div { max-width: 68ch; }
+.lesson-summary > div { max-width: 76ch; }
+.lesson-summary > .lesson-subheading { margin-bottom: .75rem; }
+.lesson-summary p { line-height: 1.65; }
 
 .lesson-summary + .lesson-summary { margin-top: 16px; }
 
@@ -1059,4 +1057,95 @@
   .lesson-steps.path > div { padding-left: 2rem; }
   .lesson-steps.path > div + div::before { content: "↓"; top: -.8rem; left: .55rem; }
   .lesson-steps.ticks span { font-size: .82rem; }
+}
+
+/* Each note shows its own part of the shared illustration. */
+.lesson-panel {
+  display: grid;
+  place-items: center;
+  height: clamp(170px, 19vw, 248px);
+}
+
+.lesson-panel > div {
+  height: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.lesson-panel img {
+  display: block;
+  position: relative;
+  height: auto;
+  max-width: none;
+}
+
+.lesson-notes:has(.lesson-panel) {
+  gap: clamp(1.25rem, 3vw, 2.75rem);
+  align-items: start;
+}
+
+.lesson-note:has(.lesson-panel) {
+  border: 0;
+  padding: 0;
+  gap: 1rem;
+}
+
+.lesson-panel + div .lesson-subheading {
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  margin-bottom: .55rem;
+  text-wrap: balance;
+}
+
+.lesson-panel + div p {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  margin-bottom: .65rem;
+}
+
+#lesson-fire-layouts .lesson-panel + div p:first-child,
+.lesson-options dt,
+.lesson-summary h4 {
+  font: 650 1rem/1.45 system-ui, sans-serif;
+  color: var(--lesson-link);
+}
+
+.lesson-summary h4 { margin: 1.25rem 0 .45rem; }
+
+.lesson-summary:has(.lesson-options) { max-width: 60rem; }
+.lesson-summary:has(.lesson-options) > div { max-width: none; }
+.lesson-summary:has(.lesson-options) p { max-width: 72ch; }
+.lesson-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: .75rem 0 1.25rem;
+}
+
+.lesson-options > div {
+  background: #fffdf6;
+  border: 1px solid var(--lesson-line);
+  padding: clamp(1rem, 2vw, 1.5rem);
+}
+
+.lesson-options dd { margin: .5rem 0 0; line-height: 1.65; }
+
+@media (max-width: 900px) {
+  .lesson-spread--sequence .lesson-notes:has(.lesson-panel) { grid-template-columns: 1fr; }
+  .lesson-note:has(.lesson-panel) + .lesson-note {
+    border-top: 1px solid var(--lesson-line);
+    padding-top: 1.25rem;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+  .lesson-spread--sequence .lesson-note:has(.lesson-panel) {
+    grid-template-columns: 30% minmax(0, 1fr);
+    align-items: center;
+  }
+}
+
+@media (max-width: 680px) {
+  .lesson-options { grid-template-columns: 1fr; }
+  .lesson-note:has(.lesson-panel) { gap: .75rem; }
 }

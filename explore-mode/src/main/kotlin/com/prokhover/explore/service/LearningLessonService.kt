@@ -124,6 +124,13 @@ class LearningLessonService(
         require(noteIds.size == notes.size && lesson.points.keys == expectedPoints) {
             "Invalid note anchors or illustration points in ${resource.path}"
         }
+        val illustration = lesson.illustration
+        if (illustration.panels.isNotEmpty()) {
+            require(lesson.layout == LearningProperties.Layout.SEQUENCE && illustration.panels.keys == noteIds &&
+                illustration.panels.values.all {
+                    it.left >= 0 && it.width > 0 && it.left + it.width <= illustration.width && it.alt.isNotBlank()
+                }) { "Invalid illustration panels in ${resource.path}" }
+        }
         val description = plainText.render(intro).trim()
         renderTerms(intro, language, path)
         return LearningLesson(title, description, renderer.render(intro), lesson.illustration, lesson.layout, notes, sections)
