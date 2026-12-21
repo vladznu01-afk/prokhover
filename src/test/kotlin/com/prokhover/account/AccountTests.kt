@@ -19,7 +19,10 @@ import kotlin.test.assertFalse
 import kotlin.test.assertNotNull
 import kotlin.test.assertTrue
 
-@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+@SpringBootTest(
+    webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT,
+    properties = ["google.client.id=test-client", "google.client.secret=test-secret"]
+)
 class AccountTests {
     @Autowired private lateinit var accounts: Accounts
     @Autowired private lateinit var authors: ArticleAuthors
@@ -55,17 +58,26 @@ class AccountTests {
     }
 
     @Test
+    fun `only registration asks for age confirmation`() {
+        val login = request("/login").body()
+        assertFalse("type=\"checkbox\"" in login)
+        assertTrue("href=\"/oauth2/authorization/google\"" in login)
+        assertTrue("name=\"eligible\"" in request("/register").body())
+        val redirect = request("/oauth2/authorization/google")
+        assertEquals(302, redirect.statusCode())
+        assertEquals("accounts.google.com", URI.create(redirect.headers().firstValue("location").orElseThrow()).host)
+    }
+
+    @Test
     fun `only the signed-in user can edit their own private profile`() {
         assertEquals(302, request("/profile").statusCode())
         val password = "test-passphrase-01234"
-        val data = "username=TestReader&password=$password&role=ADMIN&eligible=yes"
+        val data = "username=TestReader&password=$password&role=ADMIN"
         assertEquals(403, request("/register", data).statusCode())
         val underage = "username=young&password=$password&_csrf=${csrf("/register")}"
         assertTrue(request("/register", underage).headers().firstValue("location").orElseThrow().endsWith("/register?age"))
         assertEquals(null, users.findByUsername("young"))
-        assertTrue(request("/login", underage).headers().firstValue("location").orElseThrow().endsWith("/login?age"))
-        assertTrue(request("/oauth2/authorization/google").headers().firstValue("location").orElseThrow().endsWith("/login?age"))
-        assertEquals(302, request("/register", "$data&_csrf=${csrf("/register")}").statusCode())
+        assertEquals(302, request("/register", "$data&eligible=yes&_csrf=${csrf("/register")}").statusCode())
         val reader = assertNotNull(users.findByUsername("testreader"))
         assertEquals(Role.READER, reader.role)
         assertEquals(listOf("ROLE_READER"), accounts.loadUserByUsername("testreader").authorities.map { it.authority })
@@ -130,7 +142,7 @@ class AccountTests {
             assertEquals(0L, authors.findById(slug).orElseThrow().views)
             val password = "activity-test-password"
             assertTrue(accounts.register("activityreader", password))
-            request("/login", "username=activityreader&password=$password&eligible=yes&_csrf=${csrf("/login")}")
+            request("/login", "username=activityreader&password=$password&_csrf=${csrf("/login")}")
             request("/article/$slug")
             request("/learning-mode/lever")
             val reader = assertNotNull(users.findByUsername("activityreader"))
@@ -151,7 +163,7 @@ class AccountTests {
         val slug = "bear-hibernation"
         try {
             authors.saveAndFlush(ArticleAuthor(slug, author, "Writer"))
-            request("/login", "username=testwriter&password=$password&eligible=yes&_csrf=${csrf("/login")}")
+            request("/login", "username=testwriter&password=$password&_csrf=${csrf("/login")}")
             request("/article/$slug")
             val profile = request("/profile").body()
             assertTrue("Views of my work" in profile && "0 views" in profile && "View public profile" in profile)

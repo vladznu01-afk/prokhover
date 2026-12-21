@@ -4,24 +4,16 @@
   <p role="status" th:if="${param.registered != null}">Your account is ready. Sign in with your new username and password.</p>
   <p role="alert" th:if="${param.error != null}">Check your username and password and try again.</p>
   <p role="alert" th:if="${param.googleError != null}">Google sign-in could not be completed. Try again with a verified Google account.</p>
-  <p role="alert" th:if="${param.age != null}">Confirm you are at least 16 to sign in.</p>
   <form th:action="@{/login}" method="post">
-    <label class="age-check" th:fragment="eligibility">
-      <input type="checkbox" name="eligible" value="yes" required>
-      <span>I am at least 16 and agree to the <a href="/terms">Terms of Use</a>. <a href="/privacy">Privacy policy</a></span>
-    </label>
     <label>Username<input name="username" autocomplete="username" autocapitalize="none" required maxlength="32"></label>
     <label>Password<input type="password" name="password" autocomplete="current-password" maxlength="128" required></label>
     <button>Sign in</button>
   </form>
   <th:block th:if="${googleEnabled}">
     <div class="divider">or</div>
-    <form action="/oauth2/authorization/google" method="get">
-      <label th:replace="~{account/login :: eligibility}"></label>
-      <button class="google">
-        <img src="/google-sign-in.svg" width="20" height="20" alt="">Continue with Google
-      </button>
-    </form>
+    <a class="google" href="/oauth2/authorization/google">
+      <img src="/google-sign-in.svg" width="20" height="20" alt="">Continue with Google
+    </a>
   </th:block>
   <p>New to Prokhover? <a href="/register">Create an account</a></p>
 </section>

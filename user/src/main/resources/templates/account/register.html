@@ -8,7 +8,10 @@
     <small id="username-help">Use 3–32 letters (A–Z), digits or underscores.</small>
     <label>Password<input type="password" name="password" autocomplete="new-password" minlength="15" maxlength="128" required aria-describedby="password-help"></label>
     <small id="password-help">Use 15–128 characters. Save your password because password recovery is unavailable.</small>
-    <label th:replace="~{account/login :: eligibility}"></label>
+    <label class="age-check">
+      <input type="checkbox" name="eligible" value="yes" required>
+      <span>I am at least 16 and agree to the <a href="/terms">Terms of Use</a>. <a href="/privacy">Privacy policy</a></span>
+    </label>
     <button>Create account</button>
   </form>
   <p>Already have an account? <a href="/login">Sign in</a></p>
