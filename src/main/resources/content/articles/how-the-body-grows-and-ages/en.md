@@ -1,83 +1,35 @@
-**How cells build the body, keep it working and gradually lose its ability to repair.**
+If you stopped getting taller years ago, how can a scraped knee still grow new skin? Growth and repair both depend on cells making more cells. What changes is whether those cells add to a growing tissue or replace cells it has lost.
 
-The human body is not only increasing in size, but constantly changing. In the early stages of life, cells divide and acquire different functions to form tissues and organs. Later, the body's growth slows down, but cell renewal and damage repair continue. Aging does not begin on a single day: over time, changes accumulate that make it harder for the body to maintain balance and recover.
+## How one cell gives rise to different tissues
 
-## 1. From first cell to organism
+Human development begins with a single fertilised cell called a **zygote**. As it [copies its DNA and divides](/article/what-is-a-cell), the number of cells increases. Over many divisions, different groups of cells start using different parts of their shared genetic instructions.
 
-Human development begins with a single cell, the zygote. It divides, and the number of cells increases. Then the cells begin to specialize: some become muscle cells, others - nerve tissue, blood, skin or internal organs. This process is called differentiation.
+A muscle cell makes proteins that allow it to contract. A nerve cell develops long extensions that carry signals. This process of taking on a specialised role is called **differentiation**. Together, cells with different roles build tissues and organs.
 
-Cells have different functions not because they have different DNA, but because different sets of genes are active in different cells. Together, cell division, specialization and interaction allow tissues and organs to form. After birth, the body continues to grow: cells increase in size, divide, and tissues change structure. The growth is not the same in all parts of the body. The nervous system, bones and muscles develop along their trajectories and at different times.
+## Why cells keep dividing after you stop growing
 
-## 2. Growth stops, update continues
+Your skin keeps shedding cells from its surface. New cells form in deeper layers and gradually move outwards to take their place. As long as production balances loss, the skin can renew itself without getting thicker. When a scrape removes a patch of cells, nearby cells move into the gap and divide to replace the missing ones. In a [study of shallow scratches in mice](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723264/), researchers tracked individual skin cells as they moved across the wound.
 
-When a person stops growing, it does not mean that the cells stop working or dividing. Many of them are renewed: the body produces new blood, intestine and skin cells. Others, including most cells in the nervous system, usually divide much less frequently.
+## What changes inside an ageing cell?
 
-Damaged cellular components can be repaired or disposed of by the body. One of the mechanisms behind this recycling is called autophagy: a cell disassembles part of its own damaged structures and reuses their components. Stem cells are also important for tissue maintenance, as they can give rise to other cell types and participate in the renewal of certain tissues.
+![Illustration of changes inside a cell as it ages](/images/how-the-body-grows-and-ages-point-3.avif)
 
-Upgrade options vary. The cells of the heart, muscles, skin and blood live and repair differently. Therefore, aging is not a single timer that counts the time throughout the body in the same way.
+Making new cells is only part of the job. A cell also needs to maintain the equipment it already has. For example, it can break down worn components and reuse their building blocks. One of the processes involved in that recycling is called **autophagy**.
 
-## 3. What changes in cells with age
+Imagine that damaged components appear at the same rate as before, but recycling slows down. Each day a few more components remain to be cleared. Over time that backlog can interfere with the cell’s work. A [2023 review of the mechanisms of ageing](https://pubmed.ncbi.nlm.nih.gov/36599349/) identifies impaired recycling as one of several changes that interact as tissues age.
 
-![What changes in cells with age](/images/how-the-body-grows-and-ages-point-3.avif)
+### Why some cells stop dividing
 
-Cells are constantly faced with damage and loads. They can correct some errors, but recovery is not always without consequences. Over time, DNA, gene work, protein production and energy metabolism change.
+A damaged cell can enter a long-lasting state called **cellular senescence**. The cell stays alive but stops dividing. This can prevent it from passing damaged DNA to new cells. Senescent cells also send chemical signals to their neighbours.
 
-Cell ageing is triggered by various internal or external cellular stresses. Examples of internal stresses that lead to aging are telomere shortening, DNA damage, mitochondrial dysfunction, lack of nutrients, activation of oncogenic pathways. Examples of external stresses are radiation and chemotherapy agents.
+Some signals help coordinate repairs after injury. Trouble can arise if senescent cells linger and their signals keep nearby tissue inflamed. The [US National Institute on Aging](https://www.nia.nih.gov/news/does-cellular-senescence-hold-secrets-healthier-aging) explains why researchers study both the useful and harmful effects of this response.
 
-In 2023, a group of researchers described 12 interconnected hallmarks of aging. Among them are instability of the genome, shortening of telomeres, epigenetic changes, violations of protein quality control, malfunctions in mitochondria and chronic inflammation. It is a scientific diagram to describe a complex process, not a list of the only definitively proven causes of aging.
+## Do the brain and body age at the same rate?
 
-Telomeres are areas at the ends of chromosomes that protect them when copied.
+![Illustration comparing age-related changes in the brain and other organs](/images/how-the-body-grows-and-ages-point-5.avif)
 
-## 4. What is cellular aging?
+Two people who share a birthday can have different lung function. Even within one person, measurements of the lungs and brain may tell different stories. How could researchers compare organs that do such different jobs?
 
-If a cell is seriously damaged, it sometimes stops dividing. This condition is called cellular aging, or senescence. This is not always harmful: stopping division can prevent the reproduction of potentially dangerous cells and participate in some developmental and healing processes.
+In a [2023 study published in Nature Medicine](https://www.nature.com/articles/s41591-023-02296-6), researchers compared measurements from several body systems with patterns seen in people of different ages. A person’s measurements could resemble those of an older group for one system and a younger group for another. These estimates depend on which measurements go into the comparison. They cannot tell an individual exactly how long an organ will keep working.
 
-The problem can occur when such cells accumulate and remain in tissues for a long time. They are able to release signaling substances that affect neighboring cells and support the inflammatory environment. At the same time, some tissues have a reduced ability to repair over time, including due to changes in the work of progenitor cells and stem cells.
-
-## 5. Do your brain and body age at the same time?
-
-![Do your brain and body age at the same time?](/images/how-the-body-grows-and-ages-point-5.avif)
-
-They have the same age, but biological changes do not necessarily occur at the same pace. In a 2023 study, researchers built age models of different body systems, including the brain, based on data from UK Biobank. The results showed that the rate of aging of organs and systems can vary.
-
-With age, some people may experience changes in processing speed, attention or the ability to quickly recall a word. Changes are not the same: some functions may weaken, and knowledge and skills accumulated over a lifetime can be preserved. Significant loss of memory or everyday abilities should not automatically be considered normal aging — if such changes are troubling, they should be discussed with your doctor.
-
-Aging affects the body in different ways as well. Muscle strength, bone density and stability may decrease, it is slower to undergo recovery after exertion. But this does not mean that everyone will necessarily face all these changes: they are affected by diseases, heredity, habits and living conditions.
-
-## 6. What affects aging and can it be slowed down?
-
-The speed and manifestations of age-related changes are influenced by heredity, physical activity, nutrition, smoking, chronic diseases, sleep quality and social environment. These factors do not allow you to stop the time or guaranteed to “rejuvenate” the body, but some of them are associated with the risks of diseases and loss of functions that can be reduced.
-
-The analysis revealed factors that accelerate and slow down aging.
-
-Accelerating:
-
-- smoking;
-- alcohol;
-- insomnia.
-
-Slowing down:
-
-- intensive training;
-- fatty fish;
-- Some supplements are fish oil, glucosamine and vitamin C.
-
-WHO recommends that adults, including older people, aim for 150 minutes of moderate physical activity per week or equivalent exercise. With limited mobility, older people are also recommended to exercise for balance, if it corresponds to their condition.&#x20
-
-People with “young brains” were 74 percent less likely to develop Alzheimer’s disease, and they had a 40 percent lower risk of death in the next 15 years.
-
-Researchers have developed drugs called senolytics to selectively target senescent cells resistant to apoptosis. These drugs act by increasing the regulation of anti-apoptotic pathways.&#x20
-
-## 7. Aging is not a breakdown of one detail.
-
-The body grows through cell division and specialization, and then maintains itself with the help of renewal, repair and coordinated tissue work. With age, these systems gradually change: some damage accumulates, repair becomes less effective, and communication between cells and organs may be disrupted.
-
-The question, “Why are we getting older?” doesn’t have a short answer. But studying these mechanisms helps to understand how age-related changes are related to a person’s health.
-
-**Sources**
-
-- *Cell Proliferation in Development and Differentiation*, NCBI Bookshelf.
-- López-Otín C. et al. “Hallmarks of Aging: An Expanding Universe.” *Cell*, 2023.
-- “Heterogeneous aging across multiple organ systems and prediction of chronic disease and mortality.” *Nature Medicine*, 2023.
-- The U.S. National Institute on Ageing: [cognitive health](https://www.nia.nih.gov/health/cognitive-health-and-older-adults/).
-- The World Health Organization: [physical activity](https://www.who.int/health-topics/ageing/physical-activity).
+Think again about the scraped knee. A child can be growing taller while replacing damaged skin. An adult can make new skin without growing taller. Later in life, repairs may take longer as cells change how they recycle materials, divide and communicate. The same processes that built the tissue still help maintain it throughout life.

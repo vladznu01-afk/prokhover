@@ -131,6 +131,7 @@ class AccountTests {
             assertTrue(page.indexOf("article-byline") < page.indexOf("article-meta"))
             assertFalse("Private Name" in page || "private@example.org" in page)
             assertTrue("""href="/authors/${author.id}"""" in page)
+            assertTrue(""""url":"https://prokhover.com/authors/${author.id}"""" in page)
             assertTrue("Support Prokhover" in page)
             val publicPage = request("/authors/${author.id}").body()
             assertTrue("Public Writer" in publicPage && "Support Prokhover" in publicPage && "Published work" in publicPage)

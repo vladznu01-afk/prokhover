@@ -1,3 +1,5 @@
+Can it be Monday, Tuesday and Wednesday at the same instant? At 11:00 UTC on Tuesday it is still Monday evening on Baker Island, already Wednesday morning on Kiritimati and Tuesday in London. The trick is to keep the moment fixed and change only the location.
+
 ## What is UTC?
 
 To agree on the time, the world needs a common reference point. That is the role of **UTC, or Coordinated Universal Time**.
@@ -25,7 +27,7 @@ Kiribati consists of three island groups stretching roughly 2,900 kilometers fro
 
 Baker and Howland are U.S. islands in the Pacific Ocean. They are listed at **UTC−12**. The islands are uninhabited. This extreme time zone helps explain the full calendar picture, even though no one lives there permanently.
 
-The gap between UTC+14 and UTC−12 is **26 hours**: (+14) − (−12) = 26. That means tomorrow can already have begun on Kiritimati while it is still late in the evening of the previous day on Baker and Howland.
+The [gap between UTC+14 and UTC−12](/article/twenty-six-hour-time-difference) is **26 hours**: (+14) − (−12) = 26. That means tomorrow can already have begun on Kiritimati while it is still late in the evening of the previous day on Baker and Howland.
 
 ## 3. How many calendar dates can coexist?
 

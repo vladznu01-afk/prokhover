@@ -1,215 +1,69 @@
-We are used to looking at clouds almost without noticing them. Some look like white lumps of cotton wool, others stretch in a thin veil all over the sky, and still others turn into huge dark towers before a thunderstorm.
+Why can a cloud drift overhead for hours without a drop of rain, while another drenches the street in minutes? Both contain water. The difference is what happens to the tiny droplets and ice crystals inside them, and to the air below them.
 
-But a cloud is so much more than just a beautiful drawing in the sky. It is part of the vast water cycle on Earth, affects the weather and temperature of the planet, and its shape can sometimes tell what is happening in the atmosphere.
+Imagine following a patch of moist air from a sunlit field. We can trace its water all the way to a puddle, then change just one condition to see why the ground might stay dry.
 
-Although clouds may appear light and immobile from the ground, complex processes are constantly taking place inside them.
+## How rising air makes an invisible gas visible
 
-## 1. What's a cloud?
+Sunlight warms the field. The surface warms the air just above it, and that air starts to rise. Air pressure decreases with height, so the rising air expands and cools. At first the sky above the field still looks clear. The water is there as **water vapour**, an invisible gas.
 
-A cloud is a collection of tiny droplets of water, ice crystals or a mixture of them in the atmosphere.
+As the air cools towards saturation, water starts to condense on tiny particles such as sea salt. Each collects a minute droplet. Enough droplets together scatter the light reaching your eyes, and you see a cloud. [NOAA’s guide to cloud formation](https://www.noaa.gov/jetstream/clouds/how-clouds-form) follows the same process when a mountain forces air upwards.
 
-Interestingly, the cloud is not formed simply from water vapor. In the atmosphere are constantly tiny particles - dust, sea salt, smoke and other aerosols. They become “centers” around which water vapor can condense. These particles are called cloud condensation nuclei.
+On a sunny afternoon, look for separate white clouds with flat bases at roughly the same height. Patches of air starting with similar temperatures and moisture levels reach saturation at about the same height. Above that line, some patches keep rising farther than others. That gives the clouds their uneven tops.
 
-It turns out an amazing picture: almost every droplet of the cloud has a tiny particle in the center, on which water was able to collect.
+## Why some droplets reach the pavement
 
-But to form clouds, you also need the right temperature and humidity.
+A tiny droplet falls very slowly relative to the air. Even a gentle upward current can carry it higher. In a warm cloud, slightly larger drops fall faster and catch smaller ones. When they merge, the growing drops can collect still more water along the way.
 
-## 2. How does the cloud appear?
+Eventually a drop can fall faster than the air rises. In colder clouds ice crystals can also grow, fall as snow and melt into rain in a warmer layer below. The [US Geological Survey’s explanation of precipitation](https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle) shows how growth inside the cloud changes what falls out of it.
 
-Imagine warm, moist air near the surface of the Earth.
+## Why rain sometimes stops in midair
 
-As it rises, the atmospheric pressure decreases. The air expands and at the same time cools. If it cools to the temperature at which water vapor begins to condense, tiny droplets of water or ice crystals appear.
+Picture two identical showers leaving the same cloud base. Change only the humidity of the air underneath.
 
-The air can rise for various reasons. For example, the sun heats the surface of the earth and warm air begins to rise. Air can also rise when it encounters a mountain range, or when different air masses meet.
+- **Moist air below.** The drops lose little water on the way down. They reach the street and leave dark spots on the pavement.
+- **Dry air below.** Water evaporates faster. Small drops can disappear before they touch the ground. From a distance you may see streaks that fade away below the cloud. Meteorologists call these streaks [virga](https://forecast.weather.gov/glossary.php?word=VIRGA).
 
-That is why clouds are constantly changing: they appear, grow, move, decay and turn into other forms.
+When rain does reach dry soil, the first impacts can release [the earthy smell called petrichor](/article/petrichor-smell-after-rain).
 
-[NOAA’s explanation of cloud formation](https://www.noaa.gov/jetstream/clouds/how-clouds-form) follows a parcel of moist air as it rises and cools.
+## Which clouds are you looking at?
 
-## 3. Why are clouds white or gray?
+Look first at the shape. Does the cloud spread like a sheet or grow in separate towers? Next, look at its texture. A smooth veil and a bank of large rolls give different clues about the height and movement of the air. The [Met Office cloud guide](https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds) groups ten main cloud types by the usual height of their bases.
 
-A small cloud usually appears white because its many droplets scatter sunlight.
+![Illustrations comparing the shapes of several cloud types](/images/how-clouds-and-rain-form-point-4-side-left.avif)
 
-But the thicker the cloud layer becomes, the less light passes through it. Therefore, the lower part of dense clouds looks gray or almost black.
+### High clouds
 
-This is especially noticeable before heavy rain: a huge cloud covers up much of the sunlight, and the sky becomes dark.
+- **Cirrus** looks like fine white strands. Winds can stretch falling ice crystals into long tails.
+- **Cirrocumulus** forms rows of tiny ripples or grains. The small apparent size of each patch is a clue to its height.
+- **Cirrostratus** spreads into a thin veil. Its ice crystals can produce a halo around the Moon. Under different conditions, ice crystals high in the sky can also produce a colourful [circumhorizontal arc](/article/fire-rainbow-rare-phenomenon).
 
-## 4. Ten main types of clouds
+![Cloud silhouettes showing the contrast between layers and vertical growth](/images/how-clouds-and-rain-form-point-4-side-right.avif)
 
-![Types of clouds, first illustration](/images/how-clouds-and-rain-form-point-4-side-left.avif)
+### Middle clouds
 
-![Types of clouds, second illustration](/images/how-clouds-and-rain-form-point-4-side-right.avif)
+- **Altocumulus** forms rounded patches with more shading than the fine ripples of cirrocumulus.
+- **Altostratus** spreads as a grey sheet. A thin part of the sheet can let diffuse sunlight through.
+- **Nimbostratus** is a thick layer that can extend down to low levels. Steady rain or snow over a wide area is a useful clue.
 
-There are 10 main types of clouds. They differ primarily in shape and height at which they are located.
+### Clouds with low bases
 
-  Cirrus - Cirrus
+- **Stratus** looks like a uniform blanket of grey and can bring drizzle. When a cloud reaches the ground, you experience it as fog.
+- **Stratocumulus** forms low, broad rolls or clumps. Gaps of brighter sky often separate them.
+- **Cumulus** has a flat base and a rounded top. Small, scattered examples often appear on fair afternoons.
+- **Cumulonimbus** can start low and grow into a towering thunderstorm cloud. Its top may spread out like an anvil.
 
-These are thin, white and almost weightless-looking clouds that resemble individual fibers or feathers.
+## How a small cloud grows into a storm
 
-They are very high and almost entirely composed of ice crystals. Due to the high altitude and low temperature, the water there is frozen.
+![The vertical development of a thunderstorm cloud](/images/how-clouds-and-rain-form-point-7.avif)
 
-Cirrus clouds may be the first signs of weather changes approaching.
+Return to the air rising above the field. If it stays warmer than the surrounding air as it rises, the cloud can grow rapidly upwards. A strong rising current, or **updraft**, carries water high enough for ice to form. As precipitation falls, it helps pull air down with it. For a time, rising and sinking currents coexist in the storm.
 
- Cirrocumulus cirrocumulus
+The [National Weather Service field guide (PDF)](https://www.weather.gov/media/bis/Weather_Spotter_Field_Guide.pdf#page=19) illustrates how the top spreads sideways. A dark base alone is a less useful clue. A thick layer looks dark from below because less sunlight gets through, even when it produces only steady rain.
 
-These clouds look like many small white lumps or ripples in the sky.
+## Why a plane can leave a cloud behind
 
-Sometimes they form whole fields, resembling the scales of fish. Because of this, such a sky is called “scales” or “mackerel scales”.
+![A narrow aircraft condensation trail in the sky](/images/how-clouds-and-rain-form-point-9.avif)
 
-Each individual element of such a cloud field is very small because the cloud is at high altitude.
+An aircraft exhaust trail starts with hot, moist exhaust mixing with extremely cold air. Water condenses on particles and freezes. In dry air the ice crystals soon disappear. In sufficiently moist air the line can linger and spread. [NASA’s research on contrails](https://www.nasa.gov/aeronautics/nasa-partners-explore-sustainable-fuels-effects-on-aircraft-contrails/) looks at how the particles influence the crystals that form.
 
- Cirrostratus - Cirrostratus
-
-It is a thin, translucent veil that can cover a large part of the sky.
-
-One of the most famous features of such clouds is a halo around the Sun or Moon. It appears due to the refraction and reflection of light in ice crystals.
-
-If there is a luminous circle around the moon at night, it may be a cirrus-layered cloud in front of you.
-
- High-cumulus - Altocumulus
-
-High-cumulus clouds are made up of rounded masses and can look like small white or grayish lumps.
-
-They are located below the cirrus clouds, but above most of our usual low clouds.
-
-Their shape can vary greatly: sometimes they look like individual balls, and sometimes form large layers.
-
- Highly layered - Altostratus
-
-It is a vast layer of clouds that can cover almost the entire sky.
-
-Through thinner areas, you can sometimes see the Sun, but it looks blurry, as if it is behind a matte glass.
-
-Unlike cirrus-layered clouds, high layered clouds usually do not create a characteristic halo around the Sun.
-
- Latero-rain - Nimbostratus
-
-The name of this cloud is literally associated with precipitation.
-
-These are thick gray cloud layers that can cover the sun and bring prolonged rain or snow.
-
-Unlike thunderstorm clouds, they don’t usually look like huge towers. Rather, it is a solid gray cover from which precipitation can go for quite a long time.
-
- Layer-heaping - Stratocumulus
-
-These are low clouds consisting of rounded masses, shafts or large areas united in a layer.
-
-They are often grayish-white in color and can cover most of the sky.
-
-Despite the gloomy appearance, such clouds themselves are not usually associated with heavy precipitation.
-
- Laminated - Stratus
-
-The layered clouds look like a low gray fog rising above the ground.
-
-In fact, fog and low cloud are very similar in nature: the difference is primarily where exactly the smallest droplets of water are located.
-
-Laminated clouds can bring drizzle, light snow or ice particles.
-
- Heaps - Cumulus
-
-These are the familiar white clouds that look like huge pieces of cotton.
-
-They have clear outlines, brightly lit tops and usually a darker flat base.
-
-Cumulus clouds often form on sunny days, when the Earth's surface warms and warm air rises upward.
-
-Small cumulus clouds do not usually mean bad weather. But if such a cloud starts to grow upwards rapidly, that could change.
-
- Cumulonimbus - Cumulonimbus
-
-These are real giants among the clouds.
-
-A cumulus-rain cloud can grow to a great height, turning into a powerful vertical tower. Its upper part is often spread out to the sides and acquires a characteristic anvil shape.
-
-It is such clouds that are associated with thunderstorms, heavy rainfall, hail and other dangerous phenomena. In some cases, they can be accompanied by tornadoes.
-
-## 5. How does rain come out of the cloud?
-
-But why does water, which is in the cloud as tiny droplets, suddenly begin to fall to the ground?
-
-At first, the droplets in the cloud are so small that air currents easily hold them in the atmosphere.
-
-However, over time, the droplets can collide with each other and unite. In cold clouds, ice crystals also play an important role: water can pass between them and supercooled droplets, gradually creating larger particles.
-
-When a droplet or ice particle becomes heavy enough, the upward flow of air is no longer able to hold it. She's starting to fall.
-
-If the particle stays liquid water on its way to the ground, we get rain.
-
-If the temperature allows it to remain in a frozen state - snow or other type of solid precipitation.
-
-It turns out that the rain does not start because the cloud just releases water. First, large enough droplets or ice particles must grow inside it.
-
-## 6. Why does it sometimes not rain on the ground?
-
-Sometimes under the cloud you can see thin stripes, similar to falling rain, but the ground remains dry.
-
-This phenomenon is called a virga.
-
-Precipitation does begin to fall from the cloud, but on the way through drier air evaporate or sublimate and disappear before it reaches the surface.
-
-So what looks like rain from afar is sometimes rain that never made it to the ground.
-
-## 7. How is a storm born?
-
-![How is a storm born?](/images/how-clouds-and-rain-form-point-7.avif)
-
-The storm cloud starts quite innocently.
-
-The sun heats the Earth's surface. Warm humid air rises up and gradually forms a cumulus cloud.
-
-If the atmosphere allows the air to continue rising, the cloud will grow higher.
-
-Within it, strong vertical currents appear, and water and ice particles actively move and collide.
-
-As a result, the cloud turns into a cumulus-rain – a powerful thunderstorm system.
-
-Electrical charges accumulate in the cloud. The smallest drops of water and ice crystals collide with each other and create a potential difference due to friction. As a result, the upper part of the cloud is positively charged and the lower part is negatively charged. The surface of the Earth under the cloud receives a positive charge.
-
-## 8. Clouds can look absolutely incredible.
-
-Clouds have a huge number of varieties. So two clouds of the same basic type can look very different.
-
-For example, there are lenticular clouds – they have a smooth almond-shaped shape and sometimes resemble UFOs so much that people mistake them for spaceships.
-
-There are gross clouds – long horizontal cloud shafts that can look like a giant wave.
-
-And some clouds form strange wavy surfaces, resembling a raging sea. Such forms are especially impressive in photographs.
-
-There are even cloud formations that resemble small towers, waves, a net or a fish skeleton.
-
-In the international classification, there are special terms for many of these forms. Treehugger, for example, distinguishes among them lenticularis, volutus, asperitas, mamma and other varieties.
-
-## 9. Clouds may be caused by human activity
-
-![Clouds may be caused by human activity](/images/how-clouds-and-rain-form-point-9.avif)
-
-Not all clouds are created by natural processes.
-
-The most familiar example is the condensation tracks of aircraft.
-
-When hot, moist air from aircraft engines mixes with very cold air at high altitudes, water vapor can condense and freeze to form a visible footprint.
-
-Sometimes that trail disappears quickly.
-
-But under suitable atmospheric conditions, it can persist longer and gradually expand into a wider band of clouds. Such formations are also included in the international cloud classification system.
-
-Clouds can also form over large fires or volcanic eruptions. Strong heating and a large amount of moisture and particles in the air create conditions for the formation of special cloud forms.
-
-## 10. Clouds are part of a huge water cycle.
-
-Each cloud is relatively short-lived compared to the age of Earth. But the water inside it is constantly involved in a much more ancient process.
-
-Water evaporates from oceans, rivers, lakes and soil surfaces.
-
-Plants also release water vapor into the atmosphere.
-
-The humid air rises, cools, and clouds form from it.
-
-The water then returns to the surface as rain, snow or other precipitation.
-
-After that, it can again fall into rivers and oceans, evaporate and re-enter the atmosphere.
-
-And this cycle repeats itself over and over again.
-
-So the cloud that we see above the city today is just one small step in a huge journey of water across the planet.
+Think back to the two showers. In both cases the air surrounding the water determines how long you can see it. A cloud tells you where droplets or ice have formed. To understand why the pavement stays dry, follow what happens below the cloud as well.

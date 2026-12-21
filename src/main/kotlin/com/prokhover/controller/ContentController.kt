@@ -2,6 +2,7 @@ package com.prokhover.controller
 
 import com.prokhover.account.ArticleAuthors
 import com.prokhover.config.ContentProperties.InfoPage
+import com.prokhover.explore.config.LearningProperties.Topic
 import com.prokhover.explore.service.LearningLessonService
 import com.prokhover.laboratory.LaboratoryCatalog
 import com.prokhover.model.SiteLanguage
@@ -57,12 +58,12 @@ class ContentController(
         return "index"
     }
 
-    @GetMapping(SiteRoutes.about)
+    @GetMapping(SiteRoutes.about, SiteRoutes.about + "/")
     fun about(@ModelAttribute("language") language: SiteLanguage, model: Model): String =
         informationPage(language, model, SiteRoutes.about, content.site(language).pages.about,
             language.url(SiteRoutes.learningCatalog))
 
-    @GetMapping(SiteRoutes.contact)
+    @GetMapping(SiteRoutes.contact, SiteRoutes.contact + "/")
     fun contact(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
         val page = content.site(language).pages.contact
         return informationPage(language, model, SiteRoutes.contact, page, "mailto:${page.actionLabel}")
@@ -76,7 +77,10 @@ class ContentController(
         return "information"
     }
 
-    @GetMapping("/learning-mode", "/learning-mode/page/{number:[0-9]+}")
+    @GetMapping(
+        "/learning-mode", "/learning-mode/",
+        "/learning-mode/page/{number:[0-9]+}", "/learning-mode/page/{number:[0-9]+}/"
+    )
     fun learningMode(
         @ModelAttribute("language") language: SiteLanguage,
         @PathVariable(required = false) number: Int?,
@@ -90,11 +94,7 @@ class ContentController(
                 ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
             val selected = chapter.topics.firstOrNull { it.slug == topicSlug }
                 ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
-            val path = if (selected.availableLesson != null) selected.path else {
-                val catalog = catalogPath(learning.chapterPages.getValue(chapter.slug))
-                "$catalog#topic-${chapter.slug}/$topicSlug"
-            }
-            return permanentRedirect(language.url(path))
+            return permanentRedirect(language.url(topicDestination(chapter.slug, selected)))
         }
         val catalogPage = learning.catalogPage(number ?: page ?: 1)
         val labels = content.site(language).labels
@@ -120,7 +120,7 @@ class ContentController(
         return "explore/catalog"
     }
 
-    @GetMapping("/learning-mode/{topicSlug}")
+    @GetMapping("/learning-mode/{topicSlug}", "/learning-mode/{topicSlug}/")
     fun learningTopic(
         @ModelAttribute("language") language: SiteLanguage,
         @PathVariable topicSlug: String,
@@ -161,25 +161,31 @@ class ContentController(
         return "explore/lesson"
     }
 
-    @GetMapping("/learning-mode/{chapterSlug}/{topicSlug}", "/learning-mode/{chapterSlug}/{topicSlug}/{pageSlug}")
+    @GetMapping(
+        "/learning-mode/{chapterSlug}/{topicSlug}", "/learning-mode/{chapterSlug}/{topicSlug}/",
+        "/learning-mode/{chapterSlug}/{topicSlug}/{pageSlug}", "/learning-mode/{chapterSlug}/{topicSlug}/{pageSlug}/"
+    )
     fun legacyLearningTopic(
         @ModelAttribute("language") language: SiteLanguage,
         @PathVariable chapterSlug: String,
         @PathVariable topicSlug: String,
         @PathVariable(required = false) pageSlug: String?
     ): RedirectView {
-        val topic = catalogChapter(chapterSlug, topicSlug)?.topics?.firstOrNull { it.slug == topicSlug }
+        val chapter = catalogChapter(chapterSlug, topicSlug) ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
+        val topic = chapter.topics.firstOrNull { it.slug == topicSlug }
             ?: throw ResponseStatusException(HttpStatus.NOT_FOUND)
         if (pageSlug != null && (topic.availableLesson == null || pageSlug !in topic.followUpLessons)) {
             throw ResponseStatusException(HttpStatus.NOT_FOUND)
         }
 
         val anchor = pageSlug?.let { "#lesson-$it" }.orEmpty()
-        return RedirectView(language.url(topic.path) + anchor, true).apply {
-            setStatusCode(HttpStatus.MOVED_PERMANENTLY)
-            setExposeModelAttributes(false)
-        }
+        val target = topicDestination(chapter.slug, topic)
+        return permanentRedirect(language.url(target) + anchor)
     }
+
+    private fun topicDestination(chapter: String, topic: Topic): String =
+        if (topic.availableLesson != null) topic.path
+        else catalogPath(learning.chapterPages.getValue(chapter)) + "#topic-$chapter/${topic.slug}"
 
     private fun catalogChapter(chapterSlug: String, topicSlug: String) =
         learning.chapter(if (chapterSlug == "mechanics" && topicSlug == "loom-and-sewing-machine") "industry" else chapterSlug)
@@ -194,7 +200,7 @@ class ContentController(
     private fun paginatedTitle(title: String, pageLabel: String, page: Int): String =
         if (page == 1) title else "$title · $pageLabel $page"
 
-    @GetMapping("/categories")
+    @GetMapping("/categories", "/categories/")
     fun categories(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
         val labels = content.site(language).labels
         val description = "Browse Prokhover articles on nature, science and culture."
@@ -204,8 +210,10 @@ class ContentController(
     }
 
     @GetMapping(
-        "/category/{slug}", "/category/{slug}/{subcategory}",
-        "/category/{slug}/page/{number:[0-9]+}", "/category/{slug}/{subcategory}/page/{number:[0-9]+}"
+        "/category/{slug}", "/category/{slug}/",
+        "/category/{slug}/{subcategory}", "/category/{slug}/{subcategory}/",
+        "/category/{slug}/page/{number:[0-9]+}", "/category/{slug}/page/{number:[0-9]+}/",
+        "/category/{slug}/{subcategory}/page/{number:[0-9]+}", "/category/{slug}/{subcategory}/page/{number:[0-9]+}/"
     )
     fun category(
         @ModelAttribute("language") language: SiteLanguage,
@@ -223,7 +231,7 @@ class ContentController(
         val topic = subcategory ?: former?.second
         val selected = category.subcategories.find { it.slug == topic }
         val path = if (selected == null) categoryPath else "$categoryPath/${selected.slug}"
-        if (former == null && topic != null && selected == null) {
+        if (topic != null && selected == null) {
             throw ResponseStatusException(HttpStatus.NOT_FOUND)
         }
         val articles = selected?.articles ?: category.articles
@@ -262,7 +270,7 @@ class ContentController(
         return "category"
     }
 
-    @GetMapping("/article/{slug}")
+    @GetMapping("/article/{slug}", "/article/{slug}/")
     fun article(
         @ModelAttribute("language") language: SiteLanguage,
         @PathVariable slug: String,
@@ -280,7 +288,7 @@ class ContentController(
         model.addAttribute("seo", seo.page(
             language, path, article.entry.title, article.entry.excerpt,
             article.entry.image.takeIf { it.isNotBlank() }?.let { "/images/$it" }, article = true,
-            author = byline?.name,
+            author = byline,
             publishedOn = article.entry.publishedOn,
             modifiedOn = article.entry.modifiedOn,
             breadcrumbs = listOf(Breadcrumb(article.categoryName, SiteRoutes.category(article.category)), Breadcrumb(article.entry.title, path))
