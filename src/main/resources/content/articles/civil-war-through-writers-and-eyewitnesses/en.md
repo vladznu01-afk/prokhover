@@ -2,7 +2,19 @@ In Louisa May Alcott’s *Hospital Sketches*, a nurse is handed a letter from ho
 
 <small>Cover photograph of a Union field hospital at Savage Station, Virginia, 1862, by James F. Gibson. Public domain. Cropped and converted to AVIF. <a href="https://www.loc.gov/resource/cwpb.01063/">Original in the Library of Congress</a>.</small>
 
-In 1861 eleven Southern states formed the Confederacy. Preserving slavery was one of their leaders’ chief aims. The Union fought to keep the United States together, and as the war went on, freeing enslaved people became one of its aims. When a Confederate called someone a *Yankee*, the word generally meant a Northerner or a Union soldier. [Why the war began](/article/causes-of-us-civil-war) · [Who were the Yankees?](/article/who-are-yankees) · [Who were the Confederates?](/article/who-were-the-confederates) · [Emancipation Proclamation — National Archives](https://www.archives.gov/milestone-documents/emancipation-proclamation)
+In 1861 eleven Southern states formed the Confederacy. Preserving slavery was one of their leaders’ chief aims. The Union fought to keep the United States together, and as the war went on, freeing enslaved people became one of its aims. When a Confederate called someone a *Yankee*, the word generally meant a Northerner or a Union soldier. [Who were the Confederates?](/article/who-were-the-confederates) · [Emancipation Proclamation — National Archives](https://www.archives.gov/milestone-documents/emancipation-proclamation)
+
+| What the passage describes | When the text appeared or was recorded | Kind of evidence |
+| --- | --- | --- |
+| Southern home life in 1862 | Wartime diary, later revised and published in 1905 | Mary Chesnut’s account |
+| A hospital in 1862–63 | Published in 1863 | Louisa May Alcott’s literary sketches |
+| Gettysburg in 1863 | Published in 1974 | Michael Shaara’s novel |
+| Fighting near Spotsylvania | Sent in May 1864 | Ulysses S. Grant’s dispatch |
+| Atlanta in 1864 | Published in 1936 | Margaret Mitchell’s novel |
+| A journey near the end of the war | Published in 1997 | Charles Frazier’s novel |
+| A recruit in battle | Published in 1895 | Stephen Crane’s novel |
+
+Read the two dates together. A scene set in 1863 could have been written by a witness that year or imagined by a novelist more than a century later.
 
 ## 1862. War away from the front in Mary Chesnut’s diary
 

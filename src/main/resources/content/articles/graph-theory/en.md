@@ -44,7 +44,12 @@ There’s a quick way to check the drawing. The degrees add up to **3 + 5 + 3 + 
 
 ## What if bridge 5 closes?
 
-Remove the crossing between B and D. The degree of B drops from five to four and that of D from three to two. Only A and C are odd. All four areas are still connected. Try closing bridge 5 in the puzzle above and crossing the remaining six, starting at A.
+Before moving, predict which two vertices will change from odd to even. Close bridge 5 in the puzzle above, then check your prediction.
+
+<details>
+<summary>Which vertices changed parity?</summary>
+<p>Remove the crossing between B and D. The degree of B drops from five to four and that of D from three to two. Only A and C are odd. All four areas are still connected. Try closing bridge 5 in the puzzle above and crossing the remaining six, starting at A.</p>
+</details>
 
 ![A walk across six bridges goes from A through B back to A, then through D to C, and through B back to C.](/articles/graph-theory/diagrams/solution.svg)
 
@@ -53,6 +58,8 @@ One solution uses bridges **1 → 2 → 6 → 7 → 3 → 4**. You visit A, B an
 There’s an exact test for graphs with no arrows. As long as all the vertices with edges belong to one connected piece, two odd vertices guarantee an open Euler trail, and zero guarantee an Euler circuit. Why does connectivity matter? Draw two separate triangles. Every vertex has degree two, but there’s no way to walk from one triangle to the other. [The Euler trail criterion](https://discrete.openmathbooks.org/dmoi3/sec_paths.html)
 
 ## A courier’s choice between two roads and seven minutes
+
+The courier can skip roads. Now the goal is to reach one destination in the least time. The number of odd vertices no longer decides the answer.
 
 Let’s change the question. In an imaginary town, a courier is taking an order from depot P to customer T. Vertices now stand for addresses and intersections, and edges represent stretches of road. The courier can skip entire streets.
 

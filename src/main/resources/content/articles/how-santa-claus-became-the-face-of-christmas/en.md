@@ -1,5 +1,7 @@
 A Dutch child in the seventeenth century might leave a shoe for a gift from Saint Nicholas. By the nineteenth century, an American version of the giver flew in a sleigh and filled stockings. Artists then gave the story a familiar face and costume. Santa’s name, his delivery route and his red coat entered the tradition at different times.
 
+Look at a different clue in each source. A saint’s gift tells us who is giving. A poem can specify how the visitor travels. A printed illustration lets us compare coats and faces, and an advertisement shows which version a company chose to repeat.
+
 ## From Saint Nicholas to Sinterklaas
 
 Nicholas was a Christian bishop of Myra, a city in Asia Minor in what is now Turkey. In one legend, he secretly gave gold to a family that could not afford dowries for three daughters. In a medieval painting by the Italian artist Bicci di Lorenzo, the bishop throws the gold in through a window. The scene already contains an idea that would carry over to Santa: a visitor leaves a gift quietly, for the recipients to discover later. [The painting and the legend at the Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/435669)

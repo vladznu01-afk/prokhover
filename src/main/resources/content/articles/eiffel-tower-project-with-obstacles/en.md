@@ -4,7 +4,7 @@ The tower was criticized by artists and writers, its appearance was mocked, and 
 
 *The images below are AI-generated illustrations of the tower’s history. They are not archival photographs.*
 
-## 1. Why did Paris need a tower 300 meters high?
+## Why did Paris need a tower 300 meters high?
 
 ![Why did Paris need a tower 300 meters high?](/images/eiffel-tower-project-with-obstacles-point-1-side-left.avif)
 
@@ -16,7 +16,7 @@ Engineers Maurice Koechlin and Emil Nougier, who worked in the company of Gustav
 
 Initially, the project looked pretty rough. Later, architect Stefan Sovester reworked its appearance: added arches at the base, decorative elements and made the structure more harmonious.
 
-## 2. Why was the Champ de Mars chosen?
+## Why was the Champ de Mars chosen?
 
 The tower required a large and visible space. The choice fell on the Champ de Mars, an open area next to the Military School.
 
@@ -26,7 +26,7 @@ In addition, the open space allowed you to see the structure from different part
 
 The [Eiffel Tower’s official history](https://www.toureiffel.paris/en/the-monument/history) describes the competition for the 1889 World’s Fair and the proposed site on the Champ de Mars.
 
-## 3. How Eiffel's project defeated competitors
+## How Eiffel's project defeated competitors
 
 ![How Eiffel's project defeated competitors](/images/eiffel-tower-project-with-obstacles-point-3-side-right.avif)
 
@@ -44,7 +44,7 @@ In the end, two completely different ideas about the future came into play.
 
 Eiffel's idea won.
 
-## 4. Why the Parisians were against
+## Why the Parisians were against
 
 Today, it is hard to believe that the Eiffel Tower was once considered ugly.
 
@@ -58,7 +58,7 @@ Critics called the future tower useless and ridiculous. They were particularly a
 
 For many artists, Paris was a city of cathedrals, palaces, domes and stone facades. And now in its center was going to put a giant metal structure.
 
-## 5. Why the project was finally adopted
+## Why the project was finally adopted
 
 Despite the protests, the tower had an important advantage – it was in line with the main idea of the World Exhibition.
 
@@ -68,7 +68,7 @@ Gustave Eiffel also actively defended the project. He believed that the unusual 
 
 In addition, Eiffel invested his own funds in the construction and received the right to operate the tower for a certain time after the exhibition.
 
-## 6. How to build such a huge structure
+## How to build such a huge structure
 
 Construction began in January 1887.
 
@@ -80,13 +80,13 @@ As a result, construction was completed in just about two years.
 
 On March 31, 1889, Gustave Eiffel climbed to the top of the tower and planted a French flag. The official opening took place during the World Exhibition.
 
-## 7. What happened to the critics?
+## What happened to the critics?
 
 ![What happened to the critics?](/images/eiffel-tower-project-with-obstacles-point-7-side-right.avif)
 
 After the opening, the attitude towards the tower began to change rapidly.
 
-Visitors to the World Exhibition literally reached for a new attraction. During the exhibition of 1889, almost two million people visited the tower.
+Visitors to the World Exhibition flocked to the new attraction. During the exhibition of 1889, almost two million people visited the tower.
 
 What until recently seemed to many ugly and alien, gradually became a symbol of the modern era.
 
@@ -94,21 +94,13 @@ Even among the famous critics were people who continued to treat the tower ambig
 
 However, this story is often retold as an anecdote, and its accuracy is questioned by historians.
 
-## 8. The tower that had to be dismantled
+## How an experiment gave the tower a second use
 
-The most amazing thing is that the Eiffel Tower was not supposed to stay in Paris forever.
+On **5 November 1898**, French inventor Eugène Ducretet sent a wireless signal between the Eiffel Tower and the Panthéon in Paris. The height that drew visitors to the exhibition also made the tower a useful place for an antenna.
 
-It was planned as a temporary construction.
+Military radio experiments followed in 1903. The city granted Gustave Eiffel a further **70 years** from **1 January 1910**. That extension came before the First World War. [The tower operator’s history of radio and the concession](https://www.toureiffel.paris/en/news/130-years/why-was-eiffel-tower-kept) traces the decision.
 
-According to the original agreement, its service life was limited. It was assumed that in a few decades the tower could be dismantled.
-
-But something happened that many did not expect.
-
-The tower was useful not only as a landmark. It was used for scientific experiments, meteorological observations and later for radio communication.
-
-It was the practical value that helped the structure survive its original life.
-
-## 9. Does the Eiffel Tower have a rival?
+## Does the Eiffel Tower have a rival?
 
 ![Does the Eiffel Tower have a rival?](/images/eiffel-tower-project-with-obstacles-point-9-side-left.avif)
 
@@ -125,20 +117,3 @@ But there's one important nuance here.
 **The Eiffel Tower has almost no real rival in recognition.**
 
 You can build a taller building, a more modern tower or a more complex skyscraper. But turning it into a symbol of the whole city is much more difficult.
-
-## 10. Why is it important as a strategic location?
-
-### World War I (1914-1918): The Secret Weapon
-
-By the early 1900s, the original 20-year permit to operate the Eiffel Tower was coming to an end and demolition seemed likely. However, during the First World War it became a strategic military facility.
-
-* In 1914, the tower's radio antenna intercepted German military transmissions, which helped France win the First Battle of the Marne.
-* It has become a vital communications hub for military operations, proving its usefulness beyond tourism.
-
-### World War II (1939-1945): Challenge and Survival
-
-When Nazi Germany occupied Paris in 1940, Hitler ordered the tower to be demolished. Fortunately, his order was never carried out.
-
-As an act of resistance, French engineers cut the cables of the tower's elevators so that German soldiers had to climb 1,665 steps to reach the top. When the Allies liberated Paris in August 1944, the tower became a symbol of freedom and fortitude - the French flag was again raised and the bells of Paris rang to celebrate the holiday.
-
-Because of its wartime role, the government decided to preserve the Eiffel Tower forever.

@@ -5,9 +5,10 @@ article:
   image: how-the-brain-tricks-vision-cover.avif
   position: 28
   published-on: '2026-12-04'
+  modified-on: '2026-12-21'
   translations:
     en:
-      title: How the Brain Tricks Our Eyes
-      excerpt: How the brain’s interpretation of size, colour, motion and perspective creates optical illusions.
-      read-time: 7 min read
+      title: "Why Optical Illusions Can Fool Your Eyes"
+      excerpt: "Draw two equal lines, test a shadow illusion and see how surrounding marks can change apparent length, brightness and motion."
+      read-time: 2 min read
       image-alt: An optical illusion with a white vase and two dark profiles

@@ -2,7 +2,9 @@
 
 This article is for readers in different countries. Winter weather and local rules vary, but caring for animals begins the same way everywhere: notice what they need and turn to trusted veterinary and animal welfare organisations for help.
 
-## How to tell if your pet is cold
+[Signs of cold](#cold) · [Dog walks](#dogs) · [Cats](#cats) · [Strays](#strays) · [Urgent help](#urgent)
+
+<h2 id="cold">How to tell if your pet is cold</h2>
 
 <!-- image-slot: signs-of-cold -->
 
@@ -10,7 +12,7 @@ There is no single temperature at which the cold becomes unsafe for every dog or
 
 Watch your pet’s behaviour. Are they shivering, lifting their paws, slowing down, whining or looking for shelter from the wind? It is best to end the walk and get somewhere warm. You do not need to wait until they are very cold: a quiet route and the option to go home matter more than your usual step count.
 
-## Winter walks with a dog
+<h2 id="dogs">Winter walks with a dog</h2>
 
 ### Choose clothing based on your dog’s needs
 
@@ -38,7 +40,7 @@ Wipe their paws and belly, dry their coat, check their skin and remove any clump
 
 <img class="article-illustration" src="/images/winter-pets-after-walk.avif" width="1280" height="853" alt="A person towels off a dog in the entryway after a winter walk." loading="lazy" decoding="async">
 
-## How to care for a cat in winter
+<h2 id="cats">How to care for a cat in winter</h2>
 
 Give an indoor cat a warm bed away from draughts and a quiet place where they will not be disturbed. If your cat goes outside, it is safer to keep them indoors in severe cold, at night and during bad weather. Make sure they have water, a litter tray and room to move and play. Games, a scratching post and a puzzle feeder can keep them occupied while outdoor trips are on hold.
 
@@ -54,7 +56,7 @@ Cats look for warmth under cars, in wheel arches and sometimes under the bonnet.
 
 Some automotive fluids containing ethylene glycol are extremely dangerous to cats and dogs, even in small amounts. Clean up spills immediately and keep containers tightly closed and out of reach. If you suspect a pet has licked one of these fluids, call a vet or the nearest veterinary clinic right away, before symptoms appear.
 
-## How to help cats and dogs without a home
+<h2 id="strays">How to help cats and dogs without a home</h2>
 
 Start by observing. If an animal looks lost, sick or injured, assess the situation from a safe distance. Do not corner a frightened cat or approach a dog that is growling, injured or behaving unpredictably. Call a local animal welfare service, shelter, veterinary clinic or municipal service. Describe the location and the animal’s condition and behaviour.
 
@@ -102,16 +104,10 @@ Fostering is especially valuable in winter. The animal gets a quiet, warm place 
 
 If you want to adopt a pet, speak to staff about their health, temperament and needs. A good decision means being ready to care for the animal every day, as well as enjoying the moment you meet them.
 
-## When urgent veterinary help is needed
+<h2 id="urgent">When urgent veterinary help is needed</h2>
 
 <!-- image-slot: urgent-veterinary-care -->
 
 After severe cold, damp weather or a long time outdoors, watch for an animal that cannot warm up, shivers, becomes lethargic or less responsive, staggers, has difficulty breathing or has skin that looks unusually pale, bluish, painful or blistered. Contact a vet as soon as possible. Do not rub frostbitten areas, as this can cause pain and damage tissue. While arranging help, move the animal to a warm, dry place and wrap them up without applying anything hot directly to the skin.
 
 If you suspect poisoning from antifreeze or road chemicals, seek help immediately even if the pet still seems fine. Do not induce vomiting or give medicine unless a vet tells you to.
-
-## Small things that bring warmth
-
-Check the bonnet before driving. Wipe paws after a walk. Leave water in a safe spot. Share the details of a local shelter. Find out what supplies volunteers need right now.
-
-For an animal in winter, these small things can mean the difference between cold and shelter, between being alone and getting help. For us, they are a simple way to make the world a little kinder.

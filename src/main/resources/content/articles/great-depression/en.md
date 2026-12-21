@@ -16,6 +16,12 @@ The crash also reached people who owned no shares. Families worried about losing
 
 [A deposit is a debt the bank owes you](/article/what-is-money). Imagine that all the depositors at a bank show up on the same morning. The bank has lent out some of their money, and the loans will be paid back over months or years. The bank can run out of cash even if most borrowers are paying on time. News that one bank had closed sent customers rushing to the next before it shut its doors. With federal deposit insurance still years away, the closure of a bank could wipe out a family’s savings. [How bank panics spread — Federal Reserve History](https://www.federalreservehistory.org/essays/banking-panics-1930-31)
 
+**From the bank to the payroll**
+
+Depositors ask for cash → a bank holds back new loans → a business cannot renew its short-term credit → the owner cuts orders or shifts.
+
+The middle step explains why a worker with no savings in that bank could still lose hours. If another lender supplied the money, the chain could stop there.
+
 This chain reaction hit the American South in November 1930. **Caldwell and Company**, a Nashville-based financial group, owned banks in several states. When the group and associated banks began to close, some other banks lost access to the money they held in accounts with them. Closures spread from one town to the next, prompting customers to withdraw savings from banks that were still open. [The Caldwell collapse — Federal Reserve History](https://www.federalreservehistory.org/essays/banking-panics-1930-31)
 
 Now imagine a workshop that borrows to buy supplies and repays the loan when a customer pays for the order. When its bank stops lending, the workshop cuts production and lays off workers. Those workers spend less in local shops, the shops take in less money, and paying their own debts becomes harder. Falling prices could also hurt borrowers because their sales brought in less money while the amount owed stayed the same. [How the financial crisis deepened the downturn — Federal Reserve History](https://www.federalreservehistory.org/essays/great-depression)

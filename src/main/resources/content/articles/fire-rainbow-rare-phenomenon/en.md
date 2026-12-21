@@ -1,37 +1,25 @@
-Sometimes in the sky you can see an amazing sight: a huge bright band, shimmering with red, orange, yellow, green and blue shades. At first glance, it seems as if a rainbow appeared among the clouds, engulfed in flames.
+Is the band of colour low and almost level, even though no rain is falling? A **circumhorizontal arc**, sometimes called a fire rainbow, forms when sunlight passes through suitably oriented ice crystals. Its shape and position help distinguish it from a rainbow.
 
-But this phenomenon has one unusual feature - it is not associated with rain or fire.
+![Red lies above the other colours in the ice arc and outside the primary rainbow](/articles/fire-rainbow-rare-phenomenon/diagrams/sky.svg)
 
-## 1. What is a fire rainbow?
+| Look for | Circumhorizontal arc | Primary rainbow |
+| --- | --- | --- |
+| Direction | Below a high Sun, roughly parallel to the horizon | Opposite the Sun, curving around the shadow direction |
+| Colour order | Red along the upper edge | Red on the outer edge |
+| Material | Plate-shaped ice crystals in high cloud | Liquid droplets in the air |
 
-The optical effect nicknamed a “fire rainbow” is a circumhorizontal arc. It can appear in high, thin clouds.
+The [Earth Science Picture of the Day example](https://epod.usra.edu/blog/2003/06/circumhorizontal-arc.html) explains the high solar elevation needed for the arc. Compare the layers of ice and droplets in [these cloud types](/article/how-clouds-and-rain-form).
 
-At high altitude in such clouds are tiny flat ice crystals. When sunlight passes through them, it refracts and splits into different colors, as if in a giant natural prism.
+## Why is the band so rare?
 
-That is why the cloud suddenly begins to shine a bright band of colors.
+Sunlight enters the side of a flat, nearly horizontal ice crystal and leaves through its bottom face. The two faces act like a prism, bending different colours through slightly different angles. A whole patch of suitably aligned crystals in cirrus cloud can light up at once.
 
 The [World Meteorological Organization’s cloud atlas](https://cloudatlas.wmo.int/en/circumhorizontal-arc.html) shows where to look for the arc in relation to the Sun.
 
-## 2. Why is it so hard to spot?
+The Sun must be about 58 degrees above the horizon or higher. At some latitudes it never climbs that high, even at noon in summer. Elsewhere the right crystals still have to be in the right part of the sky. Like a [road mirage](/article/how-mirages-form), the band depends on the path light takes to reach you.
 
-For the appearance of a fire rainbow, several conditions must coincide at once.
+## Why does it look like fire?
 
-The sun must be at least 58 degrees above the horizon. In addition, suitable cirrus clouds should be present in the sky, and ice crystals inside them should be located almost horizontally.
+![Illustration of a colourful arc in high clouds](/images/fire-rainbow-rare-phenomenon-point-3.avif)
 
-If at least one of the conditions is not met, a colorful phenomenon will not occur.
-
-That is why the fire rainbow cannot be seen at any time and anywhere. Especially favorable for its appearance sundials in the warm season, when the Sun rises high.
-
-## 3. It's not exactly a rainbow.
-
-![It's not exactly a rainbow.](/images/fire-rainbow-rare-phenomenon-point-3.avif)
-
-Despite the usual name, a fire rainbow has little in common with an ordinary rainbow after rain.
-
-The usual rainbow occurs in droplets of water, and the circumhorizontal arc - in the ice crystals of high clouds. This is more a kind of atmospheric halo than a real rainbow.
-
-The name "Fire" appeared because of its unusual appearance: individual fragments of the colored arc can resemble flames.
-
-A fire rainbow can look so unusual that a photograph of such a phenomenon easily resembles a picture of a fantastic film.
-
-But there is no mystery here. This is the result of a precise combination of sunlight, high-altitude clouds and tiny ice crystals.
+An uneven edge of cloud can break the coloured band into wisps. In this AI illustration, compare the direction of the band with the horizon. An ordinary rainbow curves up from the horizon when the Sun is low behind the observer.

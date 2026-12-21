@@ -16,25 +16,15 @@ Friday has its own story. In the Christian tradition, Jesus’ crucifixion is as
 
 The stories of Freya and Frigg are often cited as the source of superstition, but historians do not consider this version to be proven. Friday and the number 13 had plenty of independent reasons for notoriety.
 
-## How Two Signs Became One Date
+## When Friday and 13 appeared together
 
-Friday the 13th doesn't have one author and one birth date. At first, there were separate ideas about an unlucky number and an unfavorable Friday, and later they merged. Written evidence of this combination appears much later than the superstitions themselves.
+On **Friday, January 13, 1882**, the Thirteen Club in New York held a dinner designed to challenge superstition. Newspaper examples from the late 1880s also bring Friday and the number together. The [Library of Congress examination of the evidence](https://blogs.loc.gov/folklife/2024/12/on-the-possible-origins-of-friday-the-thirteenth-metafolklore-fear-and-fun/) traces how the two beliefs converged. These examples predate Thomas Lawson’s 1907 novel *Friday, the Thirteenth*.
 
-[History’s overview of Friday the 13th](https://www.history.com/articles/friday-the-13th) separates documented references to the date from later attempts to explain its origins.
+## Where the Templars enter the story
 
-## What's with the Templars?
+The arrests of Knights Templar in France on Friday, October 13, 1307 make a memorable coincidence. The date alone cannot establish that the arrests started a continuous popular belief. The [Smithsonian discussion of the origin stories](https://www.smithsonianmag.com/smart-news/why-scared-friday-13th-unlucky-date-180965147/) treats the proposed connection as a later explanation.
 
-The most famous legend claims that Friday the 13th became cursed after the arrests of the Templars. On October 13, 1307, on Friday, in France, on the orders of King Philip IV, mass detentions of members of the order began. The Templars were accused of heresy and other crimes, and the order was later dissolved.
-
-The date looks like it was invented by a writer. But there is no evidence that it was the arrests that gave rise to superstition. Communication became popular much later, thanks to literature and popular culture.
-
-## The superstition in the 19th century
-
-In the nineteenth century, fear of the number 13 became a public topic. The Thirteen Club was founded in New York City, where 13 people gathered to make fun of the superstition. Paradoxically, the newspapers made these meetings another way to popularize the sign.
-
-In 1907, Thomas William Lawson published Friday, the Thirteenth. In it, the broker uses a fear of the date to cause panic on Wall Street. So the expression had already existed in popular culture long before Jason.
-
-## And then Jason comes along.
+## What the film changed
 
 The film Friday the 13th was released in 1980 and moved the familiar unsettling date to Camp Crystal Lake summer camp. But the main surprise is that the killer is not Jason, but his mother Pamela Voorhees. She is taking revenge on those she believes are responsible for the death of her son, who drowned in a lake due to negligence by camp workers.
 
@@ -57,11 +47,3 @@ In the following films, Jason becomes an almost indestructible monster: returns 
 ![Does Friday the 13th bring more misery?](/images/history-of-friday-the-13th-does-friday-the-13th-bring-more-misfortune.avif)
 
 There are no scientific reasons to consider this date objectively more dangerous. But superstition affects perception: a person expects trouble in advance, notices failure more strongly and associates them with the date. Sometimes the curse creates the very expectation.
-
-## So who invented Friday the 13th?
-
-No one, at least in the sense of one particular person. The fear of the number 13 has been shaped over centuries: 12 seemed complete, the Last Supper added religious association, and different cultures came up with their explanations. Friday received a separate negative reputation, after which the two signs gradually merged.
-
-The Templar story added mystery, newspapers and literature made the date famous, and a 1980 film gave her a face. Only this person was not the creator of superstition, but his most famous cinematic heir.
-
-Jason didn't come up with Friday the 13th. It was Friday the 13th that made Jason.

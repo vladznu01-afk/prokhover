@@ -2,7 +2,9 @@ A **cell** is the smallest living unit of an organism. For a bacterium, one cell
 
 When you scrape your knee, some skin cells die. Nearby cells [move and divide](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723264/) to cover the gap. That poses a puzzle. A typical skin cell has 46 chromosomes in its nucleus. Split them evenly and each new cell would get 23. Where do the other 23 come from?
 
-## A look beneath the membrane
+[Cell diagram](#anatomy) · [Chromosome count](#copies) · [Mitosis](#division)
+
+<h2 id="anatomy">A look beneath the membrane</h2>
 
 ![The membrane of an animal cell encloses the cytoplasm, nucleus, mitochondria, Golgi apparatus and vesicles.](/articles/what-is-a-cell/images/inside.avif)
 
@@ -38,7 +40,7 @@ Notice where the nucleus is now. The large blue compartment in the middle has pu
 
 Green **chloroplasts** capture light energy that the cell uses to make sugars from carbon dioxide and water. Can you spot the mitochondria? Plants use them too, making ATP as they break down nutrients, even at night. [Inside a plant cell](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells) · [Why leaves change color in autumn](/article/chemistry-of-leaves-fall-colors)
 
-## How 46 chromosomes become two sets of 46
+<h2 id="copies">How 46 chromosomes become two sets of 46</h2>
 
 A **chromosome** consists of DNA and the proteins that help package it. At the start of the cell cycle, each chromosome holds one long DNA molecule. Most human body cells with a nucleus have 23 pairs of chromosomes. One member of each pair comes from the mother and the other from the father. [How many chromosomes people have](https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/)
 
@@ -48,7 +50,7 @@ Follow a single chromosome. Between divisions, during **interphase**, the cell g
 
 The nucleus now holds **46 duplicated chromosomes containing 92 DNA molecules**. Once the sister chromatids separate, each counts as a chromosome in its own right. The cell needs to send one sister from each pair to each end of the cell. [How the cell cycle works](https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle)
 
-## Mitosis in four frames
+<h2 id="division">Mitosis in four frames</h2>
 
 **Mitosis** is the division of the nucleus. To make the process easier to follow, the drawing shows just two chromosomes, a long purple one and a short orange one. Try tracking the orange one alone.
 
@@ -66,6 +68,8 @@ In the fourth frame there are two nuclei but still only one outline. The divisio
 ![An animal cell pinches inward from the outside. In a plant cell a plate grows outward from the center.](/articles/what-is-a-cell/diagrams/split-en.svg)
 
 In an animal cell, a ring of protein fibers contracts beneath the membrane. The groove deepens until the cells separate. In a plant cell the rigid wall holds its shape. Vesicles gather and fuse in the middle, forming a **cell plate** that grows toward the edges. A new wall develops there between the cells. [Two ways to divide the cytoplasm](https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle)
+
+Fungal cells also have nuclei. To see how a fungus can grow through a log, follow [the tip of a fungal thread](/article/how-mycelium-works).
 
 ## What if there’s no nucleus?
 

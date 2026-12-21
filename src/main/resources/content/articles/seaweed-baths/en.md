@@ -2,6 +2,8 @@ Why does a strand of seaweed feel slippery when you pull it out of a warm bath? 
 
 ## A bath by the sea
 
+In Strandhill and Enniscrone in County Sligo, bathhouses draw on a coastal custom of soaking with seaweed. [This account of Irish seaweed baths](https://www.ireland.com/en-gb/magazine/long-reads/seaweed-baths-wild-atlantic-way/) describes the setting and the preparation. For another example of what makes the fronds feel slippery, see [how food makers use alginate](/article/uses-of-seaweed).
+
 At a traditional Irish seaweed bath, a bather soaks in warm water with long strips of seaweed. The fronds soften as they soak. Some float, while others drape over the skin.
 
 ![Wet seaweed in a bath](/images/seaweed-baths-point-3.avif)

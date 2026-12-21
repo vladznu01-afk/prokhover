@@ -2,6 +2,16 @@ A cabbage leaf has holes in it. A nearby plant has curled leaves but no holes. A
 
 The [US Environmental Protection Agency’s guide to integrated pest management](https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles) recommends identifying the pest and assessing the damage before choosing a response. Look under several leaves and check whether new damage appears the following day.
 
+| First clue | Inspect next | Evidence pointing elsewhere |
+| --- | --- | --- |
+| Ragged holes | Look for slugs and slime after dusk | Fine pale specks with intact tissue |
+| Curled shoots | Look underneath for aphid clusters | Large pieces chewed away |
+| Potato leaves stripped | Look for striped beetles or orange larvae | Only cabbage is affected |
+| Holes in cabbage | Look for caterpillars and droppings | Sap-feeding insects on intact leaves |
+| Fine pale stippling | Check for mites and fine webbing | A trail of slime beside a fresh hole |
+
+Several pests can share one bed. Compare fresh damage with yesterday’s leaves before deciding which explanation fits. [A garden bed observation plan](/article/useful-garden-tips) shows how to follow a change over time.
+
 ## 1. Slugs
 
 ![Slug on a damaged leaf](/images/top-5-garden-pests-slugs.avif)

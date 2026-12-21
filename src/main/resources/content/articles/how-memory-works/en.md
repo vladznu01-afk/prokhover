@@ -54,6 +54,13 @@ A useful clue is one that distinguishes the two occasions. If you remember heari
 
 Fatigue, stress and frequent shifts of attention can also make it harder to learn or recall information. A momentary blank alone tells you little about how much you still remember.
 
+Without scrolling up, can you name the person at the first meeting? If the name does not come immediately, try the first sound, **M**.
+
+<details>
+<summary>Check the name</summary>
+<p>Her name was Maya. If the cue helped, notice that you recognised the situation before you could retrieve the name. One attempt is an illustration, not a memory assessment.</p>
+</details>
+
 ## Can you improve your memory?
 
 Try learning the Spanish word *fuente*, which can mean “fountain.” On a first reading, the meaning may seem obvious. The real test comes when you see a fountain tomorrow and want to produce the Spanish word yourself.
@@ -65,6 +72,8 @@ Try learning the Spanish word *fuente*, which can mean “fountain.” On a firs
 **Space out your practice.** Try again in a few minutes, tomorrow, a few days later and a week from now. That’s one possible schedule. If the word keeps slipping away, shorten the next interval. [How spaced practice supports learning](https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/spacedopractice/index.html)
 
 **Give learning your attention.** A quiet place and short breaks can help when too much new material starts to blur together. Regular [physical activity also supports brain health](https://www.cdc.gov/physical-activity/features/boost-brain-health.html). Leave time for sleep between study sessions.
+
+Those same processes also help explain [why a holiday month can feel short in retrospect](/article/why-time-feels-faster-during-the-holidays).
 
 ## How false memories arise
 

@@ -5,9 +5,10 @@ article:
   image: history-of-ballpoint-pens-cover.avif
   position: 54
   published-on: '2026-12-04'
+  modified-on: '2026-12-21'
   translations:
     en:
       title: How the Ballpoint Pen Was Invented
       excerpt: Why the first ballpoint pens didn't write well and how the Biro brothers solved the ink problem.
-      read-time: 4 min read
+      read-time: 2 min read
       image-alt: Two people write by candlelight and in daylight

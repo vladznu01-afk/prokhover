@@ -10,9 +10,20 @@ Imagine clapping in front of a wall. The sound travels to the wall and back. Wal
 
 A bat faces the same round trip. If a call travels a total of six metres before the bat hears its echo, the reflecting object is **three metres away**. The other three metres are the journey back.
 
+Keep the target three metres away and change only the medium. Divide the six-metre round trip by the speed of sound to get the delay. [NOAA’s comparison of sound in air and seawater](https://oceanservice.noaa.gov/facts/sound.html) gives useful approximate speeds.
+
+| Medium | Speed | Time for six metres |
+| --- | --- | --- |
+| Air | 340 m/s | 6 ÷ 340 ≈ 0.018 s |
+| Seawater | 1,500 m/s | 6 ÷ 1,500 = 0.004 s |
+
+The same target gives a much shorter delay underwater. Temperature also affects the speed, so these are rounded examples.
+
 ## How does a bat tell left from right?
 
 An echo from the left has a slightly shorter trip to the bat’s left ear. The bat can detect the tiny difference in arrival times. Move the moth to the right while keeping its distance from the bat the same. The right ear now gets the echo first, even though the round-trip time to the centre of the bat’s head stays the same. [How bats use both ears — Virginia Department of Wildlife Resources](https://dwr.virginia.gov/wildlife/bats/bat-biology-and-ecology/)
+
+The time difference is a cue the brain has to interpret. Compare how the [visual system interprets surrounding lines](/article/how-the-brain-tricks-vision).
 
 ## Why do bats speed up their calls?
 

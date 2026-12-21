@@ -12,7 +12,7 @@ North Sentinel lies in the Bay of Bengal and forms part of India’s Andaman and
 
 *AI-generated illustration. The people and scene are fictional.*
 
-On several occasions islanders have signalled that approaching boats should leave. Accounts of other encounters describe exchanges of gifts. A person accepting an object on one occasion gives no general permission for further visits.
+On several occasions islanders have signalled that approaching boats should leave. In the early 1990s, some islanders accepted coconuts from visitors. [Survival International’s account of the encounters](https://www.survivalinternational.org/peoples/sentinelese) describes the circumstances. A person accepting an object on one occasion gives no general permission for further visits.
 
 ![Imagined encounter near the island](/images/sentinelese-isolated-tribe-first-contact.avif)
 

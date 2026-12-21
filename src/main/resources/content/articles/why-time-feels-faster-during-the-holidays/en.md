@@ -10,11 +10,15 @@ December adds a fixed deadline. You can forget the clock over dinner and wake up
 
 Try recalling what you did last Tuesday, then reconstruct the day you arrived in a city you’d never visited. It may be easier to pick out episodes from the trip: the journey, your first steps outside the station, lunch in an unfamiliar place. Similar evenings after work can be harder to tell apart. When we estimate duration after the fact, we draw on what we can remember. A lively day can fly by in conversation and still feel long in memory. [The roles of attention and memory in time judgments](https://pubmed.ncbi.nlm.nih.gov/15283475/)
 
+There are two measurements here. Ask someone to estimate twenty minutes as they pass and you are testing attention to an interval. Ask in January how quickly December seemed to go and you are asking for a judgement from memory. The queue is an illustration of the first task. It cannot establish how a whole month felt.
+
 ## Researchers asked about Christmas and Ramadan
 
 In 2024, psychologist Ruth Ogden and colleagues published two surveys in *PLOS ONE*. Of 789 adult participants in the UK, **76%** agreed that Christmas seemed to come around faster each year. In a separate survey in Iraq, **70%** gave the same answer about Ramadan. Ramadan is the Islamic month of fasting. Its start shifts each year on the Gregorian calendar, so the feeling also showed up well outside the December holiday season. [The study by Ogden and colleagues](https://doi.org/10.1371/journal.pone.0304660)
 
 In both surveys, people who enjoyed the occasion and thought about the passage of time more often were more likely to agree. The researchers asked about the interval between annual events. The responses tell us how people perceived that interval. Measuring whether shopping, deadlines or travel make December itself feel shorter would require separate evidence. [Survey questions and discussion](https://doi.org/10.1371/journal.pone.0304660)
+
+To explore why a cue can bring back details from an otherwise ordinary day, try [the name-recall example](/article/how-memory-works).
 
 ## How one month can feel long and short
 

@@ -54,6 +54,10 @@ A platform may subsidize payments for one merchant and charge another. If the fi
 
 The price depends on the kind of card used, where the card was issued, where the seller is based, and whether the sale happened online or at a terminal. The contract, fixed charges and any currency conversion can also affect the total.
 
+### A separate question about EU consumer cards
+
+Set aside the hypothetical dollar amounts above. The next figures concern one component of an eligible transaction in the EU. They cannot be applied to every sale or used to infer the shop’s total fee.
+
 For example, the EU’s baseline **interchange** caps for covered consumer cards are **0.2% on debit** and **0.3% on credit**. There are exclusions, including commercial cards. These figures apply to the fee between banks. The merchant also pays for network and provider services. [EU Regulation 2015/751, Articles 1, 3 and 4](https://eur-lex.europa.eu/eli/reg/2015/751/oj/eng)
 
 If you’re the shopper, start with the amount on your receipt and statement. If you’re the merchant, compare gross sales with the payout and look at the itemized fees. That shows what went to the bank that issued the card, what went to the network, and what paid for the provider or platform.

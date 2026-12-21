@@ -1,3 +1,5 @@
+No single person invented Christmas. The Christian observance of Jesus’s birth, the custom of decorating a tree at home and the familiar image of Santa appeared in different places and centuries. Which part of the celebration do you mean?
+
 In London in 1843, the writer Charles Dickens published *A Christmas Carol*, and a civil servant named Henry Cole ordered a printed card to send to his acquaintances. Christmas was already about fifteen centuries old. Dickens and Cole helped shape how people would celebrate it at home. The date, the tree and Santa came from different eras. [Dickens’s first edition](https://www.themorgan.org/printed-books/177007) · [Cole’s Christmas card](https://www.vam.ac.uk/articles/the-first-christmas-card/)
 
 ## The fourth century. Why Rome celebrated on December 25
@@ -5,6 +7,8 @@ In London in 1843, the writer Charles Dickens published *A Christmas Carol*, and
 Christmas is the Christian feast commemorating the birth of Jesus Christ. The Gospels of Matthew and Luke tell the story of his birth without specifying a calendar date. One of the earliest reliable records of the feast on December 25 is a Roman compilation known as the *Chronograph of 354*. It shows that Christmas was already being observed in Rome on that date. [A historian of Roman festivals on early Christmas](https://www.liverpool.ac.uk/history/blog/2023/first-noel/)
 
 One explanation connects the choice to Roman winter festivals and solar symbolism. Another draws on early Christian calculations: if Jesus was conceived on March 25, nine months would bring his birth to December 25. Historians discuss both explanations. The calendar tells us when the feast was observed, and other evidence is needed to explain how the date was chosen. [The debate over the date](https://www.cambridge.org/core/journals/church-history/article/abs/origins-of-the-christmas-date-some-recent-trends-in-historical-research/3767138672A4C2DFBED6BD1B004FB78A) · [Research on the calculation theory](https://doi.org/10.2143/QL.94.3.3007366)
+
+Another Christian calendar date with several layers of custom is the eve of All Saints’ Day. See [the origins of Halloween](/article/history-of-halloween).
 
 ## 1223. The Christmas story takes visible form
 
@@ -22,12 +26,12 @@ Dickens published *A Christmas Carol* in 1843. Its miserly hero, Ebenezer Scroog
 
 That same year, Cole asked artist John Callcott Horsley to design a card that could be printed in a thousand copies and personalized for different recipients. A family raises a toast in the middle, with acts of charity on either side. In 1848, the *Illustrated London News* printed a picture of Queen Victoria, her husband Prince Albert and their family around a decorated tree. Print helped carry domestic customs beyond the families who already knew them. [The 1843 card](https://www.vam.ac.uk/articles/the-first-christmas-card/) · [The 1848 illustration](https://www.vam.ac.uk/blog/design-and-society/sketching-your-own-victorian-christmas)
 
-## 1881–1931. Santa’s image takes hold
+## The nineteenth century and after. A recognisable visitor
 
-In 1881, American artist Thomas Nast depicted a bearded Santa in his engraving *Merry Old Santa Claus*. In 1931, Coca-Cola commissioned illustrator Haddon Sundblom to paint Santa for Christmas advertisements. His smiling figure wore a red suit trimmed in white. Magazine ads repeated that recognizable image for years. By then the sleigh, reindeer and stockings had already been in print for more than a century. [Nast’s Santa at the Library of Congress](https://blogs.loc.gov/loc/2020/12/a-visit-from-santa-who-you-might-not-recognize/) · [Sundblom’s advertising campaign](https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas)
+A bearded visitor in an engraving predates the familiar advertising campaigns. Compare [the dated portraits and advertisements](/article/how-santa-claus-became-the-face-of-christmas) to see which features illustrators kept and which they changed.
 
 The familiar Christmas brings together a feast date from late antiquity, a medieval Nativity scene, a domestic tree and nineteenth-century print culture, followed by twentieth-century advertising. Different families still put different parts of that history at the center of the day.
 
 [How much the world spends on Christmas and New Year](/article/christmas-holiday-spending) · [Why December feels so short](/article/why-time-feels-faster-during-the-holidays)
 
-[Where the Christmas tree tradition came from](/article/christmas-tree-tradition-history) · [How Santa Claus became the face of Christmas](/article/how-santa-claus-became-the-face-of-christmas)
+[Where the Christmas tree tradition came from](/article/christmas-tree-tradition-history)

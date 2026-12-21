@@ -2,7 +2,7 @@ Why does the first shower after a dry week smell so earthy? Imagine the same rai
 
 **Petrichor** is the distinctive scent released when rain wets dry ground. To explain why a light shower can produce such a strong smell, we need two pieces of the puzzle. Where does the scent come from, and how does it get from the ground to your nose?
 
-## What dry ground holds
+## Where the earthy scent comes from
 
 In 1964, Australian researchers Isabel Joy Bear and Richard Thomas described a scent they had investigated in dried rocks and soil. They recovered a fragrant oil and coined the word *petrichor*. [Their research organisation, CSIRO, describes the experiments](https://www.csiro.au/en/news/All/Articles/2015/March/the-smell-of-rain-how-our-scientists-invented-a-new-word) and the name they chose.
 
@@ -21,6 +21,8 @@ Those droplets can hang in the air as a fine spray called an **aerosol**. Wind c
 Keep the soil the same and increase the speed of the falling drops. You might expect a bigger impact to send more material into the air. In the MIT experiments, light and moderate impacts often released more of the tiny droplets. At high speeds there was too little time for bubbles to grow before the water spread out.
 
 The researchers measured the spray. The strength of the scent you notice also depends on which compounds are present and where the wind carries them. That helps explain why one shower can smell different from the next.
+
+A shower can leave a scent in minutes. Measuring a [rainfall record](/article/five-extreme-nature-records) requires a carefully defined interval.
 
 ## What about the smell of Moon dust?
 

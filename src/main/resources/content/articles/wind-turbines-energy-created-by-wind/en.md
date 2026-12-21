@@ -18,6 +18,14 @@ Suppose a turbine delivers **2 megawatts** steadily for three hours. Multiply th
 
 The power rating on a turbine tells you how much power it is designed to deliver under specified conditions. To estimate annual production, you also need to know how often the wind at that site reaches each speed and how long the machine is available.
 
+### From a power rating to a year of energy
+
+A **capacity factor** compares actual production with the energy a machine would supply at full power throughout the period. The [US Energy Information Administration defines the ratio](https://www.eia.gov/tools/faqs/faq.php?id=101). Use **35%** as an illustrative value, in line with this [Department of Energy example](https://www.energy.gov/cmei/systems/windexchange/land-based-economic-development-guide).
+
+A year of 365 days has 8,760 hours. At a constant 2 MW the turbine would produce 2 × 8,760 = 17,520 MWh. Take 35% of that maximum and you get **6,132 MWh** for the year. That corresponds to an average output of 0.7 MW. It says nothing about whether the turbine ran at midnight on a particular day.
+
+For a smaller example of charge moving through a material, try [the comb and paper experiment](/article/static-electricity).
+
 ## Why might a turbine stop on a windy day?
 
 Sensors track wind speed and direction. On a typical upwind turbine, motors turn the nacelle to face the wind. The blades can also twist around their own long axes. Changing this angle controls how strongly the wind drives the rotor. In a severe storm the controller may stop the rotor to limit the load on the machine.

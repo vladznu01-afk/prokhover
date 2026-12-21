@@ -12,7 +12,7 @@ Ibuprofen belongs to a group called [non-steroidal anti-inflammatory drugs, or N
 
 Those enzymes also work elsewhere, including in the stomach and kidneys. This helps explain why an anti-inflammatory medicine can relieve ankle pain yet cause problems elsewhere.
 
-## Why medicines differ
+## What we know about paracetamol and morphine
 
 ![Illustration of historical sources of pain relief](/images/how-painkillers-work-early-painkillers.avif)
 

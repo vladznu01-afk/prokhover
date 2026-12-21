@@ -5,9 +5,10 @@ article:
   image: chemistry-of-leaves-fall-colors-cover.avif
   position: 35
   published-on: '2026-12-04'
+  modified-on: '2026-12-21'
   translations:
     en:
       title: The Chemistry Behind Autumn Leaf Colours
       excerpt: How chlorophyll, carotenoids, anthocyanins and the weather influence autumn leaf colours.
-      read-time: 5 min read
+      read-time: 2 min read
       image-alt: Red and golden trees reflected in water

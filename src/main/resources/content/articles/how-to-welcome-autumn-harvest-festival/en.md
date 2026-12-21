@@ -1,73 +1,33 @@
-For our ancestors, the beginning of autumn was much more than just changing one season to another. It was the moment when a long season of work was coming to an end, fields and orchards were yielding their crops, and people began preparing for winter.
+On 23 November, the Japanese emperor offers newly harvested grain in a rite called **Niinamesai**. Compare that act with a grape picker cutting a bunch in France. Both belong to harvest time, but the ceremony can follow a calendar while the picking follows the fruit.
 
-Therefore, in many countries there were special holidays and traditions associated with gratitude for the harvested fruits of the land.
-
-## 1. United Kingdom: Harvest Festival
+## England. Produce brought to church
 
 ![British Harvest Festival](/images/how-to-welcome-autumn-harvest-festival-britain.avif)
 
-In the UK, there is a tradition of Harvest Festival - harvest festival, during which people thank for the harvested vegetables, fruits and grains.
+At a harvest service a display of food brings the work of farms into a place of worship. The [Church of England’s harvest service](https://www.churchofengland.org/liturgy/common-worship/time-creation/time-creation-agricultural-year) includes prayers for people who grow and distribute food. The local date can vary with the community.
 
-One of the most unusual symbols of the holiday is a special bread, which was baked from the flour of a new crop and brought to the church as a sign of gratitude.
-
-Churches and houses are decorated with baskets with apples, pumpkins, ears, flowers and other gifts of autumn.
-
-The peculiarity of the holiday is that some products are traditionally tried to pass on to people who need them more.
-
-But if in Britain the harvest became an occasion primarily for gratitude and help to others, then in Germany it was already celebrated as a real national holiday.
-
-The [Church of England’s harvest service](https://www.churchofengland.org/liturgy/common-worship/time-creation/time-creation-agricultural-year) gives an example of how a congregation gives thanks for food and remembers the people who produce it.
-
-## 2. Germany: Erntedankfest
+## Germany. A crown made of grain
 
 ![German Erntedankfest](/images/how-to-welcome-autumn-harvest-festival-germany.avif)
 
-The German Erntedankfest is also dedicated to gratitude for the harvest, but is accompanied by festive processions, music and general feasts.
+An **Erntekrone** gathers stalks of grain into a crown. The [Protestant Church in Germany](https://www.ekd.de/Erntedank-Basiswissen-Glauben-65579.htm) explains the thanksgiving festival, Erntedank, commonly observed on the first Sunday in October. Here the grain has become a symbol that can be carried into church.
 
-One of the symbols of the holiday is a wreath of ears, flowers and fruits, which reminds of the end of the agricultural year.
-
-Sometimes such a wreath is made so large that several people carry it during the festive procession.
-
-While European villages were celebrating the end of their fieldwork, far to the east the main symbol of the autumn harvest was the culture that had been the foundation of Japanese life for centuries.
-
-## 3. Japan: Thanks for the rice harvest
+## Japan. Rice offered in November
 
 ![Japanese rice harvest](/images/how-to-welcome-autumn-harvest-festival-japan-rice.avif)
 
-In Japan, the rice harvest was of particular importance, so autumn rites of gratitude were closely associated with this culture.
+In Niinamesai the newly harvested rice itself plays a ceremonial role. The [Imperial Household Agency’s note on the rite](https://www.kunaicho.go.jp/e-okotoba/01/waka/gyosei-h02.html) identifies 23 November and describes the offering. The date tells us when the rite takes place. It cannot tell us when a particular farmer harvested a field.
 
-In Shinto tradition, there were rituals in which the gods were given a portion of the new crop as a token of gratitude.
-
-Interestingly, rice in such rites was perceived not just as food. It was a symbol of the very life and well-being of family and community.
-
-Autumn here became a time when man returned to nature a small part of what he received from it.
-
-But not only the grain became a symbol of autumn: in France, the onset of the harvest season in many regions was determined by the appearance of ripe grapes.
-
-## 4. France: vendanges
+## France. Grapes ready for the vat
 
 ![Grape harvesting in France](/images/how-to-welcome-autumn-harvest-festival-thanksgiving.avif)
 
-For the French wine regions, the beginning of autumn means vendanges - traditional grape harvesting.
+The French word *vendanges* refers to the grape harvest. The timing varies by location, variety and ripeness. The [French tourism guide to the harvest](https://www.france.fr/fr/article/6-facons-de-vivre-les-vendanges-dans-les-vignobles-francais/) describes the work visitors can see in wine country. A basket of grapes here is also the raw material for the next stage of production.
 
-You can’t just open the calendar and say, “Today we start gathering.” Grapes are harvested when the berries reach the desired degree of maturity.
-
-Completion of the gathering in many places becomes a real event with local holidays, music and feasts.
-
-Over the ocean, the idea of gratitude for the harvest has become one of the most famous family holidays in the world.
-
-## 5. USA: Thanksgiving Day
+## United States. A day named in a proclamation
 
 ![Thanksgiving table](/images/how-to-welcome-autumn-harvest-festival-france-grapes.avif)
 
-Modern Thanksgiving has long been a family holiday in the United States, but its history is tied to an older tradition of giving thanks for crops and prosperity.
+In October 1863, during the [American Civil War](/article/causes-of-us-civil-war), President Abraham Lincoln called for a day of thanksgiving on the last Thursday of that November. The [National Archives record](https://visit.archives.gov/whats-on/explore-exhibits/president-abraham-lincolns-thanksgiving-day-proclamation) documents the choice of a date in that particular year.
 
-On the festive table there are products that are associated with autumn and harvest: pumpkin, corn, potatoes, apples and other seasonal products.
-
-The first Thanksgiving was nothing like it’s usually imagined. In 1621, the harvest celebration in Plymouth did last about three days, but the exact menu is only partially known. Among the food were wild bird, venison, corn, shellfish, fish, vegetables and dried fruits.
-
-Today, the Thanksgiving holiday table in the US often includes baked turkey, mashed potatoes with meat gravy, cranberry sauce, green bean casserole, sweet potato and pumpkin pie for dessert.
-
-For many Americans, this is the day when families come together at the same table.
-
-And while these traditions look different in each country, they have a remarkably similar meaning: the harvest is done, the hard season is over, and so it's time to stop, thank you for what you've grown, and share it with others.
+A family meal, a religious offering and a day of picking can all mark harvest time. Ask who chooses the date and you can often tell which kind of event a calendar describes.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 184" width="840" height="368">
+<title>Cut sections show the eyes on a potato, a tapered sweet potato root and the lobes of a Jerusalem artichoke</title>
+<rect width="420" height="184" rx="10" fill="#eff7f5"/>
+<g fill="#183c36" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="66" y="30">Potato</text>
+<text x="207" y="30">Sweet potato</text>
+<text x="345" y="24">Jerusalem</text>
+<text x="345" y="44">artichoke</text>
+<g stroke="#975f30" stroke-width="5" fill="#ffebba">
+<ellipse cx="67" cy="94" rx="50" ry="36"/>
+<path fill="#f3ae5d" d="M143 111Q185 41 239 77L268 80Q218 143 174 111Z"/>
+<path d="M305 84Q312 46 341 69C368 40 395 75 382 88Q414 126 365 123Q344 145 329 119Q275 116 305 84Z"/>
+</g><circle cx="44" cy="63" r="5" fill="#694127"/>
+<circle cx="112" cy="79" r="5" fill="#694127"/>
+<circle cx="367" cy="61" r="5" fill="#694127"/>
+<text x="66" y="162">Stem</text>
+<text x="207" y="162">Root</text>
+<text x="345" y="162">Stem</text>
+</g>
+</svg>

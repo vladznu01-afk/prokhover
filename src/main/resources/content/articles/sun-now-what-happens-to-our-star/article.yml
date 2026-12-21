@@ -5,9 +5,10 @@ article:
   image: sun-now-what-happens-to-our-star-cover.avif
   position: 44
   published-on: '2026-12-04'
+  modified-on: '2026-12-21'
   translations:
     en:
-      title: What Is Happening on the Sun Right Now?
-      excerpt: The solar cycle, flares, plasma ejections, auroras and how scientists track the activity of our star.
-      read-time: 10 min read
+      title: "How the Solar Cycle Shapes Flares and Auroras"
+      excerpt: "Follow sunlight and charged particles from the Sun to Earth to see why radio signals can fade before an aurora appears."
+      read-time: 2 min read
       image-alt: The glowing Sun with bright arcs above its surface

@@ -22,9 +22,18 @@ Some fungi form a partnership with a plant called **mycorrhiza**. Their fine thr
 
 A network can touch the roots of more than one plant. A drawing of those connections alone cannot tell us how much material passes from one plant to another. That requires measuring the movement of a substance through the network.
 
+| Where the thread grows | What travels towards the fungus | What happens around it |
+| --- | --- | --- |
+| Dead wood | Smaller molecules released from the wood → fungus | The wood gradually loses strength |
+| A living root in a mycorrhizal partnership | Sugars from the plant → fungus | Water and mineral nutrients can move from fungus → root |
+
+The [US Forest Service account of mycorrhizae](https://research.fs.usda.gov/treesearch/9995) explains the exchange with a living plant. Dead wood cannot make fresh sugars to trade.
+
 ## Why do mushrooms appear so quickly after rain?
 
 A fungus can spend months growing through a log without forming visible mushrooms. Once moisture and temperature suit the species, small clusters of hyphae can develop into fruiting bodies. As they take up water, the mushrooms expand. A cap that seems to have appeared overnight may sit on a network that has occupied the wood for years.
+
+A sudden flush is one reason mushrooms appear alongside [apples and pumpkins at autumn markets](/article/cozy-autumn-dishes).
 
 ## Does picking a mushroom destroy the mycelium?
 

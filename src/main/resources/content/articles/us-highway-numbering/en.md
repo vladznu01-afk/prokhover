@@ -2,7 +2,7 @@ On a sign that says **I-95 South**, the I stands for Interstate, 95 identifies t
 
 ## How to read an Interstate number
 
-Main Interstates have one- or two-digit numbers. **Odd numbers run north–south. Even numbers run west–east.** For example, 95 ends in 5, so it’s odd. The number 90 ends in 0, so it’s even.
+Main Interstates have one- or two-digit numbers. **Odd numbers indicate generally north–south routes. Even numbers indicate generally east–west routes.** For example, 95 ends in 5, so it’s odd. The number 90 ends in 0, so it’s even.
 
 <div class="highway-diagrams">
   <figure>
@@ -35,6 +35,8 @@ You can travel either way on the same highway. From New York City, **I-95 North*
 
 The numbers also give you a rough idea of where a highway lies on the map. **Odd numbers increase from west to east**, so I-5 is in the west and I-95 is in the east. **Even numbers increase from south to north**, so I-10 is in the south and I-90 is in the north.
 
+Follow the bend where I-95 crosses the Hudson River on the George Washington Bridge. A driver heading from New Jersey into New York travels roughly east across the water while still following **I-95 North**. The sign names the route direction over a long journey. A compass gives the direction of one short stretch.
+
 ### What the third digit tells you
 
 Split **I-495** into the first digit, **4**, and the last two, **95**. The last two identify the main highway, **I-95**. The first digit gives you a clue about how the smaller highway connects.
@@ -56,7 +58,7 @@ Split **I-495** into the first digit, **4**, and the last two, **95**. The last 
   </figure>
 </div>
 
-These sketches show the basic rule. The shape of an actual road can vary. [How Interstates get their numbers — FHWA](https://www.fhwa.dot.gov/programadmin/interstate.cfm)
+These sketches show the basic rule. The shape of an actual road can vary. [How Interstates get their numbers — FHWA](https://highways.dot.gov/highway-history/interstate-system/dwight-d-eisenhower-system-interstate-and-defense-highways/part-0)
 
 <figure class="highway-map">
   <img src="/articles/us-highway-numbering/diagrams/interstate-map.avif" width="1280" height="791" alt="Map of the Interstate network across the 48 contiguous states. Lines connect the Pacific and Atlantic coasts and the northern and southern states." loading="lazy" decoding="async">

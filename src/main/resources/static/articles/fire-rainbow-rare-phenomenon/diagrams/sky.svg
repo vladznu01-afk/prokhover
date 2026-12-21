@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 184" width="840" height="368">
+<title>Red lies above the other colours in the ice arc and outside the primary rainbow</title>
+<rect width="420" height="184" rx="10" fill="#eff7f5"/>
+<g fill="#183c36" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="100" y="31">Ice in cirrus</text>
+<text x="320" y="31">Rain droplets</text>
+<path d="M21 76H181M238 138A81 81 0 0 1 400 138" fill="none" stroke="#bc4238" stroke-width="5"/>
+<path d="M21 81H181M243 138A76 76 0 0 1 395 138" fill="none" stroke="#dc7627" stroke-width="5"/>
+<path d="M21 86H181M248 138A71 71 0 0 1 390 138" fill="none" stroke="#eebb44" stroke-width="5"/>
+<path d="M21 91H181M253 138A66 66 0 0 1 385 138" fill="none" stroke="#358369" stroke-width="5"/>
+<path d="M21 96H181M258 138A61 61 0 0 1 380 138" fill="none" stroke="#3286b3" stroke-width="5"/>
+<path d="M21 101H181M263 138A56 56 0 0 1 375 138" fill="none" stroke="#79559f" stroke-width="5"/>
+<path d="M16 139H404" fill="none" stroke="#166450" stroke-width="3"/>
+<text x="210" y="166">Horizon</text>
+</g>
+</svg>

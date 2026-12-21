@@ -1,5 +1,3 @@
-# Time management without the overload
-
 If your week is full and the things you care about keep getting pushed aside, look at what takes up your time. The Wheel of Life is a simple way to notice what your schedule leaves out. Start by identifying what is missing, then make room for one change you can try this week.
 
 ## Start with eight areas
@@ -7,6 +5,10 @@ If your week is full and the things you care about keep getting pushed aside, lo
 Divide the Wheel of Life into eight sectors: health and exercise, friends and social circle, relationships, career and business, income, spirituality and creativity, personal growth, and enjoyment of life. Career and income get separate scores. You can enjoy your work and still be unhappy with what you earn. Creativity and enjoyment ask different questions, too. One is about making room for your own ideas, while the other is about whether your spare time brings you pleasure and new experiences.
 
 Score each area by how satisfied you are with it now. To make the numbers concrete, think about a typical two weeks. How often did you get enough sleep? Did you see any friends? When did you last spend time on a hobby? A five in relationships and a five at work may mean very different things. The exercise helps you spot differences between what matters to you and what actually gets your time.
+
+## A score becomes an appointment
+
+Suppose you give friendships 4 out of 10 and work 8 out of 10. Your calendar shows four late meetings and no time with friends. Try reserving Thursday from 18:00 to 18:30 for a walk with a friend. After two weeks, check whether you actually met and whether you would score that area differently. The numbers are personal judgements, so a comparison with your own previous week is more useful than a comparison with someone else.
 
 ## Pick one change for the week
 

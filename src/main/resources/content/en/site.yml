@@ -33,6 +33,10 @@ prokhover:
             title: About us
             intro: Prokhover is an educational magazine about how the world works. We cover nature, science, culture, technology, and the things we encounter every day.
             sections:
+              - title: Ownership and authorship
+                text: Vlad owns Prokhover. Follow the byline on a magazine article to see the author’s public profile.
+              - title: How we prepare articles
+                text: We use AI to help edit text, develop examples and create illustrations. Generated scenes are interpretations. For historical evidence, follow the linked records and credited photographs. To report an error, send the article link and the passage in question through our Contact page.
               - title: Articles and illustrated lessons
                 text: Each article starts with a question and explores the ideas behind it. In Learning mode, illustrations and diagrams let you look more closely at how things work.
               - title: Software development

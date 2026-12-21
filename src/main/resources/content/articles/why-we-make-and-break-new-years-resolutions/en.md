@@ -44,6 +44,8 @@ Psychologists Thomas Webb and Paschal Sheeran pooled results from 47 experiments
 
 In studies by Kaitlin Woolley and Ayelet Fishbach, enjoying an activity was a better predictor of sticking with it than how valuable people thought its long-term benefits were. Try that with reading: which book do you come back to more readily, one you picked out of duty or one whose story you want to follow? [Research on immediate rewards](https://doi.org/10.1177/0146167216676480)
 
+If your goal involves exercise, compare it with [the example of returning to a familiar route in autumn](/article/running-against-autumn-blues).
+
 ## Why you reach for the phone again
 
 A **situational cue** is a place, object, or action that prompts a habit. Dinner is over, the phone is on the table, and you reach for it. The date has changed, but the setting is familiar.
@@ -76,6 +78,8 @@ Martin Oscarsson and colleagues began their study with **1,066 volunteers**. Aft
 </figure>
 
 Participants chose their own goals and judged their own success. The comparison shows an association between how they set their goals and what they reported. It can’t tell us how much changing the wording alone would improve any individual’s odds. [The New Year’s resolution study in PLOS ONE](https://doi.org/10.1371/journal.pone.0234097)
+
+Suppose you miss Wednesday entirely. On Thursday, leave the book on the breakfast table and read the first two pages after coffee. That evening return to the original half-hour plan. The goal stayed the same, and the recovery step gave you a specific way back in. Compare this with [putting one change on your weekly calendar](/article/time-management-wheel-of-life).
 
 ## A plan for an ordinary Tuesday
 

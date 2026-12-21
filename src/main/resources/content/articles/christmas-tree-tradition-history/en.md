@@ -1,5 +1,9 @@
 One early record of the Christmas tree survives because a town paid its forest guards. In December 1521, Sélestat in Alsace paid them to watch the town forest on Saint Thomas’s Day, when people customarily cut trees for the holiday. Centuries later, a decorated tree appeared in an engraving of Britain’s royal family and became the centerpiece of a Soviet children’s celebration on January 1. Along the way, the tree acquired new ornaments and, in some places, a new date. [Sélestat’s account book](https://www.selestat.fr/en/tourists/christmas-in-selestat/the-essentials-in-9-steps/step-1-1521-the-tradition-of-the-christmas-tree-exhibition)
 
+A payment dates an expense. It cannot date the first family to adopt a custom. Read the records below for four different clues — who could cut a tree, where people displayed it, how the image travelled and how the branches were lit.
+
+Before comparing winter celebrations, check which calendar the community used. Some [New Year traditions](/article/new-year-traditions-around-the-world) take place months apart.
+
 ## 1521. Why the town watched its forest
 
 Sélestat is in Alsace, a region on the Upper Rhine in what is now eastern France. Its town accounts record a payment of four shillings on December 21, 1521. Later records show local limits on cutting trees. The practice was established enough for the town to spend money protecting the forest. The documents give us a date when the custom was already in use. [Sélestat’s municipal archives](https://www.selestat.fr/en/tourists/christmas-in-selestat/the-essentials-in-9-steps/step-1-1521-the-tradition-of-the-christmas-tree-exhibition)

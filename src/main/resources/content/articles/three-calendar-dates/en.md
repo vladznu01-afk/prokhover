@@ -1,5 +1,14 @@
 Can it be Monday, Tuesday and Wednesday at the same instant? At 11:00 UTC on Tuesday it is still Monday evening on Baker Island, already Wednesday morning on Kiritimati and Tuesday in London. The trick is to keep the moment fixed and change only the location.
 
+| Tuesday, UTC | Baker Island (−12) | Kiritimati (+14) | Dates including UTC |
+| --- | --- | --- | --- |
+| 09:59 | Monday 21:59 | Tuesday 23:59 | Two |
+| 10:00 | Monday 22:00 | Wednesday 00:00 | Three |
+| 11:59 | Monday 23:59 | Wednesday 01:59 | Three |
+| 12:00 | Tuesday 00:00 | Wednesday 02:00 | Two |
+
+The first change comes when Kiritimati enters Wednesday. The second comes when Baker Island leaves Monday. Between those boundaries, the UTC clock stays on Tuesday.
+
 ## What is UTC?
 
 To agree on the time, the world needs a common reference point. That is the role of **UTC, or Coordinated Universal Time**.
@@ -13,7 +22,7 @@ On a map, time zones mostly run north to south in bands. Plus and minus signs sh
 
 Picture Earth turning from west to east. This is why a new day usually begins earlier in the east. Time zone boundaries wind around on the map because countries adjust them to their borders and agreements. How far a place stretches north or south does not determine whether its offset carries a plus or a minus.
 
-## 1. Kiritimati, one of the first islands to start a new day
+## Kiritimati, one of the first islands to start a new day
 
 Kiritimati is an island in the Pacific nation of Kiribati. It uses **UTC+14**, which means its local clocks are 14 hours ahead of UTC. When UTC reaches midnight, it is already two in the afternoon on Kiritimati.
 
@@ -23,13 +32,13 @@ Kiribati consists of three island groups stretching roughly 2,900 kilometers fro
 
 **An interesting fact.** In 1995 Kiribati changed the time arrangements on its eastern islands. Before that, the date line divided the country, and different island groups could be on different calendar days. After the change, all of Kiribati’s islands began observing the same date.
 
-## 2. Baker and Howland, islands where it can still be yesterday
+## Baker and Howland, islands where it can still be yesterday
 
 Baker and Howland are U.S. islands in the Pacific Ocean. They are listed at **UTC−12**. The islands are uninhabited. This extreme time zone helps explain the full calendar picture, even though no one lives there permanently.
 
 The [gap between UTC+14 and UTC−12](/article/twenty-six-hour-time-difference) is **26 hours**: (+14) − (−12) = 26. That means tomorrow can already have begun on Kiritimati while it is still late in the evening of the previous day on Baker and Howland.
 
-## 3. How many calendar dates can coexist?
+## How many calendar dates can coexist?
 
 **The short answer is three: yesterday, today, and tomorrow.**
 
@@ -43,7 +52,7 @@ So **December 5, 6, and 7** are all happening at once. There is no time travel i
 
 If we include all time zones, including the uninhabited islands at UTC−12, three dates coexist roughly **from 10:00 to 12:00 UTC**. If we count only inhabited places, the window is usually given as **10:00 to 11:00 UTC**, because that extreme UTC−12 offset belongs to uninhabited islands.
 
-## 4. The International Date Line bends across the map
+## The International Date Line bends across the map
 
 The International Date Line is often pictured as a line running roughly along the 180th meridian in the Pacific. In practice, it bends to avoid splitting countries and island groups across different calendar dates.
 
@@ -51,7 +60,7 @@ Its route reflects countries’ decisions about which time and date to use. For 
 
 Compare the bends in [this map of the International Date Line](https://www.timeanddate.com/time/dateline.html) with the straight line of longitude at 180 degrees.
 
-## 5. Where similar times are used
+## Where similar times are used
 
 Time zones help people coordinate daily life with work, school, transport, and their neighbors. Their boundaries therefore do not always match geographic location or solar time precisely.
 
@@ -63,11 +72,3 @@ A few examples:
 - Nepal uses UTC+5:45, putting it 15 minutes apart from India.
 
 Some offsets differ by 30 or 45 minutes instead of a whole hour. The world time map is more complicated than 24 even bands.
-
-## Conclusion
-
-For part of each day, **three calendar dates can be in use at once on Earth: yesterday, today, and tomorrow**. This follows from the 26-hour gap between the extreme offsets UTC−12 and UTC+14. The clearest example is the uninhabited Baker and Howland Islands and Kiritimati in Kiribati.
-
-The International Date Line helps explain why, on one planet and at the same instant, different places can be on different calendar days.
-
-**Read also:** [How Different Time Zones Welcome the New Year](/article/how-different-time-zones-welcome-the-new-year).

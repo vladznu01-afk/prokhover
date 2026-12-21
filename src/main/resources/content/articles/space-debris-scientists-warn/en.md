@@ -10,11 +10,19 @@ The impact gave each piece a slightly different push. Some sped up and others sl
 
 Space debris includes human-made objects that have stopped serving a purpose, from entire spent rocket stages to tiny shards. When you see a count of debris, check the smallest size it includes.
 
-[ESA’s model for February 2026](https://sdup.esoc.esa.int/discosweb/statistics/) estimated **1.5 million** pieces larger than 1 cm and up to 10 cm across. In the next size range down, larger than 1 mm and up to 1 cm, the estimate rose to **230 million**. Scientists use statistical models because tracking every tiny fragment individually is impossible.
+| Evidence | Size or scope | Count |
+| --- | --- | --- |
+| Fragments from the 2009 collision | Trackable debris from those two satellites | More than 2,300 |
+| ESA model, February 2026 | Larger than 1 cm through 10 cm, all sources | About 1.5 million |
+| ESA model, February 2026 | Larger than 1 mm through 1 cm, all sources | About 230 million |
+
+The [ESA statistics page](https://sdup.esoc.esa.int/discosweb/statistics/) changes as the model is updated. The estimates here refer to February 2026. A fragment from one collision may already be represented in a model of the whole population. Adding the first row to the others would mix a particular event with population estimates.
 
 ## Why doesn’t debris fall straight back to Earth?
 
 Even in low Earth orbit a fragment encounters air molecules. The drag gradually lowers its orbit. As it descends, the air gets denser and the drag increases. Above 800 km the air is so thin that [debris can stay in orbit for decades](https://www.esa.int/ga/articles/about-space-debris).
+
+The density of that thin air can also change during [a solar storm](/article/sun-now-what-happens-to-our-star).
 
 ## What can ocean pollution teach us about satellites?
 

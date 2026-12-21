@@ -1,6 +1,6 @@
 Madrid counts down to midnight with grapes, while Buddhist temples in Japan mark the turn of the year with bells. Both customs make the transition audible or tangible, and each gives the count a different meaning. Here are fifteen traditions, from the evening of December 31 to celebrations that follow other calendars.
 
-## At the table and on the doorstep
+## December 31. At the table and on the doorstep
 
 ### 1. Spain. Twelve grapes at midnight
 
@@ -26,7 +26,7 @@ On New Year’s Eve, people serve *oliebollen*, round balls of deep-fried dough.
 
 Families who observe the custom set out twelve kinds of round fruit. The shape recalls a coin and represents prosperity. Pomelos, mandarins, guavas and watermelons can all end up on the same table. [The Philippine National Nutrition Council on the custom](https://nnc.gov.ph/luzon-region/the-hunt-for-12-round-fruits-begins/)
 
-## Saying goodbye to the old year
+## New Year’s Eve. Saying goodbye to the old year
 
 ### 7. Japan. A temple bell rings 108 times
 
@@ -47,6 +47,8 @@ One Colombian *agüero*, a ritual for luck, is to walk around the block with a s
 ### 11. United States, New York City. A ball comes down a pole
 
 Times Square counts down the last minute of the year by lowering a ball. The first ball drop took place in 1907. The iron-and-wood ball was lit by one hundred electric bulbs. People could follow its movement from far below, and today viewers can also watch the countdown in a broadcast. [Times Square’s ball-drop history](https://www.timessquarenyc.org/nye/nye-history-times-square-ball)
+
+For another comparison of dates chosen by a calendar and dates set by a crop, see [harvest celebrations](/article/how-to-welcome-autumn-harvest-festival).
 
 ## On New Year’s morning and on other calendars
 

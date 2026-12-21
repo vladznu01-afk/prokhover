@@ -8,7 +8,9 @@ A muscle cell makes proteins that allow it to contract. A nerve cell develops lo
 
 ## Why cells keep dividing after you stop growing
 
-Your skin keeps shedding cells from its surface. New cells form in deeper layers and gradually move outwards to take their place. As long as production balances loss, the skin can renew itself without getting thicker. When a scrape removes a patch of cells, nearby cells move into the gap and divide to replace the missing ones. In a [study of shallow scratches in mice](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723264/), researchers tracked individual skin cells as they moved across the wound.
+Your skin keeps shedding cells from its surface. New cells form in deeper layers and gradually move outwards to take their place. As long as production balances loss, the skin can renew itself without getting thicker. When a scrape removes a patch of cells, nearby cells move into the gap and divide to replace the missing ones. In a [study of shallow scratches in mice](https://pmc.ncbi.nlm.nih.gov/articles/PMC7723264/), researchers tracked individual skin cells as they moved across the wound. That observation shows how a gap closed in mouse skin. It cannot give us a rate of ageing for a person.
+
+That balance of renewal and loss is only one part of cell maintenance. [Water moves between cells and their surroundings](/article/water-in-the-body-benefits-balance-and-needs) throughout the process.
 
 ## What changes inside an ageing cell?
 
