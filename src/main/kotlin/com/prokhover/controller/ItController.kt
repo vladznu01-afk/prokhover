@@ -20,7 +20,7 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
     @ModelAttribute("itLabels")
     fun labels(@ModelAttribute("language") language: SiteLanguage) = catalog.labels(language.code)
 
-    @GetMapping
+    @GetMapping("", "/")
     fun home(@ModelAttribute("language") language: SiteLanguage, model: Model): String {
         val title = "Programming and Web Development Courses"
         val description = "Learn software development with illustrated explanations of Java, Spring Boot, web APIs, databases, and tooling."
@@ -30,7 +30,7 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
         return "it/index"
     }
 
-    @GetMapping("/courses/{slug}")
+    @GetMapping("/courses/{slug}", "/courses/{slug}/")
     fun course(
         @ModelAttribute("language") language: SiteLanguage,
         @PathVariable slug: String,
@@ -49,7 +49,7 @@ class ItController(private val catalog: ItCatalogService, private val seo: SeoSe
         return "it/course"
     }
 
-    @GetMapping("/articles/{folder}/{slug}")
+    @GetMapping("/articles/{folder}/{slug}", "/articles/{folder}/{slug}/")
     fun article(
         @ModelAttribute("language") language: SiteLanguage,
         @PathVariable folder: String,

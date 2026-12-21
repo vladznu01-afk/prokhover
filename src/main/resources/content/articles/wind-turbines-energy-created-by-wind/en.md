@@ -6,7 +6,7 @@ How does the turning of a blade light a lamp? Wind spins the rotor, the rotor dr
 
 A turbine blade has a curved cross section like an airplane wing. As air flows past the blade, the pressure on one side differs from the pressure on the other. Part of the resulting force pulls the blade around the hub. Together, the blades and hub form the **rotor**.
 
-On a traditional grain mill, the turning shaft drove millstones. On a wind turbine it drives a generator inside the housing called the **nacelle**. A gearbox can turn a slow rotor’s motion into faster rotation at the generator. In a direct-drive machine the generator turns at rotor speed. [U.S. Department of Energy guide to the parts of a wind turbine](https://www.energy.gov/articles/how-wind-turbine-works)
+On a traditional grain mill, the turning shaft drove millstones. On a wind turbine it drives a generator inside the housing called the **nacelle**. A [gearbox](/learning-mode/gearbox-and-rolling-mill) can turn a slow rotor’s motion into faster rotation at the generator. In a direct-drive machine the generator turns at rotor speed. [U.S. Department of Energy guide to the parts of a wind turbine](https://www.energy.gov/articles/how-wind-turbine-works)
 
 ## How does rotation produce electricity?
 

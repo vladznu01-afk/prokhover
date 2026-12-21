@@ -1,83 +1,31 @@
-There are smells that cannot be confused with anything. One of them appears after a long drought, when the first drops of rain fall on dry land. In the air there is a fresh, humid, slightly earthy aroma - familiar to almost every person.
+Why does the first shower after a dry week smell so earthy? Imagine the same rain falling on a garden bed and on a clean glass table beside it. Both surfaces get wet, but the soil holds fragrant compounds and tiny pockets of air. The first drops can send some of that material into the breeze.
 
-This smell has a name – petrikor.
+**Petrichor** is the distinctive scent released when rain wets dry ground. To explain why a light shower can produce such a strong smell, we need two pieces of the puzzle. Where does the scent come from, and how does it get from the ground to your nose?
 
-## 1. Where did the word come from?
+## What dry ground holds
 
-The term itself appeared relatively recently - in 1964. It was introduced by Australian researchers Isabel Joy Bear and Richard Grenfell Thomas, who studied the characteristic smell of dry land after rain. Their work was published in the scientific journal Nature.
+In 1964, Australian researchers Isabel Joy Bear and Richard Thomas described a scent they had investigated in dried rocks and soil. They recovered a fragrant oil and coined the word *petrichor*. [Their research organisation, CSIRO, describes the experiments](https://www.csiro.au/en/news/All/Articles/2015/March/the-smell-of-rain-how-our-scientists-invented-a-new-word) and the name they chose.
 
-The name comes from two ancient Greek words. Petra means “stone” and ichor is a mythical liquid that flowed instead of blood in the veins of the Greek gods.
+Plant oils can accumulate on mineral surfaces during dry weather. Soil organisms also contribute. Some bacteria produce [geosmin](https://www.acs.org/molecule-of-the-week/archive/g/geosmin.html), a compound with an earthy odour that people can detect in tiny amounts. Geosmin is one ingredient in the mixture we smell after rain.
 
-The poetic meaning is “the blood of a stone.”
+## How a falling drop sends material back up
 
-But in fact, petrikor is not one specific substance. This is a whole mixture of odors that occur when rain comes into contact with dry soil, plants and various organic substances.
+![A droplet hitting porous ground and releasing a fine spray](/images/petrichor-smell-after-rain-point-4.avif)
 
-## 2. What we really feel
+Follow one drop from [the cloud where it formed](/article/how-clouds-and-rain-form) to a patch of dry soil. On impact the drop flattens against the ground. Pockets of air trapped beneath it form tiny bubbles inside the water. As the bubbles reach the surface and burst, they eject much smaller droplets.
 
-One of the main components of odor is geosmin - an organic compound with a characteristic smell of moist earth.
+Those droplets can hang in the air as a fine spray called an **aerosol**. Wind can carry them away from the point of impact. [High-speed recordings by researchers at MIT](https://news.mit.edu/2015/rainfall-can-release-aerosols-0114) show the bubbles forming and bursting in a fraction of a second.
 
-It is produced by some soil microorganisms, in particular actinomycetes. When the ground is dry, compounds remain in the soil. When it rains, they are released and released into the air.
+## Why a downpour can produce less spray
 
-It’s amazing how sensitive the human nose is to geosmine. It can be found even in extremely low concentrations, on the order of a few parts per trillion. That’s why sometimes a small amount of rain is enough for us to immediately feel the familiar smell of the earth.
+Keep the soil the same and increase the speed of the falling drops. You might expect a bigger impact to send more material into the air. In the MIT experiments, light and moderate impacts often released more of the tiny droplets. At high speeds there was too little time for bubbles to grow before the water spread out.
 
-## 3. What's with the plants?
+The researchers measured the spray. The strength of the scent you notice also depends on which compounds are present and where the wind carries them. That helps explain why one shower can smell different from the next.
 
-Petricor is not only formed due to bacteria.
+## What about the smell of Moon dust?
 
-During the dry period, plants secrete various oils and organic compounds. They can accumulate on the surface of soil, rocks and other mineral particles.
+![Illustration of lunar dust brought into a spacecraft](/images/petrichor-smell-after-rain-point-8.avif)
 
-When it starts raining, the water releases these substances and some of them end up in the air. Among the compounds associated with this odor, researchers found, for example, palmitic and stearic acid.
+[Apollo astronauts described a gunpowder-like smell](https://science.nasa.gov/solar-system/10-things-dust-in-the-wind-on-mars-and-well-beyond/) when dust came into the cabin on their suits. That observation involved no rainfall. It illustrates how little a smell alone tells us about its source.
 
-Therefore, the smell after rain is a kind of mixture of soil aromas, plants and microorganisms.
-
-## 4. How a raindrop carries smell into the air
-
-![How a raindrop carries smell into the air](/images/petrichor-smell-after-rain-point-4.avif)
-
-For a long time, you could just say: rain soaked the ground and the smell rose into the air. But the mechanism was more interesting.
-
-When the drop falls on a porous dry surface, it captures air from small soil pores. Inside the drop, tiny bubbles form. They rise to the surface and burst, throwing into the air tiny particles - aerosols.
-
-Together with them, odorous compounds from the soil can enter the atmosphere.
-
-Studies have shown that under certain conditions, it is this process that helps spread the characteristic smell of rain. Moreover, heavy rainfall does not necessarily create the most noticeable aroma: small and slower drops are able to effectively form such aerosols.
-
-[High-speed footage from MIT](https://news.mit.edu/2015/rainfall-can-release-aerosols-0114) shows tiny bubbles forming beneath a falling drop and releasing a spray as they burst.
-
-## 5. Why does the thunderstorm smell a little different?
-
-Sometimes the smell appears before it starts to rain. This is especially noticeable before a storm.
-
-Ozone may be involved.
-
-During thunderstorms, electrical discharges are able to change molecules of oxygen and other substances in the atmosphere, contributing to the formation of ozone. Its smell is often described as fresh, sharp or slightly metallic. Air currents in a thunderstorm can carry it to the surface of the earth.
-
-Therefore, the familiar “smell of an approaching thunderstorm” and the smell of wet ground after rain are not exactly the same thing.
-
-## 6. Why do we like the smell of rain?
-
-Petricor is often perceived by man as a pleasant smell. Scientists suggest that this may have very ancient causes.
-
-For our ancestors, rain was a vital event: water meant the possibility of plants, animals and man himself. So a pleasurable response to signs of rain could have some evolutionary significance.
-
-However, this is still a hypothesis and not a definitively proven explanation.
-
-## 7. Does it smell like a rainbow?
-
-Petrikor has another interesting feature.
-
-Sometimes people claim to feel the “smell of a rainbow.” But the rainbow itself has no odor: it is an optical phenomenon that occurs due to light and water droplets.
-
-If during the appearance of a rainbow, a person feels the familiar smell of rain, its source is not in the rainbow, but in the wet ground.
-
-## 8. This smell even has a cosmic relative.
-
-![This smell even has a cosmic relative.](/images/petrichor-smell-after-rain-point-8.avif)
-
-Finally, one of the most unusual facts.
-
-Astronauts of the Apollo missions said that lunar dust and rock samples brought to the lunar module after contact with air smelled unusual — some compared this smell to gunpowder or moist ash.
-
-Of course, it was not a petrikor: there is no rain on the moon and no earthly soil. The smell was caused by the peculiarities of lunar regolith and its interaction with oxygen inside the lunar module. Similar observations were made by astronauts on several Apollo missions.
-
-It turns out that the usual smell after rain is much more complicated than it seems. It contains chemical compounds of plants, products of soil microorganisms activity, atmospheric substances and even processes that occur immediately when a raindrop hits the ground.
+Back in the garden, the first drops give you a more specific clue. Dry soil has had time to collect aromatic compounds, and the impact of the water gives them a route into the air.

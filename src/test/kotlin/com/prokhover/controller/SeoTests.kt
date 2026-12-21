@@ -69,6 +69,7 @@ class SeoTests {
         val sitemap = get("/sitemap.xml").body()
         for (path in listOf(
             "/article/northern-white-rhino",
+            "/article/how-painkillers-work",
             "/category/it-tech/articles/database-advanced-basics/join-optimization"
         )) {
             val html = get(path).body()
@@ -245,6 +246,9 @@ class SeoTests {
         assertEquals("$base/page/7", target.path)
         assertEquals(null, target.query)
         assertEquals("topic-art/poetry", target.fragment)
+        val oldPath = get("/en/learning-mode/art/poetry/")
+        assertEquals(301, oldPath.statusCode())
+        assertEquals(target.toString(), oldPath.headers().firstValue("location").orElseThrow())
 
         val catalog = get("$base/page/7")
         assertEquals(200, catalog.statusCode())
@@ -315,6 +319,18 @@ class SeoTests {
     @Test
     fun `legacy pages redirect directly to their English equivalents`() {
         for ((path, target) in mapOf(
+            "/en/article/who-are-yankees/" to "/article/who-are-yankees",
+            "/article/northern-white-rhino/" to "/article/northern-white-rhino",
+            "/en/article/mathematical-paradoxes/?lang=en" to "/article/mathematical-paradoxes",
+            "/en/learning-mode/?page=2" to "/learning-mode/page/2",
+            "/learning-mode/page/2/" to "/learning-mode/page/2",
+            "/category/science/" to "/category/science",
+            "/en/category/science/?page=1" to "/category/science",
+            "/category/home-garden/?page=1" to "/category/culture",
+            "/en/category/it-tech/" to "/category/it-tech",
+            "/en/category/it-tech/articles/svg/svg-introduction/" to "/category/it-tech/articles/svg/svg-introduction",
+            "/sitemap.xml/" to "/sitemap.xml",
+            "/en/sitemap.xml" to "/sitemap.xml",
             "/en" to "/",
             "/en/" to "/",
             "/ru/" to "/",
@@ -336,6 +352,28 @@ class SeoTests {
             assertEquals(301, response.statusCode(), path)
             assertEquals(target, response.headers().firstValue("location").orElseThrow(), path)
             assertEquals(200, get(target).statusCode(), target)
+        }
+    }
+
+    @Test
+    fun `unknown aliases do not redirect to unrelated pages`() {
+        for (path in listOf("/article/missing/", "/en/article/missing/", "/category/medicine/unknown/")) {
+            assertEquals(404, get(path).statusCode(), path)
+        }
+    }
+
+    @Test
+    fun `every former English page and trailing slash resolves in one permanent hop`() {
+        val sitemap = get("/sitemap.xml").body()
+        val paths = Regex("<loc>([^<]+)</loc>").findAll(sitemap).map { URI.create(it.groupValues[1]).path }.toList()
+        assertTrue(paths.isNotEmpty())
+        for (path in paths) {
+            val aliases = if (path == "/") listOf("/en/") else listOf("/en$path", "$path/", "/en$path/")
+            for (alias in aliases) {
+                val response = get(alias)
+                assertEquals(301, response.statusCode(), alias)
+                assertEquals(path, response.headers().firstValue("location").orElseThrow(), alias)
+            }
         }
     }
 
