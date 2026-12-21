@@ -1,10 +1,10 @@
-Five rhino species survive today. Two live in Africa and three in Asia. Black, Javan and Sumatran rhinos are Critically Endangered.
+Five rhino species survive today. The conservation categories below are a **2026 snapshot** from the [International Rhino Foundation](https://rhinos.org/about-rhinos/state-of-the-rhino/). Each applies to a whole species. A subspecies, such as the northern white rhino, can have a very different population history. Two live in Africa and three in Asia. Black, Javan and Sumatran rhinos are Critically Endangered.
 
 <section class="article-species">
   <div>
     <h2>White rhino</h2>
     <p><strong>Near Threatened (NT).</strong> This African grazer clips grass with its broad, flat lip. The northern subspecies has just two surviving females, Najin and Fatu.</p>
-    <p><a href="/article/northern-white-rhino">How the Northern White Rhino Came to the Brink of Extinction</a></p>
+    <p><a href="/article/northern-white-rhino">Why only two northern white rhinos remain</a></p>
   </div>
   <figure>
     <img src="/images/rhino-species-white.avif" width="800" height="533" alt="White rhino among shrubs in Kruger National Park" loading="lazy" decoding="async">

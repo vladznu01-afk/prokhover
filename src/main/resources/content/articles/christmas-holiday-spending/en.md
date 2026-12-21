@@ -1,5 +1,12 @@
 How much does the world spend on Christmas? The figures below cannot be added into one global total. A new kettle bought in December can count towards a US holiday sales forecast even if nobody wraps it as a gift. A British survey asking only about presents would leave that same purchase out.
 
+| Place and period | Whose spending? | Measure | Evidence |
+| --- | --- | --- | --- |
+| US, Nov–Dec 2026 | Covered retailers | $1.013 trillion in sales | Forecast |
+| Britain, Nov 2025 | Survey respondents buying gifts | £300 median estimate for presents | Survey estimate |
+| Russia, Jan 2026 | People reporting spending in each category | 64,459 rubles across three category averages | Retrospective survey |
+| Japan, Dec 2026–Jan 2027 | Domestic travellers | ¥45,000 per person | Forecast |
+
 U.S. retailers could sell more than **a trillion dollars** of goods in November and December 2026. In one British survey, the typical estimate for Christmas presents was **£300**. And a Japanese travel company expects a domestic New Year trip to cost **¥45,000 per person**. All three figures tell us something about the winter holidays. Each measures a different kind of spending, over a different period or among a different group of people. [U.S. retail forecast — NRF](https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient) · [Christmas spending survey — YouGov](https://yougov.com/en-gb/articles/53595-the-yougov-big-survey-on-christmas-the-cost-of-christmas) · [New Year travel forecast — JTB](https://www.jtbcorp.jp/jp/newsroom/2026/12/03_jtb_2026-2027_New-year-holiday.html)
 
 <small>Cover photograph of Dresden’s Christmas market, December 2019, by Janbery. The photograph and its resized AVIF versions are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Dresden_Christmas_market_2019_-_view.jpg">Original photograph</a>.</small>

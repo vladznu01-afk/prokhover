@@ -1,5 +1,7 @@
 Do sunflowers follow the sun all day? Look across a field in late afternoon. The buds on young plants may point west, while many open flowers still face east. The difference comes down to **how much the stem is still growing**.
 
+![The young bud turns west by evening while a mature flower stays facing east](/articles/sunflower-sun-among-plants/diagrams/field.svg)
+
 ## How a young sunflower turns
 
 ![A young sunflower changes direction as the sun moves across the sky](/images/sunflower-sun-among-plants-heliotropism.avif)
@@ -29,6 +31,13 @@ In experiments that compared east-facing heads with heads turned west, the east-
 The sunflower head is a cluster of small flowers. The yellow blades around the edge belong to **ray florets**. Look closely at the centre and you will see many tiny **disc florets**. Each fertile disc floret can develop into a dry fruit containing one seed. What we crack between our fingers is the fruit wall. The kernel inside is the seed. [Stages of sunflower flowering and seed development](https://www.aciar.gov.au/sites/default/files/legacy/sunflower_171_lr.pdf#page=28)
 
 Watch a [bee collecting pollen](/article/bees-small-part-of-huge-system) walk across the centre. It can visit many flowers without leaving the same head.
+
+| Keep east on the left of your view | Morning | Late afternoon |
+| --- | --- | --- |
+| A young bud | Faces east ← | Turns towards the west → |
+| A mature, open head | Often faces east ← | Often still faces east ← |
+
+Keep the camera on the north side of the row facing south. East will be on your left in both views. The [pigments in leaves](/article/chemistry-of-leaves-fall-colors) help the plant capture light even while the flower head holds its position.
 
 ## What to look for in your garden
 

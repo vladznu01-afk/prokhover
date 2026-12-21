@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 184" width="840" height="368">
+<title>The young bud turns west by evening while a mature flower stays facing east</title>
+<rect width="420" height="184" rx="10" fill="#eff7f5"/>
+<g fill="#183c36" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="100" y="25">Morning</text>
+<text x="320" y="25">Evening</text>
+<path d="M210 15V169" fill="none" stroke="#aacdc2" stroke-width="1"/>
+<text x="24" y="53">W</text>
+<text x="176" y="53">E</text>
+<text x="244" y="53">W</text>
+<text x="396" y="53">E</text>
+<path d="M52 137q0 -40 16 -50" fill="none" stroke="#166450" stroke-width="3"/>
+<circle cx="68" cy="87" r="18" fill="#6ca877"/>
+<circle cx="78" cy="87" r="9" fill="#74401d"/>
+<text x="52" y="161">Bud</text>
+<path d="M132 137q0 -40 16 -50" fill="none" stroke="#166450" stroke-width="3"/>
+<circle cx="148" cy="87" r="18" fill="#e3ae39"/>
+<circle cx="158" cy="87" r="9" fill="#74401d"/>
+<text x="132" y="161">Open</text>
+<path d="M272 137q0 -40 -16 -50" fill="none" stroke="#166450" stroke-width="3"/>
+<circle cx="256" cy="87" r="18" fill="#6ca877"/>
+<circle cx="246" cy="87" r="9" fill="#74401d"/>
+<text x="272" y="161">Bud</text>
+<path d="M352 137q0 -40 16 -50" fill="none" stroke="#166450" stroke-width="3"/>
+<circle cx="368" cy="87" r="18" fill="#e3ae39"/>
+<circle cx="378" cy="87" r="9" fill="#74401d"/>
+<text x="352" y="161">Open</text>
+</g>
+</svg>

@@ -15,9 +15,10 @@ article:
   published-on: '2026-12-04'
   life-wheel: true
   script: life-wheel.js
+  modified-on: '2026-12-21'
   translations:
     en:
-      title: Time management without the overload
+      title: "Wheel of Life Exercise for Planning Your Week"
       excerpt: Rate eight areas of life, pick one useful change, and make room for it in your week.
-      read-time: 5 min read
+      read-time: 3 min read
       image-alt: An open planner, pencil and wristwatch on a desk.

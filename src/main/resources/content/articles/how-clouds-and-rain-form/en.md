@@ -16,7 +16,7 @@ A tiny droplet falls very slowly relative to the air. Even a gentle upward curre
 
 Eventually a drop can fall faster than the air rises. In colder clouds ice crystals can also grow, fall as snow and melt into rain in a warmer layer below. The [US Geological Survey’s explanation of precipitation](https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle) shows how growth inside the cloud changes what falls out of it.
 
-## Why rain sometimes stops in midair
+## Virga. Why rain sometimes stops in midair
 
 Picture two identical showers leaving the same cloud base. Change only the humidity of the air underneath.
 

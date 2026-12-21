@@ -1,5 +1,13 @@
 In the **staircase paradox**, a path of tiny steps gets closer and closer to the diagonal of a unit square. Yet every staircase measures **2 units**, and the diagonal measures **√2**, about 1.414. How can two paths look almost identical and still differ so much in length?
 
+| Path | Across | Up | Total length |
+| --- | --- | --- | --- |
+| Two steps | 2 × ½ | 2 × ½ | 2 |
+| Eight steps | 8 × ⅛ | 8 × ⅛ | 2 |
+| Diagonal | 1 | 1 | √2 |
+
+The first two paths move across and up in turn. The diagonal moves in both directions at once.
+
 ## What changes when you make the steps smaller?
 
 ![Two staircases cross equal squares. With eight steps the teal path hugs the red diagonal more closely than with two. Both paths travel one unit right and one unit up.](/articles/mathematical-paradoxes/diagrams/step-length.svg)
@@ -50,7 +58,15 @@ Write **a = 2k**. Substituting gives **4k² = 2b²**, or **b² = 2k²**. By the 
 
 We’ve reduced the fraction as far as possible, yet we can still divide both parts by two. The contradiction came from assuming that such a fraction exists.
 
-## What is a paradox?
+## What about a real sheet of paper?
+
+A paper square has slightly uneven edges. A pencil line has thickness. A ruler has limited precision. The statement “The diagonal is exactly √2 metres long” applies to an ideal square with sides of exactly one metre. We can only measure how closely a cut sheet fits that description within some margin of error.
+
+In the ideal square, both ends of the diagonal are fixed from the start. A pair of compasses spanning opposite corners transfers that length to a straight line without calculating a single decimal digit.
+
+**The diagonal has an endpoint. Its decimal expansion has no last digit.**
+
+## Beyond the staircase. What makes a paradox?
 
 A **paradox** is a statement or argument that leads to a surprising conclusion, sometimes even a contradiction. The interesting part is finding the step that felt obvious until you saw where it led. [MathWorld’s definition of a paradox](https://mathworld.wolfram.com/Paradox.html)
 
@@ -84,11 +100,3 @@ The odd thing is that the even rooms are only part of the hotel, yet there are e
 If it’s true, things are exactly as it says. So it’s false. If it’s false, its claim that it’s false is untrue. That makes it true.
 
 This is the **liar paradox**. Insist that the sentence has exactly one of those two truth values and either choice leads to a contradiction. Logicians have proposed different ways of revising the rules that let a sentence talk about its own truth. [Why the liar paradox has several proposed solutions](https://plato.stanford.edu/entries/liar-paradox/)
-
-## What about a real sheet of paper?
-
-A paper square has slightly uneven edges. A pencil line has thickness. A ruler has limited precision. The statement “The diagonal is exactly √2 metres long” applies to an ideal square with sides of exactly one metre. We can only measure how closely a cut sheet fits that description within some margin of error.
-
-In the ideal square, both ends of the diagonal are fixed from the start. A pair of compasses spanning opposite corners transfers that length to a straight line without calculating a single decimal digit.
-
-**The diagonal has an endpoint. Its decimal expansion has no last digit.**

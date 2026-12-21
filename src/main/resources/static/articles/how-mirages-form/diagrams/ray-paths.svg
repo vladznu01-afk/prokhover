@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 184" width="840" height="368">
+<title>Light bends toward cooler air above a hot road and toward cooler air below a warm layer at sea</title>
+<rect width="420" height="184" rx="10" fill="#eff7f5"/>
+<g fill="#183c36" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="100" y="27">Cooler air</text>
+<text x="320" y="27">Warmer air</text>
+<path d="M210 15V170" fill="none" stroke="#aacdc2" stroke-width="1"/>
+<path d="M18 45Q108 193 186 78M232 124Q306 -12 399 94" fill="none" stroke="#2363a3" stroke-width="3"/>
+<path d="M158 88L186 78L183 103M375 87L399 94L396 71" fill="none" stroke="#2363a3" stroke-width="3"/>
+<path d="M16 141H191" fill="none" stroke="#bd6416" stroke-width="5"/>
+<path d="M229 141H404" fill="none" stroke="#168478" stroke-width="5"/>
+<text x="100" y="166">Hot road</text>
+<text x="320" y="166">Cold sea</text>
+</g>
+</svg>

@@ -1,12 +1,10 @@
-In January 1848, California was not yet the land where thousands of people from all over the world came. There were small settlements, farms, trading posts and vast areas that seemed far from the main cities of America.
+On **January 24, 1848**, James Marshall found gold while working on a sawmill at Coloma on the South Fork of the American River. The [California State Parks history of the site](https://www.parks.ca.gov/?page_id=484) records a name that predates the mill. The Nisenan knew this valley as Culloma. What happened when news of the discovery brought thousands of people to a river that others already depended on?
 
-But one morning an ordinary worker noticed some shiny grains in the water.
-
-What he didn't know was that the find would change California's fortunes, draw tens of thousands of people here and start one of the most famous gold rushes in history.
-
-## 1. Before it all started.
+## California before January 1848
 
 ![California before the Gold Rush](/images/california-gold-rush-before-it-began.avif)
+
+*AI-generated illustration of the scene.*
 
 Interestingly, the gold rush could have started much earlier.
 
@@ -20,7 +18,7 @@ But this finding was of little interest to anyone. There was no mass fever.
 
 “The reason could be that,” notes the American historian and writer J.K. Farnas, that the man who dug up the onions was named Francisco Lopez, and history chose to postpone the gold rush until it occurred with the assistance of gringo (as Latin Americans call the Yankees).
 
-## 2. John Sutter and his big dream
+## John Sutter and his big dream
 
 By the mid-1840s, California was undergoing major changes. After the war between the United States and Mexico, these lands came under US control.
 
@@ -32,7 +30,7 @@ The mill was built at Coloma on the South Fork of the American River. One of the
 
 No one could have imagined then that the usual work at a sawmill would lead to an event that would completely destroy Sutter's previous plans.
 
-## 3. First find.
+## January 1848. Gold in the mill channel
 
 On 24 January 1848, James Marshall was working at the sawmill, widening and clearing the ditch bed.
 
@@ -44,7 +42,7 @@ This moment will go down in history as the beginning of the California Gold Rush
 
 [California State Parks](https://www.parks.ca.gov/?page_id=23741) identifies the discovery site as Sutter’s Mill in Coloma.
 
-## 4. Trying to keep a secret
+## Trying to keep a secret
 
 ![Trying to keep the gold secret](/images/california-gold-rush-secret-discovery.avif)
 
@@ -60,7 +58,7 @@ One of Sutter's men spoke about the find at a market in San Francisco. After tha
 
 And it was impossible to stop him.
 
-## 5. News of the discovery spreads
+## News of the discovery spreads
 
 ![Rumors of Gold in California](/images/california-gold-rush-news-spreads.avif)
 
@@ -76,7 +74,7 @@ Even soldiers and sailors went for gold.
 
 California has become increasingly obsessed.
 
-## 6. People quit their jobs
+## People quit their jobs
 
 The gold rush was particularly pronounced in San Francisco.
 
@@ -90,7 +88,7 @@ Officials, policemen, workers – it seemed that everyone wanted one thing: to g
 
 The [National Park Service account of the Gold Rush](https://www.nps.gov/cali/learn/historyculture/california-gold-rush.htm) follows the rush west as news travelled beyond California.
 
-## 7. Why 1849 was the most legendary year
+## 1849. The arrival of the forty-niners
 
 By the fall of 1848, rumors of gold had spread to the eastern states of the United States and then spread around the world.
 
@@ -100,7 +98,7 @@ Those who went to California during this period were later referred to as the Fo
 
 In 1849 alone, about 81,000 people arrived in California, and in 1850 the flow of immigrants reached about 100,000.
 
-## 8. A road that could have cost a life
+## A road that could have cost a life
 
 Getting to California wasn’t easy.
 
@@ -112,7 +110,7 @@ People had to overcome forests, swamps, steppes and deserts. The journey stretch
 
 Once settled, gold prospectors from time to time organized a genuine hunt for the Aborigines, sparing neither women nor children. After the epic of the 1850s in California survived only a tenth of the local Indians – inhabitants of Catholic missions.
 
-## 9. Who went looking for gold?
+## Who went looking for gold?
 
 ![Gold Seekers in California](/images/california-gold-rush-forty-niners.avif)
 
@@ -126,7 +124,7 @@ J. Farnas, on epitaphs on the graves of dead and deceased gold miners, found tha
 
 But it is just as obvious that among the thousands of people who flooded California were many Old Worlders, Englishmen and Germans, Irishmen and Scandinavians, as confirmed by many documents and testimonies.
 
-## 10. How gold diggers lived
+## How gold diggers lived
 
 Most of the miners went to the foothills of the Sierra Nevada, to the American River and Yuba River.
 
@@ -140,7 +138,7 @@ According to the German writer Friedrich Gerstecker, who himself participated in
 
 Some have actually found rich deposits. But for most pickaxes and shovels were not symbols of easy wealth, but tools of hard and exhausting work.
 
-## 11. The dream of wealth and the harsh reality
+## The dream of wealth and the harsh reality
 
 Stories of the lucky ones spread very quickly.
 
@@ -154,7 +152,7 @@ Many eventually abandoned their search for gold and were willing to work for a r
 
 It turned out that the dream of easy wealth was much stronger than the real possibility of getting rich.
 
-## 12. Who really got rich?
+## Who really got rich?
 
 While thousands of people were washing the sand in rivers, others quickly realized where the real goldmine was.
 
@@ -166,7 +164,7 @@ Gold diggers earned owners of hotels and saloons, traders, tool manufacturers an
 
 They often earned much more stable profits than the miners themselves.
 
-## 13. The morals of the artisanal libertine
+## Order and conflict in mining camps
 
 Gold settlements grew faster than normal laws and governments could.
 
@@ -182,7 +180,9 @@ In some cities, residents began to set up their own “vigilance committees” t
 
 The gold rush created a world where wealth and law often existed separately.
 
-## 14. The tragic side of the gold rush
+The [PBS documentary on the Gold Rush](https://www.pbs.org/wgbh/americanexperience/films/goldrush/) follows the consequences of the influx for Native Californians as well as miners. To see the valley through more than one group’s history, compare the mill site with [California State Parks’ account of the Gam Saan Trail](https://parks.ca.gov/NewsRelease/1061), developed in consultation with Nisenan, Maidu and Miwok groups.
+
+## The tragic side of the gold rush
 
 The effects of the Gold Rush were particularly severe for California’s indigenous people.
 
@@ -192,7 +192,7 @@ The historical essay describes the bloody conflicts between the arrived gold min
 
 While some people came to California in search of wealth, others lost their homes and lifestyles.
 
-## 15. The gold is slowly running out.
+## The gold is slowly running out.
 
 ![The gold is slowly running out.](/images/california-gold-rush-gold-runs-out.avif)
 
@@ -208,7 +208,7 @@ After the gold rush went down, the state was not empty. People stayed, began to 
 
 Gold was only the first impetus for a much larger development of these lands.
 
-## 16. What Happened to James Marshall and John Sutter
+## What Happened to James Marshall and John Sutter
 
 There's an amazing irony to this story.
 
@@ -222,7 +222,7 @@ About ten years after the gold rush began, he was devastated.
 
 It turns out that the people who stood at the very beginning of this story did not get the riches that their discovery brought to others.
 
-## 17. How Gold Changed California
+## How Gold Changed California
 
 The main result of the gold rush was not only mined gold.
 
@@ -237,11 +237,3 @@ The gold rush also coincided with an important political moment. In September 18
 After the decline of the gold boom, the state continued to develop. Of great importance were agriculture, fruit and grape cultivation, winemaking and the forestry industry.
 
 In the end, gold helped to accelerate economic development of the entire American West.
-
-## 18. More than a story about gold.
-
-The main result of the “gold rush” for the United States should not be considered replenishment, albeit significant, of the country’s gold reserves, but acceleration of economic development of the West.
-
-After the collapse of the “gold boom” California did not come to desolation. It had extremely fertile lands. Soon, the production of vegetables, fruits, grapes, and then winemaking along with forestry became decisive in economic life.
-
-Outbreaks of the “gold rush” occurred later in other states – in Nevada, Colorado, Montana, Alaska, retaining the same features. But in California, it was more pronounced in all its manifestations. In memory of it, California is now called the “golden state”.

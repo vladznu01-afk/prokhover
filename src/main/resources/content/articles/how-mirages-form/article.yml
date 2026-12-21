@@ -5,9 +5,10 @@ article:
   image: how-mirages-form-cover.avif
   position: 34
   published-on: '2026-12-04'
+  modified-on: '2026-12-21'
   translations:
     en:
       title: How Mirages Form
       excerpt: How layers of warm and cool air bend light to create mirages, including the Fata Morgana.
-      read-time: 7 min read
+      read-time: 2 min read
       image-alt: An illustration of a city mirage floating above a desert caravan.

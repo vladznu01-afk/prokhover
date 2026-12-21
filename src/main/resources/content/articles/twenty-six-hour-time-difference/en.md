@@ -10,10 +10,8 @@ Follow the example on a timeline. Start at 10 a.m. on December 31 on Baker Islan
 
 ## Why do time zones span more than a day?
 
-The International Date Line runs through the Pacific. It bends around island groups so communities can keep the same calendar date. Kiribati’s Line Islands use UTC+14. Baker and Howland, two uninhabited U.S. islands, are usually shown at UTC−12. This distinction matters when asking [who celebrates New Year last](/article/how-different-time-zones-welcome-the-new-year). Nobody lives permanently on the islands at the very end of the sequence.
+The International Date Line runs through the Pacific. It bends around island groups so communities can keep the same calendar date. Kiribati’s Line Islands use UTC+14. Baker and Howland, two uninhabited U.S. islands, are usually shown at UTC−12.
 
-## When can three calendar dates coexist?
+## Who actually celebrates last?
 
-Move the example back eleven hours to **11 a.m. UTC on December 31**. Subtract 12 hours for Baker Island and you get 11 p.m. on December 30. Add 14 hours for Kiritimati and you get 1 a.m. on January 1. That makes three dates at once.
-
-At noon UTC, Baker Island reaches midnight and December 30 drops off the list. See [why the three-date window lasts two hours](/article/three-calendar-dates). A day on either island still lasts 24 hours. The extra two hours appear when you compare their clocks and calendars.
+[Baker Island](https://www.fws.gov/locations/baker-island-national-wildlife-refuge) has no permanent residents. For inhabited places the last offset is UTC−11, one hour earlier in the sequence. Follow the [New Year timetable](/article/how-different-time-zones-welcome-the-new-year) to see the last inhabited stops or [compare the two hours when three dates coexist](/article/three-calendar-dates).

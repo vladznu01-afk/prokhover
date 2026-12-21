@@ -21,7 +21,7 @@ An **exchange rate** is the price of one currency in another. At a hypothetical 
 
 ## Where the money in your account is
 
-You can hand cash to another person. A bank balance is a record of what your bank owes you on that account. You can use it to pay or withdraw cash. A card or an app lets you give your bank an instruction. The balance is recorded in the account. [Where does your money go when you pay by card?](/article/where-card-payment-fees-go)
+If your neighbour pays for the repair with a 500-crown note, that note moves from one hand to another. If you both use the same bank and your neighbour makes a transfer, the bank reduces one balance by 500 crowns and increases the other by 500. A bank balance is a record of what your bank owes you on that account. You can use it to pay or withdraw cash. A card or an app lets you give your bank an instruction. The balance is recorded in the account. [Where does your money go when you pay by card?](/article/where-card-payment-fees-go)
 
 Say a bank lends you 10,000 crowns and credits your account. Two entries appear: you have 10,000 crowns to spend and a debt for the same amount. The bank has a right to receive your loan repayments and an obligation to pay out or transfer the money in your account.
 

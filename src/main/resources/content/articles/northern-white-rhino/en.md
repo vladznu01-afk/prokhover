@@ -1,4 +1,4 @@
-Only **two northern white rhinos** remain. Najin and her daughter Fatu live at Ol Pejeta Conservancy in Kenya. Sudan, the last male, died in 2018. Neither female can safely carry a pregnancy. How could Fatu still become a mother? [BioRescue’s account of the last two females](https://www.biorescue.org/index.php/en/faq)
+In its [22 April 2026 update](https://biorescue.org/en/news/new-embryo-boosts-survival-chances-northern-white-rhino), BioRescue reported **two surviving northern white rhinos**. Najin and her daughter Fatu live at Ol Pejeta Conservancy in Kenya. Sudan, the last male, died in 2018. Neither female can safely carry a pregnancy. How could Fatu still become a mother? [BioRescue’s account of the last two females](https://www.biorescue.org/index.php/en/faq)
 
 ## Two subspecies of white rhino
 
@@ -30,9 +30,16 @@ On September 24, 2023, the BioRescue team transferred **two southern white rhino
 
 The team had shown that a lab-created embryo could develop in a surrogate. A live birth with a northern white rhino embryo remained a separate challenge. [BioRescue’s report on Curra’s pregnancy](https://www.biorescue.org/en/news/worlds-first-successful-embryo-transfer-rhinos-paves-way-saving-northern-white-rhinos)
 
-## What changed in 2025?
+## What did the 2025 transfers show?
 
 In the second half of 2025 the team carried out three transfers at Ol Pejeta. As in Curra’s case, the surrogates were southern white rhinos. This time the embryos came from **northern white rhinos**. In its [April 22, 2026 report](https://biorescue.org/en/news/new-embryo-boosts-survival-chances-northern-white-rhino), BioRescue said that none of the three attempts had led to a sustained pregnancy.
+
+| Milestone | What the April 2026 account established |
+| --- | --- |
+| Embryo creation | The team had produced northern white rhino embryos. |
+| Transfer | Southern white rhinos received northern embryos in 2025. |
+| Pregnancy | The 2023 pregnancy involved a southern embryo. The three later attempts reported above did not yield a sustained pregnancy. |
+| Live birth | The team had yet to report a northern calf from these transfers. |
 
 ## Would one calf save the subspecies?
 

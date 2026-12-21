@@ -32,4 +32,13 @@ The thirteenth digit helps detect mistakes. You can work it out from the first t
 
 Adding **1** brings the total to 90, a multiple of ten. That’s the 1 printed at the end. If the total already ends in zero, the check digit is zero. Try another number with the [GS1 check digit calculator](https://www.gs1.org/services/check-digit-calculator).
 
+Change only the first 4 to a 5. What check digit would the changed number need?
+
+<details>
+<summary>Recalculate the final digit</summary>
+<p>The weighted sum rises by one, from 89 to 90. The next multiple of ten is already there, so the new check digit would be 0.</p>
+</details>
+
+The scanner finds the price before you tap a card. Then [a different system moves the money](/article/where-card-payment-fees-go).
+
 If the cashier types 5 instead of the initial 4, the total including the original check digit becomes 91. The check catches the error. If the store forgot to enter the discount, the number still passes and the checkout displays yesterday’s price. That’s when it pays to compare the shelf label with your receipt.

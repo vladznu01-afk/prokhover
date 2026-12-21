@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 184" width="840" height="368">
+<title>Top view of the cover hinge at the spine and the chain attached near the exposed page edges</title>
+<rect width="420" height="184" rx="10" fill="#eff7f5"/>
+<g fill="#183c36" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 41H385" fill="none" stroke="#78948f" stroke-width="6"/>
+<text x="210" y="26">Back of shelf</text>
+<path d="M173 55H245V124H173Z" fill="none" stroke="#b37637" stroke-width="4"/>
+<path d="M173 124V56H245V124" fill="none" stroke="#195846" stroke-width="7"/>
+<text x="79" y="70">Hinge</text>
+<path d="M118 65L170 56L158 50M170 56L160 65" fill="none" stroke="#166450" stroke-width="3"/>
+<text x="74" y="123">Chain</text>
+<path d="M110 118H155L147 110M155 118L146 126" fill="none" stroke="#166450" stroke-width="3"/>
+<path d="M173 113Q150 128 175 147" fill="none" stroke="#566a6c" stroke-width="5"/>
+<path d="M37 147H385" fill="none" stroke="#566a6c" stroke-width="6"/>
+<text x="323" y="104">Page edges</text>
+<path d="M308 111L225 124L236 116M225 124L237 129" fill="none" stroke="#166450" stroke-width="3"/>
+<text x="210" y="172">Rod facing the reader</text>
+</g>
+</svg>

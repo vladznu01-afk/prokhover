@@ -2,6 +2,8 @@ Suppose you find a drawing of a plant with a single word beside it. Is that the 
 
 *The illustrations here are AI-generated examples. For the actual manuscript pages, see the Yale collection linked below.*
 
+Open [Yale’s digitised manuscript](https://collections.library.yale.edu/catalog/2002046) and find **folio 2r**. A folio is a leaf of the book. The letter *r* stands for *recto*, its front. Compare the space occupied by the plant with the blocks of writing before guessing what a sign means.
+
 ## Why the book bears a bookseller’s name
 
 In 1912 rare book dealer Wilfrid Voynich acquired the illustrated volume that now bears his name. Its author remains unknown. Yale University’s Beinecke Library keeps it under the shelf mark [Beinecke MS 408](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript). That number identifies the volume even when catalogues use different titles.

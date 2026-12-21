@@ -1,6 +1,17 @@
 Potatoes, sweet potatoes and Jerusalem artichoke are often used in a similar way - they are boiled, baked, added to soups and turned into puree. But in taste and composition, these are completely different products.
 
-## 1. Potatoes
+Cut through the skin of a potato and look for the shallow eyes. Each is a bud on an enlarged underground stem. A sweet potato stores reserves in a root. A Jerusalem artichoke, despite its name, forms knobbly stem tubers. Compare [NC State’s guide to modified stems](https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany) with the [University of Illinois sweet potato guide](https://extension.illinois.edu/blogs/good-growing/2026-04-17-how-sweet-it-growing-sweet-potatoes).
+
+![Cut sections show the eyes on a potato, a tapered sweet potato root and the lobes of a Jerusalem artichoke](/articles/potato-sweet-potato-or-jerusalem-artichoke/diagrams/storage.svg)
+
+| What you can see | Potato | Sweet potato | Jerusalem artichoke |
+| --- | --- | --- | --- |
+| Surface | Buds in small eyes | Tapered root | Irregular knobs with buds |
+| Organ storing reserves | Stem tuber | Storage root | Stem tuber |
+
+For a kitchen comparison, cut equal cubes and roast them side by side under the same conditions. Check when the centre of each softens and how much the edges brown. Keeping the pieces the same size makes it easier to notice a difference between the vegetables.
+
+## Potatoes
 
 ![Potatoes](/images/potato-sweet-potato-or-jerusalem-artichoke-potato.avif)
 
@@ -12,7 +23,7 @@ Potatoes are grown in many countries of the world, so it has long become a commo
 
 What is useful: it saturates well, gives the body carbohydrates and is a good source of potassium. Baked or boiled potatoes without a large amount of oil is a full-fledged version of the side dish.
 
-## 2. Sweet potato
+## Sweet potato
 
 ![Sweet potato](/images/potato-sweet-potato-or-jerusalem-artichoke-sweet-potato.avif)
 
@@ -24,7 +35,7 @@ Taste: noticeably sweeter than potatoes, especially after baking. It can resembl
 
 Sweet potatoes are especially well suited for baking: on the outside, they can be slightly caramelized, and inside it becomes very soft and sweet.
 
-## 3. Jerusalem artichoke
+## Jerusalem artichoke
 
 ![Jerusalem artichoke](/images/potato-sweet-potato-or-jerusalem-artichoke-jerusalem-artichoke.avif)
 
@@ -38,7 +49,7 @@ Jerusalem artichoke can be cooked, baked, fried and used to make puree. However,
 
 The [University of California guide to sunchokes](https://ucanr.edu/site/uc-marin-master-gardeners/document/sunchoke-or-jerusalem-artichoke) uses another common name for the Jerusalem artichoke.
 
-## 4. Potatoes, sweet potatoes and Jerusalem artichoke - compare
+## Potatoes, sweet potatoes and Jerusalem artichoke - compare
 
 | | Potato | Sweet potato | Jerusalem artichoke |
 | --- | --- | --- | --- |
@@ -51,7 +62,7 @@ The [University of California guide to sunchokes](https://ucanr.edu/site/uc-mari
 
 *Calorie content may vary slightly depending on the variety and method of preparation.*
 
-## 5. What to choose for different dishes?
+## What to choose for different dishes?
 
 **For the classic mashed potatoes.**
 It turns out to be tender, creamy and goes well with almost any dishes.
@@ -62,7 +73,7 @@ Its sweetish flesh caramelizes perfectly in the oven. Especially tasty to combin
 **For an unusual side dish - Jerusalem artichoke.**
 The baked tubers become soft inside and acquire a pleasant nutty taste.
 
-## 6. Cassava, taro and yams – “potatoes” of other countries
+## Cassava, taro and yams – “potatoes” of other countries
 
 ![Cassava, taro and yam.](/images/potato-sweet-potato-or-jerusalem-artichoke-other-root-crops.avif)
 
@@ -94,7 +105,7 @@ It is boiled, fried, baked and turned into puree.
 
 Another interesting fact is that yam and sweet potato are often confused, especially in English-speaking countries, although they are completely different plants.
 
-## 7. So which is better?
+## So which is better?
 
 Each of these products has its own characteristics, so it is worth choosing not only for the benefit, but also for the taste and method of cooking. Potatoes remain the most versatile, sweet potatoes will please with a sweetish pulp, and Jerusalem artichoke will be an interesting source of dietary fiber and inulin.
 

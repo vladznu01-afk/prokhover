@@ -5,9 +5,10 @@ article:
   image: cozy-autumn-dishes-cover.avif
   position: 31
   published-on: '2026-12-04'
+  modified-on: '2026-12-21'
   translations:
     en:
-      title: Comforting Dishes for Autumn
-      excerpt: Pumpkin, hearty soups, mushrooms and cinnamon apples for the first cold days of autumn.
-      read-time: 5 min read
+      title: "Pumpkins, Apples and Mushrooms at the Autumn Market"
+      excerpt: "Compare two ways to cook squash, follow the apple harvest and find out why a familiar path can fill with mushrooms after rain."
+      read-time: 2 min read
       image-alt: An armchair with a blanket and a cup by a window overlooking autumn leaves

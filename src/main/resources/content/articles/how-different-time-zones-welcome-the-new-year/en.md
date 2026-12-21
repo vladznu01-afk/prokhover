@@ -32,8 +32,4 @@ The first midnight on this timeline comes at 10:00 UTC on December 31. Exactly a
 
 **UTC−12** accounts for the final hour. This offset is usually shown near Baker and Howland, two uninhabited US islands. Midnight there falls at 12:00 UTC on January 1, **26 hours** after midnight on Kiritimati. [Baker Island refuge](https://www.fws.gov/locations/baker-island-national-wildlife-refuge) · [Howland Island refuge](https://www.fws.gov/locations/howland-island-national-wildlife-refuge/about-us)
 
-## When it’s December 30, December 31 and January 1 at once
-
-Take **11:00 UTC on December 31**. It’s already 1 a.m. on January 1 on Kiritimati. On the UTC clock, it’s still the morning of December 31. At that very moment, the UTC−12 zone is at 11 p.m. on December 30. Three dates fit into one instant because the outermost offsets are more than a day apart. The International Date Line runs through the Pacific and bends around countries and island groups that choose which calendar date to observe. [NOAA’s guide to the International Date Line](https://oceanservice.noaa.gov/facts/international-date-line.html)
-
-[How three calendar dates can coexist on Earth](/article/three-calendar-dates).
+To check the last hour, [work out the difference between UTC+14 and UTC−12](/article/twenty-six-hour-time-difference). To see which dates appear on the calendars during the journey, [compare three clocks at one instant](/article/three-calendar-dates).

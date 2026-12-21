@@ -5,9 +5,10 @@ article:
   image: five-unique-water-dwellers-basilisk.avif
   position: 2
   published-on: '2026-12-04'
+  modified-on: '2026-12-21'
   translations:
     en:
       title: Five Remarkable Aquatic Animals
       excerpt: Meet the basilisk, octopus, axolotl, snapping shrimp and archerfish, each with a surprising ability.
-      read-time: 7 min read
+      read-time: 2 min read
       image-alt: A green basilisk runs across the water

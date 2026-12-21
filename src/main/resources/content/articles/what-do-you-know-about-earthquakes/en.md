@@ -1,63 +1,33 @@
-Earthquakes seem chaotic and unpredictable, but scientists already know quite a lot about how they occur and why the effects are sometimes so devastating. Some facts about earthquakes can surprise even those who are interested in geology.
+A dog startles, a few seconds pass and the floor begins to shake. Did the dog predict an earthquake? The earthquake may already have started. The first waves and the strongest shaking need not reach you together.
 
-## 1. The strongest earthquake occurred in Chile
+## Two arrivals on one seismogram
 
-The most powerful earthquake in the history of instrumental observations occurred on May 22, 1960 in Chile. His magnitude reached 9.5.
+A seismometer records ground motion over time. The [USGS travel-time table](https://www.usgs.gov/programs/earthquake-hazards/earthquake-travel-times) shows how the arrivals separate with distance. **P waves** travel faster than **S waves**. An animal may notice weak early motion that a person misses. The [US Geological Survey’s assessment of animal behaviour](https://www.usgs.gov/programs/earthquake-hazards/animals-earthquake-prediction) explains why such a reaction cannot tell us in advance when and where a fault will rupture.
 
-The quake was so massive that it triggered a tsunami that spread far beyond South America. Huge waves reached, in particular, Hawaii and Japan.
+![Illustrative seismogram with an S wave five seconds after the P wave](/articles/what-do-you-know-about-earthquakes/diagrams/arrivals.svg)
 
-## 2. After a large earthquake, the Earth does not immediately calm down.
+| Time after the first arrival | What a simplified record shows |
+| --- | --- |
+| 0 seconds | A small deflection as the P wave arrives |
+| 1 to 4 seconds | Weak motion continues |
+| 5 seconds | A larger deflection as the S wave arrives in this example |
 
-After a strong earthquake, aftershocks usually occur - repeated tremors. They can last for days, weeks, months and even longer.
+The five-second gap is illustrative. A more distant station generally records a longer gap because the faster wave has more time to pull ahead. Stations can share a detection while stronger waves are still travelling. That is the basis of early warning.
 
-And the first push is not always the strongest. Sometimes an earthquake, which was initially considered the main one, is later called preliminary if a more powerful impact occurs behind it.
-
-For example, before the earthquake in Japan of magnitude 9.1 in 2011 for two days there was a push of magnitude 7.3. Only after a more powerful event did it become clear that the previous push was a foreshock.
-
-## 3. Animals can feel earthquakes before humans
-
-Stories about the unusual behavior of animals before earthquakes have been known for a long time. However, scientists have not yet found a reliable way to use animals to predict disasters.
-
-There is a simpler explanation for why animals sometimes react seconds before humans. The first seismic wave to arrive is the fast-moving P-wave. Some animals can feel it before humans notice a stronger wave that follows.
-
-The ability of animals to predict earthquakes in a few days or weeks has not yet been scientifically proven.
-
-## 4. How saturated soil can lose its strength
+## Why nearby buildings can shake differently
 
 ![How saturated soil can lose its strength](/images/what-do-you-know-about-earthquakes-point-4.avif)
 
-During a strong earthquake, water-saturated loose soil can lose strength and begin to behave almost like a liquid. This phenomenon is called soil liquefaction.
+Imagine two streets at similar distances from the fault. One sits on rock, the other on loose, waterlogged sand. Shaking can raise the pressure of the water between grains until they lose much of their support. This is **liquefaction**. Buildings may tilt as the ground settles unevenly.
 
-As a result, buildings can settle or tilt, roads can deform, and the ground can spread sideways.
-
-This phenomenon was observed, for example, during the Loma Prieta earthquake in California in 1989.
-
-## 5. Scientists are not yet able to accurately predict earthquakes
-
-Despite modern seismographs and vast amounts of data, scientists cannot predict the exact day, location or magnitude of a particular earthquake.
-
-It is possible to estimate the probability of a major earthquake for a particular region and identify areas with an increased risk. But the exact forecast like “earthquake will happen tomorrow at 15:00” modern science is not able to give.
-
-## 6. During earthquakes, mysterious lights sometimes appear.
+## Are flashes a reliable sign?
 
 ![During earthquakes, mysterious lights sometimes appear.](/images/what-do-you-know-about-earthquakes-point-6.avif)
 
-There are reports of unusual luminous phenomena during earthquakes - flashes, glowing balls, stripes and glow above the ground. They are called “earthquake lights.”
+The [USGS discussion of earthquake lights](https://www.usgs.gov/faqs/what-are-earthquake-lights?items_per_page=6&page=0) describes disputed reports and possible electrical sources. A flash alone cannot identify its cause. Compare its timing with an instrument record before treating it as evidence.
 
-Scientists do study this phenomenon, but so far there is no single explanation for all such cases. Some observations may be related to damage to electrical lines, while the nature of others remains controversial.
+## When the danger travels across an ocean
 
-## 7. Sometimes the biggest danger is not the earthquake itself.
+On 22 May 1960 a magnitude 9.5 earthquake struck Chile. Movement of the seabed displaced water, sending a tsunami across the Pacific as far as Hawaii and Japan. The [USGS accounts of the 1960 tsunami](https://pubs.usgs.gov/circ/c1187/c1187.pdf#page=6) follow its effects far from the fault.
 
-Strong aftershocks can trigger a whole chain of natural processes. They can cause tsunamis, landslides, collapses and soil liquefaction.
-
-For example, an underwater earthquake can raise or lower a huge section of the seabed and cause tsunamis. Such waves can travel across the ocean at speeds up to about 800–960 km/h.
-
-Therefore, the danger of an earthquake is determined not only by its magnitude. Also important are the depth of the hearth, the distance to settlements, the features of the soil and the likelihood of secondary disasters.
-
-### Earthquakes are still a mystery
-
-Scientists are already able to detect tremors almost all over the world and study the movement of seismic waves. Predicting a specific earthquake is not yet possible.
-
-That is why the most important role is not an attempt to guess the date of the disaster, but earthquake-resistant construction, early warning systems and public training.
-
-The [US Geological Survey’s guide to earthquake facts and myths](https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy) explains the limits of earthquake prediction.
+Aftershocks can follow a large earthquake as stresses adjust. The [USGS guide to earthquake facts and myths](https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy) distinguishes estimates of future risk from predictions of an exact time and place.

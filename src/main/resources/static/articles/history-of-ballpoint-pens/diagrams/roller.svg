@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 184" width="840" height="368">
+<title>Ink coats the rotating ball inside its socket and transfers onto the paper</title>
+<rect width="420" height="184" rx="10" fill="#eff7f5"/>
+<g fill="#183c36" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M163 18V82L186 118M257 18V82L234 118" fill="none" stroke="#314641" stroke-width="6"/>
+<path d="M210 25V73" fill="none" stroke="#2363a3" stroke-width="78"/>
+<circle cx="210" cy="101" r="39" fill="#2363a3"/>
+<circle cx="210" cy="101" r="34" fill="#c7ddd5"/>
+<path d="M194 112A20 20 0 1 1 228 110L228 94M228 110L215 102" fill="none" stroke="#166450" stroke-width="3"/>
+<path d="M29 143H390" fill="none" stroke="#627876" stroke-width="3"/>
+<path d="M60 140H210" fill="none" stroke="#2363a3" stroke-width="4"/>
+<text x="76" y="49">Ink</text>
+<path d="M102 44H181" fill="none" stroke="#2363a3" stroke-width="2"/>
+<text x="334" y="104">Ball</text>
+<path d="M242 99H301" fill="none" stroke="#166450" stroke-width="3"/>
+<text x="210" y="169">Paper</text>
+</g>
+</svg>

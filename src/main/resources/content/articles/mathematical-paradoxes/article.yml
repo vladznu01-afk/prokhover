@@ -5,10 +5,10 @@ article:
   image: mathematical-paradoxes-cover.avif
   position: 85
   published-on: '2026-12-12'
-  modified-on: '2026-12-19'
+  modified-on: '2026-12-21'
   translations:
     en:
       title: Staircase Paradox Explained — Why 2 Never Becomes √2
       excerpt: Compare two steps with eight in a diagram. See why cutting each corner saves the same total distance, then explore Zeno’s paradox and Hilbert’s hotel.
-      read-time: 6 min read
+      read-time: 8 min read
       image-alt: A figure in a yellow coat stands at the start of a red diagonal across a square slab. Steps recede into mist beyond the far corner.

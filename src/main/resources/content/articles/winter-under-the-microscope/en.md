@@ -1,5 +1,9 @@
 Snow crunches underfoot, ice traces patterns across windows, and puddles freeze overnight. Look closely and these familiar winter sights reveal how ice breaks, grows and changes shape. You can even grow frost on a metal can at home.
 
+![Snow grains joined by a narrow bridge, branching frost on glass and a floating layer of ice](/articles/winter-under-the-microscope/diagrams/ice.svg)
+
+These simplified drawings show the structures at different scales. In the puddle, liquid water remains under the thin layer of ice.
+
 ## Why does snow crunch?
 
 A layer of snow is made up of ice grains with air in between. Under your boot, the grains shift and rub against one another. Delicate crystals and the tiny ice bridges between them can break. All those small events add up to the crunch you hear.
@@ -43,3 +47,7 @@ Salt lowers the temperature at which water freezes. Some of the ice melts and dr
 A bubble is made of a thin film of soapy water. On a still, freezing day, try settling a bubble on a cold surface. Watch the point of contact. The edge of the ice can creep upwards from there. Sometimes the bubble bursts before the pattern reaches the top.
 
 In the lab, physicists saw another kind of freezing. When both the bubble solution and the surrounding air were well chilled, small ice crystals broke away from the growing edge, swept across the film and continued growing in different places. For a few seconds the bubble looked like a snow globe. [Research and videos of freezing bubbles — Nature Communications](https://www.nature.com/articles/s41467-019-10021-6)
+
+## Watch one patch of frost
+
+Pick a small area of a frosted window you can see from indoors. Photograph the same patch twice a few minutes apart. Keep the camera in the same position. Compare the tips of the branches against a fixed corner of the frame. Did the tips extend, disappear or stay still? Follow [how water changes state in a cloud](/article/how-clouds-and-rain-form) to compare what happens away from the glass.

@@ -4,7 +4,11 @@ At Hereford Cathedral in England, the books face the wall spine first. Visitors 
 
 ![Shelves of chained books](/images/chained-books-and-old-libraries-point-2.avif)
 
+*AI-generated illustration of the scene.*
+
 A metal rod runs along the bottom of each shelf. One end of a chain slides onto the rod. The other end attaches to the front cover of a book. A reader can lift the volume down and open it on the desk. The chain keeps the book within reach of its shelf.
+
+![Top view of the cover hinge at the spine and the chain attached near the exposed page edges](/articles/chained-books-and-old-libraries/diagrams/shelf.svg)
 
 Imagine shelving the same book spine out. To open it in front of you, you would have to turn the whole volume around, taking the chain with it. With the pages facing you, you can skip that turn. [Hereford Cathedral explains the mechanism](https://www.herefordcathedral.org/chained-library).
 
@@ -17,6 +21,13 @@ Hereford still has its seventeenth-century rods, locks and chains. Some of its b
 In 1686 the Reverend William Stone gave theological books to the church library at Wimborne Minster in England. Those first volumes stood on the shelves without chains.
 
 In 1695 a local donor, Roger Gillingham, gave another 90 books. He required the library to chain them and to let townspeople read them free of charge. Access still depended on social standing. His conditions specifically mentioned shopkeepers and those of higher status. [The Minster’s account of the two gifts](https://www.wimborneminster.org.uk/110/chained-library.html).
+
+| What to follow | Hereford | Wimborne |
+| --- | --- | --- |
+| Book → fastening | Front cover → chain → sliding rod | The 1695 gift required chains |
+| Reader → access | The book reaches the desk without leaving the shelf area | The donor specified which townspeople could read free |
+
+Try the hinge motion with an ordinary book. Start with the spine away from you, lower the book flat and open the front cover. Now reverse its starting position. A chain fastened near the fore-edge would have to follow that extra turn.
 
 ## What a book’s location tells us in Cesena
 

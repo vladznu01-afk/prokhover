@@ -8,6 +8,8 @@ A kombucha starter contains yeasts and bacteria. Yeasts break down sugars in the
 
 Where oxygen is available, acetic acid bacteria convert some of the alcohol into acetic acid. That acid gives the drink a vinegar-like tang. The final amounts of sugar, acid and alcohol vary, so a sour taste cannot tell you how much sugar or alcohol remains.
 
+Think of the bubbles and the sour taste as two separate clues. Yeasts use sugars and release carbon dioxide and alcohol. Bacteria can convert alcohol into organic acids. The [Colorado State University Extension guide to kombucha](https://extension.colostate.edu/resource/understanding-and-making-kombucha/) describes the roles of the two groups. Bubbles alone cannot tell you the acidity or safety of a drink.
+
 ## What floats on the surface?
 
 Some bacteria spin fine threads of cellulose. The threads form a pale, flexible layer where the liquid meets the air. People often call this layer the SCOBY, short for symbiotic culture of bacteria and yeast. The liquid itself also contains living microbes.

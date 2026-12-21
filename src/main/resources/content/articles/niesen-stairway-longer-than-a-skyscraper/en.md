@@ -1,4 +1,4 @@
-Why would a mountain railway need 11,674 steps beside its tracks? At the Niesen, a peak overlooking Lake Thun in Switzerland’s Bernese Oberland, the answer becomes clearer when you follow the route uphill.
+Why would a mountain railway need 11,674 steps beside its tracks? At the Niesen, a peak overlooking Lake Thun in Switzerland’s Bernese Oberland, the answer becomes clearer when you follow the route uphill. The [railway’s access rules](https://www.niesen.ch/en/excursions/niesen-stairway/) close the stairs to ordinary visitors. The organised race is a special event.
 
 ## Two ways up the same slope
 

@@ -1,127 +1,32 @@
-Mirages have long been considered something almost mystical. Travelers told of cities emerging from the desert, ships hovering over the sea and distant shores that suddenly appeared on the horizon. However, the mirage is not a hallucination or a mistake of human vision. This is a real optical phenomenon related to how light passes through the layers of the atmosphere.
+Why does a patch of road look wet until you reach it? Follow a ray of light from the bright sky. On a hot day a thin layer of air just above the road can be much warmer than the air at eye level. That temperature difference changes the route the light takes to your eyes.
 
-## 1. Light that changes direction
+![Light bends toward cooler air above a hot road and toward cooler air below a warm layer at sea](/articles/how-mirages-form/diagrams/ray-paths.svg)
 
-Under normal conditions, light travels through the air in an almost straight line. But the atmosphere is heterogeneous: temperature, density and air pressure are constantly changing.
-
-As light passes through layers of air with different densities, its direction gradually changes. This phenomenon is called refraction, or refraction of light.
-
-The more different the properties of neighboring layers of air, the more noticeable can be curved trajectory of light rays. Sometimes this leads to the fact that a person sees an image of an object not where it is actually located.
-
-That is why the mirage cannot be called simply a “deception of sight”. The eye receives light from a real object. But the atmosphere changes the path of this light, like a huge and constantly changing shape of the lens.
-
-## 2. Why Air Temperature Is Important
-
-The main role in the formation of most mirages is played by the temperature difference between the air layers.
-
-Warm air is usually less dense than cold air. Therefore, its refractive index is slightly different. If there are layers of air with markedly different temperatures nearby, light can gradually bend as it passes through them.
-
-Especially strong conditions for the emergence of mirages appear at the surface of the earth. For example, on a sunny day, sand, rocks or asphalt can get very hot.
-
-The air directly above the hot surface becomes much warmer than the air above. There is a temperature gradient - a gradual change in temperature with altitude.
-
-It is this atmospheric structure that can turn a normal stretch of road or desert into an optical system.
-
-In this [photograph of a highway mirage](https://epod.usra.edu/blog/2010/03/highway-mirage.html), the apparent pool lies where light passes through layers of air heated by the road.
-
-## 3. A lake in the desert that doesn't exist
+## Warm air below. A pool on the road
 
 ![A lake in the desert that doesn't exist](/images/how-mirages-form-point-3.avif)
 
-The most famous mirage is called the lower mirage.
+Light travels slightly faster in the hot, less dense air next to the road. A ray travelling down at a shallow angle bends gradually back up towards cooler air. Your eyes trace the arriving ray backwards in a straight line. The sky appears to lie below the horizon, where you expect to see asphalt.
 
-It can often be seen in the desert or over hot asphalt. It seems to a person that the surface of the water is in front, reflecting the sky.
+Compare a [road photograph](https://epod.usra.edu/blog/2010/03/highway-mirage.html) with this [desert observation](https://epod.usra.edu/blog/2012/10/inferior-mirage-on-a-desert-road.html). The apparent water is an image of a bright part of the sky. A camera sees it too.
 
-There's actually no lake.
-
-Light from the sky passes through layers of air at different temperatures. Near the highly heated surface, the trajectory of the rays bends, and some light from the sky hits the observer’s eyes from below.
-
-The brain is used to the fact that light usually travels in a straight line. Therefore, he mentally continues the path of the ray backwards and gives the impression that the blue sky is reflected from the surface of the earth.
-
-This creates the illusion of water.
-
-That is why on a long, hot road sometimes it seems as if there is a puddle ahead. But as it gets closer, it "retreats" further and eventually disappears.
-
-## 4. Mirage over the horizon
-
-There is also the opposite phenomenon, the upper mirage.
-
-In this case, the image of the object appears above its real position. Sometimes it is possible to see a ship, coast or island that under normal conditions should have already disappeared beyond the horizon.
-
-This happens when there is a special temperature distribution in the atmosphere, which is called temperature inversion.
-
-Usually with increasing altitude, the air temperature gradually decreases. When the inversion changes the situation: colder and denser air is lower than a relatively warmer layer.
-
-Because of this, light can be curved in such a way that rays from a distant object reach the observer, although with normal light propagation, the object would be obscured by the curvature of the Earth.
-
-## 5. Fata Morgana is the most complex type of mirage
+## Cold air below. A ship above the horizon
 
 ![Fata Morgana is the most complex type of mirage](/images/how-mirages-form-point-5.avif)
 
-One of the most unusual atmospheric phenomena is considered Fata Morgana.
+Over cold water, a layer of warmer air can lie above a colder, denser layer. Now light can curve down towards the surface. The direction from which it reaches an observer can make a ship appear higher. In some conditions light from beyond the ordinary horizon reaches the eye. See [the ray paths for a superior mirage](https://www.atoptics.co.uk/blog/opod-4-ship-superior-mirage/).
 
-This is a complex mirage that occurs when multiple layers of temperature in the atmosphere are combined. Images can be repeatedly reflected and distorted.
+| Compare the layers | Just above the surface | Higher up | Ray bends | Image shifts |
+| --- | --- | --- | --- | --- |
+| Sunlit road | Hot | Cooler | Upwards | Down |
+| Cold sea | Cold | Warmer | Downwards | Up |
 
-A distant ship, island or stretch of coast can turn into something absolutely fantastic.
+If the temperature profile has several layers, different paths can carry light from the same object. The resulting stack of stretched and inverted images is called a **Fata Morgana**.
 
-Vertical towers, walls, arches and structures reminiscent of a huge city or medieval castle may appear on the horizon.
-
-The name "fata Morgana" is associated with the image of the fairy Morgana from the legends of King Arthur. In the past, such mysterious paintings could indeed seem to people a manifestation of magic.
-
-## 6. Why ships can appear to float
-
-A layer of warmer air above colder air can bend light from a ship towards the observer. The ship’s image can then appear above the horizon, with a strip of sky beneath it. The ship itself stays in the water.
-
-## 7. Is it possible to photograph a mirage?
-
-Yeah. Since the mirage occurs due to the real propagation of light rays, it can be recorded by a camera or video camera.
-
-The camera receives the same atmospheric-altered light as the human eye.
-
-This is an important difference between the mirage and the usual visual illusion, which arises solely due to the peculiarities of the brain.
-
-However, the mirage may look different depending on the position of the observer. If a person or camera moves, the trajectories of light change and the image can transform quickly.
-
-So some mirages disappear literally in a few minutes.
-
-## 8. Why mirages sometimes allow you to see beyond the horizon
-
-The curvature of the Earth limits the distance a person can see under normal conditions.
-
-Some of the distant objects are below the horizon line.
-
-But the atmosphere can change the trajectory of light. Under certain conditions, the rays can bend along the surface of the Earth stronger than usual.
-
-Then the light from the object, which should be hidden behind the horizon, reaches the observer.
-
-It turns out an unusual situation: a person sees a real object, but the atmosphere seems to “lift” its image or transfer it to another place.
-
-This is why some historical reports of unusually distant objects above the sea are not necessarily observers’ faults.
-
-## 9. Why the mirage is disappearing
+## Why the pool keeps moving
 
 ![Why the mirage is disappearing](/images/how-mirages-form-point-9.avif)
 
-A mirage exists only as long as the necessary temperature distribution in the air is maintained.
+As the observer moves, a different stretch of hot air sends skylight towards the eye at the right angle. At close range the observer looks down more steeply, and the path that created the distant image no longer works.
 
-The sun can change the heating of the surface, wind can mix layers of air, and clouds can reduce the amount of incoming heat.
-
-Once the temperature gradient changes, the paths of light rays become different.
-
-The image begins to tremble, deform, disintegrate into parts or completely disappear.
-
-This is why mirages seem so elusive.
-
-## 10. The physics behind the illusion
-
-Despite their mystery, mirages obey the laws of optics and atmospheric physics.
-
-One can actually see light coming from the sky, a ship, an island or any other real object. However, between this object and the observer is a complex system of air layers.
-
-Temperature differences change the density of air, density affects the index of refraction, and it, in turn, determines the trajectory of light rays.
-
-As a result, the usual picture of the world literally changes shape.
-
-A lake appears in the middle of a dry road, a ship hovers over the sea, and a distant shore suddenly arises where it would seem that it can not be.
-
-And perhaps that is why mirages still look so mysterious: they show that sometimes only light and a few layers of air are enough to create an almost fantastic picture of nature.
+The next time a passenger notices a mirage, compare the apparent pool with the shadow of a cloud. The shadow darkens the road itself. In the mirage the arriving light has taken a different route. In a [visual illusion](/article/how-the-brain-tricks-vision), even a printed image can produce a misleading impression.

@@ -5,9 +5,10 @@ article:
   image: eiffel-tower-project-with-obstacles-cover.avif
   position: 41
   published-on: '2026-12-04'
+  modified-on: '2026-12-21'
   translations:
     en:
       title: 'Building the Eiffel Tower: A Project Full of Obstacles'
       excerpt: How a 300-metre tower went from a competition entry and the subject of public protests to the best-known landmark in Paris.
-      read-time: 8 min read
+      read-time: 5 min read
       image-alt: The illuminated Eiffel Tower reflected in water

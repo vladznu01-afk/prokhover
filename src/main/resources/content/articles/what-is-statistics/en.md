@@ -27,6 +27,15 @@ Imagine five deliveries that took **2, 3, 3, 4, and 28 days**. Each bar in the c
 
 The median gives a shopper a better sense of the typical delivery in this example. If you want to know how often there are long delays, look at all the bars and ask what held up that fifth order. [Mean and median in OpenStax](https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data)
 
+Change only the 28-day delivery to eight days. Which measure moves?
+
+<details>
+<summary>Check the new mean and median</summary>
+<p>The five values now total 20 days. Dividing by five gives a mean of four days. The middle order still took three days, so the median stays at three.</p>
+</details>
+
+A similar question comes up when comparing [holiday spending surveys](/article/christmas-holiday-spending). Check whether a figure describes the middle shopper, the average among shoppers who spent anything or the total for all retailers.
+
 ## Who was asked, and who was left out?
 
 A city wants to know whether passengers are happy with its bus schedule. It puts a survey in its ticket app. App users can answer. People who buy paper tickets and do not use the app never see the question.
@@ -69,6 +78,8 @@ A city wants to know whether passengers are happy with its bus schedule. It puts
 </figure>
 
 A **sample** is the group included in a study. Ask separately who could have been invited and who actually responded. Ten thousand app responses might describe the respondents well. To say something about all passengers, the city could also survey riders on different routes and at different times, including people who buy paper tickets. [AAPOR’s guide to survey research](https://aapor.org/standards-and-ethics/best-practices/)
+
+For a real example of a survey that asks people to look back, see the [research on how quickly the holidays seem to return](/article/why-time-feels-faster-during-the-holidays).
 
 ## How past observations help estimate risk
 
