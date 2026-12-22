@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Giving a trail location by phone</title>
+  <rect x="6" y="12" width="788" height="376" rx="52" fill="#163a37"/>
+  <rect x="22" y="28" width="756" height="344" rx="36" fill="#faf6e7"/>
+  <path fill="#dce8cb" d="M22 64Q22 28 58 28H425Q327 65 329 113T197 200Q71 196 22 266ZM416 372Q453 245 582 270T778 166V336Q778 372 742 372Z"/>
+  <path fill="none" stroke="#adbf9e" stroke-width="3" d="M45 138Q66 112 158 111T278 48M45 164Q65 139 172 135T305 48M559 352Q577 323 655 312T750 246M609 352Q714 346 751 290"/>
+  <path d="M22 219C187 144 242 281 399 227S562 145 778 211" fill="none" stroke="#78b8cf" stroke-width="26"/>
+  <path d="M22 219C187 144 242 281 399 227S562 145 778 211" fill="none" stroke="#c5edf0" stroke-width="4"/>
+  <path d="M205 372Q226 292 358 290C408 288 410 260 390 216S365 156 457 142Q553 126 561 28" fill="none" stroke="#984918" stroke-width="10" stroke-dasharray="17 9"/>
+  <g transform="translate(393 228) rotate(-23)" stroke="#684329">
+    <rect x="-24" y="-35" width="48" height="70" fill="#eab875" stroke-width="6"/>
+    <path d="M-23 -20H23M-23 -6H23M-23 8H23M-23 22H23" stroke-width="3"/>
+  </g>
+  <path d="M406 151Q368 106 368 85A38 38 0 1 1 444 85Q444 105 406 151" fill="#b63f26"/>
+  <circle cx="406" cy="85" r="15" fill="white"/>
+  <path d="M707 96L726 45L745 96L726 84Z" fill="#163a37"/>
+  <g font-family="sans-serif" font-size="32" font-weight="bold" fill="#163a37">
+    <text x="715" y="129">N</text><text x="76" y="92">Pine Trail</text>
+    <text x="467" y="267">Footbridge</text><text x="443" y="346">Car park</text>
+  </g>
+  <path d="M428 237L454 255M243 337H430" stroke="#163a37" stroke-width="3"/>
+</svg>

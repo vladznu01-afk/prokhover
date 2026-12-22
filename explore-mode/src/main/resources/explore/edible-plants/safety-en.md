@@ -14,7 +14,7 @@ Light can make a potato turn green. Chlorophyll gives it that color, while other
 
 Leaves are often all you can see on young plants that haven’t flowered. Wild garlic and poisonous autumn crocus have similar-looking leaves. A single photo or an app result cannot confirm that a plant is safe to eat. Leave it where it is whenever you are unsure of the species. [ANSES on plant lookalikes](https://www.anses.fr/en/news/edible-and-toxic-plants-avoid-confusion-when-picking)
 
-## General rules before picking or cooking
+## Two plants that can grow together
 
 <div class="plant-photos">
 <div class="plant-comparison">
@@ -42,9 +42,16 @@ Leaves are often all you can see on young plants that haven’t flowered. Wild g
 </details>
 </div>
 
-- **Identify the species first.** If you are unsure, leave the plant where it is or show it to an expert. Keep each confidently identified species separate when collecting so a lookalike is easier to spot. [ANSES guidance](https://www.anses.fr/en/news/beware-confusion-between-edible-and-toxic-plants)
-- **Check which part is eaten.** Apricot flesh is edible, while the raw kernel inside the stone can cause poisoning. The safety of one part tells you nothing about the others. [EFSA on apricot kernels](https://www.efsa.europa.eu/en/press/news/160427)
-- **Leave unknown plants untasted.** Berry color, smell, and signs that birds have fed on a plant cannot establish safety for humans. A lack of skin irritation proves nothing, either. Cooking may leave toxins intact. [Poison center guidance](https://poisoncontrol.org/toxic-topics/know-your-plants/)
+You find what looks like wild garlic. A familiar leaf lies beside a narrower one. **Stop before picking a handful.** Autumn crocus can grow among wild garlic. A correct identification of one leaf tells you nothing about its neighbour.
+
+## How can you check whether a wild plant is edible?
+
+1. **Check the site.** Collect only where permitted. Avoid roadsides, sprayed ground and places exposed to polluted water.
+2. **Identify each plant.** Use a local field guide to compare how the leaves attach, how they grow from the base and any flowers or fruit. Check the poisonous lookalikes too. If a key feature is missing, leave the plant and ask a qualified local botanist.
+3. **Check the exact part and preparation.** Confirm which parts are edible at this growth stage and whether they need special preparation. Apricot flesh is edible, but the raw kernel inside the stone can cause poisoning. [EFSA on apricot kernels](https://www.efsa.europa.eu/en/press/news/160427)
+4. **Check again before cooking.** Keep species separate and inspect each leaf. If an unknown leaf has been chopped into the batch, discard the mixture. [ANSES on wild garlic and autumn crocus](https://www.anses.fr/en/content/confusion-between-autumn-crocus-and-wild-garlic-can-lead-fatal-poisoning)
+
+There is **no reliable taste or skin test** for edibility. Never sample an unidentified plant. A pleasant smell, birds feeding on the fruit or a lack of immediate symptoms cannot establish safety. Cooking can leave poisons intact. [Poison center guidance](https://poisoncontrol.org/toxic-topics/know-your-plants/)
 
 ## If someone has swallowed an unknown plant
 

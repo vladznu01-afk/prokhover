@@ -1,15 +1,15 @@
-# Where did the droplets under the tarp come from?
+# Check for leaks before you settle in
 
-In the drawing, rain drips off the edge beyond the bed. If your sleeping bag still feels damp, look at **where the water appeared**.
+The drawing shows rain falling clear of the bed. If you still find moisture inside, use its location to decide what to change.
 
-## Three clues after a night outside
+## Where is it wet?
 
-| What you see | What might have happened |
+| Wet spot | What to do |
 | --- | --- |
-| Water under the pad | Runoff crossed the ground or landed on an exposed edge of the groundsheet. Check the slope. |
-| Only the foot of the bag is wet | Wind blew rain under the edge or the bag touched wet fabric. Check the clearance. |
-| Fine drops all over the underside | Water vapour in the air may have condensed on the cold fabric. These drops are **condensation**. |
+| Under the pad | Check the groundsheet edges. If runoff crosses the bed, move to higher safe ground. |
+| At your feet | Move the bag away from wet fabric and adjust the tarp to block wind-driven rain. |
+| Droplets across the roof underside | Moisture from the air and your breath may be condensing. Leave room for air to circulate. |
 
-Think of a cold glass misting over on the outside. At night, air next to the cool tarp loses heat too. If it cools enough, some water vapour turns to droplets. Even your breath adds moisture. Leave room for air to circulate and carry moisture away.
+Store food and rubbish outside your sleeping area according to local wildlife rules. Keep your pack ready in case you need to move.
 
 > **Keep stoves outside.** Cook in the open away from the tarp. Burning fuel in a tent or enclosed shelter can cause a build-up of poisonous carbon monoxide. It has no colour or smell. [CPSC camping safety](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment)

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Two sets of three blasts separated by a listening pause</title>
+  <rect width="800" height="400" rx="30" fill="#eff5ed"/>
+  <g stroke="#183d37" stroke-linejoin="round" stroke-width="7">
+    <path d="M225 90C161 8 77 16 81 88S142 205 44 221" fill="none"/>
+    <circle cx="242" cy="95" r="24" fill="none"/>
+    <path d="M520 82H305A74 74 0 1 0 374 182L520 150Z" fill="#dc6a31"/>
+    <path d="M520 82L478 53H312L287 84Z" fill="#ffc16b"/>
+    <path d="M383 54L418 82H374L347 54Z" fill="#163a37"/>
+    <circle cx="305" cy="156" r="49" fill="#f69747"/>
+    <path d="M390 39Q410 9 446 22M430 42Q445 35 460 41" fill="none" stroke="#22816b" stroke-linecap="round"/>
+  </g>
+  <path d="M60 282H740" stroke="#99b7aa" stroke-width="4"/>
+  <g stroke="#116453" stroke-linecap="round" stroke-width="26">
+    <path d="M97 260V304M157 260V304M217 260V304M583 260V304M643 260V304M703 260V304"/>
+  </g>
+  <g fill="#183d37" font-family="sans-serif" font-weight="bold" font-size="34" text-anchor="middle">
+    <text x="157" y="363">3 blasts</text><text x="400" y="363">Listen</text><text x="643" y="363">3 blasts</text>
+  </g>
+</svg>

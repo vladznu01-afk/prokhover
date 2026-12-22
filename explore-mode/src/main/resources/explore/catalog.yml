@@ -7,37 +7,70 @@ prokhover:
           - slug: introduction
             title: { en: "Introduction" }
             lesson: introduction
-      - slug: first-things
-        title: { en: "Survival Basics" }
+      - slug: mechanics
+        title: { en: "Mechanics" }
         topics:
-          - slug: making-fire
-            title: { en: "Making Fire" }
-            lesson: making-fire
-            follow-up-lessons: [fire-layouts, friction, campfire]
-          - slug: finding-water
-            title: { en: "How to Find Water" }
-            lesson: finding-water
-            follow-up-lessons: [water-collection, water-treatment]
-          - slug: edible-plants
-            title: { en: "Edible and Inedible Plants" }
-            lesson: edible-plants
-            follow-up-lessons: [plant-safety, plant-preparation]
-          - slug: rope
-            title: { en: "Rope" }
-            lesson: rope
-            follow-up-lessons: [rope-twisting, rope-ancient-uses]
-          - slug: simple-tools
-            title: { en: "Simple Tools" }
-            lesson: simple-tools
-            follow-up-lessons: [tools-spear, tools-axe, tools-drill]
-          - slug: simple-housing
-            title: { en: "Simple Housing" }
-            lesson: simple-housing
-            follow-up-lessons: [housing-tarp, housing-bed, housing-check]
-          - slug: soap
-            title: { en: "Soap" }
-            lesson: soap
-            follow-up-lessons: [soap-molecule, soap-history, soap-making]
+          - slug: motion-and-acceleration
+            title: { en: "Motion, Speed and Acceleration" }
+            locked: true
+          - slug: newtons-laws
+            title: { en: "Forces and Newton’s Laws" }
+            locked: true
+          - slug: friction
+            title: { en: "Friction and Traction" }
+            locked: true
+          - slug: momentum-and-collisions
+            title: { en: "Momentum and Collisions" }
+            locked: true
+          - slug: work-energy-and-power
+            title: { en: "Work, Energy and Power" }
+            locked: true
+          - slug: rotation-and-torque
+            title: { en: "Rotation and Torque" }
+            locked: true
+          - slug: center-of-mass-and-equilibrium
+            title: { en: "Center of Mass and Equilibrium" }
+            locked: true
+          - slug: lever
+            title: { en: "How a Lever Works" }
+            lesson: lever
+          - slug: inclined-plane-and-screw
+            title: { en: "Inclined Plane and Screw" }
+            locked: true
+          - slug: pulleys
+            title: { en: "Pulleys and Block and Tackle" }
+            locked: true
+          - slug: crane
+            title: { en: "Tower Crane" }
+            lesson: crane
+          - slug: axles-and-bearings
+            title: { en: "Axles and Bearings" }
+            locked: true
+          - slug: gears-and-gear-ratios
+            title: { en: "Gears and Gear Ratios" }
+            locked: true
+          - slug: belt-and-chain-drives
+            title: { en: "Belt and Chain Drives" }
+            locked: true
+          - slug: bicycle
+            title: { en: "Bicycle" }
+            lesson: bicycle
+          - slug: gearbox-and-rolling-mill
+            title: { en: "Gearbox and Rolling Mill" }
+            lesson: gearbox-and-rolling-mill
+          - slug: oscillations-and-pendulums
+            title: { en: "Oscillations and Pendulums" }
+            locked: true
+          - slug: timepieces
+            title: { en: "Timepieces" }
+            lesson: timepieces
+          - slug: flywheel
+            title: { en: "Flywheel" }
+            lesson: flywheel
+            follow-up-lessons: [flywheel-energy]
+          - slug: perpetual-motion
+            title: { en: "Perpetual Motion" }
+            lesson: perpetual-motion
       - slug: medicine
         title: { en: "Medicine" }
         topics:
@@ -188,6 +221,10 @@ prokhover:
           - slug: oil-refining
             title: { en: "Oil Refining" }
             locked: true
+          - slug: soap
+            title: { en: "Soap" }
+            lesson: soap
+            follow-up-lessons: [soap-molecule, soap-history, soap-making]
       - slug: tools
         title: { en: "Tools" }
         topics:
@@ -236,70 +273,37 @@ prokhover:
           - slug: reinforced-concrete
             title: { en: "Reinforced Concrete" }
             locked: true
-      - slug: mechanics
-        title: { en: "Mechanics" }
+      - slug: first-things
+        title: { en: "Survival Basics" }
         topics:
-          - slug: motion-and-acceleration
-            title: { en: "Motion, Speed and Acceleration" }
-            locked: true
-          - slug: newtons-laws
-            title: { en: "Forces and Newton’s Laws" }
-            locked: true
-          - slug: friction
-            title: { en: "Friction and Traction" }
-            locked: true
-          - slug: momentum-and-collisions
-            title: { en: "Momentum and Collisions" }
-            locked: true
-          - slug: work-energy-and-power
-            title: { en: "Work, Energy and Power" }
-            locked: true
-          - slug: rotation-and-torque
-            title: { en: "Rotation and Torque" }
-            locked: true
-          - slug: center-of-mass-and-equilibrium
-            title: { en: "Center of Mass and Equilibrium" }
-            locked: true
-          - slug: lever
-            title: { en: "How a Lever Works" }
-            lesson: lever
-          - slug: inclined-plane-and-screw
-            title: { en: "Inclined Plane and Screw" }
-            locked: true
-          - slug: pulleys
-            title: { en: "Pulleys and Block and Tackle" }
-            locked: true
-          - slug: crane
-            title: { en: "Tower Crane" }
-            lesson: crane
-          - slug: axles-and-bearings
-            title: { en: "Axles and Bearings" }
-            locked: true
-          - slug: gears-and-gear-ratios
-            title: { en: "Gears and Gear Ratios" }
-            locked: true
-          - slug: belt-and-chain-drives
-            title: { en: "Belt and Chain Drives" }
-            locked: true
-          - slug: bicycle
-            title: { en: "Bicycle" }
-            lesson: bicycle
-          - slug: gearbox-and-rolling-mill
-            title: { en: "Gearbox and Rolling Mill" }
-            lesson: gearbox-and-rolling-mill
-          - slug: oscillations-and-pendulums
-            title: { en: "Oscillations and Pendulums" }
-            locked: true
-          - slug: timepieces
-            title: { en: "Timepieces" }
-            lesson: timepieces
-          - slug: flywheel
-            title: { en: "Flywheel" }
-            lesson: flywheel
-            follow-up-lessons: [flywheel-energy]
-          - slug: perpetual-motion
-            title: { en: "Perpetual Motion" }
-            lesson: perpetual-motion
+          - slug: making-fire
+            title: { en: "Making Fire" }
+            lesson: making-fire
+            follow-up-lessons: [fire-layouts, friction, campfire]
+          - slug: finding-water
+            title: { en: "How to Find Water" }
+            lesson: finding-water
+            follow-up-lessons: [water-collection, water-treatment]
+          - slug: edible-plants
+            title: { en: "Edible and Inedible Plants" }
+            lesson: edible-plants
+            follow-up-lessons: [plant-safety, plant-preparation]
+          - slug: rope
+            title: { en: "Rope" }
+            lesson: rope
+            follow-up-lessons: [rope-twisting, rope-ancient-uses]
+          - slug: simple-tools
+            title: { en: "Simple Tools" }
+            lesson: simple-tools
+            follow-up-lessons: [tools-spear, tools-axe, tools-drill]
+          - slug: simple-housing
+            title: { en: "Simple Housing" }
+            lesson: simple-housing
+            follow-up-lessons: [housing-tarp, housing-bed, housing-check]
+          - slug: signal-for-help
+            title: { en: "How to Signal for Help" }
+            lesson: signal-for-help
+            follow-up-lessons: [signal-whistle, signal-light, signal-ground]
       - slug: optics
         title: { en: "Optics" }
         topics:

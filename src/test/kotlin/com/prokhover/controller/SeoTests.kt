@@ -95,7 +95,7 @@ class SeoTests {
         assertTrue("$origin/learning-mode/rope" in urls)
         assertTrue("$origin/article/rhino-species" in urls)
         assertTrue("$origin/article/static-electricity" in urls)
-        for (slug in listOf("finding-water", "simple-tools", "simple-housing", "soap") + laboratoryLessons) {
+        for (slug in listOf("finding-water", "simple-tools", "simple-housing", "signal-for-help", "soap") + laboratoryLessons) {
             assertTrue("$origin/learning-mode/$slug" in urls)
         }
         assertTrue("$origin/learning-mode/lenses-and-refraction" !in urls)
@@ -132,9 +132,10 @@ class SeoTests {
     }
 
     @Test
-    fun `tools and soap render all four spreads in reading order`() {
+    fun `multi-part lessons render all spreads in reading order`() {
         val expected = mapOf(
             "simple-tools" to listOf("simple-tools", "tools-spear", "tools-axe", "tools-drill"),
+            "signal-for-help" to listOf("signal-for-help", "signal-whistle", "signal-light", "signal-ground"),
             "soap" to listOf("soap", "soap-molecule", "soap-history", "soap-making")
         )
         val spreadId = Regex("""<section[^>]*\bid="lesson-([a-z-]+)"""")
@@ -181,6 +182,19 @@ class SeoTests {
     }
 
     @Test
+    fun `rescue practice follows housing and soap remains available under materials`() {
+        val base = "/learning-mode"
+        val survival = get("$base/page/4").body().substringBefore("""<template id="explore-all-chapters">""")
+        assertTrue("""id="topic-first-things/signal-for-help"""" in survival)
+        assertTrue("""id="topic-first-things/soap"""" !in survival)
+        assertTrue("""id="topic-materials/soap"""" in get("$base/page/3").body().substringBefore("<template"))
+        assertTrue("""href="$base/signal-for-help"""" in get("$base/simple-housing").body())
+        val signals = get("$base/signal-for-help").body()
+        assertEquals(4, Regex("<fieldset>").findAll(signals).count())
+        assertEquals(4, Regex("""value="correct"""").findAll(signals).count())
+    }
+
+    @Test
     fun `mechanics catalog orders foundations before applications and marks unpublished topics`() {
         val expected = listOf(
             "motion-and-acceleration", "newtons-laws", "friction", "momentum-and-collisions",
@@ -191,7 +205,7 @@ class SeoTests {
         )
         val topicId = Regex("""id="topic-mechanics/([a-z-]+)"""")
         val base = "/learning-mode"
-        val catalog = get("$base/page/4")
+        val catalog = get(base)
         assertEquals(200, catalog.statusCode())
         val visibleCatalog = catalog.body().substringBefore("""<template id="explore-all-chapters">""")
         assertEquals(expected, topicId.findAll(visibleCatalog).map { it.groupValues[1] }.toList())

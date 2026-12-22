@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Mirror reflection in daylight and the SOS light pattern at night</title>
+  <rect width="800" height="400" rx="28" fill="#fdf2d5"/>
+  <path d="M400 0H772Q800 0 800 28V372Q800 400 772 400H400Z" fill="#122f3d"/>
+  <circle cx="68" cy="74" r="37" fill="#efa62a"/>
+  <path d="M68 74L199 228L332 74" fill="none" stroke="#efa62a" stroke-width="13"/>
+  <path d="M100 141L137 154L130 116M269 121L267 160L305 148" fill="#aa521c"/>
+  <path d="M110 258L142 212H270L295 258V270H110Z" fill="#1b4a4b"/>
+  <path d="M122 253L148 219H264L282 253Z" fill="#9ad5d5"/>
+  <path d="M141 249L173 223H191L159 249M173 249L205 223H214L182 249" fill="#fff"/>
+  <circle cx="205" cy="236" r="8" fill="#1b4a4b"/>
+  <path d="M551 119L800 36V210L551 158Z" fill="#fde7a1"/>
+  <g stroke="#071d2c" stroke-width="6">
+    <path d="M428 113H513L540 94H563V181H540L513 163H428Z" fill="#ee7e42"/>
+    <path d="M447 114V162M460 114V162M473 114V162M532 101V173M545 98V179"/>
+  </g>
+  <path d="M424 256H441M450 256H467M476 256H493M512 256H563M574 256H625M636 256H687M706 256H723M732 256H749M758 256H775" stroke="#ffdb74" stroke-width="17"/>
+  <g font-family="sans-serif" text-anchor="middle" font-weight="bold" font-size="36" fill="white">
+    <text x="200" y="348" fill="#1b4a4b">Signal mirror</text>
+    <text x="458" y="348">S</text><text x="600" y="348">O</text><text x="741" y="348">S</text>
+  </g>
+</svg>
