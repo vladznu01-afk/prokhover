@@ -1,4 +1,4 @@
-# Second law · Can we run the motor on room heat?
+# Second law · Could the warmth of a room power a motor?
 
 The air in a room holds plenty of thermal energy. Could a machine cool the room a little, turn all the heat it takes into work and repeat? The energy would balance. The obstacle is what must happen for the engine to start its next cycle.
 

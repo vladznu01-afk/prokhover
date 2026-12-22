@@ -30,7 +30,7 @@ Kiritimati is an island in the Pacific nation of Kiribati. It uses **UTC+14**, w
 
 Kiribati consists of three island groups stretching roughly 2,900 kilometers from west to east. The country therefore has three time zones: UTC+12, UTC+13, and UTC+14.
 
-**An interesting fact.** In 1995 Kiribati changed the time arrangements on its eastern islands. Before that, the date line divided the country, and different island groups could be on different calendar days. After the change, all of Kiribati’s islands began observing the same date.
+At the start of 1995, Kiribati moved its eastern islands to the other side of the International Date Line. Before the change, people in different parts of the country could be a full working day apart.
 
 ## Baker and Howland, islands where it can still be yesterday
 
@@ -40,17 +40,15 @@ The [gap between UTC+14 and UTC−12](/article/twenty-six-hour-time-difference) 
 
 ## How many calendar dates can coexist?
 
-**The short answer is three: yesterday, today, and tomorrow.**
-
 Imagine it is **11:00 UTC on December 6**:
 
 - On Baker and Howland (UTC−12), it is **23:00 on December 5**.
 - In UTC, it is **11:00 on December 6**.
 - On Kiritimati (UTC+14), it is **01:00 on December 7**.
 
-So **December 5, 6, and 7** are all happening at once. There is no time travel involved. Local clocks and calendars simply show different dates at the same physical instant.
+At that instant, three calendars show three different dates, **5, 6 and 7 December**.
 
-If we include all time zones, including the uninhabited islands at UTC−12, three dates coexist roughly **from 10:00 to 12:00 UTC**. If we count only inhabited places, the window is usually given as **10:00 to 11:00 UTC**, because that extreme UTC−12 offset belongs to uninhabited islands.
+Count Baker and Howland, both uninhabited, and the overlap lasts for two hours each day, from **10:00 until 12:00 UTC**. Count only inhabited places and the last hour drops out. At 11:00 UTC, the clocks in UTC−11 have already reached midnight.
 
 ## The International Date Line bends across the map
 
@@ -60,7 +58,7 @@ Its route reflects countries’ decisions about which time and date to use. For 
 
 Compare the bends in [this map of the International Date Line](https://www.timeanddate.com/time/dateline.html) with the straight line of longitude at 180 degrees.
 
-## Where similar times are used
+## How far apart are local clocks?
 
 Time zones help people coordinate daily life with work, school, transport, and their neighbors. Their boundaries therefore do not always match geographic location or solar time precisely.
 

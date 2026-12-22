@@ -1,6 +1,6 @@
-# Which rim smooths the pushes better?
+# Which flywheel keeps a steadier speed?
 
-Replace the treadle with a motor that alternates between stronger and weaker pushes. A load such as the needle drive continually draws energy. Compare two wheels of equal radius.
+Replace the treadle with a motor that alternates between stronger and weaker pushes. The mechanism that drives the needle draws energy throughout each turn. Compare two wheels of equal radius.
 
 ## Shaft {#shaft}
 

@@ -2,128 +2,58 @@ Why does a giant panda eat almost nothing but bamboo? In the mountain forests of
 
 ## Where did pandas come from?
 
-The giant panda (Ailuropoda melanoleuca) belongs to the family of bears and the order Carnivora. Once scientists debated which group of animals it should be attributed to, but genetic studies have confirmed that the panda is indeed a bear.
-
-The ancestors of modern pandas appeared long ago. Fossil relatives of these animals have existed for hundreds of thousands of years, and the historical range of pandas was much wider than modern.
-
-They once lived in much larger areas of China and neighboring regions. Gradually, due to changes in the environment and human activities, their territory was reduced.
-
-Today, wild giant pandas have survived only in selected mountainous areas of central China.
+The giant panda (*Ailuropoda melanoleuca*) is a bear. Fossil finds show that its relatives once ranged across a much larger part of China and neighbouring regions.
 
 ## Where do pandas live?
 
-Modern pandas live mainly in the mountain forests of China's Sichuan, Gansu and Shaanxi provinces.
+Wild giant pandas live in the mountains of Sichuan, Shaanxi and Gansu in China. In these cool, damp forests, bamboo grows thickly beneath the trees. Adult pandas usually forage alone. They can climb trees and move across steep slopes to reach fresh growth.
 
-These are cool and humid forests with dense thickets of bamboo. The animals are found at an altitude of about 1,500 to 3,000 meters, although they can move higher or lower depending on the season.
-
-The panda is well adapted to life in the mountains. She climbs trees perfectly, can swim and can overcome a rather difficult terrain.
-
-Most of the time, an adult panda spends alone. It is a solitary animal that meets other members of its species mainly during the breeding season.
-
-## How many pandas are left in nature?
+## How many giant pandas live in the wild?
 
 ![How many pandas are left in nature?](/images/panda-predator-that-eats-bamboo-point-3.avif)
 
-The [survey figures released in 2015](https://www.wwf.org.uk/success-stories/panda-numbers-threat-level-down) put the wild population at about **1,864**. This figure belongs to that survey. A new count would need to cover the mountain ranges again using comparable methods.
+The [survey figures released in 2015](https://www.wwf.org.uk/success-stories/panda-numbers-threat-level-down) put the wild population at about **1,864**. That was an estimate for the survey period. Comparing it with a later count requires similar methods and coverage.
 
-In 2016 the IUCN moved the giant panda from **Endangered** to **Vulnerable**. The change reflected an improvement, while fragmentation of the habitat remained a concern. For comparison, the [five species of rhino](/article/rhino-species) have separate assessments even though people often talk about rhinos as a single group.
+In 2016 the IUCN moved the giant panda from **Endangered** to **Vulnerable**. Panda numbers had risen, but many forests were still cut off from one another. For comparison, the [five species of rhino](/article/rhino-species) have separate assessments even though people often talk about rhinos as a single group.
 
 ## Why does a panda need so much bamboo?
 
-The most unusual feature of the panda is its nutrition.
+The giant panda belongs to the order Carnivora. That name tells us about its ancestry, but it’s a poor guide to what you’ll see a panda eating.
 
-Despite belonging to the order Carnivora, the basis of the animal's diet is bamboo. It accounts for about 90% or more of the panda’s food.
-
-The problem is that bamboo is not a particularly nutritious food. In addition, the digestive system of the panda largely retained the characteristics of predators and is not ideally adapted to the digestion of plant fiber.
-
-So the panda has to eat a lot.
-
-Depending on the type of bamboo and its parts, an adult panda can eat about 12-40 kg of plant foods per day. It can take 10–16 hours to find and eat food every day.
-
-It turns out a kind of vicious circle: bamboo contains little energy, so you need to eat it in huge quantities, and for this you have almost all day to look for and chew food.
+Imagine trying to live on bamboo stems. Much of each mouthful is tough fibre. A panda digests only a fraction of what it swallows, so it needs a great many mouthfuls. The amount varies with the kind of bamboo and whether the bear eats shoots, leaves or stems.
 
 The [Smithsonian’s giant panda guide](https://nationalzoo.si.edu/animals/giant-panda-faqs) explains how long pandas spend eating to meet their energy needs.
 
-## A panda has a sixth finger.
+## Is that a sixth finger?
 
 ![A panda has a sixth finger.](/images/panda-predator-that-eats-bamboo-point-5-side-right.avif)
 
-To eat bamboo panda got an amazing feature.
+Watch a panda bring a bamboo stem to its mouth. It presses the stem between its toes and a bony projection on the inside of its front paw. The projection works like a thumb, but it’s actually an enlarged wrist bone.
 
-On her front paws, she has an enlarged wrist bone that works like a kind of extra finger. Scientists call it the “false thumb.”
+That grip holds the stem steady while the panda bites into it. Powerful jaw muscles and broad back teeth do the work of crushing the tough fibres.
 
-With it, the panda can grab bamboo stems and hold them while eating.
+## Does a panda ever eat anything else?
 
-In addition, the animal has very powerful jaws and large teeth. They allow you to chew hard stems and grind plant foods.
-
-That is, the seemingly clumsy panda actually has a whole set of anatomical devices that help it survive on a rather unusual diet.
-
-## Does a panda really only eat bamboo?
-
-Nope.
-
-Bamboo forms the basis of the diet, but sometimes pandas eat other plants and even animal food. It is known that they can eat small animals or carrion.
-
-However, such nutrition is much less common. Most of the panda’s nutrients come from bamboo.
-
-Such a highly specialized diet simultaneously helps the animal to use an almost inexhaustible food source and makes it dependent on the state of bamboo forests.
+Occasionally a panda eats other plants, small animals or carrion. None of these contributes much to its diet. A forest without enough bamboo would still leave a panda short of food.
 
 ## Why pandas are black and white
 
-Black and white coloration is one of the most mysterious features of the panda.
+One [study of panda markings](https://www.ucdavis.edu/news/why-pandas-are-black-and-white-answered) suggests that the pattern helps with camouflage. White fur may help a panda blend into snow, while dark legs and shoulders may be harder to see in shade. The markings on the face may also help pandas recognise one another. Different patches of fur could serve different purposes.
 
-She has a white body, black ears, paws, shoulders and characteristic dark spots around her eyes.
-
-Scientists have offered several explanations for this color. Perhaps the white part of the coat helps the animal to blend with snow, and dark areas - with shadows and vegetation of the forest.
-
-There are other hypotheses related to communication between animals.
-
-But there is no definitive answer yet. Scientists still can not fully explain why this color was the most beneficial for pandas.
-
-## Why pandas find it difficult to reproduce
+## Why panda populations recover slowly
 
 ![Why pandas find it difficult to reproduce](/images/panda-predator-that-eats-bamboo-point-8.avif)
 
-Another feature of pandas is a rather low reproduction rate.
+A female giant panda is fertile for only a few days each year. A newborn cub is tiny, blind and entirely dependent on its mother. Even when a female gives birth to twins in the wild, she usually raises just one cub.
 
-The female is ready to breed only a few days a year. Pregnancy usually lasts several months, and the baby is incredibly small compared to the mother.
+## Is it safe to approach a panda?
 
-A newborn baby weighs about 1/900 of the female’s weight. He is born almost helpless, blind and covered with very thin hair.
+Keep your distance. The same jaws that crush bamboo can deliver a powerful bite. A wild panda needs room to move away.
 
-Sometimes the female gives birth to two cubs, but is usually able to fully care for only one of them.
+## Why a strip of forest matters
 
-These features make population recovery a rather slow process.
+A road or a farm can divide a forest into separate patches. Each patch may still contain plenty of bamboo, but a panda on one side may struggle to reach a mate on the other.
 
-## Is a panda dangerous to humans?
+Some kinds of bamboo flower across a wide area and then die back. When that happens, a route to another feeding ground can be as valuable as the food in the original patch.
 
-Despite its cute appearance, it is not worth considering a panda to be completely safe.
-
-A panda is a bear after all. She has powerful muscles, strong legs, sharp teeth and very strong jaws.
-
-Usually, pandas avoid humans and do not show aggression for no reason. But if the animal is frightened, cornered or protects the baby, it can seriously injure a person.
-
-Therefore, petting a wild panda or trying to approach it is impossible.
-
-An interesting contrast emerges: an animal that looks like a huge plush toy physically possesses the capabilities of a real bear.
-
-## What threatened the pandas
-
-The main threat to pandas has long been the destruction of their natural habitat.
-
-Deforestation, road construction and agricultural development have once divided a single territory into many separate plots.
-
-For a panda, this is a serious problem. Even if there is bamboo in two areas, it can be difficult for animals to move from one to the other.
-
-Isolated groups become smaller, harder to find partners, and small populations are more dependent on random natural changes.
-
-The bamboo itself poses an additional problem. Some of its species periodically bloom at the same time and then die. If a large area is without suitable food, pandas have to look for new areas of the forest.
-
-## How the Pandas Survived
-
-The history of the giant panda has become one of the notable examples of successful conservation.
-
-In China, special reserves were created, forests were restored and measures were taken to connect individual areas of habitat.
-
-It is important to create ecological corridors – areas of the territory through which animals can move between different forests.
-
-The protection of pandas helps to preserve many other animals and plants that live in the same forests. That’s why the panda is called an “umbrella species”: protecting its habitat, humans protect the entire ecosystem.
+China has established reserves and restored stretches of forest between them. These links, called **wildlife corridors**, give pandas a way to move between feeding grounds and find mates. Other forest animals can use the same routes.

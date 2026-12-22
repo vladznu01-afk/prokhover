@@ -48,12 +48,6 @@
 @media (max-width: 540px) {
   .explore-catalog { padding: 16px 0; }
 
-  .explore-masthead {
-    margin-bottom: 14px;
-    padding-block: 8px 10px;
-  }
-
-  .explore-masthead h1 { font-size: clamp(1.5rem, 6vw, 2rem); }
   .explore-chapter { margin-bottom: 16px; }
   .explore-chapter-heading { margin-bottom: 8px; }
 

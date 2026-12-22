@@ -32,9 +32,9 @@
     <link rel="stylesheet" th:if="${article.stylesheet != null}" th:href="@{${article.stylesheet}}">
     <script defer th:if="${article.entry.script != null}" th:src="@{${article.entry.script}}"></script>
   </th:block>
-  <link rel="stylesheet" th:href="@{/css/learning.css(v=23)}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
-  <link rel="stylesheet" th:href="@{/css/explore-pagination.css(v=5)}" th:if="${catalogPage != null}">
-  <script defer th:src="@{/js/explore-pagination.js(v=6)}" th:if="${catalogPage != null}"></script>
+  <link rel="stylesheet" th:href="@{/css/learning.css(v=24)}" th:if="${catalogPage != null or #strings.startsWith(localizedPath, '/learning-mode/')}">
+  <link rel="stylesheet" th:href="@{/css/explore-pagination.css(v=6)}" th:if="${catalogPage != null}">
+  <script defer th:src="@{/js/explore-pagination.js(v=7)}" th:if="${catalogPage != null}"></script>
   <link rel="stylesheet" th:href="@{/css/it.css(v=3)}" th:if="${#strings.startsWith(localizedPath, '/category/it-tech')}">
   <th:block th:if="${#strings.startsWith(localizedPath, '/category/it-tech/articles/prompt/')}">
     <link rel="stylesheet" th:href="@{/articles/shared/prompt-engineering/course.css}">

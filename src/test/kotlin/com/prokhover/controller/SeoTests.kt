@@ -201,6 +201,8 @@ class SeoTests {
         val html = get("/learning-mode").body()
         assertTrue("""<nav class="explore-chapter-nav"""" in html)
         assertTrue("""aria-controls="chapter-links"""" in html)
+        assertTrue("explore-masthead" !in html && "explore-page-position" !in html)
+        assertTrue("""id="explore-catalog-page" aria-live="polite"""" in html)
         val firstPage = html.substringBefore("""<template id="explore-all-chapters">""")
         assertTrue("""id="chapter-introduction"""" in firstPage)
         assertEquals(1, Regex("""data-topic="""").findAll(firstPage).count())

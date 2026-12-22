@@ -4,7 +4,6 @@
   if (!panel || !source) return;
 
   const sidebar = document.querySelector('.explore-catalog-sidebar');
-  const marker = document.querySelector('.explore-page-position');
   const chapterMenu = sidebar.querySelector('.explore-chapter-nav');
   const chapterLinks = [...chapterMenu.querySelectorAll('[data-chapter-link]')];
   const scrollControls = sidebar.querySelector('.chapter-scroll');
@@ -51,7 +50,6 @@
         panel.animate([{ opacity: .5 }, { opacity: 1 }], { duration: 180 });
       }
     }
-    marker.textContent = [marker.dataset.pageLabel, index + 1, marker.dataset.pageOf, chapters.length].join(' ');
     chapterLinks.forEach((link, i) => {
       link.classList.toggle('is-visible', i === index);
       if (i === index) link.setAttribute('aria-current', 'page');

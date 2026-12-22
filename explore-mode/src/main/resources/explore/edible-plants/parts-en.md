@@ -1,8 +1,8 @@
 # Edible and Inedible Plants
 
-Botanists group plants by their evolutionary relationships. Mosses, ferns, conifers, and flowering plants are examples. In everyday life, when we’re talking about food, we often use two broad groups: edible and inedible plants.
+Can you eat a rhubarb leaf? The stalk goes into pies, but the broad blade can make you ill. Even when you know the plant, you still need to know which part is safe to eat and how to prepare it.
 
-In practice, both the species and the part you eat matter. Cultivated rhubarb, for example, has edible leaf stalks, while its leaf blades can cause poisoning. Let’s start with familiar vegetables and look at which parts end up on our plates and what those parts do for the plant.
+Start with the vegetables on your plate. Can you tell which ones are roots, stems or leaves?
 
 ## Carrot · Root {#root}
 

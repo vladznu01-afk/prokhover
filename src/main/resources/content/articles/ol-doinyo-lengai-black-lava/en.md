@@ -2,54 +2,40 @@ Why does the same lava look black in a daylight photograph and glow after dark? 
 
 The [US Geological Survey’s account of the lava](https://www.usgs.gov/news/volcano-watch-worlds-coolest-lava-africa) and [field temperature measurements](https://volcano.si.edu/showreport.cfm?doi=10.5479%2Fsi.GVP.BGVN200402-222120) describe how unusually cool these flows are for molten rock. A white crust on an older flow is a separate clue. It tells you what happened to the material after exposure to the air.
 
-## Lava, which almost does not exist on Earth
+## What makes this lava so rare?
 
-Most lavas are composed primarily of silicates, compounds containing silicon and oxygen. Lava from Ol Doinyo Lengai has a completely different composition. It has very little silica - less than 3%, but a lot of carbonate minerals, compounds of sodium, calcium and potassium. This material is called natrocarbonatite.
+Most lava consists mainly of silicates, compounds that contain silicon and oxygen. Ol Doinyo Lengai also erupts a kind of lava rich in sodium and potassium carbonates. Geologists call it **natrocarbonatite**.
 
-Carbonate minerals are well known on the Earth’s surface: for example, calcium carbonate is a major component of limestone. But in igneous rocks they are extremely rare. Therefore, the lava of Ol Doinyo Lengai is of particular interest to geologists.
+You may know one carbonate mineral already. Calcite, a form of calcium carbonate, is a major ingredient of limestone. Finding rocks made mostly of carbonates is common enough. Seeing molten carbonates pour out of a volcano is another matter.
 
-## Why is this lava not red?
+## Why the glow is hard to see by day
 
 ![Dark lava at Ol Doinyo Lengai](/images/ol-doinyo-lengai-black-lava-point-3.avif)
 
 *AI-generated illustration of the scene.*
 
-When we imagine a volcanic eruption, we usually think of bright red or orange streams of molten rock.
+Compare a photograph taken in sunlight with one taken at night. The lava can be hot enough to glow faintly red, yet look almost black against the sunlit crater floor.
 
-This lava flows at about 500–600 °C. For comparison, the temperature of a typical basaltic lava can reach about 1160 °C. Therefore, natrocarbonatite lava is much colder than usual volcanic lava.
-
-Due to the relatively low temperature, fresh lava appears predominantly black or very dark rather than bright red. At the same time, it remains molten and sufficiently liquid to spread quickly over the surface.
+These flows can erupt at about **500–600 °C**. Basaltic lava can reach roughly **1,160 °C**. That temperature difference helps explain why the red glow is so much harder to see here during the day.
 
 ## How black lava becomes white
 
-The most unusual feature of this lava appears after the eruption.
+Come back to the same spot later and you may see a pale rim around the dark flow. Moisture in the air reacts with the carbonate minerals. As the surface weathers, it develops a whitish crust.
 
-The fresh stream is black. But after a few hours, its edges begin to turn white. After about 48 hours, the surface of some streams may turn completely white. Such changes were observed directly during the eruptions.
+The night photograph tells you about the heat of the flow. A white crust in daylight tells you about its exposure to air and moisture.
 
-The reason is related to the chemical composition of lava. The carbonate minerals contained in natrocarbonatite are easily changed by moisture and the environment. Therefore, the surface of fresh lava quickly undergoes chemical changes and acquires a light, almost white color.
-
-## Very liquid lava
+## Why the lava spreads so easily
 
 ![Very liquid lava](/images/ol-doinyo-lengai-black-lava-point-5.avif)
 
-Despite the relatively low temperature, the lava of Ol Doinyo Lengai is characterized by high fluidity. Its viscosity is much lower than that of many common types of lava. Therefore, it can easily spread over the surface of the crater.
+Viscosity measures how strongly a liquid resists flowing. Natrocarbonatite has a low viscosity, so even at these relatively low temperatures it can spread in thin streams across the crater floor.
 
-In some periods, such streams filled a significant part of the crater of the volcano. Sometimes the lava poured over its edges and moved down the slopes.
+## Where does the carbon come from?
 
-It is the combination of low temperature and high fluidity that makes this lava particularly unusual. It doesn't look like the thick, hot mass that is usually represented by the word "lava."
+Does a volcano that erupts so much carbonate sit above an unusually carbon-rich part of Earth’s mantle? In [a 2009 study in *Nature*](https://www.nature.com/articles/nature07977), researchers analysed gases from Ol Doinyo Lengai. The gases resembled those released along mid-ocean ridges. The comparison suggested that the mantle beneath the volcano didn’t need to be unusually rich in carbon to produce this lava.
 
-## Why Ol Doinyo Lengai is important to science
-
-Ol Doinyo Lengai is helping scientists study rare processes deep inside the Earth. Its magma has an unusual chemical composition and shows that molten rock in the bowels of the planet can be formed not only from the usual silicate components.
-
-In a 2009 study, volcanologists collected gas samples from an African volcano in an attempt to find the cause of the unique carbon-based lava. The results surprised scientists because the composition of gases did not differ from those emitted along the mid-ocean ridges, despite the fact that the volcano is located inland, away from any deep-sea ridges.
-
-As a result, scientists have suggested that its unusual lava volcano is due to the melting of minerals in the upper mantle of the Earth.
-
-## Is "cold" lava dangerous?
+## How dangerous is a dark flow?
 
 ![Is "cold" lava dangerous?](/images/ol-doinyo-lengai-black-lava-point-7.avif)
 
-Although the temperature of 500-600 °C is well below that of many other lavas, it would be a mistake to call it safe. It is still molten volcanic rock, capable of causing severe burns and destroying surrounding materials.
-
-In addition, the danger of the volcano is not only associated with lava flows. Ol Doinyo Lengai is able to move from a calm outpouring of liquid lava to more explosive activity with ash and volcanic debris.
+At 500–600 °C, even a flow that looks dark in daylight can cause severe burns. Ol Doinyo Lengai can also erupt explosively, throwing ash and fragments of rock into the air. Colour alone tells you very little about the danger.

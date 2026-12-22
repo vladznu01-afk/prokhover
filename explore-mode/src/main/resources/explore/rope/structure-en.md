@@ -1,6 +1,6 @@
-# How rope came about
+# How short fibers make a long rope
 
-To tie a bundle of sticks, you need a cord long enough to wrap around the bundle and knot the ends. Short fibers can make that cord if their ends overlap. Some fibers end while others carry on, so twisting them together makes a strand longer than any individual fiber.
+How can a rope stretch across a river when each fiber is only a few inches long? The trick is to overlap the fibers. As one ends, others continue past it. Twist them together and you get a strand much longer than any single fiber.
 
 ## Where the fibers came from {#fiber-source}
 

@@ -1,6 +1,4 @@
-**How do you care for a dog or cat in winter?** How can you protect paws from de-icers, tell when your pet is cold and help animals without a home? Winter care comes down to simple things: suitable clothing, a quick paw check after a walk, a warm and dry place to rest, and attention to animals with nowhere to shelter.
-
-This article is for readers in different countries. Winter weather and local rules vary, but caring for animals begins the same way everywhere: notice what they need and turn to trusted veterinary and animal welfare organisations for help.
+Your dog starts lifting one paw, then another, halfway through a winter walk. Is it the cold, or has road salt worked its way between the pads? What should you check when you get home, and how can you help an animal with nowhere warm to go?
 
 [Signs of cold](#cold) · [Dog walks](#dogs) · [Cats](#cats) · [Strays](#strays) · [Urgent help](#urgent)
 
