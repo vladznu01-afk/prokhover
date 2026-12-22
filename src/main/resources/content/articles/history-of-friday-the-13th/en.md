@@ -1,22 +1,16 @@
-Friday the 13th. For some it is a normal day, and for others – an excuse not to leave the house. In popular culture, this date is almost automatically added to the image of a dark forest, a camp by a lake and a man in a hockey mask.
-
-But what came first - the superstition of Friday the 13th or Jason Voorhees? The answer is surprising: Jason came much later. By the time the first film was released in 1980, that date had long been considered unlucky. The movie didn't invent the fear of Friday the 13th - it turned it into a recognizable horror brand.
+Which came first, the fear of Friday the 13th or the horror film? Nearly a century before Jason Voorhees appeared on screen, New Yorkers were already holding dinners on that date to defy bad luck.
 
 ## Why the number 13 is considered unlucky
 
-One of the reasons is the neighborhood with 12. In different cultures, it was perceived as a symbol of order and completeness: 12 months, zodiac signs, apostles and Olympian gods.
+Think of the twelve months of the year or the twelve signs of the zodiac. If twelve makes a complete set, thirteen can feel like one too many.
 
-Thirteen violates this system and looks like an “extra” unit. This doesn’t prove the origin of superstition, but it does explain why number has proved to be a convenient basis for disturbing stories.
-
-There is also a biblical association: at the Last Supper there were 13 people, and the thirteenth guest is traditionally considered to be Judas - a future traitor. This is one of the cultural versions, not the proven birthplace of superstition.
+Another explanation draws on the Last Supper. Jesus and the twelve apostles made thirteen people at the table, including Judas, who would betray him. It’s a memorable association, but it doesn’t tell us when people began to fear the number.
 
 ## How did Friday acquire a bad reputation?
 
-Friday has its own story. In the Christian tradition, Jesus’ crucifixion is associated with Friday, so the day received a dark symbolism. In English culture, it was also called “Hanging Day”.
+In Christian tradition, Friday marks the crucifixion of Jesus. That association might explain why some people considered Friday unlucky. It still leaves a question. When did people start worrying about the particular Friday that falls on the thirteenth?
 
-The stories of Freya and Frigg are often cited as the source of superstition, but historians do not consider this version to be proven. Friday and the number 13 had plenty of independent reasons for notoriety.
-
-## When Friday and 13 appeared together
+## When the two superstitions met
 
 On **Friday, January 13, 1882**, the Thirteen Club in New York held a dinner designed to challenge superstition. Newspaper examples from the late 1880s also bring Friday and the number together. The [Library of Congress examination of the evidence](https://blogs.loc.gov/folklife/2024/12/on-the-possible-origins-of-friday-the-thirteenth-metafolklore-fear-and-fun/) traces how the two beliefs converged. These examples predate Thomas Lawson’s 1907 novel *Friday, the Thirteenth*.
 
@@ -26,24 +20,16 @@ The arrests of Knights Templar in France on Friday, October 13, 1307 make a memo
 
 ## What the film changed
 
-The film Friday the 13th was released in 1980 and moved the familiar unsettling date to Camp Crystal Lake summer camp. But the main surprise is that the killer is not Jason, but his mother Pamela Voorhees. She is taking revenge on those she believes are responsible for the death of her son, who drowned in a lake due to negligence by camp workers.
+The 1980 film *Friday the 13th* gave the superstition a setting, Camp Crystal Lake. The killer in the first film is Pamela Voorhees. She blames the camp counsellors for the drowning of her son Jason.
 
-So Jason first becomes not a killer, but the cause of tragedy and a frightening memory. A full-fledged villain of the franchise, he turns into the second part.
+## When did Jason put on the hockey mask?
 
-## When the familiar image of Jason appeared
+Jason takes over as the killer in the second film, wearing a sack over his head. He first puts on the hockey mask in *Friday the 13th Part III* (1982). The mask hides his expression, so the audience has to watch how he moves to guess what he’ll do next.
 
-The famous hockey mask appears only in Friday the 13th Part III (1982). Before that, Jason wears a bag over his head. After the third film, his image is finally formed:
+Later sequels took Jason as far as outer space in *Jason X*. By then, the mask alone was enough to identify him.
 
-**Jason + hockey mask + machete + Crystal Lake + Friday the 13th.**
-
-The mask hides the face, erases emotions and turns the hero into an instantly recognizable silhouette. And his silence makes the image even scarier: Jason does not explain himself and does not leave the viewer an opportunity to negotiate with him.
-
-## How a Murderer Became a Myth
-
-In the following films, Jason becomes an almost indestructible monster: returns after his death, encounters Freddy Krueger and even ends up in space in Jason X. So the story of camp and revenge turned into a mythology where Jason exists almost beyond time.
-
-## Is it true that on Friday the 13th there are more misfortunes?
+## Is Friday the 13th more dangerous?
 
 ![Does Friday the 13th bring more misery?](/images/history-of-friday-the-13th-does-friday-the-13th-bring-more-misfortune.avif)
 
-There are no scientific reasons to consider this date objectively more dangerous. But superstition affects perception: a person expects trouble in advance, notices failure more strongly and associates them with the date. Sometimes the curse creates the very expectation.
+A missed train on an ordinary Friday might slip your mind by Monday. Miss it on Friday the 13th and you have a story to tell. To find out whether the date really makes a difference, you’d have to count the uneventful Fridays too.

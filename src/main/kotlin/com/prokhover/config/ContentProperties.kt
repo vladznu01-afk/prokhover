@@ -44,7 +44,6 @@ data class ContentProperties(
         val exploreSoon: String,
         val exploreComingSoon: String,
         val explorePage: String,
-        val explorePageOf: String,
         val explorePrevious: String,
         val exploreNext: String,
         val latestArticles: String,

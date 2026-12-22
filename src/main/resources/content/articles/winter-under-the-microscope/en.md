@@ -40,7 +40,7 @@ Gather two identical metal cans with no sharp edges, ice, a little water, table 
 2. Stir a few spoonfuls of salt into one can. Leave the other as it is for comparison.
 3. After a few minutes, compare the temperatures and look for droplets or a white layer on the outside of each can.
 
-Salt lowers the temperature at which water freezes. Some of the ice melts and draws heat from the mixture, so the salted can can cool below 0 °C (32 °F). The moisture that forms the white layer comes from the surrounding air. In a dry room you may see very little frost. Use an oven mitt to handle a very cold can. [The ice-can experiment — American Chemical Society](https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson4.html)
+Salt lowers the temperature at which water freezes. Some of the ice melts and draws heat from the mixture, so the temperature inside the can with salt may fall below 0 °C (32 °F). The moisture that forms the white layer comes from the surrounding air. In a dry room you may see very little frost. Use an oven mitt to handle a very cold can. [The ice-can experiment — American Chemical Society](https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson4.html)
 
 ## How do soap bubbles freeze?
 

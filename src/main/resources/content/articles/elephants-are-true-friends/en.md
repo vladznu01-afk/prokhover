@@ -1,67 +1,43 @@
-Elephants are some of the most social animals on the planet. Their lives are not limited to simply living alongside other members of the herd. They remember acquaintances, recognize their voices, maintain stable relationships and treat close relatives and strangers differently. Some of the bonds between elephants persist for years, and observations by scientists are increasingly asking: can this relationship be called a true friendship?
+When an elephant calls, several others may hear it. How can we tell whether the caller has one particular listener in mind? One clue comes from watching which elephants choose to spend time together.
 
-## Every elephant has its own social circle.
+## Who stays close to whom?
 
-Elephants cannot be thought of as one large group where everyone is equally close to each other. This is especially true of African elephants. They live in complex family groups, which are usually based on adult females and their young.
-
-However, even within a larger family, elephants choose those with whom they spend more time. Some individuals are more likely to stay close, move together, relax and participate in communication. Studies show that elephants have strong social preferences: they don’t just sit close to those who happen to be nearby.
-
-Such relationships can resemble human friendship: among the many acquaintances there are those with whom the animal prefers to spend time over and over again.
+African savannah elephants often live in family groups of adult females and their young. Even within a family, some pairs spend more time together than others. They walk side by side, rest together and seek each other out when the group gathers again.
 
 [WWF’s account of elephant social life](https://www.worldwildlife.org/species/elephant/) describes how females and their young live together in family groups.
 
-## Elephants recognize each other years later.
+## Recognising a familiar voice
 
 ![Elephants recognize each other years later.](/images/elephants-are-true-friends-memory.avif)
 
-There are many legends about the memory of elephants, but their ability to remember other individuals really plays an important role in the life of the herd. Elephants are able to recognize their acquaintances by voice and other signals, even after long separation.
-
-For animals living in a complex society, this is especially important. Elephants can meet, disperse over long distances and then reunite. To maintain such a relationship, you need to remember who is in front of you: a relative, a familiar individual or a completely alien elephant.
-
-A particularly important role here is played by older females - matriarchs. They have a wealth of social experience and can keep in mind information about other elephants, habitats and dangers that the herd faced many years ago.
+Elephants can spend long periods apart and still recognise familiar calls when they meet again. The older female who leads a family, the matriarch, has had years to learn the voices of other elephants. But recognising the caller is only half the puzzle.
 
 ## How do we know which elephant a call is for?
 
 In a [2024 study of African savannah elephants](https://www.nature.com/articles/s41559-024-02420-w), researchers played recordings to elephants in the field. They compared a call originally directed to the listener with another call from the same caller directed to a different elephant. The listeners responded more strongly to calls meant for them.
 
-Holding the caller constant matters. It helps separate recognition of a familiar voice from recognition of a particular addressee. The comparison with a human name is an analogy. The recordings alone cannot tell us whether two elephants are friends.
+Why use two calls from the same elephant? If the listener responded just because it recognised the voice, you’d expect a similar reaction to both recordings. Instead, it seemed to matter who the call was for.
 
 ## How elephants comfort each other
 
 ![Elephants comfort each other](/images/elephants-are-true-friends-comfort.avif)
 
-Observations of elephants revealed another unusual feature of their behavior. When one elephant is stressed or agitated, others may approach it, touch its trunk and stay close.
-
-Elephant trunk generally plays an important role in communication. With its help, animals greet each other, explore the world around them and establish physical contact. In an alarming situation, touch may be accompanied by sounds and attention from other members of the group.
-
-Scientists are wary of the word “comfort” because it is impossible to know exactly what an animal feels. However, the behavior itself looks unusual: elephants do not always remain indifferent when there is an anxious relative nearby.
+When one elephant becomes agitated, another may walk over, touch it with a trunk and make soft calls. In [a study of Asian elephants](https://doi.org/10.7717/peerj.278), researchers compared what happened after signs of distress with what the same animals did at quieter times. They saw more contact after distress. That difference is evidence of a response, though it can’t tell us exactly what either elephant felt.
 
 ## Shirley and Jenny's story
 
 The [Elephant Sanctuary in Tennessee](https://elephants.com/elephants/shirley) documents the reunion of two Asian elephants, Shirley and Jenny.
 
-They met when they were young, when they found themselves in the same circus, and then their paths diverged for many years. Later, both elephants ended up in an elephant sanctuary in the US. Their meeting became so emotional that the story gained widespread fame.
+The two had spent time in the same circus years earlier. When they met again at the sanctuary, they called and reached towards each other. Their keepers could see how eagerly the pair sought each other out. What either elephant remembered about the circus is harder to say.
 
-Shirley and Jenny immediately began to actively interact: they made sounds, reached for each other and tried to be close. The conservationists noted that a particularly strong connection quickly developed between the animals.
-
-It’s impossible to say with certainty how well they “remembered” their first meeting decades later. But their story has become one of the best-known examples of how strong relationships between elephants can be.
-
-## How elephants help each other in trouble
+## Helping a fallen elephant
 
 ![Elephants help their relatives](/images/elephants-are-true-friends-helping.avif)
 
-Elephants are known for helping weakened or injured relatives. Other animals may surround the victim, try to support him with his body or trunk, and sometimes stay close to him even if the group could continue on their way.
+An adult elephant can use its trunk and body to support a calf or another adult. In [one documented encounter](https://doi.org/10.1016/j.applanim.2006.04.014), a female called Grace tried to help a fallen matriarch named Eleanor to her feet. The two belonged to different families.
 
-The bond between mothers and cubs is particularly strong, but similar attention has been observed between adult members of the group.
+## What draws elephants to bones?
 
-Sometimes several elephants try to help a fallen relative rise at the same time. They can push him with their trunks and body, as if trying to get him back on his feet. Not every such attempt is successful, but the mere involvement of several animals shows that the response to someone else’s problem can be collective.
+Researchers offered African elephants a choice of objects, including skulls from different species. The elephants spent more time investigating elephant skulls than those of rhinos or buffalo. But when the researchers compared several elephant skulls, the animals showed no clear preference for the skull of their own former matriarch.
 
-## Why elephants are returning to the remains of the dead
-
-One of the most mysterious behaviors of elephants is related to death. In nature, elephants have been observed approaching the remains of other elephants, carefully examining them with their trunk and can linger for a particularly long time near bones and skulls.
-
-Sometimes animals return to the place where a member of their group died. They touch the remains, go through bones and behave differently than when they encounter ordinary objects.
-
-This does not mean that elephants understand death as much as humans do. Scientists can't pinpoint exactly what is going on in an animal's mind. However, special attention to the remains of relatives is considered one of the most unusual features of their behavior.
-
-Particularly impressive are the cases when elephants show interest in the remains of members of their own species, and not in the random bones of other animals.
+[The experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/) gives us a limit as well as a finding. An elephant touching a skull may recognise it as another elephant’s. That gesture alone can’t tell us whether it recognises an old companion.

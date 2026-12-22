@@ -1,6 +1,6 @@
 # How to make a simple cord
 
-Take two strips of cloth from an old T-shirt. Different colors help you see the direction of twist in each strip and how the strips wrap around each other. You will make a simple two-ply cord by the same principle used with plant fibers.
+Take two strips of cloth from an old T-shirt. Choose two different colors so you can see which way each strip twists and how the strips wind around each other. The same technique works with plant fibers.
 
 ## Anchor one end {#bundles}
 

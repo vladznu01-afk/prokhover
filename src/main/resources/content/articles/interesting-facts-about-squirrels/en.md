@@ -4,9 +4,9 @@ Watch what happens before and after the digging. A mouthful of food, the presenc
 
 ## Squirrels are much more diverse than they seem
 
-The squirrel family unites more than 280 species and dozens of genera. It includes not only the familiar tree squirrels, but also chipmunks, marmots, prairie dogs and flying squirrels.
+The squirrel family includes tree squirrels, ground squirrels, chipmunks, marmots and prairie dogs.
 
-They live in a variety of places, from the Arctic tundra to tropical forests, urban parks and farmland. The exceptions are Australia and Antarctica, where local squirrels do not exist.
+They live in a variety of places, from the Arctic tundra to tropical forests, urban parks and farmland. Neither Australia nor Antarctica has native squirrels.
 
 Compare the tree-dwelling [eastern gray squirrel described by the National Park Service](https://www.nps.gov/bith/learn/nature/eastern-gray-squirrel.htm) with its ground-dwelling relatives.
 
@@ -15,8 +15,6 @@ Compare the tree-dwelling [eastern gray squirrel described by the National Park 
 ![Squirrel size comparison](/images/interesting-facts-about-squirrels-size-comparison.avif)
 
 The African dwarf squirrel grows to about 13 centimeters. For comparison, the Indian giant squirrel together with its tail can reach almost a meter.
-
-The difference between them is huge, although both belong to the same family. Some species fit easily in the palm of your hand, others look almost like small forest animals.
 
 ## Squirrels’ front teeth grow throughout life
 
@@ -28,63 +26,45 @@ Gnawing wears down the teeth and prevents them from growing too long. Without th
 
 ![Squirrel on electrical equipment](/images/interesting-facts-about-squirrels-power-outages.avif)
 
-Sharp teeth and a love of wires can create problems not only for homeowners, but also for entire cities. In the US, squirrel has been repeatedly blamed for power grid accidents, including outages that affected the NASDAQ exchange.
+Squirrels sometimes gnaw through the insulation on electrical cables. A squirrel that touches two live components can also cause a short circuit.
 
-The squirrel doesn’t try to create chaos – it just uses wires as convenient “roads” and can gnaw through insulation. For energy companies, this is a costly problem.
-
-## In winter, squirrels sometimes live in groups.
+## When squirrels share a nest
 
 ![Squirrels hiding together in a hollow](/images/interesting-facts-about-squirrels-winter-shelter.avif)
 
-Adult tree squirrels often live alone. But during extreme cold, they can come together and nest together to keep warm.
-
-This group of squirrels is called scurry or dray. This is a temporary neighborhood: when the weather improves, animals disperse again.
+Adult tree squirrels often live alone. In a cold spell, several may share a nest for warmth.
 
 ## Prairie dogs build underground towns
 
 ![Prairie dog Colony](/images/interesting-facts-about-squirrels-prairie-dog-town.avif)
 
-Prairie dogs are relatives of squirrels and one of the most social species of the family. They live in large colonies called cities, maintain a complex system of burrows and actively communicate with each other.
+Prairie dogs are ground squirrels. Their burrows form networks known as towns, with several entrances and chambers below ground.
 
-Some such settlements occupy huge areas and number millions of animals. It is more of an underground metropolis than a regular burrow.
+## What does the word “squirrel” mean?
 
-## The word “squirrel” is associated with a shady tail.
+The name of the genus *Sciurus* comes from Greek words for “shadow” and “tail”. Watch a squirrel curl its bushy tail over its back and you can see how someone might have pictured it sitting in its own shade.
 
-The scientific name of the genus of wood squirrels is Sciurus. It comes from the Greek words, which can be translated as “shadow” and “tail”.
+## How grey squirrels moved into city parks
 
-The name is associated with the squirrel's habit of hiding in the shadow of its own furry tail. To the observer below, it may indeed appear that the tail covers the animal like a small umbrella.
+In the nineteenth century, people deliberately introduced grey squirrels to parks in several US cities. In 1847, grey squirrels arrived in [Philadelphia’s Franklin Square](https://historicphiladelphia.org/stories/history-of-franklin-square/). Boston and New Haven followed in the 1850s.
 
-## Gray squirrels were specifically returned to city parks
+## Did the squirrel really bury a nut?
 
-Today, squirrels seem to be a natural part of the urban environment, but that wasn’t always the case. In the nineteenth century, wood squirrels almost disappeared in many American cities.
+[Researchers watching eastern grey squirrels](https://www.sciencedirect.com/science/article/pii/S0003347207004988) saw them dig holes, cover them and leave without burying anything. If another squirrel has been watching, a search of that spot will turn up nothing. To see the difference, watch what the first squirrel carries away.
 
-The situation was changed by new parks, tree planting and special programs for the resettlement of animals. In 1847, one of the first documented actions took place in Philadelphia, and later squirrels appeared in parks in Boston and New York.
+## How tree squirrels find food in winter
 
-## Squirrels can create false hiding places
-
-If the squirrel feels that it is being watched, it can dig a hole, hide nothing in it and close again. This maneuver confuses competitors who are trying to steal supplies.
-
-This is not a random movement, but a kind of deception. The squirrel pretends to have hidden the nut while the real stock remains elsewhere.
-
-## Most squirrels do not go into real hibernation.
-
-Many species survive the winter due to food supplies. Squirrels hide nuts in hundreds and thousands of places, then find them from memory and smell.
-
-This method is called scatter hoarding. It takes a lot of time, but it reduces the risk of losing all food at once. A squirrel can return a significant part of the stock, but some nuts still remain in the ground.
+Grey squirrels bury nuts in many separate places. This is called **scatter hoarding**. If another animal uncovers one cache, the squirrel still has food elsewhere.
 
 ## Some squirrels disguise their scent with shed rattlesnake skin
 
-Some land squirrels collect the skin of rattlesnakes, chew it and rub their hair. The smell of the snake helps to mask its own odor and confuse predators that focus on smell.
-
-For a squirrel, this is an unusual but quite practical way of protecting. In nature, strange habits are often the result of very precise adaptations.
-
 In [observations from UC Davis](https://www.ucdavis.edu/news/squirrels-use-snake-scent), California ground squirrels and rock squirrels chewed shed rattlesnake skin and applied the scent to their fur. The species matters here. An observation of a ground squirrel does not establish that the tree squirrel outside your window does the same.
 
-## Black and white squirrels are not separate species.
+## Why some grey squirrels are black or white
 
-If an all-black or white squirrel is found in North America, it is most often an unusual color of gray or fox squirrel.
+In North America, a black or white squirrel may be a grey squirrel or a fox squirrel with an unusual coat.
 
-Dark coat is associated with an excess of pigment, and white may be the result of albinism or leucism. With leucism, the coat is light, but the eyes usually retain their normal color.
+A dark coat can result from extra pigment. A white coat can result from a lack of pigment.
 
 ## Flying squirrels glide between trees
 
@@ -92,15 +72,13 @@ Dark coat is associated with an excess of pigment, and white may be the result o
 
 Flying squirrels have no wings. Between their front and hind legs, they have a skin fold that turns the jump into a controlled glide.
 
-Some species can glide between trees about 45 meters, and the largest - almost 90. The tail helps to brake when landing, and the paws set the direction.
+By moving its limbs, the squirrel adjusts the shape of the membrane and steers towards a tree. Its tail helps it slow down as it lands.
 
-## Squirrels help to grow forests
+## How a forgotten nut can become a tree
 
 ![Squirrel planting a nut next to a young tree](/images/interesting-facts-about-squirrels-planting-trees.avif)
 
-Squirrels bury many more nuts than they can find. Some stocks are stolen by other animals, and some stashes are simply forgotten.
-
-From the remaining nuts in the ground grow new trees. It turns out that the squirrels accidentally disperse the seeds and help the forest to recover.
+A squirrel carries an acorn away from the oak that produced it and buries it in the soil. If the squirrel never comes back for it, the acorn may germinate. The new oak gets a start some distance from its parent.
 
 ## Watch squirrels from a distance
 
