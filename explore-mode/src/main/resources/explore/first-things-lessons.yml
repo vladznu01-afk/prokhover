@@ -72,38 +72,38 @@ prokhover:
         markdown: { en: explore/simple-housing/en.md }
         layout: sequence
         illustration:
-          src: /images/learning/housing-site.avif
-          width: 1096
-          height: 376
+          src: /images/learning/shelter-runoff.avif
+          width: 1440
+          height: 720
           alt:
-            en: Water collects in the dip at left. The sleeping pad is higher up on a level patch to the right.
-      housing-tarp:
-        markdown: { en: explore/simple-housing/tarp-en.md }
-        layout: sequence
-        illustration:
-          src: /images/learning/housing-tarp.avif
-          width: 1096
-          height: 556
-          alt:
-            en: A tarp hangs over a cord between two trees, with four guylines from the corners to the stakes.
+            en: A person calls for help on higher ground beside shrubs. Rainwater runs down the gully to the left.
       housing-bed:
         markdown: { en: explore/simple-housing/bed-en.md }
         layout: sequence
         illustration:
-          src: /images/learning/housing-floor.avif
-          width: 1096
-          height: 556
+          src: /images/learning/shelter-leaves.avif
+          width: 1440
+          height: 720
           alt:
-            en: The layers of a sleeping area from the bottom up. Soil, waterproof groundsheet, insulated pad and sleeping bag.
+            en: A cutaway shows a thick layer of dry leaves still separating the seated person from cold soil.
+      housing-frame:
+        markdown: { en: explore/simple-housing/frame-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/shelter-frame.avif
+          width: 1440
+          height: 720
+          alt:
+            en: A ridgepole slopes from a low tree fork to the ground. Branches lean against it and thin twigs cross the ribs.
       housing-check:
         markdown: { en: explore/simple-housing/check-en.md }
         layout: sequence
         illustration:
-          src: /images/learning/housing-check.avif
-          width: 1096
-          height: 569
+          src: /images/learning/shelter-cover.avif
+          width: 1440
+          height: 720
           alt:
-            en: A guyline holds the tarp corner taut. Water drips from the roof edge outside the sleeping area.
+            en: A person signals with a whistle at the open end of a low shelter covered in leaves and twigs.
       soap:
         markdown: { en: explore/soap/en.md }
         layout: sequence

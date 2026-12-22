@@ -467,7 +467,7 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
 /* Diagrams need their full image area so the edges and anchors stay visible. */
 :is(
   #lesson-rope-twisting, #lesson-rope-ancient-uses, #lesson-finding-water, #lesson-simple-tools,
-  #lesson-simple-housing, #lesson-housing-tarp, #lesson-housing-bed, #lesson-housing-check,
+  #lesson-simple-housing, #lesson-housing-frame, #lesson-housing-bed, #lesson-housing-check,
   #lesson-tools-spear, #lesson-tools-axe, #lesson-tools-drill,
   #lesson-soap, #lesson-soap-molecule, #lesson-soap-history, #lesson-soap-making,
   #lesson-perpetual-motion
@@ -1077,7 +1077,7 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
 
 /* Illustrated field guides */
 :is(#lesson-finding-water, #lesson-soap, #lesson-soap-molecule, #lesson-soap-history,
-    #lesson-soap-making, #lesson-simple-housing, #lesson-housing-tarp, #lesson-housing-bed, #lesson-housing-check) {
+    #lesson-soap-making, #lesson-simple-housing, #lesson-housing-frame, #lesson-housing-bed, #lesson-housing-check) {
   .lesson-body { align-items: center; }
   .lesson-notes { align-items: start; }
   .lesson-summary {
