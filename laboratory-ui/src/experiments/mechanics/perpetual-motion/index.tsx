@@ -8,5 +8,6 @@ export function Lab({ copy, challenges, demo }: LabProps) {
   if (demo) return <Animation defaults={{}} copy={copy} simulate={spin}
     scene={(_, frame) => <Rotors frame={frame} copy={copy} />} />;
   return <MechanicsLab challenges={challenges} copy={copy}
-    prediction={(task, revealed) => <EnergyPath key={task.id} id={task.id} copy={copy} revealed={revealed} />} />;
+    prediction={(task, attempted, solved) => <EnergyPath key={task.id} id={task.id} copy={copy}
+      revealed={task.id === 'lift' ? solved : attempted} />} />;
 }

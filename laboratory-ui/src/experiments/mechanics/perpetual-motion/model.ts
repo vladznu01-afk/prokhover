@@ -1,7 +1,6 @@
-// Each share represents one fifth of the initial gravitational energy.
-export const shares = 5;
-export const available = shares - 1;
-export const returnHeight = (height: number) => height * available / shares;
+// Identical lamps draw constant power. The time unit is one full descent with one lamp.
+export const dropFraction = (lamps: number, time: number) => Math.min(1, lamps * time);
+
 export const nextGap = (gap: number) => gap / 2;
 
 export function spin() {
