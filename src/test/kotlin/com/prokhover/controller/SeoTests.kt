@@ -185,14 +185,51 @@ class SeoTests {
     @Test
     fun `rescue practice follows housing and soap remains available under materials`() {
         val base = "/learning-mode"
-        val survival = get("$base/page/4").body().substringBefore("""<template id="explore-all-chapters">""")
+        val survival = get("$base/page/10").body().substringBefore("""<template id="explore-all-chapters">""")
         assertTrue("""id="topic-first-things/signal-for-help"""" in survival)
         assertTrue("""id="topic-first-things/soap"""" !in survival)
-        assertTrue("""id="topic-materials/soap"""" in get("$base/page/3").body().substringBefore("<template"))
+        assertTrue("""id="topic-materials/soap"""" in get("$base/page/7").body().substringBefore("<template"))
         assertTrue("""href="$base/signal-for-help"""" in get("$base/simple-housing").body())
         val signals = get("$base/signal-for-help").body()
         assertEquals(4, Regex("<fieldset>").findAll(signals).count())
         assertEquals(4, Regex("""value="correct"""").findAll(signals).count())
+    }
+
+    @Test
+    fun `chapter navigation stays open and every topic has a catalog icon`() {
+        val html = get("/learning-mode").body()
+        assertTrue("""<nav class="explore-chapter-nav"""" in html)
+        assertTrue("""aria-controls="chapter-links"""" in html)
+        val firstPage = html.substringBefore("""<template id="explore-all-chapters">""")
+        assertTrue("""id="chapter-introduction"""" in firstPage)
+        assertEquals(1, Regex("""data-topic="""").findAll(firstPage).count())
+        assertTrue("""href="/learning-mode/introduction"""" in firstPage)
+        assertTrue("introduction.webp" !in firstPage)
+        val introduction = get("/learning-mode/introduction").body()
+        assertTrue("introduction.webp" in introduction)
+        assertTrue("""href="/learning-mode/perpetual-motion#laboratory"""" in introduction)
+        assertTrue("""id="chapter-mechanics"""" !in firstPage)
+        assertEquals(1, Regex("""aria-current="page"""").findAll(firstPage.substringAfter("""id="chapter-links"""")).count())
+        val sprite = get("/icons/learning.svg").body()
+        for (attr in listOf("data-chapter-link", "data-topic")) {
+            val prefix = if (attr == "data-topic") "topic" else "chapter"
+            val entries = Regex("""$attr="([^"]+)"""").findAll(html).map { it.groupValues[1] }.toSet()
+            assertTrue(entries.isNotEmpty())
+            for (entry in entries) {
+                val slug = if (entry == "military/making-fire") "military-making-fire" else entry.substringAfter('/')
+                val id = "$prefix-$slug"
+                assertTrue("""href="/icons/learning.svg#$id"""" in html, id)
+                assertTrue("""id="$id"""" in sprite, id)
+            }
+        }
+        val space = get("/learning-mode/page/15").body().substringBefore("<template")
+        assertTrue("""id="chapter-space"""" in space)
+        for (slug in listOf("moon-phases", "satellite-orbits")) {
+            assertTrue("""href="/learning-mode/$slug"""" in space)
+            val lesson = get("/learning-mode/$slug")
+            assertEquals(200, lesson.statusCode())
+            assertTrue("""href="/learning-mode/page/15#chapter-space"""" in lesson.body())
+        }
     }
 
     @Test
@@ -206,7 +243,7 @@ class SeoTests {
         )
         val topicId = Regex("""id="topic-mechanics/([a-z-]+)"""")
         val base = "/learning-mode"
-        val catalog = get(base)
+        val catalog = get("$base/page/2")
         assertEquals(200, catalog.statusCode())
         val visibleCatalog = catalog.body().substringBefore("""<template id="explore-all-chapters">""")
         assertEquals(expected, topicId.findAll(visibleCatalog).map { it.groupValues[1] }.toList())
@@ -223,7 +260,7 @@ class SeoTests {
         assertEquals(301, oldCatalog.statusCode())
         val destination = URI.create(oldCatalog.headers().firstValue("location").orElseThrow())
         assertEquals(movedTopic, destination.toString())
-        val industryCatalog = get("$base/page/5").body()
+        val industryCatalog = get("$base/page/16").body()
             .substringBefore("""<template id="explore-all-chapters">""")
         assertTrue("""id="topic-industry/loom-and-sewing-machine"""" in industryCatalog)
     }
@@ -258,16 +295,16 @@ class SeoTests {
         val response = get("$base?topic=art%2Fpoetry")
         assertEquals(301, response.statusCode())
         val target = URI.create(response.headers().firstValue("location").orElseThrow())
-        assertEquals("$base/page/7", target.path)
+        assertEquals("$base/page/20", target.path)
         assertEquals(null, target.query)
         assertEquals("topic-art/poetry", target.fragment)
         val oldPath = get("/en/learning-mode/art/poetry/")
         assertEquals(301, oldPath.statusCode())
         assertEquals(target.toString(), oldPath.headers().firstValue("location").orElseThrow())
 
-        val catalog = get("$base/page/7")
+        val catalog = get("$base/page/20")
         assertEquals(200, catalog.statusCode())
-        assertTrue("""rel="canonical" href="$origin$base/page/7"""" in catalog.body())
+        assertTrue("""rel="canonical" href="$origin$base/page/20"""" in catalog.body())
         assertTrue("""id="topic-art/poetry"""" in catalog.body())
     }
 

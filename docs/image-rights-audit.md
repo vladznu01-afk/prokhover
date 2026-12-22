@@ -790,3 +790,9 @@ These four original Imagegen illustrations replace the retired campsite plates l
 - [Waterwheel demonstration and laboratory](../laboratory-ui/src/experiments/mechanics/perpetual-motion/index.tsx) — Original inline SVG showing a wheel, generator, lamp, pump and three water readings. It updates the previous project-owned tank and lamp scene. Quantities come from the adjacent simulation model.
 
 Both diagrams were authored for the requested replacement lesson. No external images, logos, characters, fonts or third-party assets were imported.
+
+## Lesson picker and Space, 22 December 2026
+
+- [Catalog symbols](../explore-mode/src/main/resources/static/icons/learning.svg) — Lucide Icons and Contributors and Cole Bemis (Feather), [lucide-static 1.95.0](https://www.npmjs.com/package/lucide-static/v/1.95.0), [ISC and MIT terms](https://lucide.dev/license). The upstream SVG name is recorded in each symbol’s `data-lucide` attribute. The licensed paths were converted into symbols with inherited colours and stroke weights. The package [notices](../explore-mode/src/main/resources/static/icons/learning-license.txt) accompany the sprite, are embedded in it and linked from the catalog. These licences allow commercial use and modification with the notices retained.
+- The lever symbol and scroll chevrons in [the catalog](../explore-mode/src/main/resources/templates/explore/catalog.html) were drawn directly from geometric primitives for the requested topic navigation.
+- [Moon phases](../explore-mode/src/main/resources/static/images/learning/moon-phases.svg) and [satellite paths](../explore-mode/src/main/resources/static/images/learning/satellite-orbits.svg) — original schematic vector illustrations made in code for the two new Space lessons. Disc shading, decorative craters, land shapes and paths were drawn from scratch. No external image references, logos, characters or watermarks. The NASA lesson links support the science only.

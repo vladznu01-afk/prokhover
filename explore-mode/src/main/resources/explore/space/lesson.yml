@@ -1,0 +1,21 @@
+prokhover:
+  explore:
+    lessons:
+      moon-phases:
+        markdown: { en: explore/space/moon-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/moon-phases.svg
+          width: 840
+          height: 420
+          alt:
+            en: Three views from Earth show a dark new Moon, a half-lit first quarter and a bright full Moon.
+      satellite-orbits:
+        markdown: { en: explore/space/orbit-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/satellite-orbits.svg
+          width: 840
+          height: 420
+          alt:
+            en: Two paths start at the same height. A slow object hits Earth while a faster one follows a circular orbit.

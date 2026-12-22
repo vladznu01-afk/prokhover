@@ -26,9 +26,8 @@ class LearningLessonService(
     private val plainText = TextContentRenderer.builder().build()
     private val terms = properties.terms
 
-    private val chaptersPerPage = 3
     val chapters = properties.catalog
-    val chapterPages = chapters.mapIndexed { index, chapter -> chapter.slug to (index / chaptersPerPage + 1) }.toMap()
+    val chapterPages = chapters.mapIndexed { index, chapter -> chapter.slug to (index + 1) }.toMap()
     private val chaptersBySlug = chapters.associateBy { it.slug }
     private val topicsByUrlSlug = chapters.flatMap { chapter -> chapter.topics.map { chapter to it } }
         .associateBy { (_, topic) -> topic.urlSlug }
@@ -63,9 +62,9 @@ class LearningLessonService(
     }
 
     fun catalogPage(requestedPage: Int): CatalogPage {
-        val total = maxOf(1, (chapters.size + chaptersPerPage - 1) / chaptersPerPage)
+        val total = chapters.size
         val current = requestedPage.coerceIn(1, total)
-        val chaptersOnPage = chapters.drop((current - 1) * chaptersPerPage).take(chaptersPerPage)
+        val chaptersOnPage = listOf(chapters[current - 1])
         return CatalogPage(
             current, total, chaptersOnPage,
             (current - 1).takeIf { it > 0 },

@@ -1,18 +1,5 @@
-.explore-catalog-stage {
-  position: relative;
-  overflow: clip;
-  overflow-clip-margin: 4px;
-  overflow-anchor: none;
-}
-
-.explore-page-measure,
-.explore-page-outgoing {
-  position: absolute;
-  inset: 0 0 auto;
-  pointer-events: none;
-}
-
-.explore-page-measure { visibility: hidden; }
+#explore-catalog-page { scroll-margin-block-start: 16px; }
+#explore-catalog-page:focus { outline: none; }
 
 .explore-pager {
   display: grid;
@@ -30,6 +17,7 @@
   min-height: 44px;
   padding: 8px 18px;
   border: 1px solid var(--lesson-link);
+  border-radius: 9px;
   background: #fff;
   color: var(--lesson-accent);
   font: 650 .9375rem/1.25 system-ui, sans-serif;
@@ -65,32 +53,9 @@
     padding-block: 8px 10px;
   }
 
-  .explore-masthead h1 { font-size: clamp(2rem, 8vw, 2.5rem); }
-  .explore-catalog-layout { row-gap: 14px; }
-
-  .explore-catalog-sidebar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 4px 14px;
-    padding-block-end: 5px;
-  }
-
-  .explore-page-position { margin-bottom: 0; }
-  .explore-chapter-nav[open] { flex-basis: 100%; }
-  .explore-chapter-nav summary { padding-block: 8px; }
-
-  .explore-chapter { margin-bottom: 18px; }
-
-  .explore-chapter-heading {
-    margin-bottom: 8px;
-    padding-bottom: 5px;
-  }
-
-  .explore-topic-card {
-    min-height: 52px;
-    padding: 8px 9px;
-  }
+  .explore-masthead h1 { font-size: clamp(1.5rem, 6vw, 2rem); }
+  .explore-chapter { margin-bottom: 16px; }
+  .explore-chapter-heading { margin-bottom: 8px; }
 
   .explore-pager {
     margin-top: 16px;

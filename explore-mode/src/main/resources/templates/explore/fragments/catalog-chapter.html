@@ -1,12 +1,15 @@
 <section xmlns:th="http://www.thymeleaf.org" th:fragment="section(chapter)" class="explore-chapter"
          th:id="|chapter-${chapter.slug}|" th:data-chapter="${chapter.slug}"
          th:aria-label="${chapter.title[language.code]}">
-  <div class="explore-chapter-heading" th:unless="${chapter.slug == 'introduction'}">
+  <div class="explore-chapter-heading">
     <h2 th:text="${chapter.title[language.code]}">Chapter</h2>
   </div>
   <ul class="explore-topic-grid" role="list">
     <li th:each="topic : ${chapter.topics}" th:id="|topic-${chapter.slug}/${topic.slug}|"
         th:data-topic="|${chapter.slug}/${topic.slug}|">
+      <svg class="catalog-symbol topic-symbol" width="30" height="30" aria-hidden="true">
+        <use th:href="|/icons/learning.svg#topic-${topic.urlSlug}|"></use>
+      </svg>
       <a class="explore-topic-card is-ready" th:if="${topic.availableLesson != null}"
          th:href="@{${language.url(topic.path)}}">
         <span class="explore-topic-title" th:text="${topic.title[language.code]}">Topic</span>
