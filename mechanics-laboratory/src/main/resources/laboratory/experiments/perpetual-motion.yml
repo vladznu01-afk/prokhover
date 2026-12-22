@@ -4,50 +4,87 @@ prokhover:
       perpetual-motion:
         chapter: mechanics
         challenges:
-        - id: restore
-          control: lamp
-          metric: lift
-          target: 100
+        - id: lamp
+          control: answer
+          metric: result
+          target: 2
           translations:
             en:
-              title: First law · Reset the weight
-              question: "The fall supplies 100 J. With 20 J going to the lamp, only 80 J remains. Can you leave {target} for the lift and still get light?"
-              hint: The lift needs every joule from the fall. Try turning the lamp off.
-              explanation: Only a dark lamp leaves enough energy to reset the weight, even with no friction.
+              title: Switch on the lamp
+              question: A spinning wheel drives a generator. You switch on the lamp and stop pushing. Where does the wheel’s energy go?
+              option1: It stays in the spinning wheel.
+              option2: It leaves as light and heat.
+              option3: It disappears when the wheel stops.
+              hint: The wheel slows down. Think about what you can see and feel near a glowing bulb.
+              explanation: The generator takes energy from the wheel. The bulb gives it off as light and heat, so the wheel slows down.
+        - id: lift
+          control: answer
+          metric: result
+          target: 1
+          translations:
+            en:
+              title: Wind the cord back up
+              question: A falling weight lights the lamp and charges a battery. The lamp uses one share out of five. How high can the battery lift the weight?
+              option1: Part of the way up.
+              option2: Back to the starting line.
+              option3: Higher than it started.
+              hint: Count the green shares left in the battery. It takes all five to reach the starting line.
+              explanation: Four shares remain. Even a perfect motor can lift the weight only four fifths of the way back.
         - id: engine
-          control: sink
-          metric: work
-          target: 60
+          control: answer
+          metric: result
+          target: 3
           translations:
             en:
-              title: Second law · Get more work
-              question: "An ideal engine takes 100 J from a source at 600 K. At 300 K on the cold side it delivers 50 J. Which cold temperature gives {target} of work?"
-              hint: Leave 40 J for the cold side. Its temperature must be four tenths of 600 K.
-              explanation: At 240 K the engine passes 40 J to the cold side. Keeping it cold requires somewhere for that heat to go.
-        - id: cooling
-          control: steps
-          metric: temperature
-          target: 20
+              title: Try a steam engine
+              question: Steam pushes a piston and then cools in a pipe inside a water tank. Where does the heat released by the steam go?
+              option1: It all turns into motion.
+              option2: It goes back to the boiler by itself.
+              option3: It warms the water in the tank.
+              hint: Look at the pipe. What surrounds it as the steam cools?
+              explanation: The engine does work and passes heat into the water. As the tank warms, the temperature difference shrinks.
+        - id: cooler
+          control: answer
+          metric: result
+          target: 2
           translations:
             en:
-              title: Third law · Approach zero
-              question: "This model cooler halves the temperature each time. Two steps take 320 K to 80 K. How many steps in total reach {target}?"
-              hint: The third step leaves 40 K. Halve that reading once more.
-              explanation: Four steps leave 20 K. Another would leave 10 K. Every finite sequence of halvings still leaves a gap above zero.
+              title: Cool the sample again
+              question: Each press halves the gap between the blue marker and absolute zero. Where will the marker land after one more press?
+              option1: On the zero line.
+              option2: Halfway down, still above zero.
+              option3: Below the zero line.
+              hint: Imagine folding the blue strip in half. Does the folded strip still have some length?
+              explanation: Half of a gap is still a gap. This model illustrates why getting closer to zero is different from reaching it.
         translations:
           en:
-            fallback: Compare energy in a falling weight, heat in an engine and the temperature of a cooling sample.
+            fallback: Trace energy from a wheel to a lamp, then predict what happens as a machine resets.
             labels:
-              animation: Both wheels start with 100 J and have frictionless bearings. Watch the orange marks and the green bars of stored energy. The free wheel keeps spinning. A generator exerts a steady opposing torque on the other wheel until it stops. Each replay gives both wheels a fresh start.
+              animation: Follow the orange marks. Both wheels start with the same energy. The green bars show how much each wheel has left. Only the wheel on the right powers a lamp.
               free: Free wheel
-              loaded: With generator
-              lamp: Lamp energy
-              sink: Cold side
-              steps: Cooling steps
-              lift: Energy for lift
-              work: Work delivered
-              rejected: Heat passed on
-              temperature: Temperature
-              start: Starting point
+              loaded: Powering a lamp
+              answer: Prediction
+              result: That’s right
+              retry: Try again
               joule: J
-              kelvin: K
+              wheel: Wheel
+              lamp: Lamp
+              light: Light and heat
+              start: Start
+              battery: Battery
+              boiler: Boiler
+              piston: Piston
+              water: Water
+              warmer: Warmer water
+              zero: Absolute zero
+              before: Before
+              after: After
+              spent: Used for lift
+              lampBefore: A wheel turns beside a lamp with its switch open.
+              lampAfter: Closing the switch lights the lamp and slows the wheel.
+              liftBefore: The weight is down. Four of the five battery segments are green.
+              liftAfter: The four green shares have lifted the weight just short of the starting line.
+              engineBefore: A pipe runs from the piston through a water tank.
+              engineAfter: The tank around the pipe has warmed up.
+              coolerBefore: The blue strip shows the distance from absolute zero before cooling.
+              coolerAfter: The new strip is half as long and its marker is still above zero.

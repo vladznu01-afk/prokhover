@@ -549,6 +549,7 @@
 }
 
 #lab-question {
+  scroll-margin-block-start: 115px;
   max-width: 68ch;
   margin: .4rem 0 1rem;
   font: 1.2rem/1.4 Georgia, serif;
@@ -630,3 +631,31 @@
   margin-inline: auto;
   min-width: 0;
 }
+
+.prediction-buttons { display: grid; gap: .55rem; }
+.prediction-buttons button {
+  padding: .8rem 1rem;
+  font: 550 1rem/1.35 system-ui, sans-serif;
+  text-align: left;
+  border-radius: .65rem;
+  color: #19493e;
+  background: white;
+  border: 1px solid #aac4ba;
+  cursor: pointer;
+}
+.prediction-buttons button:hover { background: #e5f3ed; }
+.prediction-buttons button:focus-visible { outline: 3px solid #196552; outline-offset: 2px; }
+.prediction-buttons button[aria-pressed=true] { background: #ffe6ce; color: #793b19; }
+.prediction-buttons button[aria-disabled=true] { cursor: default; }
+.prediction-buttons button[aria-disabled=true][aria-pressed=true] { background: #176551; color: white; }
+.lab-feedback[data-result=previous] { border-color: #487a67; background: #eff6f4; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .energy-wheel { animation: wheel-turn 2s linear infinite; }
+  .energy-wheel.slowing { animation-play-state: paused; }
+  .energy-wheel .coast { animation: wheel-stop 2s cubic-bezier(.333,.667,.667,1) forwards; }
+  .energy-cord { transition: stroke-dashoffset 1.1s ease-out; }
+  .energy-weight { transition: transform 1.1s ease-out; }
+}
+@keyframes wheel-turn { to { transform: rotate(360deg); } }
+@keyframes wheel-stop { to { transform: rotate(180deg); } }

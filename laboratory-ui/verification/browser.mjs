@@ -28,6 +28,29 @@ async function verify(page, slug, tasks, language) {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   assert.equal(await lab.locator('[data-result]').count(), 0, slug);
   await page.locator('#laboratory').scrollIntoViewIfNeeded();
+  assert.equal(await page.getByRole('heading', { name: 'Animation', exact: true }).count(), 0);
+  if (slug === 'perpetual-motion') {
+    for (const [i, task] of tasks.entries()) {
+      await lab.locator('[data-task="' + task.id + '"]').waitFor();
+      if (i) assert.equal(await lab.locator('[data-result=previous]').innerText(), tasks[i-1].translations[language].explanation);
+      assert.equal(await lab.locator('#lab-question').innerText(), task.translations[language].question);
+      const answers = lab.locator('button[aria-pressed]');
+      assert.equal(await answers.count(), 3);
+      const before = await lab.locator('svg').innerHTML();
+      await answers.nth(task.prediction % 3).press('Enter');
+      await lab.locator('[data-result=retry]').waitFor();
+      assert.ok((await lab.innerText()).includes(task.translations[language].hint));
+      assert.notEqual(await lab.locator('svg').innerHTML(), before);
+      await answers.nth(task.prediction - 1).click();
+      await lab.locator('[data-result=solved]').waitFor();
+      assert.ok((await lab.innerText()).includes(task.translations[language].explanation));
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    }
+    await lab.locator('button:not([aria-pressed])').press('Enter');
+    await lab.locator('[data-task="lamp"]').waitFor();
+    assert.equal(await lab.locator('[data-result]').count(), 0);
+    return;
+  }
   const inputs = lab.locator('input[type=range]');
   const feedback = lab.locator('[data-result]');
   async function setValue(value) {
@@ -60,9 +83,6 @@ async function verify(page, slug, tasks, language) {
   assert.ok(await lab.locator('.lever-metrics dd').first().isVisible(), slug);
   const readings = await lab.locator('.lever-metrics dd').allInnerTexts();
   assert.ok(readings.some(value => /[0-9]/.test(value)), slug);
-  if (slug === 'perpetual-motion') {
-    assert.deepEqual(readings.map(value => value.replace(/\s/g, '')), ['20K']);
-  }
   await lab.locator('button').click();
   await lab.locator('[data-task="' + tasks[0].id + '"]').waitFor();
   assert.equal(await feedback.count(), 0);
@@ -100,7 +120,7 @@ try {
       await page.goto(base + 'finding-water');
       await page.goto(base + 'lever' + hash);
       await page.locator('[data-laboratory-mount] input').waitFor();
-      const heading = await page.locator(hash + ' h2').first().boundingBox();
+      const heading = await page.locator(hash + ' :is(h2, .lab-intro)').first().boundingBox();
       assert.ok(heading.y >= 0 && heading.y < 420, hash + ' heading should be in the upper half');
     }
     for (const [slug, tasks] of Object.entries(experiments)) {

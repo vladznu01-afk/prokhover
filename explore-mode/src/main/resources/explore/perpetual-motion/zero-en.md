@@ -1,13 +1,15 @@
-# Third law · Could we cool the engine to zero?
+# Third law · How cold can the cold side get?
 
-Lowering the cold side from 300 K to 240 K cuts the share of heat it must receive from half to two fifths. Could we keep going until that share is zero? That would require a cold side at **absolute zero**, or 0 K (−273.15 °C).
+A colder tank would let the engine turn more of the incoming heat into work. To make the share going to the tank zero, we’d have to cool it all the way to **absolute zero**. That’s 0 K, or −273.15 °C.
 
-## A smaller step each time
+## Watch the gap above zero
 
-Imagine a cooler that halves the temperature on each pass. Starting at 320 K, it reaches 160 K, then 80 K, then 40 K. On the fourth pass, the temperature falls by just 20 K. Even a fifth pass leaves 10 K between the sample and zero.
+Imagine a cooler that halves a sample’s temperature in kelvin every time you press a button. Follow the orange dot. The first press takes the sample from 320 K to 160 K. The second takes it to 80 K. After five presses it’s still 10 K above zero. Press again and the gap shrinks to 5 K.
 
-Halving is an illustration, not a rule for real refrigerators. The [unattainability principle](https://www.nature.com/articles/ncomms14538), a formulation of the third law, says that no cooling procedure with finite resources can reach absolute zero in finite time. This limits the proposed cooling trick. The first two laws already rule out perpetual power.
+Real coolers don’t follow a simple halving rule. The picture illustrates what it means to approach a limit. One form of the [third law of thermodynamics](https://www.nature.com/articles/ncomms14538) says that no cooling process can reach absolute zero in finite time with finite resources.
 
-## What has to be reset?
+## What changes when you connect a lamp?
 
-Even a very cold tank warms as it takes in heat. A refrigerator needs work to move that heat back into a warmer room. When someone demonstrates a machine that seems to run forever, compare the whole setup before and after a cycle. Is the weight as high, the battery as charged and the cold tank as cold? A change in any of them can explain where the work came from.
+Back at the generator, replace the falling weight with a spinning wheel. In a vacuum, a perfectly frictionless wheel could spin forever if we left it alone. Connect the lamp and the generator resists the wheel’s motion. As energy goes into light and heat, the wheel slows down.
+
+When you see a machine that seems to run forever, look at what happens after it does some work. Is the weight still as high? Is the tank still as cold? Is the wheel still turning as fast?

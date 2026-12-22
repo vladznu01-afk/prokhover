@@ -1,15 +1,19 @@
-# Second law · Could the warmth of a room power a motor?
+# Second law · Can we get the energy back from the heat?
 
-The air in a room holds plenty of thermal energy. Could a machine cool the room a little, turn all the heat it takes into work and repeat? The energy would balance. The obstacle is what must happen for the engine to start its next cycle.
+The lamp warms the room. If the energy is still there, why can’t we collect that warmth and use it to lift the weight again?
 
-## Why an engine needs a cooler place
+## Give the heat somewhere to go
 
-Picture gas in a cylinder. Heat from a hot surface lets the gas expand and push a piston out. To repeat the stroke we have to compress the gas again. Cooling it first lowers its pressure, so pushing the piston back costs less work. The difference is the work we keep.
+Think of a steam engine. Heat from a boiler turns water into steam. As the steam expands, it pushes a piston. The piston can turn a shaft and lift our weight.
 
-The second law says a cyclic engine cannot turn heat from a single source entirely into work with no other effect. In this engine some heat must pass to a colder body. That transfer carries away the entropy the gas gained when heated. Entropy measures how widely energy is dispersed among the possible microscopic arrangements of a system.
+To repeat the cycle, this engine cools the steam back into water and pumps it into the boiler. A tank of cool water takes in heat from the steam. **The weight rises and the tank warms up.**
 
-## How much work could we keep?
+The second law says an engine that keeps repeating its cycle can’t take heat from one place and turn it all into work with no other effect. It needs a colder place to pass some heat on to.
 
-In an [ideal reversible engine](https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle), the fraction of heat passed on equals the cold temperature divided by the hot temperature. Both temperatures must be measured in kelvin (K), starting at absolute zero.
+## Read the two arrows
 
-With the hot side at **600 K** and the cold side at **300 K**, the ratio is 300 ÷ 600 = ½. Of every 100 J supplied, at least 50 J goes to the cold side. At most **50 J** becomes work. A real engine delivers less. If both sides reach room temperature, the difference disappears and so does the available work.
+In the picture, **J** measures energy and **K** stands for kelvin, a unit of temperature. The hot side is at 600 K. The cold side is at 300 K, about room temperature.
+
+Even a [perfect heat engine](https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle) must pass on a share of the heat. To find that share, divide the cold temperature by the hot temperature, both in kelvin. Here 300 ÷ 600 is half. Of the 100 J coming in, at least 50 J warms the cold side. At most 50 J can lift the weight.
+
+What if both sides are at room temperature? The temperatures are equal, so the whole amount would have to pass on. There’s nothing left to turn the shaft.
