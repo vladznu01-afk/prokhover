@@ -4,42 +4,50 @@ prokhover:
       perpetual-motion:
         chapter: mechanics
         challenges:
-        - id: lamp
+        - id: restore
           control: lamp
-          metric: upper
-          target: 4
+          metric: lift
+          target: 100
           translations:
             en:
-              title: Save water for the next turn
-              question: "The dim lamp leaves 3 L at the top. Which lamp setting gets 4 L back without a battery?"
-              hint: The pump and lamp share one supply. Try giving less to the lamp.
-              explanation: With the lamp off, four shares can lift water. One share still becomes heat.
-        - id: refill
-          control: battery
-          metric: upper
-          target: 5
+              title: First law · Reset the weight
+              question: "The fall supplies 100 J. With 20 J going to the lamp, only 80 J remains. Can you leave {target} for the lift and still get light?"
+              hint: The lift needs every joule from the fall. Try turning the lamp off.
+              explanation: Only a dark lamp leaves enough energy to reset the weight, even with no friction.
+        - id: engine
+          control: sink
+          metric: work
+          target: 60
           translations:
             en:
-              title: Find the missing energy
-              question: "The lamp is dim again. How much help from the battery brings all 5 L back up?"
-              hint: Low adds enough energy to lift one extra litre. How many litres are missing with the battery disconnected?
-              explanation: The battery supplied two extra shares. The water is back at its starting height, but the battery has less charge.
+              title: Second law · Get more work
+              question: "An ideal engine takes 100 J from a source at 600 K. At 300 K on the cold side it delivers 50 J. Which cold temperature gives {target} of work?"
+              hint: Leave 40 J for the cold side. Its temperature must be four tenths of 600 K.
+              explanation: At 240 K the engine passes 40 J to the cold side. Keeping it cold requires somewhere for that heat to go.
+        - id: cooling
+          control: steps
+          metric: temperature
+          target: 20
+          translations:
+            en:
+              title: Third law · Approach zero
+              question: "This model cooler halves the temperature each time. Two steps take 320 K to 80 K. How many steps in total reach {target}?"
+              hint: The third step leaves 40 K. Halve that reading once more.
+              explanation: Four steps leave 20 K. Another would leave 10 K. Every finite sequence of halvings still leaves a gap above zero.
         translations:
           en:
-            fallback: The brighter the lamp, the less water the pump returns.
+            fallback: Compare energy in a falling weight, heat in an engine and the temperature of a cooling sample.
             labels:
-              animation: Follow the blue water from the left tank. The wheel turns a generator at its centre. Electricity travels along the gold line to the lamp and pump. The right tank catches the water pumped back to the starting height. Each replay starts with a fresh 5 L.
-              context: Each setting shows the result after one pass. Check how much of the original 5 L reached the return tank.
-              lamp: Lamp brightness
-              battery: Battery assistance
-              off: "Off"
-              dim: Dim
-              bright: Bright
-              disconnected: Disconnected
-              weak: Low
-              strong: High
-              supply: Supply
-              upper: Returned
-              lower: Left below
-              pump: Pump
-              litre: L
+              animation: Both wheels start with 100 J and have frictionless bearings. Watch the orange marks and the green bars of stored energy. The free wheel keeps spinning. A generator exerts a steady opposing torque on the other wheel until it stops. Each replay gives both wheels a fresh start.
+              free: Free wheel
+              loaded: With generator
+              lamp: Lamp energy
+              sink: Cold side
+              steps: Cooling steps
+              lift: Energy for lift
+              work: Work delivered
+              rejected: Heat passed on
+              temperature: Temperature
+              start: Starting point
+              joule: J
+              kelvin: K

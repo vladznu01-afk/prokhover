@@ -25,8 +25,8 @@ type MechanicsProps<Settings, State> = {
   challenges: Challenge[];
   simulate: (settings: Settings) => Simulation<State>;
   speed?: number;
-  scene: (settings: Settings, frame: State | undefined, copy: Copy, playback: Playback<State> | undefined) => ReactNode;
-  metrics: (settings: Settings, frame: State | undefined) => Metric[];
+  scene: (settings: Settings, frame: State | undefined, copy: Copy, playback: Playback<State> | undefined, control?: keyof Settings) => ReactNode;
+  metrics: (settings: Settings, frame: State | undefined, control: string) => Metric[];
   details?: (settings: Settings, frame: State | undefined) => ReactNode;
 };
 
@@ -48,7 +48,7 @@ function ChallengeLab<Settings extends Record<string, number>, State>({
   const { playback, play, clear } = usePlayback<State>();
   const frame = playback?.simulation.frames[playback.index];
   const finished = playback && playback.index === playback.simulation.frames.length - 1;
-  const readings = metrics(inputs, frame);
+  const readings = metrics(inputs, frame, challenge.control);
   const goal = readings.find(item => item.key === challenge.metric);
   const control = controls.find(item => item.key === challenge.control);
   if (!goal || !control) throw new Error(`Invalid challenge: ${challenge.control} → ${challenge.metric}`);
@@ -111,7 +111,7 @@ function ChallengeLab<Settings extends Record<string, number>, State>({
       </div>
       {copy.context && <p className="lab-context">{copy.context}</p>}
       <div className="lever-lab-layout">
-        {scene(inputs, frame, copy, playback)}
+        {scene(inputs, frame, copy, playback, challenge.control)}
         <div className="lever-controls">
           <label className="lever-control">
             <span>{copy[control.key]}</span>

@@ -55,8 +55,29 @@ prokhover:
         markdown: { en: explore/perpetual-motion/en.md }
         layout: sequence
         illustration:
-          src: /images/learning/water-return.svg
+          animated: true
+          src: /images/learning/motion-lift.svg
           width: 840
-          height: 340
+          height: 420
           alt:
-            en: Both trials start with five litres at the top. Four litres return with the lamp off and three with a dim lamp.
+            en: A falling weight supplies 100 J. After the lamp uses 20 J, the weight rises to 80 percent of its starting height.
+      motion-heat:
+        markdown: { en: explore/perpetual-motion/heat-en.md }
+        layout: sequence
+        illustration:
+          animated: true
+          src: /images/learning/motion-heat.svg
+          width: 840
+          height: 420
+          alt:
+            en: An ideal engine takes 100 J at 600 K, delivers 50 J of work and passes 50 J to a sink at 300 K.
+      motion-zero:
+        markdown: { en: explore/perpetual-motion/zero-en.md }
+        layout: sequence
+        illustration:
+          animated: true
+          src: /images/learning/motion-zero.svg
+          width: 840
+          height: 420
+          alt:
+            en: Five cooling steps halve the temperature from 320 K to 10 K, always above the zero line.

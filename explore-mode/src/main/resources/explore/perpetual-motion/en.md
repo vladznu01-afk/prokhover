@@ -1,29 +1,11 @@
-# Why can’t a waterwheel power itself?
+# Why can’t a perpetual motion machine power a lamp forever?
 
-Five litres of water pour over a wheel and light a lamp. Could the wheel also run a pump that sends all five litres back up, keeping the lamp lit forever? **No. Every bit of energy the lamp uses leaves less for lifting water.**
+A perfectly balanced wheel in a vacuum with frictionless bearings could spin forever. Connect it to a generator and light a lamp, though, and the wheel slows down. **The lamp draws on the energy stored in the spinning wheel.** A perpetual motion machine would have to deliver useful work and return to its starting state every time, with no outside energy supply.
 
-## Follow one litre
+## First law · Where does the energy go?
 
-Lift a litre of water onto a high shelf. Your arm does work against gravity. Tip the water onto a wheel below and the falling water can turn it. A generator on the axle turns that motion into electricity.
+Imagine a weight on a cord wound around a generator shaft. As the weight falls, the shaft turns. The generator delivers **100 joules (J)** of electrical energy. A joule is a unit of energy. Give 20 J to a lamp and store the rest in an ideal battery. Now run the generator as a motor to wind the cord back up.
 
-To put the litre back on the shelf, a pump needs at least as much energy as the falling litre could give you. Send some electricity to a lamp and the pump comes up short.
+Even with perfect equipment, the battery has only **100 − 20 = 80 J** left. Lifting the same weight twice as high takes twice as much energy, so it climbs just four fifths of the way back. Each replay of the drawing starts with a freshly raised weight.
 
-## Where did the other two litres go?
-
-In the dim-lamp example above, **three litres reach the original height and two stay below**. You still have five litres. What changed is how much water can fall again.
-
-Imagine dividing the energy of the fall into five equal shares. At this height, each share could lift one litre with a perfect pump. In our model, friction and turbulence turn one share into heat. The dim lamp takes another share. That leaves three for lifting.
-
-## Switch off the light
-
-Now the pump can lift four litres. One still stays below because the machinery and moving water still warm up. These numbers illustrate one machine. Real pumps and generators vary.
-
-Even if you could remove every loss, all five shares would be needed to restore the starting height. There would be nothing left to power a lamp. This is [conservation of energy](https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php). A [flywheel](/learning-mode/flywheel) can store energy for later, but it cannot create an extra share either.
-
-## Why can a river keep a wheel turning?
-
-A river keeps bringing fresh water from higher ground. That incoming water supplies the energy, just as it does in a [hydroelectric power station](https://www.energy.gov/cmei/water/how-hydropower-works). Our machine has only the five litres we gave it.
-
-A **perpetual motion machine** of this kind would have to deliver useful energy forever without an outside supply. Try connecting the battery in the lab below. You can get all five litres back and light the lamp.
-
-> **What changed?** Check the battery as well as the water. If the tank is full but the battery has less charge, the machine has used up part of its starting supply.
+The [first law of thermodynamics](https://engineering.mit.edu/ask-an-engineer/is-it-possible-to-construct-a-perpetual-motion-machine/) says energy is conserved. The missing 20 J left as light and heat. With the lamp off, an ideal machine could reset itself, but then it would give us no light. A real motor would also warm its windings.

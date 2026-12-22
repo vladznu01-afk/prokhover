@@ -61,7 +61,7 @@ async function verify(page, slug, tasks, language) {
   const readings = await lab.locator('.lever-metrics dd').allInnerTexts();
   assert.ok(readings.some(value => /[0-9]/.test(value)), slug);
   if (slug === 'perpetual-motion') {
-    assert.deepEqual(readings.map(value => value.replace(/\s/g, '')), ['5L', '0L']);
+    assert.deepEqual(readings.map(value => value.replace(/\s/g, '')), ['20K']);
   }
   await lab.locator('button').click();
   await lab.locator('[data-task="' + tasks[0].id + '"]').waitFor();

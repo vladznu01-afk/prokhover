@@ -1,0 +1,27 @@
+<svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" font-family="system-ui,sans-serif" font-size="32" fill="#163a3c" text-anchor="middle">
+  <style>
+    #play:target .point {animation:cool 7s linear infinite}
+    @keyframes cool {
+      0%,8%{transform:translate(119px,72px)}
+      16%,24%{transform:translate(247px,200px)}
+      32%,40%{transform:translate(375px,264px)}
+      48%,56%{transform:translate(503px,296px)}
+      64%,72%{transform:translate(631px,312px)}
+      80%,100%{transform:translate(759px,320px)}
+    }
+  </style>
+  <rect width="840" height="420" rx="26" fill="#eff6f4"/>
+  <path d="M87 328H810" stroke="#406268" stroke-width="3"/>
+  <text x="44" y="339">0 K</text>
+  <path d="M119 72L247 200 375 264 503 296 631 312 759 320" stroke="#157864" stroke-width="6" fill="none"/>
+  <g fill="#157864">
+    <circle cx="119" cy="72" r="8"/><circle cx="247" cy="200" r="8"/><circle cx="375" cy="264" r="8"/>
+    <circle cx="503" cy="296" r="8"/><circle cx="631" cy="312" r="8"/><circle cx="759" cy="320" r="8"/>
+  </g>
+  <circle class="point" transform="translate(759 320)" r="15" stroke="#954711" stroke-width="4" fill="#ffbf51"/>
+  <text x="119" y="45">320 K</text><text x="247" y="163">160 K</text><text x="375" y="227">80 K</text>
+  <text x="503" y="260">40 K</text><text x="631" y="276">20 K</text><text x="759" y="284">10 K</text>
+  <text x="119" y="385">Start</text><text x="247" y="385">1</text><text x="375" y="385">2</text>
+  <text x="503" y="385">3</text><text x="631" y="385">4</text><text x="759" y="385">5</text>
+  <text x="565" y="95" font-weight="600">Each step halves</text><text x="565" y="137">the temperature</text>
+</svg>

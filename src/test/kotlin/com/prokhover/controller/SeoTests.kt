@@ -134,6 +134,7 @@ class SeoTests {
     @Test
     fun `multi-part lessons render all spreads in reading order`() {
         val expected = mapOf(
+            "perpetual-motion" to listOf("perpetual-motion", "motion-heat", "motion-zero"),
             "simple-tools" to listOf("simple-tools", "tools-spear", "tools-axe", "tools-drill"),
             "simple-housing" to listOf("simple-housing", "housing-bed", "housing-frame", "housing-check"),
             "signal-for-help" to listOf("signal-for-help", "signal-whistle", "signal-light", "signal-ground"),
@@ -207,7 +208,10 @@ class SeoTests {
         assertTrue("introduction.webp" !in firstPage)
         val introduction = get("/learning-mode/introduction").body()
         assertTrue("introduction.webp" in introduction)
-        assertTrue("""href="/learning-mode/perpetual-motion#laboratory"""" in introduction)
+        val introBody = introduction.substringAfter("<article").substringBefore("</article>")
+        assertTrue("Practise in a laboratory" in introBody)
+        assertTrue("Coming soon" !in introBody)
+        assertTrue("""href="/learning-mode/""" !in introBody)
         assertTrue("""id="chapter-mechanics"""" !in firstPage)
         assertEquals(1, Regex("""aria-current="page"""").findAll(firstPage.substringAfter("""id="chapter-links"""")).count())
         val sprite = get("/icons/learning.svg").body()

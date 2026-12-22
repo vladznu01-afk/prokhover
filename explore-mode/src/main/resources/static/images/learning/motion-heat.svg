@@ -1,0 +1,23 @@
+<svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" font-family="system-ui,sans-serif" font-size="32" fill="#163a3c" text-anchor="middle">
+  <style>
+    #play:target .flow {animation:flow 1.4s linear infinite}
+    @keyframes flow {to {stroke-dashoffset:-56}}
+  </style>
+  <rect width="840" height="420" rx="26" fill="#eff6f4"/>
+  <path d="M200 205H350" stroke="#d37732" stroke-width="48"/>
+  <path d="M460 197Q524 197 524 104H630" stroke="#188268" fill="none" stroke-width="24"/>
+  <path d="M460 213Q524 213 524 316H630" stroke="#357faf" fill="none" stroke-width="24"/>
+  <path class="flow" d="M200 205H350M460 197Q524 197 524 104H630M460 213Q524 213 524 316H630" stroke="white" stroke-width="6" stroke-dasharray="12 16" fill="none"/>
+  <path d="M306 164l48 41-48 41Z" fill="#d37732"/>
+  <path d="M596 75l40 29-40 29Z" fill="#188268"/>
+  <path d="M596 287l40 29-40 29Z" fill="#357faf"/>
+  <rect x="22" y="119" width="181" height="172" rx="24" fill="#ffe1bd"/>
+  <text x="112" y="191">Hot side</text><text x="112" y="242" font-weight="700">600 K</text>
+  <text x="261" y="148">100 J</text>
+  <circle cx="417" cy="205" r="78" fill="#163a3c"/>
+  <text x="417" y="216" fill="white">Engine</text>
+  <rect x="635" y="34" width="184" height="140" rx="24" fill="#bce9d9"/>
+  <text x="727" y="90">Work</text><text x="727" y="136" font-weight="700">50 J</text>
+  <rect x="635" y="240" width="184" height="152" rx="24" fill="#c6e4fa"/>
+  <text x="727" y="284">Cold side</text><text x="727" y="328" font-weight="700">300 K</text><text x="727" y="370">50 J</text>
+</svg>
