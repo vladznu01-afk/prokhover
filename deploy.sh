@@ -95,3 +95,6 @@ main() {
 }
 
 main "$@"
+
+# A stale CDN response must not trigger a rollback of a healthy application.
+python3 scripts/check-public-articles.py
