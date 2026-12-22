@@ -40,7 +40,8 @@ data class LearningProperties(
         val width: Int,
         val height: Int,
         val alt: Map<String, String> = emptyMap(),
-        val panels: Map<String, Panel> = emptyMap()
+        val panels: Map<String, Panel> = emptyMap(),
+        val animated: Boolean = false
     ) {
         init {
             require(width > 0 && height > 0) { "Illustration dimensions must be positive" }

@@ -1,5 +1,5 @@
-import { waterLevels } from './model.ts';
+import { outcomes } from './model.ts';
 export { defaults } from './model.ts';
 
-export const predictions = { lamp: 0, refill: 2 };
-export const read = (inputs, metric) => waterLevels(inputs)[metric];
+export const predictions = { restore: 0, engine: 240, cooling: 4 };
+export const read = (inputs, metric) => outcomes(inputs)[metric];

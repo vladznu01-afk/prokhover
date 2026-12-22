@@ -1,0 +1,32 @@
+<svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" font-family="system-ui,sans-serif" font-size="32" fill="#163a3c">
+  <style>
+    #play:target .load {animation:lift 7s ease-in-out infinite}
+    #play:target .shaft {transform-origin:193px 61px; animation:turn 7s ease-in-out infinite}
+    #play:target .bulb {animation:light 7s infinite}
+    @keyframes lift {0%,12%{transform:translateY(-46px)} 43%,52%{transform:translateY(184px)} 85%,100%{transform:translateY(0)}}
+    @keyframes turn {0%,12%{transform:rotate(-60deg)} 43%,52%{transform:rotate(240deg)} 85%,100%{transform:rotate(0)}}
+    @keyframes light {0%,12%,48%,100%{fill:white} 17%,42%{fill:#ffcb54}}
+  </style>
+  <rect width="840" height="420" rx="26" fill="#eff6f4"/>
+  <path d="M193 61H540V171" fill="none" stroke="#997339" stroke-width="7"/>
+  <circle cx="193" cy="61" r="44" stroke="#193e43" stroke-width="7" fill="#bbdfd6"/>
+  <path class="shaft" d="M193 24v74m-37-37h74" stroke="#145e53" stroke-width="10"/>
+  <circle cx="193" cy="61" r="10"/>
+  <path d="M57 123H382M57 169H382M57 353H382" stroke="#789d98" stroke-width="3" stroke-dasharray="9 7"/>
+  <svg y="61" width="238" height="359" overflow="hidden">
+    <g class="load">
+      <path d="M149-190V85" stroke="#163a3c" stroke-width="6"/>
+      <rect x="91" y="85" width="116" height="46" rx="9" fill="#136b59"/>
+      <path d="M107 108h84" stroke="white" stroke-width="4"/>
+    </g>
+  </svg>
+  <text x="251" y="115">Start</text><text x="251" y="203">80%</text><text x="251" y="387">Floor</text>
+  <rect x="394" y="27" width="291" height="68" rx="16" fill="#183f42"/>
+  <text x="540" y="72" text-anchor="middle" fill="white">100 J from fall</text>
+  <path class="bulb" d="M521 233c0-20-24-23-24-53a43 43 0 1 1 86 0c0 30-24 33-24 53Z" stroke="#996021" stroke-width="5" fill="#ffcb54"/>
+  <path d="M522 244h36m-30 11h24" stroke="#704921" stroke-width="7"/>
+  <text x="605" y="188">Lamp</text><text x="605" y="230" font-weight="700">20 J</text>
+  <rect x="430" y="300" width="360" height="30" fill="#efb140" rx="6"/>
+  <rect x="430" y="300" width="288" height="30" fill="#14735e" rx="6"/>
+  <text x="610" y="378" text-anchor="middle">80 J to lift again</text>
+</svg>

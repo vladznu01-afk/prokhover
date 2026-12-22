@@ -34,9 +34,13 @@
 
       <div class="lesson-body">
         <figure class="lesson-figure" th:if="${lesson.illustration.panels.isEmpty()}">
-          <img th:src="@{${lesson.illustration.src}}" th:width="${lesson.illustration.width}"
-               th:height="${lesson.illustration.height}" th:alt="${lesson.illustration.alt[language.code] ?: ''}"
-               th:loading="${status.first ? 'eager' : 'lazy'}" th:fetchpriority="${status.first ? 'high' : null}">
+          <picture th:remove="${lesson.illustration.animated ? 'none' : 'tag'}">
+            <source th:if="${lesson.illustration.animated}" media="(prefers-reduced-motion: no-preference)"
+                    th:srcset="|${lesson.illustration.src}#play|">
+            <img th:src="@{${lesson.illustration.src}}" th:width="${lesson.illustration.width}"
+                 th:height="${lesson.illustration.height}" th:alt="${lesson.illustration.alt[language.code] ?: ''}"
+                 th:loading="${status.first ? 'eager' : 'lazy'}" th:fetchpriority="${status.first ? 'high' : null}">
+          </picture>
           <th:block th:if="${lesson.layout.pins}">
             <a class="lesson-pin" th:each="note, iter : ${lesson.notes}"
                th:href="|#${notePrefix}${note.id}|" th:aria-label="${note.section.title}"

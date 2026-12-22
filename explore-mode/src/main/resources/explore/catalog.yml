@@ -71,6 +71,7 @@ prokhover:
           - slug: perpetual-motion
             title: { en: "Perpetual Motion" }
             lesson: perpetual-motion
+            follow-up-lessons: [motion-heat, motion-zero]
       - slug: medicine
         title: { en: "Medicine" }
         topics:

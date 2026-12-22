@@ -7,7 +7,7 @@ import { craneMoment, travelTime, simulateCrane, standardCrane, startReach } fro
 import { millMotion, rollingDefaults, rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
 import { stitching } from '../src/experiments/mechanics/loom-and-sewing-machine/model.ts';
 import { flywheelDefaults, simulateFlywheel } from '../src/experiments/mechanics/flywheel/model.ts';
-import { waterLevels, simulateWater, waterCycle } from '../src/experiments/mechanics/perpetual-motion/model.ts';
+import { outcomes, defaults as initialMotion, spin } from '../src/experiments/mechanics/perpetual-motion/model.ts';
 import { simulate } from '../src/physics/simulation.ts';
 import { leverForces, simulateLever, standardLever } from '../src/experiments/mechanics/lever/model.ts';
 
@@ -153,22 +153,6 @@ test('a flywheel gains energy on the strong push and returns it over the weak pu
   assert.equal(frames.at(-1).rotation.angle, 35);
 });
 
-test('a brighter lamp leaves less water upstairs, even an unlit lamp cannot refill the tank', () => {
-  const upper = [0, 1, 2].map(lamp => waterLevels({ lamp, battery: 0 }).upper);
-  assert.deepEqual(upper, [4, 3, 2]);
-});
-
-test('one pass conserves water and the battery can restore the starting level', () => {
-  for (const lamp of [0, 1, 2]) for (const battery of [0, 1, 2]) {
-    const { frames } = simulateWater({ lamp, battery });
-    assert.equal(frames.length, 1);
-    const { upper, lower } = frames[0];
-    assert.equal(upper + lower, 5);
-    assert.ok(lower >= 0 && upper >= 0);
-    if (lamp === 1) assert.equal(upper, 3 + battery);
-  }
-});
-
 test('the gearbox turns the two rolls in opposite directions and feeds the strip to the right', () => {
   const full = millMotion(rollingDefaults, 2);
   assert.equal(full.inputAngle, 720);
@@ -183,11 +167,26 @@ test('the gearbox turns the two rolls in opposite directions and feeds the strip
   }
 });
 
-test('water demonstration transfers the full tank and returns exactly the lab result', () => {
-  const inputs = { lamp: 1, battery: 0 };
-  const { frames } = waterCycle(inputs);
-  assert.deepEqual(frames[0], { supply: 5, upper: 0, lower: 0 });
-  assert.deepEqual(frames[150], { supply: 2.5, upper: 1.5, lower: 1 });
-  assert.ok(frames.every(({ supply, upper, lower }) => Math.abs(supply + upper + lower - 5) < 1e-10));
-  assert.deepEqual(frames.at(-1), { supply: 0, ...waterLevels(inputs) });
+test('the ideal lift and reversible engine each account for every joule', () => {
+  for (let lamp = 0; lamp <= 40; lamp += 10) {
+    assert.equal(outcomes({ ...initialMotion, lamp }).lift + lamp, 100);
+  }
+  for (let sink = 120; sink <= 480; sink += 60) {
+    const { work, rejected } = outcomes({ ...initialMotion, sink });
+    assert.equal(work + rejected, 100);
+    assert.equal(rejected * 6, sink);
+    assert.ok(work < 100);
+  }
+});
+
+test('each cooling step leaves a positive temperature', () => {
+  assert.deepEqual([0, 1, 2, 3, 4, 5].map(steps => outcomes({ ...initialMotion, steps }).temperature),
+    [320, 160, 80, 40, 20, 10]);
+});
+
+test('only the loaded rotor slows and half its initial speed leaves a quarter of the energy', () => {
+  const { frames } = spin();
+  assert.equal(frames[0].stored, 100);
+  assert.equal(frames[180].stored, 25);
+  assert.deepEqual(frames.at(-1), { free: 1440, loaded: 720, stored: 0 });
 });
