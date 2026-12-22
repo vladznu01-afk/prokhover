@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420">
+  <title>Two horizontal releases at different speeds</title>
+  <defs>
+    <radialGradient id="sea" cx=".32" cy=".22" r=".8">
+      <stop stop-color="#76d9ed"/><stop offset="1" stop-color="#235590"/>
+    </radialGradient>
+    <g id="earth">
+      <circle r="87" fill="url(#sea)" stroke="#77bdcf" stroke-width="3"/>
+      <path d="M-73-30Q-56-70-21-66L-7-40L-33-30L-25-10L-49-7L-46 6ZM-32 6L5 19L-12 52L-24 63L-22 33L-39 14ZM3-29L42-53L65-34L36-11L57 4L26 48L19 13L0 4Z" fill="#74bd9e"/>
+    </g>
+    <g id="start"><circle r="11" fill="white"/><circle r="6" fill="#0f293c"/></g>
+  </defs>
+  <rect width="840" height="420" rx="26" fill="#102738"/>
+  <use href="#earth" x="200" y="203"/><use href="#earth" x="610" y="203"/>
+  <g stroke-width="5" fill="none">
+    <path d="M200 58Q241 58 256 136" stroke="#ffb766"/>
+    <circle cx="610" cy="203" r="145" stroke="#83e4c5"/>
+    <path d="M610 58H814" stroke="#dae1ee" stroke-dasharray="10 10"/>
+  </g>
+  <path d="M234 91L256 83L253 109Z" fill="#ffb766"/>
+  <path d="M743 196H767L755 217Z" fill="#83e4c5"/>
+  <use href="#start" x="200" y="58"/><use href="#start" x="610" y="58"/>
+  <g fill="white" font-family="system-ui,sans-serif" font-size="32" font-weight="600" text-anchor="middle">
+    <text x="200" y="394">Slow release</text><text x="610" y="394">Circular orbit</text>
+  </g>
+</svg>

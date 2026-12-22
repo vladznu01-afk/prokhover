@@ -5,7 +5,7 @@ prokhover:
         title: { en: "Introduction" }
         topics:
           - slug: introduction
-            title: { en: "Introduction" }
+            title: { en: "How Learning Mode works" }
             lesson: introduction
       - slug: mechanics
         title: { en: "Mechanics" }
@@ -387,6 +387,33 @@ prokhover:
             locked: true
           - slug: parachute
             title: { en: "Parachute" }
+            locked: true
+      - slug: space
+        title: { en: "Space" }
+        topics:
+          - slug: moon-phases
+            title: { en: "Why the Moon Changes Shape" }
+            lesson: moon-phases
+          - slug: satellite-orbits
+            title: { en: "How Satellites Stay in Orbit" }
+            lesson: satellite-orbits
+          - slug: solar-system
+            title: { en: "A Tour of the Solar System" }
+            locked: true
+          - slug: eclipses
+            title: { en: "Solar and Lunar Eclipses" }
+            locked: true
+          - slug: solar-cycle
+            title: { en: "Solar Flares and Auroras" }
+            locked: true
+          - slug: rocket-flight
+            title: { en: "How Rockets Leave Earth" }
+            locked: true
+          - slug: orbital-debris
+            title: { en: "Space Debris" }
+            locked: true
+          - slug: life-of-stars
+            title: { en: "The Life of a Star" }
             locked: true
       - slug: industry
         title: { en: "Industry" }

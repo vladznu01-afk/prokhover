@@ -7,38 +7,51 @@
   <article class="lesson-spread explore-catalog" aria-labelledby="explore-title">
     <div class="explore-masthead">
       <h1 id="explore-title" th:text="${site.labels.exploreContents}">Table of contents</h1>
+      <p class="explore-page-position" role="status"
+         th:data-page-label="${site.labels.explorePage}" th:data-page-of="${site.labels.explorePageOf}"
+         th:text="|${site.labels.explorePage} ${catalogPage.number} ${site.labels.explorePageOf} ${catalogPage.total}|">Page 1 of 25</p>
     </div>
 
     <div class="explore-catalog-layout">
       <aside class="explore-catalog-sidebar">
-        <p class="explore-page-position" role="status"
-           th:data-page-label="${site.labels.explorePage}" th:data-page-of="${site.labels.explorePageOf}"
-           th:text="|${site.labels.explorePage} ${catalogPage.number} ${site.labels.explorePageOf} ${catalogPage.total}|">Page 1 of 8</p>
-        <details class="explore-chapter-nav" open>
-          <summary th:text="${site.labels.exploreChapters}">Chapters</summary>
-          <nav th:aria-label="${site.labels.exploreChapters}">
-            <ul role="list">
-              <li th:each="chapter : ${chapters}" th:with="hasLaboratory=${laboratoryChapters.contains(chapter.slug)}">
-                <a th:classappend="${catalogPage.chapters.contains(chapter) ? 'is-visible' : null}"
-                   th:data-chapter-link="${chapter.slug}" th:href="@{${language.url(chapterPaths[chapter.slug])}}"
-                   th:aria-label="${hasLaboratory ? chapter.title[language.code] + ' · ' + laboratoryLabel : null}">
-                  <span th:text="${chapter.title[language.code]}">Chapter</span>
-                  <span class="explore-lab-badge" th:if="${hasLaboratory}" th:title="${laboratoryLabel}" aria-hidden="true">
-                    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7"
-                         stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                      <use th:href="@{/icons/categories.svg#science}"></use>
-                    </svg>
-                  </span>
-                </a>
-              </li>
-            </ul>
-          </nav>
-        </details>
+        <div class="explore-nav-heading">
+          <h2 id="chapter-label" th:text="${site.labels.exploreChapters}">Chapters</h2>
+          <div class="chapter-scroll" hidden>
+            <span class="chapter-range"></span>
+            <button type="button" aria-controls="chapter-links" aria-label="Scroll chapters up">
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10L8 5L13 10"/></svg>
+            </button>
+            <button type="button" aria-controls="chapter-links" aria-label="Scroll chapters down">
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6L8 11L13 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <nav class="explore-chapter-nav" aria-labelledby="chapter-label" id="chapter-links">
+          <ul role="list">
+            <li th:each="chapter : ${chapters}" th:with="hasLaboratory=${laboratoryChapters.contains(chapter.slug)}">
+              <a th:classappend="${catalogPage.chapters.contains(chapter) ? 'is-visible' : null}"
+                 th:attr="aria-current=${catalogPage.chapters.contains(chapter) ? 'page' : null}"
+                 th:data-chapter-link="${chapter.slug}" th:href="@{${language.url(chapterPaths[chapter.slug])}}"
+                 th:aria-label="${hasLaboratory ? chapter.title[language.code] + ' · ' + laboratoryLabel : null}">
+                <svg class="catalog-symbol" aria-hidden="true" width="21" height="21">
+                  <use th:href="|/icons/learning.svg#chapter-${chapter.slug}|"></use>
+                </svg>
+                <span th:text="${chapter.title[language.code]}">Chapter</span>
+                <span class="explore-lab-badge" th:if="${hasLaboratory}" th:title="${laboratoryLabel}" aria-hidden="true">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7"
+                       stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <use th:href="@{/icons/categories.svg#science}"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </nav>
       </aside>
 
       <div>
         <div class="explore-catalog-stage">
-          <div class="explore-chapters" id="explore-catalog-page">
+          <div class="explore-chapters" id="explore-catalog-page" tabindex="-1">
             <th:block th:each="chapter : ${catalogPage.chapters}">
               <section th:replace="~{explore/fragments/catalog-chapter :: section(${chapter})}"></section>
             </th:block>
@@ -61,6 +74,7 @@
         </nav>
       </div>
     </div>
+    <small class="catalog-credit"><a href="https://lucide.dev/">Lucide</a> and Feather icons · <a href="/icons/learning-license.txt">ISC and MIT licences</a> · adapted as an SVG sprite</small>
   </article>
 </main>
 <footer th:replace="~{fragments/footer :: footer}"></footer>

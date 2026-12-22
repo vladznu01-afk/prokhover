@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420">
+  <title>New Moon, first quarter and full Moon as seen from Earth</title>
+  <defs>
+    <radialGradient id="stone" cx=".62" cy=".35" r=".7">
+      <stop stop-color="#fff9df"/><stop offset="1" stop-color="#b5bdbe"/>
+    </radialGradient>
+    <pattern id="stars" width="186" height="123" patternUnits="userSpaceOnUse">
+      <path d="M17 25h2M90 74h1M143 12h1M36 108h2M166 64h1" stroke="#bfd7de" stroke-width="2" stroke-linecap="round"/>
+    </pattern>
+    <g id="disc">
+      <circle r="102" fill="url(#stone)"/>
+      <g fill="#536975" opacity=".28">
+        <circle cx="-44" cy="-37" r="37"/><circle cx="-16" cy="-7" r="25"/>
+        <circle cx="32" cy="-26" r="30"/><circle cx="67" cy="-10" r="17"/>
+        <circle cx="-55" cy="50" r="18"/><circle cx="22" cy="66" r="12"/>
+        <circle cx="14" cy="-68" r="9"/><circle cx="52" cy="42" r="7"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="840" height="420" rx="26" fill="#102738"/>
+  <rect width="840" height="420" rx="26" fill="url(#stars)"/>
+  <g transform="translate(145 178)"><use href="#disc"/><circle r="102" fill="#172f40" opacity=".96" stroke="#647a88"/></g>
+  <g transform="translate(420 178)"><use href="#disc"/><path d="M0-102A102 102 0 0 0 0 102Z" fill="#172f40" opacity=".96"/></g>
+  <use href="#disc" x="695" y="178"/>
+  <g fill="#fff" font-family="system-ui,sans-serif" font-size="32" font-weight="600" text-anchor="middle">
+    <text x="145" y="354">New Moon</text><text x="420" y="354">First quarter</text><text x="695" y="354">Full Moon</text>
+  </g>
+</svg>
