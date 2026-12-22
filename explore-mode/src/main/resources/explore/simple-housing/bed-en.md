@@ -1,21 +1,15 @@
-# Why dry ground can still feel cold
+# Insulate yourself from the ground
 
-Sit on a cool rock and feel how quickly it draws heat from your body. This transfer of heat by contact is called **conduction**. At night, heat escapes into the cold ground the same way. How can you slow it down? Read the layers from the bottom up.
+Even on a dry night, cold ground draws heat from your body. Build up these layers from the bottom.
 
-## A barrier to moisture {#sheet}
+## Keep the sheet under cover {#sheet}
 
-A thin waterproof groundsheet separates your gear from damp soil. Keep its edges under the roof. An exposed edge can catch rain and funnel it under the pad.
+Lay a waterproof groundsheet on dry ground. Tuck its edges under the roof so they cannot catch rain and funnel it underneath you.
 
-## Insulation below {#pad}
+## Put insulation beneath you {#pad}
 
-The green foam pad contains tiny gas-filled cells. The gas conducts heat poorly, and the cell walls keep it from circulating freely.
+Place a foam sleeping pad under your whole body. Air trapped in the green foam slows heat loss. A thin waterproof sheet alone offers little insulation.
 
-## Insulation around you {#bag}
+## Keep the sleeping bag dry {#bag}
 
-Lofty filling traps air. Your weight flattens the filling beneath you, thinning the insulating layer. That is why a pad matters even with a warm sleeping bag.
-
-## What does the R on a sleeping pad mean?
-
-An **R-value** measures resistance to heat flow. When you stack two sleeping pads, their R-values roughly add up. [Comparing sleeping pads, REI](https://www.rei.com/learn/expert-advice/sleeping-pads.html)
-
-> Stack a pad rated R = 2 on one rated R = 3 and the result is about **5**. That does not guarantee comfort at +5 °C. Your sleeping bag, clothing and the wind matter too.
+Your weight flattens the filling beneath you. Keep the pad in place even with a warm bag. Change out of wet clothes if you have dry ones.

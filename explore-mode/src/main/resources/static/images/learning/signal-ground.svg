@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Two separate requests seen from the air</title>
+  <rect width="390" height="400" rx="28" fill="#285347"/>
+  <rect x="410" width="390" height="400" rx="28" fill="#e4f2f6"/>
+  <g fill="none" stroke-width="3">
+    <path stroke="#467668" d="M0 227Q110 201 138 302M0 258Q77 224 109 304M266 0Q239 122 390 123M240 0Q211 136 390 152"/>
+    <path stroke="#c1dfe9" d="M410 114Q512 88 537 0M410 142Q529 118 564 0M800 239Q714 206 744 109M800 260Q677 228 723 109"/>
+  </g>
+  <path d="M93 48L195 268L297 48" stroke="#ffe075" stroke-width="45" fill="none"/>
+  <path d="M496 47L714 265M714 47L496 265" stroke="#163f4b" stroke-width="44"/>
+  <g text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="36">
+    <text x="195" y="359" fill="white">Help</text>
+    <text x="605" y="359" fill="#163f4b">Medical help</text>
+  </g>
+</svg>

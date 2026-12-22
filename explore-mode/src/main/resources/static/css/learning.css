@@ -540,7 +540,7 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
   max-width: none;
   margin-inline: 0;
 }
-#lesson-plant-safety .lesson-summary ul {
+#lesson-plant-safety .lesson-summary ol {
   margin: 0;
   padding-inline-start: 1.25em;
   font-size: 1.0625rem;
@@ -1327,4 +1327,29 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
     margin-inline: -12px;
   }
   .lesson-note:has(.lesson-panel) { gap: .75rem; }
+}
+
+.signal-practice {
+  max-width: 70ch;
+  margin-block: 1.5rem;
+
+  fieldset { border: 0; min-width: 0; padding: 0; margin: 0 0 1.5rem; }
+  legend { padding: 0; line-height: 1.4; font-weight: 650; margin-bottom: .5rem; }
+  label {
+    display: flex;
+    align-items: baseline;
+    gap: .65rem;
+    cursor: pointer;
+    padding: .7rem;
+    margin-top: .35rem;
+    border: 1px solid var(--lesson-line);
+    border-radius: .5rem;
+  }
+  input { accent-color: #145844; flex: none; }
+  label:focus-within { outline: 2px solid #145844; outline-offset: 2px; }
+  label:has(:checked) { background: #fff3de; }
+  label:has([value="correct"]:checked) { background: #e2f4ea; }
+  label:not(:has(:checked)) + p { display: none; }
+  label + p { margin: .5rem 0 1rem; }
+  button { font: inherit; padding: .6rem 1rem; color: white; background: #145844; border: 0; border-radius: .5rem; cursor: pointer; }
 }

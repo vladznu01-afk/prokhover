@@ -1,0 +1,39 @@
+prokhover:
+  explore:
+    lessons:
+      signal-for-help:
+        markdown: { en: explore/signal-for-help/call-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/signal-call.svg
+          width: 800
+          height: 400
+          alt:
+            en: A marked trail crosses a stream at a bridge. A pin marks the bend beyond it on the phone map.
+      signal-whistle:
+        markdown: { en: explore/signal-for-help/whistle-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/signal-whistle.svg
+          width: 800
+          height: 400
+          alt:
+            en: Three whistle blasts, a listening pause, then another group of three.
+      signal-light:
+        markdown: { en: explore/signal-for-help/light-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/signal-light.svg
+          width: 800
+          height: 400
+          alt:
+            en: Sunlight reflects from a mirror by day. A torch sends three short flashes, three long and three short at night.
+      signal-ground:
+        markdown: { en: explore/signal-for-help/ground-en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/signal-ground.svg
+          width: 800
+          height: 400
+          alt:
+            en: Two separate ground signals seen from above. V requests help. X requests medical help.

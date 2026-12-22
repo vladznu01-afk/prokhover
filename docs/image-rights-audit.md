@@ -763,3 +763,12 @@ Original SVG source files written for the article audit. Each filename is its so
 - [field](../src/main/resources/static/articles/sunflower-sun-among-plants/diagrams/field.svg) — The young bud turns west by evening while a mature flower stays facing east
 - [storage](../src/main/resources/static/articles/potato-sweet-potato-or-jerusalem-artichoke/diagrams/storage.svg) — Cut sections show the eyes on a potato, a tapered sweet potato root and the lobes of a Jerusalem artichoke
 - [ice](../src/main/resources/static/articles/winter-under-the-microscope/diagrams/ice.svg) — Snow grains joined by a narrow bridge, branching frost on glass and a floating layer of ice
+
+## Rescue signalling diagrams, 22 December 2026
+
+Original SVG source under `explore-mode/src/main/resources/static/images/learning/`, written directly for the requested English lessons. Each file contains its own vector geometry and system-font labels. No external artwork, embedded media, logos, characters, watermarks or traced illustrations. The supplied Craig Caudill text provided topic ideas only.
+
+- `signal-call.svg` shows a fictional Pine Trail bend and footbridge on a schematic phone map.
+- `signal-whistle.svg` pairs an original whistle drawing with two groups of three sound marks.
+- `signal-light.svg` shows reflected sunlight and the relative durations in SOS, based on the [NPS emergency plan](https://www.nps.gov/articles/gtgemergencyplan.htm).
+- `signal-ground.svg` illustrates the public [FAA survivor signal code](https://www.faa.gov/Air_Traffic/publications/media/AIM_Basic_w_Chg_1_dtd_8-7-25.pdf#page=474) using plain letter shapes on contrasting terrain.
