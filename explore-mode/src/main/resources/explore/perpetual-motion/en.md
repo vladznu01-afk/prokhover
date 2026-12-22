@@ -1,11 +1,17 @@
-# Why can’t a perpetual motion machine power a lamp forever?
+# Why can’t a perpetual motion machine keep a lamp lit?
 
-A perfectly balanced wheel in a vacuum with frictionless bearings could spin forever. Connect it to a generator and light a lamp, though, and the wheel slows down. **The lamp draws on the energy stored in the spinning wheel.** A perpetual motion machine would have to deliver useful work and return to its starting state every time, with no outside energy supply.
+Imagine a weight hanging from a cord. As it falls, the cord turns a small generator and a lamp lights up. When the weight reaches the floor, the lamp goes out. Could we save some of the electricity, use it to lift the weight and repeat the trick forever?
 
-## First law · Where does the energy go?
+**J stands for joule**, a unit of energy. Lift a 100-gram apple from the floor to a shelf one metre high. You’ve given it [about one joule of energy](https://serc.carleton.edu/integrate/teaching_materials/energy_sustain/student_materials/electricity_wor.html). A metre tells you how far you lifted the apple. A joule tells you how much energy you transferred to it.
 
-Imagine a weight on a cord wound around a generator shaft. As the weight falls, the shaft turns. The generator delivers **100 joules (J)** of electrical energy. A joule is a unit of energy. Give 20 J to a lamp and store the rest in an ideal battery. Now run the generator as a motor to wind the cord back up.
+Lift the same apple twice as high and it gains twice as much energy. Let it fall and that stored energy becomes energy of motion.
 
-Even with perfect equipment, the battery has only **100 − 20 = 80 J** left. Lifting the same weight twice as high takes twice as much energy, so it climbs just four fifths of the way back. Each replay of the drawing starts with a freshly raised weight.
+## First law · Follow the energy
 
-The [first law of thermodynamics](https://engineering.mit.edu/ask-an-engineer/is-it-possible-to-construct-a-perpetual-motion-machine/) says energy is conserved. The missing 20 J left as light and heat. With the lamp off, an ideal machine could reset itself, but then it would give us no light. A real motor would also warm its windings.
+Now imagine lifting a crate of 100 such apples onto that shelf. Together they gain about **100 J**. Let’s use that as the starting energy of the weight in the drawing. Give the machine every advantage. Nothing rubs, and the generator, battery and motor waste no energy.
+
+1. **On the way down**, the weight turns the generator. The lamp takes 20 J and gives off light and heat.
+2. **At the floor**, the battery holds the rest. That leaves 100 − 20 = **80 J**.
+3. **On the way up**, the motor uses those 80 J to rewind the cord. The weight reaches only four fifths of its starting height.
+
+That gap at the top is the price of lighting the lamp. The [first law of thermodynamics](https://engineering.mit.edu/ask-an-engineer/is-it-possible-to-construct-a-perpetual-motion-machine/) says energy cannot appear or disappear. Someone has to supply the missing 20 J to reset the machine, just as someone has to put the apple back on the shelf. Each replay starts after that reset.

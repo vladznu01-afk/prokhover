@@ -9,8 +9,7 @@
       <span th:each="field : ${task.translations[language.code]}" th:data-label="${field.key}" th:text="${field.value}"></span>
     </div>
   </template>
-  <section th:fragment="demonstration" class="lab-lesson" th:id="|${topic.urlSlug}-animation|" aria-labelledby="animation-heading">
-    <h2 id="animation-heading">Animation</h2>
+  <section th:fragment="demonstration" class="lab-lesson" th:id="|${topic.urlSlug}-animation|" th:aria-label="${topic.title[language.code]}">
     <p class="lab-intro" th:text="${laboratoryExperiment.labels['animation']}"></p>
     <div data-laboratory-demo></div>
   </section>

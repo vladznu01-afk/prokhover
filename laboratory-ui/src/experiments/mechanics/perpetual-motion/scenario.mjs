@@ -1,5 +1,3 @@
-import { outcomes } from './model.ts';
-export { defaults } from './model.ts';
-
-export const predictions = { restore: 0, engine: 240, cooling: 4 };
-export const read = (inputs, metric) => outcomes(inputs)[metric];
+export const defaults = { answer: 0 };
+export const predictions = { lamp: 2, lift: 1, engine: 3, cooler: 2 };
+export const read = inputs => inputs.answer;

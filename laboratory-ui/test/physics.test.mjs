@@ -7,7 +7,7 @@ import { craneMoment, travelTime, simulateCrane, standardCrane, startReach } fro
 import { millMotion, rollingDefaults, rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
 import { stitching } from '../src/experiments/mechanics/loom-and-sewing-machine/model.ts';
 import { flywheelDefaults, simulateFlywheel } from '../src/experiments/mechanics/flywheel/model.ts';
-import { outcomes, defaults as initialMotion, spin } from '../src/experiments/mechanics/perpetual-motion/model.ts';
+import { returnHeight, nextGap, spin } from '../src/experiments/mechanics/perpetual-motion/model.ts';
 import { simulate } from '../src/physics/simulation.ts';
 import { leverForces, simulateLever, standardLever } from '../src/experiments/mechanics/lever/model.ts';
 
@@ -167,21 +167,17 @@ test('the gearbox turns the two rolls in opposite directions and feeds the strip
   }
 });
 
-test('the ideal lift and reversible engine each account for every joule', () => {
-  for (let lamp = 0; lamp <= 40; lamp += 10) {
-    assert.equal(outcomes({ ...initialMotion, lamp }).lift + lamp, 100);
-  }
-  for (let sink = 120; sink <= 480; sink += 60) {
-    const { work, rejected } = outcomes({ ...initialMotion, sink });
-    assert.equal(work + rejected, 100);
-    assert.equal(rejected * 6, sink);
-    assert.ok(work < 100);
-  }
+test('spending one of five shares leaves a fifth of the lift unfinished', () => {
+  assert.equal(returnHeight(100), 80);
+  assert.equal(returnHeight(5), 4);
 });
 
-test('each cooling step leaves a positive temperature', () => {
-  assert.deepEqual([0, 1, 2, 3, 4, 5].map(steps => outcomes({ ...initialMotion, steps }).temperature),
-    [320, 160, 80, 40, 20, 10]);
+test('each cooling step leaves half the previous gap', () => {
+  let gap = 320;
+  for (const expected of [160, 80, 40, 20, 10]) {
+    gap = nextGap(gap);
+    assert.equal(gap, expected);
+  }
 });
 
 test('only the loaded rotor slows and half its initial speed leaves a quarter of the energy', () => {
