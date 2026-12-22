@@ -783,3 +783,10 @@ These four original Imagegen illustrations replace the retired campsite plates l
 | shelter-leaves.avif | exec-016aebe3-247d-4065-b269-89c8c7aa40f5 | Cutaway of dry leaf insulation compressed beneath a seated person |
 | shelter-frame.avif | exec-62673ed5-1f0f-43c1-aec4-94802a992910 | Bare sloping ridgepole, branch ribs and crosswise twigs |
 | shelter-cover.avif | exec-950a2dd7-6185-46cd-bff3-e52e312925cb | Leaf-covered emergency shelter and whistle at the open entrance |
+
+## Perpetual motion lesson, 22 December 2026
+
+- [Water returned in two trials](../explore-mode/src/main/resources/static/images/learning/water-return.svg) — Original SVG drawn in code from the five-litre example. Tank scales, bulb outlines and water levels were constructed from geometric primitives.
+- [Waterwheel demonstration and laboratory](../laboratory-ui/src/experiments/mechanics/perpetual-motion/index.tsx) — Original inline SVG showing a wheel, generator, lamp, pump and three water readings. It updates the previous project-owned tank and lamp scene. Quantities come from the adjacent simulation model.
+
+Both diagrams were authored for the requested replacement lesson. No external images, logos, characters, fonts or third-party assets were imported.

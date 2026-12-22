@@ -1,35 +1,29 @@
-# Can a waterwheel become a perpetual motion machine?
+# Why can’t a waterwheel power itself?
 
-Picture a house beside a stream. The stream turns a wheel, and a lamp lights up inside. One day the stream runs dry. **What if we caught the water below the wheel and pumped it back up?** The wheel itself could drive the pump.
+Five litres of water pour over a wheel and light a lamp. Could the wheel also run a pump that sends all five litres back up, keeping the lamp lit forever? **No. Every bit of energy the lamp uses leaves less for lifting water.**
 
-## Where it starts {#top}
+## Follow one litre
 
-We filled the upper tank. Lifting the water took work. Now all we have to do is open the tap and the water will rush down.
+Lift a litre of water onto a high shelf. Your arm does work against gravity. Tip the water onto a wheel below and the falling water can turn it. A generator on the axle turns that motion into electricity.
 
-## What lights the lamp {#wheel}
+To put the litre back on the shelf, a pump needs at least as much energy as the falling litre could give you. Send some electricity to a lamp and the pump comes up short.
 
-The stream pushes the blades. The wheel spins a generator, a device that turns motion into electricity. The lamp lights up.
+## Where did the other two litres go?
 
-## Why we need a pump {#pump}
+In the dim-lamp example above, **three litres reach the original height and two stay below**. You still have five litres. What changed is how much water can fall again.
 
-Water collects in the lower tank. Before it can fall on the wheel again, it has to go back up. The cross on the right marks where the pipe needs a pump.
+Imagine dividing the energy of the fall into five equal shares. At this height, each share could lift one litre with a perfect pump. In our model, friction and turbulence turn one share into heat. The dim lamp takes another share. That leaves three for lifting.
 
-## What changes when we switch on the lamp?
+## Switch off the light
 
-Imagine everything works perfectly. Nothing rubs or splashes. The falling water gives the wheel exactly enough energy to lift it back up.
+Now the pump can lift four litres. One still stays below because the machinery and moving water still warm up. These numbers illustrate one machine. Real pumps and generators vary.
 
-<figure class="lesson-steps pair">
-<figcaption>Same tank, two outcomes</figcaption>
-<div><strong>Lamp off</strong><span>The wheel drives only the pump. All the water returns to the top. We can start over, but the house is dark.</span></div>
-<div><strong>Lamp on</strong><span>Some of the wheel’s energy goes into lighting the house. The pump lifts less water. Next time, less water falls on the wheel.</span></div>
-</figure>
+Even if you could remove every loss, all five shares would be needed to restore the starting height. There would be nothing left to power a lamp. This is [conservation of energy](https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php). A [flywheel](/learning-mode/flywheel) can store energy for later, but it cannot create an extra share either.
 
-We can reuse the water. But the energy spent on light and on warming the lamp cannot also lift water. This is **conservation of energy** in action.
+## Why can a river keep a wheel turning?
 
-## What if we leave the light off?
+A river keeps bringing fresh water from higher ground. That incoming water supplies the energy, just as it does in a [hydroelectric power station](https://www.energy.gov/cmei/water/how-hydropower-works). Our machine has only the five litres we gave it.
 
-Rub your palms together. Friction warms them up. Parts rub together inside a real pump too, and the swirling water warms up slightly. Even with the lamp off, some water stays in the lower tank.
+A **perpetual motion machine** of this kind would have to deliver useful energy forever without an outside supply. Try connecting the battery in the lab below. You can get all five litres back and light the lamp.
 
-> **How can a mill on a river run for years?** Fresh water keeps arriving from higher ground. Our pump would have to lift the same water over and over.
-
-A perpetual motion machine would keep doing useful work forever without energy coming in from outside. Try lighting the lamp and returning all the water to the top. What will you need to connect?
+> **What changed?** Check the battery as well as the water. If the tank is full but the battery has less charge, the machine has used up part of its starting supply.

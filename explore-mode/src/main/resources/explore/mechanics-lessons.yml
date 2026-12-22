@@ -55,8 +55,8 @@ prokhover:
         markdown: { en: explore/perpetual-motion/en.md }
         layout: sequence
         illustration:
-          src: /images/learning/perpetual-water.avif
-          width: 900
-          height: 375
+          src: /images/learning/water-return.svg
+          width: 840
+          height: 340
           alt:
-            en: Water from the upper tank drives a wheel and collects below. The cross on the right marks where the return pipe needs a pump.
+            en: Both trials start with five litres at the top. Four litres return with the lamp off and three with a dim lamp.

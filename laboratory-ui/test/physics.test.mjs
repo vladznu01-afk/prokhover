@@ -155,7 +155,7 @@ test('a flywheel gains energy on the strong push and returns it over the weak pu
 
 test('a brighter lamp leaves less water upstairs, even an unlit lamp cannot refill the tank', () => {
   const upper = [0, 1, 2].map(lamp => waterLevels({ lamp, battery: 0 }).upper);
-  assert.ok(100 > upper[0] && upper[0] > upper[1] && upper[1] > upper[2]);
+  assert.deepEqual(upper, [4, 3, 2]);
 });
 
 test('one pass conserves water and the battery can restore the starting level', () => {
@@ -163,9 +163,9 @@ test('one pass conserves water and the battery can restore the starting level', 
     const { frames } = simulateWater({ lamp, battery });
     assert.equal(frames.length, 1);
     const { upper, lower } = frames[0];
-    assert.equal(upper + lower, 100);
+    assert.equal(upper + lower, 5);
     assert.ok(lower >= 0 && upper >= 0);
-    if (lamp === 1) assert.equal(upper === 100, battery === 2);
+    if (lamp === 1) assert.equal(upper, 3 + battery);
   }
 });
 
@@ -186,8 +186,8 @@ test('the gearbox turns the two rolls in opposite directions and feeds the strip
 test('water demonstration transfers the full tank and returns exactly the lab result', () => {
   const inputs = { lamp: 1, battery: 0 };
   const { frames } = waterCycle(inputs);
-  assert.deepEqual(frames[0], { upper: 100, lower: 0 });
-  assert.ok(frames.some(frame => frame.lower === 100));
-  assert.ok(frames.every(frame => frame.upper + frame.lower === 100));
-  assert.deepEqual(frames.at(-1), waterLevels(inputs));
+  assert.deepEqual(frames[0], { supply: 5, upper: 0, lower: 0 });
+  assert.deepEqual(frames[150], { supply: 2.5, upper: 1.5, lower: 1 });
+  assert.ok(frames.every(({ supply, upper, lower }) => Math.abs(supply + upper + lower - 5) < 1e-10));
+  assert.deepEqual(frames.at(-1), { supply: 0, ...waterLevels(inputs) });
 });
