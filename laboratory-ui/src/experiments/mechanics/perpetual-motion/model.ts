@@ -1,23 +1,23 @@
 export const defaults = { lamp: 1, battery: 0 };
+export const capacity = 5;
 
-// Fixed lift height: the share of the initial energy available for pumping
-// is also the share of water returned. Values illustrate one pass, not a real pump.
+// At fixed head each unit of energy can lift one litre. One unit becomes heat.
 export function waterLevels({ lamp, battery }: typeof defaults) {
-  const friction = 20;
-  const upper = Math.min(100, 100 - friction - lamp * 20 + battery * 20);
-  return { upper, lower: 100 - upper };
+  const upper = Math.min(capacity, capacity - 1 - lamp + battery);
+  return { upper, lower: capacity - upper };
 }
 
 export function simulateWater(inputs: typeof defaults) {
   return { frames: [waterLevels(inputs)], stepSeconds: 1 };
 }
 
-// Illustrate one transfer and return at constant flow. The lab grades only the final levels.
+// The upper reservoir is split into supply and return so each litre falls once.
+// The pump runs from the generator while water is flowing through the wheel.
 export function waterCycle(inputs: typeof defaults) {
-  const returned = waterLevels(inputs).upper;
-  const frames = Array.from({ length: 241 }, (_, i) => {
-    const upper = i <= 120 ? 100 * (120 - i) / 120 : returned * (i - 120) / 120;
-    return { upper, lower: 100 - upper };
+  const { upper, lower } = waterLevels(inputs);
+  const frames = Array.from({ length: 301 }, (_, i) => {
+    const fraction = i / 300;
+    return { supply: capacity * (1 - fraction), upper: upper * fraction, lower: lower * fraction };
   });
   return { frames, stepSeconds: 1 / 60 };
 }

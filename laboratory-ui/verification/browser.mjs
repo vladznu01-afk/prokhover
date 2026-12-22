@@ -59,11 +59,9 @@ async function verify(page, slug, tasks, language) {
   }
   assert.ok(await lab.locator('.lever-metrics dd').first().isVisible(), slug);
   const readings = await lab.locator('.lever-metrics dd').allInnerTexts();
-  if (tasks[0].scenario.wordReadings) {
-    assert.ok(readings.every(value => value.trim() && !/\d/.test(value)), slug);
-    assert.doesNotMatch(await lab.innerText(), /Дж|joule|\d+\s*J\b/i);
-  } else {
-    assert.ok(readings.some(value => /[0-9]/.test(value)), slug);
+  assert.ok(readings.some(value => /[0-9]/.test(value)), slug);
+  if (slug === 'perpetual-motion') {
+    assert.deepEqual(readings.map(value => value.replace(/\s/g, '')), ['5L', '0L']);
   }
   await lab.locator('button').click();
   await lab.locator('[data-task="' + tasks[0].id + '"]').waitFor();

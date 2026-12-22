@@ -7,29 +7,29 @@ prokhover:
         - id: lamp
           control: lamp
           metric: upper
-          target: 80
+          target: 4
           translations:
             en:
-              title: Light or water?
-              question: "Change the brightness of the lamp. Which setting lets the pump return the most water?"
-              hint: Dim the lamp and watch how high the water rises.
-              explanation: Switching off the lamp leaves more energy for the pump. Friction still keeps some water from returning.
+              title: Save water for the next turn
+              question: "The dim lamp leaves 3 L at the top. Which lamp setting gets 4 L back without a battery?"
+              hint: The pump and lamp share one supply. Try giving less to the lamp.
+              explanation: With the lamp off, four shares can lift water. One share still becomes heat.
         - id: refill
           control: battery
           metric: upper
-          target: 100
+          target: 5
           translations:
             en:
-              title: What if we help the pump?
-              question: "The lamp is back on. Use the battery to bring the water up to the dashed line. What tells you this is not perpetual motion?"
-              hint: Some water is still in the lower tank. Try giving the pump more help.
-              explanation: The tank is full again, but the battery has used some of its charge. It must supply energy again on every pass.
+              title: Find the missing energy
+              question: "The lamp is dim again. How much help from the battery brings all 5 L back up?"
+              hint: Low adds enough energy to lift one extra litre. How many litres are missing with the battery disconnected?
+              explanation: The battery supplied two extra shares. The water is back at its starting height, but the battery has less charge.
         translations:
           en:
             fallback: The brighter the lamp, the less water the pump returns.
             labels:
-              animation: Water flows down to drive the wheel. The pump sends only part of it back up because the lamp uses energy and the mechanism loses some to friction. Each repeat starts with a fresh full tank.
-              context: All the water starts in the upper tank. The picture shows where it ends up after one pass through the wheel.
+              animation: Follow the blue water from the left tank. The wheel turns a generator at its centre. Electricity travels along the gold line to the lamp and pump. The right tank catches the water pumped back to the starting height. Each replay starts with a fresh 5 L.
+              context: Each setting shows the result after one pass. Check how much of the original 5 L reached the return tank.
               lamp: Lamp brightness
               battery: Battery assistance
               off: "Off"
@@ -38,15 +38,8 @@ prokhover:
               disconnected: Disconnected
               weak: Low
               strong: High
-              start: At the start
-              after: After pumping
-              top: Upper tank
-              bottom: Lower tank
-              upper: Upper tank
-              lower: Lower tank
-              full: Full
-              almost: Almost full
-              partial: Over half full
-              low: Under half full
-              left: Water remains
-              empty: Empty
+              supply: Supply
+              upper: Returned
+              lower: Left below
+              pump: Pump
+              litre: L
