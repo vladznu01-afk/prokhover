@@ -297,9 +297,9 @@ prokhover:
             lesson: simple-tools
             follow-up-lessons: [tools-spear, tools-axe, tools-drill]
           - slug: simple-housing
-            title: { en: "Simple Housing" }
+            title: { en: "Emergency Shelter" }
             lesson: simple-housing
-            follow-up-lessons: [housing-tarp, housing-bed, housing-check]
+            follow-up-lessons: [housing-bed, housing-frame, housing-check]
           - slug: signal-for-help
             title: { en: "How to Signal for Help" }
             lesson: signal-for-help

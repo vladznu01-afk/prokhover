@@ -1,15 +1,15 @@
-# Check for leaks before you settle in
+# Stay warm and easy to find
 
-The drawing shows rain falling clear of the bed. If you still find moisture inside, use its location to decide what to change.
+A roof the colour of the forest blends into the ground. Before you settle inside, make sure rescuers can still spot you.
 
-## Where is it wet?
+## Cover the frame and keep the exit clear
 
-| Wet spot | What to do |
-| --- | --- |
-| Under the pad | Check the groundsheet edges. If runoff crosses the bed, move to higher safe ground. |
-| At your feet | Move the bag away from wet fabric and adjust the tarp to block wind-driven rain. |
-| Droplets across the roof underside | Moisture from the air and your breath may be condensing. Leave room for air to circulate. |
+Spread loose dry leaves over both slopes. Lay light twigs across them to stop gusts stripping them away. Keep the entrance open and check that the frame stays steady under the covering. Leaves slow the wind but can leak in sustained rain.
 
-Store food and rubbish outside your sleeping area according to local wildlife rules. Keep your pack ready in case you need to move.
+Keep flames and stoves away. Dry leaves ignite easily, and burning fuel inside a shelter can cause [carbon monoxide poisoning](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment).
 
-> **Keep stoves outside.** Cook in the open away from the tarp. Burning fuel in a tent or enclosed shelter can cause a build-up of poisonous carbon monoxide. It has no colour or smell. [CPSC camping safety](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment)
+## Help rescuers close the distance
+
+Keep your phone and whistle within reach. Leave something bright in plain view near the entrance without giving up clothing you need for warmth. If you hear searchers nearby, give three whistle blasts, pause to listen and repeat. [National Park Service signalling advice](https://www.nps.gov/articles/gtgemergencyplan.htm)
+
+If water starts crossing the floor, leave the runoff path. Tell rescuers about the move as soon as you can.

@@ -135,6 +135,7 @@ class SeoTests {
     fun `multi-part lessons render all spreads in reading order`() {
         val expected = mapOf(
             "simple-tools" to listOf("simple-tools", "tools-spear", "tools-axe", "tools-drill"),
+            "simple-housing" to listOf("simple-housing", "housing-bed", "housing-frame", "housing-check"),
             "signal-for-help" to listOf("signal-for-help", "signal-whistle", "signal-light", "signal-ground"),
             "soap" to listOf("soap", "soap-molecule", "soap-history", "soap-making")
         )
