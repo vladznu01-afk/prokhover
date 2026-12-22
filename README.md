@@ -94,4 +94,6 @@ ssh prokhover-vps ./deploy.sh
 
 The VPS keeps a Git checkout in `/opt/prokhover/source`. The script fast-forwards `main`, builds the JAR with a lower CPU scheduling weight than the live site, and restarts the systemd service. It checks the English homepage, the sitemap, an interactive lesson, and the main stylesheet. If the new version fails these checks, the script restores the previous running version. On the VPS, `journalctl -u prokhover -n 30 --no-pager` shows the latest application logs.
 
+After the application passes health checks, the VPS compares each public magazine and IT article with the anonymous HTML served locally. This also runs when the requested revision is already active. A mismatch, unexpected redirect or cache override fails verification and leaves the healthy service running. Check the reported paths and the Cloudflare cache rules. Keep HTML on the origin’s no-store policy. Run `ssh prokhover-vps ./deploy.sh` again to verify after a fix. This check covers the Cloudflare location serving the VPS.
+
 The systemd and Caddy configurations are in `deploy/`. Caddy serves the public HTTPS domain and forwards requests to Spring Boot on `127.0.0.1:8080`.
