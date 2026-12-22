@@ -807,3 +807,7 @@ The files contain the source geometry and animation instructions. No external ar
 ## Energy predictions, 22 December 2026
 
 [Perpetual motion scenes](../laboratory-ui/src/experiments/mechanics/perpetual-motion/scenes.tsx) replace the bar charts with four original interactive SVG diagrams. The task was to show a lamp drawing energy from a wheel, a battery lifting a weight, a steam pipe warming a tank and a shrinking temperature gap. Drawn with paths, circles and rectangles in source code, reusing the lesson’s own wheel and bulb shapes. No external artwork, image references, characters or watermarks.
+
+## One lamp or two?
+
+The [energy comparison](../laboratory-ui/src/experiments/mechanics/perpetual-motion/scenes.tsx) replaces the battery diagram with two original SVG winches, matching weights and the existing Prokhover bulb. Drawn in code to compare how fast equal weights descend under different electrical loads. No external imagery, logos, characters or watermarks.

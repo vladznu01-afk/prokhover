@@ -40,9 +40,15 @@ async function verify(page, slug, tasks, language) {
       await answers.nth(task.prediction % 3).press('Enter');
       await lab.locator('[data-result=retry]').waitFor();
       assert.ok((await lab.innerText()).includes(task.translations[language].hint));
-      assert.notEqual(await lab.locator('svg').innerHTML(), before);
+      if (task.id === 'lift') {
+        assert.equal(await lab.locator('svg').innerHTML(), before);
+        await answers.nth(2).press('Space');
+        assert.ok((await lab.innerText()).includes(task.translations[language].hint3));
+        assert.equal(await lab.locator('svg').innerHTML(), before);
+      }
       await answers.nth(task.prediction - 1).click();
       await lab.locator('[data-result=solved]').waitFor();
+      assert.notEqual(await lab.locator('svg').innerHTML(), before);
       assert.ok((await lab.innerText()).includes(task.translations[language].explanation));
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     }

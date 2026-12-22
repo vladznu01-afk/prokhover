@@ -15,3 +15,7 @@ Now imagine lifting a crate of 100 such apples onto that shelf. Together they ga
 3. **On the way up**, the motor uses those 80 J to rewind the cord. The weight reaches only four fifths of its starting height.
 
 That gap at the top is the price of lighting the lamp. The [first law of thermodynamics](https://engineering.mit.edu/ask-an-engineer/is-it-possible-to-construct-a-perpetual-motion-machine/) says energy cannot appear or disappear. Someone has to supply the missing 20 J to reset the machine, just as someone has to put the apple back on the shelf. Each replay starts after that reset.
+
+## What changes if we add a second lamp?
+
+Imagine using the whole fall to power the lights. A brighter room comes at a cost. Each lamp needs energy every second it shines. The weight starts with the same energy as before, so how long can it keep both lamps lit?

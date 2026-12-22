@@ -1,5 +1,5 @@
 import type { Copy } from '../../../format';
-import { available, nextGap, returnHeight, shares, spin } from './model';
+import { dropFraction, nextGap, spin } from './model';
 
 const style = { display: 'block', maxWidth: 620, margin: 'auto' };
 
@@ -61,22 +61,32 @@ export function EnergyPath({ id, copy, revealed }: { id: string; copy: Copy; rev
       <text x="310" y="218">{revealed ? copy.light : copy.lamp}</text>
     </>}
     {id === 'lift' && <>
-      <path d="M34 70H193M34 195H193" stroke="#567676" strokeWidth="3" strokeDasharray="6 6"/>
-      <text x="113" y="43">{copy.start}</text>
-      <path d="M113 56V195" stroke="#819995" strokeWidth="3" className="energy-cord"
-        strokeDasharray="139" strokeDashoffset={revealed ? returnHeight(125) : 0}/>
-      <g className="energy-weight" style={{transform: `translateY(${revealed ? -returnHeight(125) : 0}px)`}}>
-        <rect x="69" y="177" width="88" height="36" rx="6" fill="#166552"/>
-        <path d="M84 195H142" stroke="white" strokeWidth="3"/>
-      </g>
-      <text x="299" y="43">{revealed ? copy.spent : copy.battery}</text>
-      <rect x="207" y="62" width="184" height="58" rx="7" stroke="#163a3c" strokeWidth="4" fill="white"/>
-      <path d="M396 78V104" stroke="#163a3c" strokeWidth="8"/>
-      {Array.from({ length: shares }, (_, i) =>
-        <rect key={i} x={215 + i * 34} y="70" width="30" height="42" rx="3"
-          fill={i < available ? '#16866c' : '#e1e9e7'}/>)}
-      <g transform="translate(260 180) scale(.7)"><Bulb lit/></g>
-      <text x="339" y="189">{copy.lamp}</text>
+      <path d="M210 15V237" stroke="#ccdfda" strokeWidth="2"/>
+      {[1, 2].map(lamps => {
+        const drop = dropFraction(lamps, revealed ? 0.5 : 0);
+        const travel = 108 * drop;
+        return <g key={lamps} transform={`translate(${(lamps - 1) * 210} 0)`}>
+          <text x="105" y="32">{lamps === 1 ? copy.single : copy.double}</text>
+          <path d="M14 101H96M14 155H96" stroke="#789b94" strokeWidth="2" strokeDasharray="5 6"/>
+          <path d="M14 226H96" stroke="#34575c" strokeWidth="5"/>
+          <path d="M55 64H169V118" fill="none" stroke="#487679" strokeWidth="4"/>
+          {lamps === 2 && <path d="M113 64V118" stroke="#487679" strokeWidth="4"/>}
+          <circle cx="55" cy="64" r="17" fill="#c6e8df" stroke="#164f47" strokeWidth="4"/>
+          <circle cx="55" cy="64" r="6"/>
+          <path d="M38 64V209" stroke="#34575c" strokeWidth="3" className="energy-cord"
+            strokeDasharray="145" strokeDashoffset={108 - travel}/>
+          <g className="energy-weight" style={{ transform: `translateY(${travel}px)` }}>
+            <rect x="12" y="86" width="52" height="30" rx="6" fill="#166552"/>
+            <path d="M22 101H54" stroke="white" strokeWidth="3"/>
+          </g>
+          <g>
+            {[...Array(lamps)].map((_, i) => <g key={i} transform={`translate(${169 - i*56} 119) scale(.5)`}>
+              <Bulb lit={false}/>
+              <g className={drop === 1 ? 'lamps-out' : undefined}><Bulb lit/></g>
+            </g>)}
+          </g>
+        </g>;
+      })}
     </>}
     {id === 'engine' && <>
       <rect x="25" y="99" width="95" height="87" rx="16" stroke="#93522a" fill="#ffca90" strokeWidth="4"/>

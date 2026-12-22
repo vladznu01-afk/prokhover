@@ -7,7 +7,7 @@ import { craneMoment, travelTime, simulateCrane, standardCrane, startReach } fro
 import { millMotion, rollingDefaults, rollingMill } from '../src/experiments/mechanics/gearbox-and-rolling-mill/model.ts';
 import { stitching } from '../src/experiments/mechanics/loom-and-sewing-machine/model.ts';
 import { flywheelDefaults, simulateFlywheel } from '../src/experiments/mechanics/flywheel/model.ts';
-import { returnHeight, nextGap, spin } from '../src/experiments/mechanics/perpetual-motion/model.ts';
+import { dropFraction, nextGap, spin } from '../src/experiments/mechanics/perpetual-motion/model.ts';
 import { simulate } from '../src/physics/simulation.ts';
 import { leverForces, simulateLever, standardLever } from '../src/experiments/mechanics/lever/model.ts';
 
@@ -167,9 +167,13 @@ test('the gearbox turns the two rolls in opposite directions and feeds the strip
   }
 });
 
-test('spending one of five shares leaves a fifth of the lift unfinished', () => {
-  assert.equal(returnHeight(100), 80);
-  assert.equal(returnHeight(5), 4);
+test('two equal lamps draw down the same energy in half the time', () => {
+  for (const lamps of [1, 2]) {
+    assert.equal(dropFraction(lamps, 0), 0);
+    assert.equal(dropFraction(lamps, 1), 1);
+  }
+  assert.equal(dropFraction(1, 0.5), 0.5);
+  assert.equal(dropFraction(2, 0.5), 1);
 });
 
 test('each cooling step leaves half the previous gap', () => {

@@ -23,13 +23,14 @@ prokhover:
           target: 1
           translations:
             en:
-              title: Wind the cord back up
-              question: A falling weight lights the lamp and charges a battery. The lamp uses one share out of five. How high can the battery lift the weight?
-              option1: Part of the way up.
-              option2: Back to the starting line.
-              option3: Higher than it started.
-              hint: Count the green shares left in the battery. It takes all five to reach the starting line.
-              explanation: Four shares remain. Even a perfect motor can lift the weight only four fifths of the way back.
+              title: One lamp or two?
+              question: Two identical weights start at the same height. One powers a single lamp. The other powers two equally bright lamps of the same kind. Which weight reaches the floor first?
+              option1: The one powering two lamps.
+              option2: They finish together.
+              option3: The one powering one lamp.
+              hint: Both weights start with the same energy. Which setup uses more of it each second?
+              hint3: Each lamp shines just as brightly as before. Think about how much energy both lamps together need each second.
+              explanation: Two lamps use twice as much energy each second. In this ideal setup their weight reaches the floor while the other is only halfway down.
         - id: engine
           control: answer
           metric: result
@@ -70,8 +71,8 @@ prokhover:
               wheel: Wheel
               lamp: Lamp
               light: Light and heat
-              start: Start
-              battery: Battery
+              single: One lamp
+              double: Two lamps
               boiler: Boiler
               piston: Piston
               water: Water
@@ -79,11 +80,10 @@ prokhover:
               zero: Absolute zero
               before: Before
               after: After
-              spent: Used for lift
               lampBefore: A wheel turns beside a lamp with its switch open.
               lampAfter: Closing the switch lights the lamp and slows the wheel.
-              liftBefore: The weight is down. Four of the five battery segments are green.
-              liftAfter: The four green shares have lifted the weight just short of the starting line.
+              liftBefore: Equal weights hang at the same height. The left generator powers one lamp and the right powers two.
+              liftAfter: The weight on the right has reached the floor. Both its lamps are off. The left weight is halfway down and its lamp is still lit.
               engineBefore: A pipe runs from the piston through a water tank.
               engineAfter: The tank around the pipe has warmed up.
               coolerBefore: The blue strip shows the distance from absolute zero before cooling.

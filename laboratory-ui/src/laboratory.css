@@ -650,12 +650,14 @@
 .prediction-buttons button[aria-disabled=true][aria-pressed=true] { background: #176551; color: white; }
 .lab-feedback[data-result=previous] { border-color: #487a67; background: #eff6f4; }
 
+.lamps-out { opacity: 0; }
 @media (prefers-reduced-motion: no-preference) {
+  .lamps-out { transition: opacity 0s 1.6s; }
   .energy-wheel { animation: wheel-turn 2s linear infinite; }
   .energy-wheel.slowing { animation-play-state: paused; }
   .energy-wheel .coast { animation: wheel-stop 2s cubic-bezier(.333,.667,.667,1) forwards; }
-  .energy-cord { transition: stroke-dashoffset 1.1s ease-out; }
-  .energy-weight { transition: transform 1.1s ease-out; }
+  .energy-cord { transition: stroke-dashoffset 1.6s linear; }
+  .energy-weight { transition: transform 1.6s linear; }
 }
 @keyframes wheel-turn { to { transform: rotate(360deg); } }
 @keyframes wheel-stop { to { transform: rotate(180deg); } }

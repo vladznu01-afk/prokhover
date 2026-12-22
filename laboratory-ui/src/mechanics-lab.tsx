@@ -32,7 +32,7 @@ type MechanicsProps<Settings, State> = {
 type PredictionProps = {
   challenges: Challenge[];
   copy: Copy;
-  prediction: (task: Challenge, revealed: boolean) => ReactNode;
+  prediction: (task: Challenge, attempted: boolean, solved: boolean) => ReactNode;
 };
 
 export function MechanicsLab<Settings extends Record<string, number>, State>(props: MechanicsProps<Settings, State> | PredictionProps) {
@@ -186,7 +186,7 @@ function PredictionLab({ challenges, copy, prediction }: PredictionProps) {
       <p ref={question} tabIndex={-1} id="lab-question">{task.labels.question}</p>
     </div>
     <div className="lever-lab-layout">
-      {prediction(task, answer !== undefined)}
+      {prediction(task, answer !== undefined, solved)}
       <div ref={buttons} className="prediction-buttons" role="group" aria-labelledby="lab-question">
         {[1, 2, 3].map(n => <button key={n} type="button" aria-pressed={answer === n}
           aria-disabled={solved} onClick={() => { if (!solved) setAnswer(n); }}>
@@ -199,7 +199,7 @@ function PredictionLab({ challenges, copy, prediction }: PredictionProps) {
       {answer !== undefined
         ? <div className="lab-feedback" data-result={solved ? 'solved' : 'retry'}>
             <strong>{solved ? copy.result : copy.retry}</strong>
-            <p>{solved ? task.labels.explanation : task.labels.hint}</p>
+            <p>{solved ? task.labels.explanation : task.labels['hint' + answer] ?? task.labels.hint}</p>
           </div>
         : previous && <p className="lab-feedback" data-result="previous">{previous}</p>}
     </div>
