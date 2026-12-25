@@ -1,0 +1,12 @@
+prokhover:
+  explore:
+    lessons:
+      dentistry:
+        markdown: { en: explore/dentistry/en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/dentistry-egypt.avif
+          width: 1536
+          height: 1024
+          alt:
+            en: Imagined dental examination in ancient Egypt beside an enlarged reconstruction of two molars joined by fine gold wire.

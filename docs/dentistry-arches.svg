@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2250" viewBox="0 0 600 900">
+<defs>
+<radialGradient id="gum"><stop stop-color="#ffe4d8"/><stop offset=".77" stop-color="#e7a190"/><stop offset="1" stop-color="#bd7062"/></radialGradient>
+<radialGradient id="tooth" cx=".43" cy=".37" r=".64"><stop stop-color="#faedd2"/><stop offset=".6" stop-color="#fffef5"/><stop offset=".84" stop-color="#f2e1c2"/><stop offset="1" stop-color="#c4986b"/></radialGradient>
+<g id="arch">
+<path d="M70 429 Q71 46 300 46 Q529 46 530 429 Q500 445 455 426 Q300 350 145 426 Q100 445 70 429" fill="url(#gum)" stroke="#ac6559" stroke-width="2"/>
+<path d="M148 380 Q162 150 300 150 Q438 150 452 380" fill="none" stroke="#9a4d46" opacity=".35" stroke-width="3"/>
+</g>
+<g id="incisor"><path d="M-24 -11 Q-22 -19 0 -17 Q22 -19 24 -11 Q22 18 0 19 Q-22 18 -24 -11Z"/><path d="M-18 -6 Q0 -1 18 -6 M-15 0 Q0 17 15 0" fill="none" stroke="#c7a679"/></g>
+<g id="canine"><path d="M-23 -7 Q-24 -15 0 -23 Q24 -15 23 -7 Q19 21 0 24 Q-19 21 -23 -7Z"/><path d="M-17 -3 L0 -12 L17 -3 M0 -12 V14" fill="none" stroke="#b9956d"/></g>
+<g id="premolar"><path d="M-23 -2 C-29 -37 29 -37 23 -2 Q23 28 0 26 Q-23 28 -23 -2Z"/><path d="M-16 -5 Q0 5 16 -5 M-14 5 Q0 -2 14 5 M-10 -2 L-16 6 M10 -2 L16 6" fill="none" stroke="#ac875e"/></g>
+<g id="molar"><path d="M-30 -4 Q-32 -30 -6 -27 Q26 -33 29 -9 Q36 24 12 28 Q-28 35 -30 10Z"/><path d="M-21 -8 L-12 0 L0 -2 L12 3 L21 -6 M-12 0 L-19 9 M12 3 L19 11 M0 -2 L-5 -17 M0 -2 L5 18" fill="none" stroke="#ae8054" stroke-width="2"/></g></defs>
+<use href="#arch"/><use href="#arch" transform="translate(0 900) scale(1 -1)"/><use href="#incisor" transform="translate(274 86) scale(-1 1) rotate(5) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#incisor" transform="translate(226 97) scale(-1 1) rotate(20) scale(0.9)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#canine" transform="translate(183 123) scale(-1 1) rotate(41) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#premolar" transform="translate(149 165) scale(-1 1) rotate(62) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#premolar" transform="translate(129 215) scale(-1 1) rotate(73) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(117 272) scale(-1 1) rotate(81) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(110 336) scale(-1 1) rotate(85) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(107 398) scale(-1 1) rotate(89) scale(0.9)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#incisor" transform="translate(326 86) scale(1 1) rotate(5) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#incisor" transform="translate(374 97) scale(1 1) rotate(20) scale(0.9)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#canine" transform="translate(417 123) scale(1 1) rotate(41) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#premolar" transform="translate(451 165) scale(1 1) rotate(62) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#premolar" transform="translate(471 215) scale(1 1) rotate(73) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(483 272) scale(1 1) rotate(81) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(490 336) scale(1 1) rotate(85) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(493 398) scale(1 1) rotate(89) scale(0.9)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#incisor" transform="translate(274 814) scale(-1 -1) rotate(5) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#incisor" transform="translate(226 803) scale(-1 -1) rotate(20) scale(0.9)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#canine" transform="translate(183 777) scale(-1 -1) rotate(41) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#premolar" transform="translate(149 735) scale(-1 -1) rotate(62) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#premolar" transform="translate(129 685) scale(-1 -1) rotate(73) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(117 628) scale(-1 -1) rotate(81) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(110 564) scale(-1 -1) rotate(85) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(107 502) scale(-1 -1) rotate(89) scale(0.9)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#incisor" transform="translate(326 814) scale(1 -1) rotate(5) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#incisor" transform="translate(374 803) scale(1 -1) rotate(20) scale(0.9)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#canine" transform="translate(417 777) scale(1 -1) rotate(41) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#premolar" transform="translate(451 735) scale(1 -1) rotate(62) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#premolar" transform="translate(471 685) scale(1 -1) rotate(73) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(483 628) scale(1 -1) rotate(81) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(490 564) scale(1 -1) rotate(85) scale(1)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+<use href="#molar" transform="translate(493 502) scale(1 -1) rotate(89) scale(0.9)" fill="url(#tooth)" stroke="#825f44" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

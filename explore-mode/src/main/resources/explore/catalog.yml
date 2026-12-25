@@ -92,7 +92,7 @@ prokhover:
             locked: true
           - slug: dentistry
             title: { en: "Dentistry" }
-            locked: true
+            lesson: dentistry
           - slug: childbirth
             title: { en: "Childbirth" }
             locked: true

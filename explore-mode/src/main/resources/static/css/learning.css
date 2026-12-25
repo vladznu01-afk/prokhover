@@ -722,21 +722,21 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
 }
 
 /* A reading column with drawings that the text flows around. */
-:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-figure img { aspect-ratio: auto; }
-:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary { max-width: 76ch; margin-inline: auto; }
-:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary > div { display: flow-root; }
-:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary > .lesson-subheading {
+:is(#lesson-healing-herbs, #lesson-penicillin, #lesson-dentistry) .lesson-figure img { aspect-ratio: auto; }
+:is(#lesson-healing-herbs, #lesson-penicillin, #lesson-dentistry) .lesson-summary { max-width: 76ch; margin-inline: auto; }
+:is(#lesson-healing-herbs, #lesson-penicillin, #lesson-dentistry) .lesson-summary > div { display: flow-root; }
+:is(#lesson-healing-herbs, #lesson-penicillin, #lesson-dentistry) .lesson-summary > .lesson-subheading {
   font-size: clamp(1.5rem, 2.6vw, 2rem);
   font-weight: 400;
 }
-:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary h3 {
+:is(#lesson-healing-herbs, #lesson-penicillin, #lesson-dentistry) .lesson-summary h3 {
   clear: both;
   margin: 0 0 .5rem;
   padding-top: 1.25rem;
   font-size: 1.25rem;
   line-height: 1.25;
 }
-:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary ul {
+:is(#lesson-healing-herbs, #lesson-penicillin, #lesson-dentistry) .lesson-summary ul {
   padding-inline-start: 1.4em;
   font-size: 1.0625rem;
   line-height: 1.6;
@@ -1403,4 +1403,27 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
   label:not(:has(:checked)) + p { display: none; }
   label + p { margin: .5rem 0 1rem; }
   button { font: inherit; padding: .6rem 1rem; color: white; background: #145844; border: 0; border-radius: .5rem; cursor: pointer; }
+}
+
+/* Keep the labels aligned with the dental illustrations at every width. */
+#lesson-dentistry .lesson-figure { max-width: 720px; }
+.dental-section, .dental-arches {
+  position: relative;
+  margin-inline: auto;
+  max-width: 620px;
+}
+.dental-section img { width: 62.5%; margin-inline: auto; }
+.dental-section svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dental-section text {
+  fill: #164e43;
+  font: 500 25px system-ui, sans-serif;
+}
+.dental-arches { max-width: 480px; container-type: inline-size; }
+.dental-arches span {
+  white-space: nowrap;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  color: #164e43;
+  font: 600 4.7cqw/1 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
 }
