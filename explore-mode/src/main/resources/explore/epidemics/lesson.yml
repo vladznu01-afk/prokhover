@@ -1,0 +1,12 @@
+prokhover:
+  explore:
+    lessons:
+      epidemics:
+        markdown: { en: explore/epidemics/en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/epidemics-map.avif
+          width: 1536
+          height: 1024
+          alt:
+            en: Hypothetical spread across the Atlantic. A red arrow connects clusters of cases in eastern North America and western Europe.

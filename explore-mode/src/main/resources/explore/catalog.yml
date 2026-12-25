@@ -98,7 +98,7 @@ prokhover:
             locked: true
           - slug: epidemics
             title: { en: "Epidemics" }
-            locked: true
+            lesson: epidemics
           - slug: x-ray
             title: { en: "X-ray Examination" }
             locked: true
