@@ -722,21 +722,21 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
 }
 
 /* A reading column with drawings that the text flows around. */
-#lesson-healing-herbs .lesson-figure img { aspect-ratio: auto; }
-#lesson-healing-herbs .lesson-summary { max-width: 76ch; margin-inline: auto; }
-#lesson-healing-herbs .lesson-summary > div { display: flow-root; }
-#lesson-healing-herbs .lesson-summary > .lesson-subheading {
+:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-figure img { aspect-ratio: auto; }
+:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary { max-width: 76ch; margin-inline: auto; }
+:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary > div { display: flow-root; }
+:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary > .lesson-subheading {
   font-size: clamp(1.5rem, 2.6vw, 2rem);
   font-weight: 400;
 }
-#lesson-healing-herbs .lesson-summary h3 {
+:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary h3 {
   clear: both;
   margin: 0 0 .5rem;
   padding-top: 1.25rem;
   font-size: 1.25rem;
   line-height: 1.25;
 }
-#lesson-healing-herbs .lesson-summary ul {
+:is(#lesson-healing-herbs, #lesson-penicillin) .lesson-summary ul {
   padding-inline-start: 1.4em;
   font-size: 1.0625rem;
   line-height: 1.6;
@@ -744,7 +744,7 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
 
 :is(.lesson-wrap-figure, .lesson-wide-figure) { margin: 0 0 1rem; }
 :is(.lesson-wrap-figure, .lesson-wide-figure) img { display: block; width: 100%; height: auto; }
-.lesson-wide-figure figcaption {
+:is(.lesson-wide-figure, .lesson-wrap-figure) figcaption {
   margin-top: 8px;
   color: var(--lesson-muted);
   font: 400 .875rem/1.5 system-ui, sans-serif;

@@ -826,3 +826,12 @@ Original ImageGen illustrations for `explore-mode/src/main/resources/static/imag
 - [herbal-books.avif](../explore-mode/src/main/resources/static/images/learning/herbal-books.avif) — `exec-0fe27dca-d95b-432a-b127-6ff79eb096b1.png`. Imagine three herbals as a parchment codex, bamboo slips and thread-bound books.
 - [saw-palmetto.avif](../explore-mode/src/main/resources/static/images/learning/saw-palmetto.avif) — `exec-393291a3-a0ca-404a-985c-2c19376f5685.png`. Draw Serenoa repens with fruit in Florida pine flatwoods.
 - [dandelion-remedy.avif](../explore-mode/src/main/resources/static/images/learning/dandelion-remedy.avif) — `exec-d9413306-25e9-495f-a9bf-df4477162c06.png`. Show a whole dandelion, old glass bottles and hands crushing leaves in a mortar.
+
+### Penicillin
+
+Original ImageGen illustrations for `explore-mode/src/main/resources/static/images/learning/`. Text prompts requested hand-coloured textbook engravings on transparent backgrounds, without lettering. No uploaded or third-party reference images. The historical objects are imagined and the cell comparison is schematic. Reviewed on white for visible copied elements, characters, branding and watermarks. None seen. Exported as AVIF with alpha.
+
+- [penicillin-vials.avif](../explore-mode/src/main/resources/static/images/learning/penicillin-vials.avif) — `exec-e26e1793-d804-447b-ba1b-66482d539cf3.png`. Three wartime-style vials of powder on a laboratory notebook with a fountain pen.
+- [penicillin-mould.avif](../explore-mode/src/main/resources/static/images/learning/penicillin-mould.avif) — `exec-2b92edfc-c112-462b-b41f-220d6becad2d.png`. A period microscope and blue-green mould on citrus fruit, an illustrative still life.
+- [penicillin-forms.avif](../explore-mode/src/main/resources/static/images/learning/penicillin-forms.avif) — `exec-5750f9a4-aaac-4f85-9873-a9aeaa730fe7.png`. Compare capsules and an injection vial beside a pharmacy bottle.
+- [penicillin-wall.avif](../explore-mode/src/main/resources/static/images/learning/penicillin-wall.avif) — `exec-9484fcad-b9d1-4b15-9b4f-890505e71cf9.png`. Compare a cell enclosed by a mesh wall with a cell whose membrane bulges through a gap. Trimmed transparent vertical margins.

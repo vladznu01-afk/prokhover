@@ -1,0 +1,12 @@
+prokhover:
+  explore:
+    lessons:
+      penicillin:
+        markdown: { en: explore/penicillin/en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/penicillin-vials.avif
+          width: 1536
+          height: 1024
+          alt:
+            en: Three glass vials containing small amounts of penicillin powder on a laboratory notebook beside a fountain pen.

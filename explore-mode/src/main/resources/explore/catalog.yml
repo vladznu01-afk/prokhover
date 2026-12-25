@@ -83,7 +83,7 @@ prokhover:
             locked: true
           - slug: penicillin
             title: { en: "Penicillin" }
-            locked: true
+            lesson: penicillin
           - slug: surgery
             title: { en: "Surgery" }
             locked: true
