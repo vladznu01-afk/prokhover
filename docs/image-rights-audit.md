@@ -811,3 +811,18 @@ The files contain the source geometry and animation instructions. No external ar
 ## One lamp or two?
 
 The [energy comparison](../laboratory-ui/src/experiments/mechanics/perpetual-motion/scenes.tsx) replaces the battery diagram with two original SVG winches, matching weights and the existing Prokhover bulb. Drawn in code to compare how fast equal weights descend under different electrical loads. No external imagery, logos, characters or watermarks.
+
+### Healing Herbs
+
+Original ImageGen illustrations for `explore-mode/src/main/resources/static/images/learning/`, made from the author's written briefs in a pen-and-watercolour botanical style. No reference images were supplied to the model. The [USDA profile](https://www.fs.usda.gov/nsl/Wpsm/Serenoa.pdf) was consulted for saw palmetto identification. Historic scenes are imagined. Reviewed all ten for recognisable copied elements, characters, logos and watermarks. None seen. Converted the complete PNGs to AVIF.
+
+- [healing-herbs-papyrus.avif](../explore-mode/src/main/resources/static/images/learning/healing-herbs-papyrus.avif) — `exec-ebb95d87-f0d7-406f-93a3-4517973aeec0.png`. Paint aloe, plantain, juniper, castor bean and chamomile across a sheet of papyrus.
+- [echinacea.avif](../explore-mode/src/main/resources/static/images/learning/echinacea.avif) — `exec-57b8eda2-62ef-439f-ab73-49279a70bdd2.png`. Draw two purple coneflowers and their leaves in portrait format.
+- [chamomile-tea.avif](../explore-mode/src/main/resources/static/images/learning/chamomile-tea.avif) — `exec-ad290faf-4f89-496c-a3c2-98376039b063.png`. Place a tied bunch of chamomile next to an earthenware cup of tea.
+- [lavender-field.avif](../explore-mode/src/main/resources/static/images/learning/lavender-field.avif) — `exec-376b65ef-62b6-4df2-bae0-d0385de59d81.png`. Show flowering rows in Provence with a stone farmhouse and detailed foreground spikes.
+- [valerian-bee.avif](../explore-mode/src/main/resources/static/images/learning/valerian-bee.avif) — `exec-b54fdaed-8018-488e-85e4-29a220564d47.png`. Show a honeybee feeding on pale pink valerian flowers.
+- [peppermint.avif](../explore-mode/src/main/resources/static/images/learning/peppermint.avif) — `exec-3407bd72-5b61-4b71-939b-785912e312e2.png`. Pair peppermint sprigs with mint tea and an amber oil bottle.
+- [aloe-gel.avif](../explore-mode/src/main/resources/static/images/learning/aloe-gel.avif) — `exec-0e0e8062-0b2f-4a9e-8722-ff96dcccecf5.png`. Show a cut aloe leaf and an open jar of clear gel.
+- [herbal-books.avif](../explore-mode/src/main/resources/static/images/learning/herbal-books.avif) — `exec-0fe27dca-d95b-432a-b127-6ff79eb096b1.png`. Imagine three herbals as a parchment codex, bamboo slips and thread-bound books.
+- [saw-palmetto.avif](../explore-mode/src/main/resources/static/images/learning/saw-palmetto.avif) — `exec-393291a3-a0ca-404a-985c-2c19376f5685.png`. Draw Serenoa repens with fruit in Florida pine flatwoods.
+- [dandelion-remedy.avif](../explore-mode/src/main/resources/static/images/learning/dandelion-remedy.avif) — `exec-d9413306-25e9-495f-a9bf-df4477162c06.png`. Show a whole dandelion, old glass bottles and hands crushing leaves in a mortar.

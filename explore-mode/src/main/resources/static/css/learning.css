@@ -721,6 +721,45 @@ h2.lesson-heading { font-size: clamp(1.75rem, 3.1vw, 2.45rem); }
   font: 400 .875rem/1.5 system-ui, sans-serif;
 }
 
+/* A reading column with drawings that the text flows around. */
+#lesson-healing-herbs .lesson-figure img { aspect-ratio: auto; }
+#lesson-healing-herbs .lesson-summary { max-width: 76ch; margin-inline: auto; }
+#lesson-healing-herbs .lesson-summary > div { display: flow-root; }
+#lesson-healing-herbs .lesson-summary > .lesson-subheading {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 400;
+}
+#lesson-healing-herbs .lesson-summary h3 {
+  clear: both;
+  margin: 0 0 .5rem;
+  padding-top: 1.25rem;
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+#lesson-healing-herbs .lesson-summary ul {
+  padding-inline-start: 1.4em;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+:is(.lesson-wrap-figure, .lesson-wide-figure) { margin: 0 0 1rem; }
+:is(.lesson-wrap-figure, .lesson-wide-figure) img { display: block; width: 100%; height: auto; }
+.lesson-wide-figure figcaption {
+  margin-top: 8px;
+  color: var(--lesson-muted);
+  font: 400 .875rem/1.5 system-ui, sans-serif;
+}
+.lesson-wrap-figure--tall { max-width: 260px; margin-inline: auto; }
+
+@media (min-width: 620px) {
+  .lesson-wrap-figure {
+    float: right;
+    width: 48%;
+    margin: .35rem 0 1rem clamp(18px, 3vw, 30px);
+  }
+  .lesson-wrap-figure--tall { width: 34%; }
+}
+
 .lesson-reaction-stage {
   text-align: center;
   font: 600 clamp(.875rem, 1.4vw, 1rem)/1.35 system-ui, sans-serif;

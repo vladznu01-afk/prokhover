@@ -1,0 +1,12 @@
+prokhover:
+  explore:
+    lessons:
+      healing-herbs:
+        markdown: { en: explore/healing-herbs/en.md }
+        layout: sequence
+        illustration:
+          src: /images/learning/healing-herbs-papyrus.avif
+          width: 1536
+          height: 1024
+          alt:
+            en: Aloe, plantain, juniper, castor oil plant and chamomile painted in a row on an aged sheet of papyrus.

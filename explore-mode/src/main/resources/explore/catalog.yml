@@ -77,7 +77,7 @@ prokhover:
         topics:
           - slug: healing-herbs
             title: { en: "Healing Herbs" }
-            locked: true
+            lesson: healing-herbs
           - slug: steam-bath
             title: { en: "Steam Bath" }
             locked: true
